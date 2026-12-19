@@ -1,44 +1,44 @@
 {
   "kind": "quizready-pack-catalog",
   "formatVersion": 1,
-  "updated": "2026-12-19T13:00:00Z",
+  "updated": "2026-12-19T14:00:00Z",
   "packs": [
     {
       "id": "quizready-general",
       "title": "QuizReady Full Library",
-      "description": "12,155 picture questions across 137 drills, plus 386 list quizzes. Includes the entire picture core.",
+      "description": "11,826 picture questions across 137 drills, plus 386 list quizzes. Includes the entire picture core.",
       "author": "Jade Circuit",
-      "version": 43,
+      "version": 45,
       "language": "en",
       "tags": [
         "general knowledge"
       ],
       "license": "Individual licences",
       "minAppVersion": 1,
-      "updated": "2026-12-19T13:00:00Z",
-      "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v43/quizready-general-v43.quizpack",
+      "updated": "2026-12-19T14:00:00Z",
+      "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v45/quizready-general-v45.quizpack",
       "downloadMode": "direct",
-      "size": 507934783,
-      "sha256": "08d0eb64c5d26b0a374842c0704bbf48a4e84fbde834c86f042e1db8023b9aab",
-      "cardCount": 19641,
+      "size": 513842991,
+      "sha256": "373a0aadc23ccaa1b22a8ed3a8153ddfa0b67a9230ad164acecb73a2ad880ab5",
+      "cardCount": 19212,
       "chapterCount": 0,
       "core": {
         "id": "quizready-general",
         "title": "QuizReady Picture Core",
-        "description": "9,721 picture questions across 137 drills, plus 386 list quizzes.",
+        "description": "9,731 picture questions across 137 drills, plus 386 list quizzes.",
         "author": "Jade Circuit",
-        "version": 42,
+        "version": 44,
         "language": "en",
         "tags": [
           "general knowledge"
         ],
         "license": "Individual licences",
         "minAppVersion": 1,
-        "updated": "2026-12-19T13:00:00Z",
-        "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v42/quizready-general-v42.quizpack",
+        "updated": "2026-12-19T14:00:00Z",
+        "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v44/quizready-general-v44.quizpack",
         "downloadMode": "direct",
-        "size": 476381107,
-        "sha256": "1abf93b475eb34235b1c2551571d37098330809972ce5abcef67c109806d18b9",
+        "size": 484846016,
+        "sha256": "cbae61da9d4a704455444aa701787c266fdb2f8a6da16ff62638e5f73536d4c4",
         "cardCount": 10000,
         "chapterCount": 0
       }

@@ -776,6 +776,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bruno_Ganz_2011.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/022b60e1a71379df3edd769de9b1de127150f4318afc2764aa0abc8ab9ee4598.png
+
+    Young Boys.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Young_Boys.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/022c0e24f67b963fad9442d1abbc47e846f27ffde7c273ade6e03f521a917c35.webp
 
     006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent (cropped).jpg
@@ -854,15 +862,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Forth_Bridge_2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/026a426d139b909a33d24f6fbfe0200e71d168bc1826eea3197d421c6d9182cd.jpg
-
-    Stade Joseph Marien.JPG
-    MM1912
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Stade_Joseph_Marien.JPG
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/026d56f1013f04fbc7bc8ae5817bc5f44a5a45812fdf101fc4e556bd5e498d57.png
 
@@ -1258,6 +1257,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
 
+## media/03bb03896eb1dd49b3f7c3f29b1ec3b0152c63dfd30f79b85569159f9f17ce19.jpg
+
+    CAMISETA EMELEC (32496643236).jpg
+    Agencia de Noticias ANDES
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:CAMISETA_EMELEC_(32496643236).jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/03d1b9ea57bb852e68b456b7d1a3aac3ce1126d8b53bc3da67d1c1bb0d615dd7.jpg
 
     MattDamon-byPhilipRomano2.jpg
@@ -1326,14 +1334,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/040811efc278652044ff5a467478ee9f4828462768c9f38b5386dd7494326234.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/040d412a2fe6a63349565be10c68923e38d702f441c55de47bf065bcda6e5dd0.webp
 
@@ -1456,6 +1456,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/044e2f770b13517233b85c15f1f83c89c640bd9f11c3c028eb1081c24741e19a.png
+
+    AZ Alkmaar.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:AZ_Alkmaar.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/04593d108f7862bbfa34b8ecb4fa8d4593f8f3e904cb340f89bd25bd5a53f546.webp
 
@@ -1599,6 +1607,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Marisa_Tomei_Photo_Op_GalaxyCon_Raleigh_2024_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/04a1d5e65b86ffa2647a1410b5e3aa7f85d4d24f31741c32507a1f0dd5441321.png
+
+    Escudo del Club Atlético San Lorenzo de Almagro.svg
+    Unknown (Vector graphics by Trandos)
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/04a4833a24777a6cd67ddc5bd375a186a22948040077f4ddc8f08d8f58937118.jpg
 
@@ -2087,6 +2103,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:United_States_Declaration_of_Independence.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/05e890d127ada2cd3a5af69bdb2edf213bb46ddf7dac20f416450696b57d1f4e.jpg
+
+    Camiseta Nacional 120 años.jpg
+    Fedebolso
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_Nacional_120_a%C3%B1os.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/05e95db7aa5e1a0ead9db0007e19d97361a361f69b41127fa07b925cdc9afea6.png
 
     Flag of Thuringia.svg
@@ -2199,6 +2224,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
+## media/063385edc0217f87f4c083ef2739445272319127608cb61d1c644291ee751504.jpg
+
+    Adidas Mexico national football team home jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Adidas_Mexico_national_football_team_home_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/0634273c023e4f35d5388cbee9da7628e12b0a4ccbfa637b724625196ba3ebb5.webp
 
     Nietzsche187a.jpg
@@ -2296,6 +2330,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:JamesRemar-byPhilipRomano.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/067c736c8c2617ab827f075ec2c41c4576c01e44166eac73b383e1f7f76cbc4c.jpg
+
+    Nike Portugal national football team away jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Nike_Portugal_national_football_team_away_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/067c9a6a659f47f8bddc96617d7133fd78b6406bd849d0d1254b95b9bdec663b.webp
 
     City flags · Schwyz
@@ -2320,15 +2363,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor%2C_edited.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/0691c067017d6a436c454df8f8085ee687e71fb32abc7df7c2b209d945a76297.jpg
-
-    Providence Park.jpg
-    Pdx.rollingthunder
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Providence_Park.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/069e2835348fddfddfaea68a3a904e0cc0b5a547c12044259d0116fb3bd62de1.jpg
 
@@ -2453,15 +2487,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:WallendbeenCricketGround.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/06f2b2630a7a43c669e946444535b4fcd5d09e0dc2b58d5509b8eba78eaa8528.jpg
-
-    Craven Cottage (Fulham).jpg
-    Quintin Soloviev
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Craven_Cottage_(Fulham).jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/06f7e2b1a76fa210a50cac1b47eb1e6442070cb8730b11b2b0019ae2503b0db6.webp
 
     Character colour palettes · Bugs Bunny
@@ -2569,14 +2594,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
-
-## media/0751aea76294999841e70cfaf929f7e84fe849c17a6dc5d5462dc1835430ba01.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/075fc5864f3ac14c4ce943569ab64987bf33f9c7136bfb702116605ac3c95b40.jpg
 
@@ -3275,22 +3292,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Death_Valley_-_Mesquite_Flat_Dunes_-_dune_showing_stoss%2C_brink_and_slip_surfaces.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/0951aee8a16d3cf99e3ce615c884aeb53d3bce948b55b3a2920a58aa82938b7b.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
-## media/095bf3f7e89a95f0665d2025ba612f124768fa1c88001b089c17bda95e979655.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/095cdae9e62c45283db0c68b7d01713924520c663ce9969ce07880f18a3540e1.jpg
 
     MRI Brain T1 Sag (13).jpg
@@ -3353,6 +3354,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Western_Isles_Council_Flag.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/099e4cd8677dc3b1044c2e3853b3bfd93f9fc8b3b5371986018101ccc253d1d3.png
+
+    FC Schalke 04 Logo.svg
+    FC Schalke 04
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/09a115e52a49db51f2ce9a1bc511a2593bd3b48d18b675f9757cf8387a909a2b.webp
 
@@ -3882,14 +3891,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
-## media/0babff602490c14b86be2208effe9eaa85d48fddf5eb7b893fb8a5f2295c753e.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/0bad30f4baeb0a4d2daf0e114146411d31652f0c13f706ca865fa3076fc6dc6d.webp
 
     Noctilucent-clouds-msu-6817.jpg
@@ -4281,6 +4282,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Fukuoka_Prefecture.svg
     Wikimedia thumbnail as supplied.
 
+## media/0cd74d31a48caa4692e5905ebd2bb13aae2b053c687fa45d54f12c87c354cbfa.jpg
+
+    Jersey of Kaka.jpg
+    Дмитрий Кошелев
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jersey_of_Kaka.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/0cd75dadab388168cbced4af21c0b00afd60a91ca5205f4c926568437df1d9e1.webp
 
     OwenWilson-byPhilipRomano.jpg
@@ -4593,13 +4603,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Facade_of_Hotel_des_Mille_Collines_-_a.k.a._Hotel_Rwanda_-_Kigali_-_Rwanda.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/0d93c4c8c71f131825f3b57c49ddcb3f0909d864c9bbe2d52a15224b11de4331.png
+## media/0d89c105f0007e5428519aa140cd384229b380d7c1e723eb115cb68a9f0f9f9c.jpg
 
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
+    Terceira camisa de 2019.jpg
+    Alexandre M. B. Berwanger
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Terceira_camisa_de_2019.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/0d9d758d4fd38636829c89ea1d6d69279fd48533366b82ccaf00b73aa5c515ff.webp
 
@@ -4794,14 +4805,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
-## media/0e28dd8f95a7bb1d70c9c4b737df1dc676945fa1285f0d533456c2f00095558a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/0e2d9c7b89a7802e15e8f519d497b251b978d41f2180bbe786db3c7a53adb9c1.webp
 
     Flag of the Uganda Protectorate.svg
@@ -4963,15 +4966,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_map_units.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/0ece230dab1fb088806bd81154442885c634099862a5f82ac4bb72c73d454d00.jpg
-
-    LuzLissabon.jpg
-    Massimo Catarinella
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:LuzLissabon.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/0eda4e6f7970e6b32c5825bf6bff07d64d69e80b2be73c93e6bb9d9c8a8cc1e9.jpg
 
@@ -5430,14 +5424,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/0fe850fa09f41e1d1bccacdec3e81d79b3ea637f2aec4061c72a52d7113f3808.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/0febd236287508ae844ce294548374389f675fc523f860dac20bc025b2771108.webp
 
     Georgia King at PaleyFest 2013.jpg
@@ -5800,14 +5786,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0299.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/107f4f6db65019d4b130bff82c33ac25a211b2dd83338ec391505e9394a6c297.jpg
+## media/107e582e5381720fdcd188bf20bb143f1375193f5af69abe8fbb66f11851a438.jpg
 
-    Paris Parc des Princes 1.jpg
-    Валерий Дед
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Paris_Parc_des_Princes_1.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
+    St Mirren shirt in scottish museum.jpg
+    Paisley Scotland
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:St_Mirren_shirt_in_scottish_museum.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/1084d49b68121548115efc80a01001faadc8c733848f69b8ea81e8e632fa1221.jpg
 
@@ -5906,14 +5892,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Hera_Campana_Louvre_Ma2283.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/10cfae9e0e0bb5dae58881402a337252ecd657bde37b903b559c9eda35f9092b.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/10cfead5c4a01071b26b23c6ce394d2de56eec788f5ac49118a3429867e54b56.jpg
 
@@ -6087,6 +6065,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sullivan_Stapleton_by_Gage_Skidmore.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/110b49aeab5b2f97d6bc916387af0b1b929d50930b484e21c84797d76d2183a4.jpg
+
+    Austria national football shirt 2010-2011.jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Austria_national_football_shirt_2010-2011.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/110ec276884f1a50a9d5050e02c8478dcc62a555835c1fb647f5d7263eb99a67.png
 
     Nicotine molecule ball from xtal.png
@@ -6180,14 +6167,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg
     Wikimedia thumbnail as supplied.
-
-## media/11680db34c89d3cd2ced3111347a3326a1f1fe75681ec8ca07895053bde59e90.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/117f37eadd5965ea63e8f9986e92a4e395a2670666437ab654bb418f1da4cbfd.jpg
 
@@ -6304,6 +6283,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Craig_Charles_Jump_XV%2C_Birmingham_2009_(cropped-J1).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/11e6143fb9002c8ea67c6ab8b622465487cbf94eadb3f76c4396110b861c22fe.jpg
+
+    Maglia di giancarlo antognoni, del campionato mondiale 1982, 01.JPG
+    Sailko
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Maglia_di_giancarlo_antognoni,_del_campionato_mondiale_1982,_01.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/11ea356f7e2c14d89d3a09a419a63fee3ec3ab7c5fdfe75d7eedd290456954d7.webp
 
@@ -6542,6 +6530,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Jeffrey_Tambor_June_2015.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/128b4e7b54c434db164083e06720838422922995648d0d39dbde83338823eb50.png
+
+    Fortuna Düsseldorf.svg
+    Fortuna Düsseldorf (SVG created by de:Benutzer:ChristianBier)
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Fortuna_D%C3%BCsseldorf.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/129790ecf5bb9859a5b9ccd007ab618e5c59083ecee07d51bb404efd01acd9d3.webp
 
@@ -6860,6 +6856,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/1368c3a5fa3cc1bcc4d20b26a7469996222a14341f54b45637e939d1aed04a2f.jpg
+
+    Puma Ghana national football team home jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Puma_Ghana_national_football_team_home_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/136e07a8a0abb1c6e4ee456259367016c5702d1c782f88638c2b988a81434d2c.webp
 
@@ -8079,6 +8084,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Wikipedia_space_ibiza(03).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/16f10bb6c9795484f341ec8f792ee5113a4a98f6b98db97470897602b91bef39.jpg
+
+    Adidas South Africa national football team home jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Adidas_South_Africa_national_football_team_home_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/16f7cf53ed2f62c935edb7fd05fef88758076f82671106e33236e7d5fcb9a100.jpg
 
     Henrik Larsson.jpg
@@ -8231,6 +8245,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:John_Williams_2024.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1780710a4172e25d69b9d796ce3632ead432c5d5606419355f9297cc87527b4c.jpg
+
+    Camiseta Selección de Panamá 2014.jpg
+    123Hollic
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_Selecci%C3%B3n_de_Panam%C3%A1_2014.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/1786ec7e4a28b09cce0185929636afa7982d362b64cffbe89ed24bdfc5079601.webp
 
     Birthplace locator
@@ -8278,15 +8301,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Peter_Boyle_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/17af74cc060817a7ef23c7ea949555960b7e60b32f31d53b68dfc590a91e05c9.jpg
-
-    Stade Lumière.jpg
-    AsGunReview
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Stade_Lumi%C3%A8re.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/17b08db88ebe1bda07d9370ba033fdc12000f02c3c742786834a5047222cf6c5.jpg
 
     Great Barrier Reef snorkeling 18.jpg
@@ -8313,14 +8327,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Michigan_Stadium_Aerial.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/17bdf395a2aff0782122125281eda0c00a202b3ba47532cebd1ac046c8c6525c.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/17c51a470c7bdeeb2fde181b75332a7cec8887d8512655b1c3f9d9521bc168d1.png
 
@@ -8684,6 +8690,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/18dc3853cb495f865e061db601f80e4d3927ab02c723d0532ae4ff06aa5eb923.jpg
+
+    Portugal national football shirt - Duda - World cup 2010.jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Portugal_national_football_shirt_-_Duda_-_World_cup_2010.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/18dc99a2ecf38bc9457378fb38e6fd0e59084f23be5557701ba2b021f9988eb9.webp
 
     Historical flags · Democratic Kampuchea
@@ -8761,6 +8776,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Orange_Free_State.svg
     Full frame resized and re-encoded by QuizReady.
+
+## media/19174ac3b93adb5affe8324e4933ada1ff59eaccd4df3387029dea0b4675d716.jpg
+
+    Ivory-coast-2006-2007-home-shirt.JPG
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Ivory-coast-2006-2007-home-shirt.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/1917b5133306d5ea4f2d7179ea84ea2a9c229e72c09b9a4a5abd3e3df9da0a58.webp
 
@@ -9037,6 +9061,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/19f084fc74f5c44858ed9dd0d18f4eaac8f2553b76cd5401d0ebd94e459bf3e1.png
+
+    Olympique Marseille logo.svg
+    Olympique de Marseille
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Olympique_Marseille_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/19f724dbb6323d27db64fdf9d21e51137db588af7adcb988cbb82f1d7916ef03.webp
 
     Zinedine Zidane by Tasnim 03.jpg
@@ -9083,14 +9115,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Ieper_Grote_Markt_R04.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/1a1b6a7f6420e6047d80425ad13dc091fd7465db0c31607e8ff191219e2c5117.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/1a1b6d2710206dcd56033e43acc3c0fdcff194027cea354660b991e4201c354a.png
 
@@ -9277,14 +9301,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Northern_Mariana_Islands.svg
     Rendered for study. Where applicable, the same licence applies.
 
-## media/1aa166b70c0ea83d6c2aeb2ef05fe253fdbb31337cf98a0b913b77ad6d0b1e05.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/1aa6a154e77c991e8e54bdacd99d1b89a61b0fc3aeaa3d5ce45dabf4df224bb8.webp
 
     Donald Faison by Gage Skidmore 2 (cropped).jpg
@@ -9425,14 +9441,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bain-marie.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/1b1099699d2ee23c2826d344da50f579f52df16098e88e2c2885f1b60e5af6d9.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/1b1bbd482f953947115fe75498f3e3bc0ae85338cf75c12db0461f7497b55f72.png
 
     Shiga regional detail
@@ -9536,15 +9544,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Francis_Alexander_-_Charles_Dickens_1842.jpeg
     Full frame resized and re-encoded by QuizReady.
-
-## media/1b64c8a6eb05168bd7d61e7443917f95274afbe770cc56bc8cc15d82f13d73ad.jpg
-
-    KC South Stand.JPG
-    Paul
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:KC_South_Stand.JPG
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/1b658c1be9d582564b12877ef0f86e6575655b7cc6b643675fed4db027fabeca.webp
 
@@ -9822,15 +9821,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gabriele_Muccino.jpeg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/1c35be2ff8bf1492479c2c61ed13ac647a62ff3f4514f0c1e2197d1b160cdc3e.jpg
-
-    City v Villarreal.jpg
-    Oldelpaso
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:City_v_Villarreal.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/1c47a967a89346ef138d9cca12b65110ef4751c5053baee15b079d2c804a24c9.jpg
 
     Europa building February 2016 (cropped).jpg
@@ -9973,6 +9963,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Sally_Field_-_Grauman%27s_Egyptian_Theatre_-_Norma_Rae.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1c95462194f5a4d72e034742e8d83ac4aa5c18d6f306d611d65cd4b63c56d1ec.png
+
+    Club Athletico Paranaense logo.svg
+    Club Athletico Paranaense
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Club_Athletico_Paranaense_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/1c9eee5a72f4d418b22f38c11d329e790094e1af9f7270c9fc025fc1b48423fa.webp
 
@@ -10385,6 +10383,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/1dc458f65854791bcc24b002023e97cfb105a18d7a4e8cba8c639a2f6296f310.jpg
+
+    FAI Republic of Ireland Football Jersey.jpg
+    Jennifer Ní Chiardubháin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:FAI_Republic_of_Ireland_Football_Jersey.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/1ddb3bf5fdcd2525ae39269aca363df0e0ff7c09691fcdbd8bc95c2496292c39.webp
 
     Yaphet Koto.jpg
@@ -10571,6 +10578,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/1e2280499d58d1bdd9c79b804cbdd1753d59c138713fd6eb350537981fe6aa90.jpg
+
+    Borussia Monchengladbach divisa 1995.JPG
+    Io
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Borussia_Monchengladbach_divisa_1995.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/1e29c6bbd25b778799e056201c2eb462759119935cc657514880ab9165d18e2a.jpg
 
@@ -10790,14 +10806,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/1eb006a5367f7d8def827fe51aa13c69088587eae26ad07251f211986b3a5936.jpg
-
-    Ibrox Inside.jpg
-    Archibald99
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Ibrox_Inside.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/1eb63f4ddb0e630e5371ea81b46c79d18885c035e86eb2c74c2dcc1efdca3f5a.jpg
 
@@ -11120,14 +11128,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/1f603b1c30fdbdfe868b603d7a5575ceea993d356d6f41bed8a7d83546f0709e.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/1f632a730f829d61888f2fb7a3616eca07e523aac35e36572bfc772b844fa922.webp
 
     CSIRO ScienceImage 2893 Crystalised magnesium.jpg
@@ -11416,15 +11416,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LUN-A.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/1ff3d36f0b23e40fd3549a42e516617b3fe0d524a5589e1ecee31eed1ecb866e.jpg
-
-    Estadio Santiago Bernabéu Madrid.jpg
-    Zoser
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/1ff41649509e8c0a52b3496dc1ccc63a0ca454c7fd606ac031602c366328b459.webp
 
     QuizReady study diagram
@@ -11476,14 +11467,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet,_en_buste,_de_face_-_Nadar.jpg
     Wikimedia thumbnail as supplied.
-
-## media/200b4d2a9fcba0e8a469b0398452ab3a5fd00798b43b754b61d1b8fc1fe8a53e.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/20105c2318836ed817d84b91dea814044e392a063a2cc4ea5293ce9603ebd0d4.jpg
 
@@ -12450,6 +12433,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:D%C3%A9part_de_skeleton_Amy_Williams.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/22a354f5f02662c6a3ce6edf701f83d428a643397ec549c2a6ff49d3bd29b87c.png
+
+    SantosLagunaLogo2008.png
+    Santos Laguna, S.A. de C.V.
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:SantosLagunaLogo2008.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/22b64bd695e4b778f13528319f783e20b68f20379da48c176912263af2e9db71.jpg
 
     Lange PF 2013.JPG
@@ -12476,14 +12467,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
-
-## media/22c613b16a388ac09fba6d3bb71459819e10a8945fc1da0b34ed9f2bb90b3836.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/22caab39a1d2e54dcdc3f56b06582fff804289b6d761c347224f3fa5a5b0a578.webp
 
@@ -12895,14 +12878,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Circuit_de_Monaco,_April_1,_2018_SkySat.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/2404d004e2682d875ee9244335bf5e29766b03dbe953e516bb0e0864bf916d8d.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/2405d3616783a03ff89fc44e26c098c3bb2014a71838b902acdd59eb83f02855.webp
 
     Columba (Annotated)
@@ -12946,14 +12921,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Linden_Ashby_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/2425313ea187d71824ac223df71db44f50521cc22d309f8d835a37ae58965ac6.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/242635c208f23d5bce669150a8909a22542c77b9a9847a0fc5ff094daef45b5c.webp
 
@@ -13040,6 +13007,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/24652d85d4b3eca642ac96e91c2b9dedb96f56e73383fda72c55fcf6b427cbf0.jpg
+
+    Camiseta LDU QUITO 1994.JPG
+    Paulce1527
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Camiseta_LDU_QUITO_1994.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/2478b35d004fc9a543cd977d77a1f0ba6626ef2497a32634e38ed66e229e7b7c.webp
 
@@ -13299,6 +13275,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Robert_Browning_by_Herbert_Rose_Barraud%2C_circa_1888.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/2510e364de4e883353db594e18f6adc3399a74412c1e9fc64a87199fcebfc8ee.jpg
+
+    Havre Athletic Club 2014-2015 away shirt .jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Havre_Athletic_Club_2014-2015_away_shirt_.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/2512916c9df96f8428803442635a41e8813b19b03a8228bf628f8490d15c63d8.webp
 
@@ -13710,6 +13695,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Zach_Braff_-_PaleyLive_2024_-_Shrinking.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/265ce29555487fcd6504685c924fd9c4c7f727bd33dad1a48e3c7c9f78b3a54c.jpg
+
+    Maillot RC Lens 1999-2000.JPG
+    Floflo62
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Maillot_RC_Lens_1999-2000.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/265e3446227719a1728d02550e2618d20879fd86755602350e4b2f0635da1693.jpg
 
     Kongokonferenz.jpg
@@ -13824,6 +13818,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:ClapperboardColor.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/26c4d4635b416d1b506390446f60aa1bdefaebb917b8ebcc20576934526fb72d.jpg
+
+    Nike USA national soccer team away jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Nike_USA_national_soccer_team_away_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/26c53615da2d7bdbdaf08f838bb33e84789e54644e8637ab364c2a25edd30e58.png
 
@@ -14244,14 +14247,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Pasadena_City_Hall_David_Wakely_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/27dabda15dcd48777f3f5660e41e5b1292913430e3e635cbb6d5985399abc373.jpg
-
-    Kinchostadium1008081.JPG
-    WAKA77
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Kinchostadium1008081.JPG
-    Wikimedia thumbnail as supplied.
-
 ## media/27de107430a826e594a6588fdaffe578aca2fef104314d3393387da436f7fca4.jpg
 
     Markus Zusak 2019 (cropped).jpg
@@ -14596,6 +14591,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/28edd793b646f8de0a676d185ee415aa3baaf9d9900039d0df4c5d62992c7387.png
+
+    Arsenal Crest 1930.svg
+    own work
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Arsenal_Crest_1930.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/28f6a47341898766a9c925258e9debff26b824ed3ba0cb957bc166072c854534.jpg
 
     CABA - Avenida 9 de Julio.jpg
@@ -14906,6 +14909,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/29d6c83d695569787239305ab5b6736ca13f464cc81d9a04d262385e5771b59d.png
+
+    Atalanta BC.png
+    Atalanta BC
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Atalanta_BC.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/29eaf7bb302246edabd65e9b164a0a7e00d70b31d6b7f7fa42b746f9aa43af8d.webp
 
     Birthplace locator
@@ -15090,6 +15101,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/2a667afaca7ad073e046508fecac90157b03bf1077a6613380e6545ba29a52cd.png
+
+    Logo of AC Milan.svg
+    A.C. Milan Uploaded by Vargklo at en.wikipedia
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/2a673c3732ae13391b7f8de3d54ab2c9c75814fa4f3c66cc4dd1ec278357cb7c.jpg
 
@@ -15313,6 +15332,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg
     Wikimedia thumbnail as supplied.
 
+## media/2ac457bd74d75ab4d654b437c0337ce816d050363d332c40dfaac1e5bb38e13c.png
+
+    Emblema del Club Universidad de Chile.png
+    Unknown
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Emblema_del_Club_Universidad_de_Chile.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/2ac5807471fce4d75398595a3acaca72e22e5967c0edcd9ba515918e999ab650.webp
 
     Stadio Olimpico e Stadio dei Marmi.jpg
@@ -15339,6 +15366,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:John_Stevenson_(director)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2ad95a6fd0a4320fd0d325923eec531576f0ae81be3d147cc7828d8c5e312e2c.jpg
+
+    Camiseta centenario Universitario.jpg
+    Karkumen
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Camiseta_centenario_Universitario.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/2adf78d088ec76da0e9a45f7abd9f52485ebc96d5bb69bb5f2b717d1c462064b.jpg
 
@@ -15623,14 +15659,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Ron_Clements_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/2bb991aea41630d8818a6676d52f51b0fd6b362797e0a4e4f2b80ea5f11c8dcd.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/2bbb6b523b1e0fa55876c18e3ab70aa959a66a7b4ee13a870891078cf252657d.jpg
 
@@ -16145,14 +16173,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/2d490d1fa550e9b552833eb25f9e4735f0c76935248dfeb1213b1682e0489897.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/2d553257a3523b6706ad4b28b49efa52a7502f653b543e8526ecb25aff6f084d.webp
 
     Countries and borders
@@ -16179,15 +16199,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/crux-ann/
     Resized and re-encoded for study, CC BY 4.0.
-
-## media/2d65a31defbc5de50cbe2ce263e7b1f20d891477d66db441f69b4c3b0d84b2e8.jpg
-
-    Molineux Ground, Wolverhampton.jpg
-    John Nickolls
-    CC BY-SA 2.0
-    https://creativecommons.org/licenses/by-sa/2.0/
-    https://commons.wikimedia.org/wiki/File:Molineux_Ground,_Wolverhampton.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/2d6a4ae2046717111e95a6e1456fa35ecafac0bf4c95444e0f0c6471cca273b9.png
 
@@ -16661,14 +16672,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Marley%27s_Ghost-John_Leech%2C_1843.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/2e7a4194e7fac40300c312af75a5502b575e26ea0c98bd7f46f8b92a4ec90845.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/2e7db2cbbfacb887ba9df095f87be057dbbfd610ebed4fa2dc8c75d45e2ca4b8.webp
 
     Chimichurri Sauce Recipe (13294574784).jpg
@@ -17075,6 +17078,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
+## media/2fa151e20cd4c6b115bd52480440d0f22d067fe0ce3d129a4f3bb98dbcbd7d13.jpg
+
+    Bhutan Home shirt 2002.jpg
+    Nick Warrick
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Bhutan_Home_shirt_2002.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/2fa89e31f0d4e6d5d0279d687239b32dae68021b4e6377fb4c3218293eb7edf1.webp
 
     Heinrich Heine-Oppenheim.jpg
@@ -17297,6 +17309,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/corvus-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/30409200b3d40dbe80bb5d65f321bd0845f4030fb124c228b5e9b99e06fe47ba.png
+
+    Columbus Crew logo 2021 reversed.svg
+    Columbus Crew
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Columbus_Crew_logo_2021_reversed.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/304ecc9f32540d44c0d5afbced50a997ba7458c26fc4611204fd48ab6b92883e.webp
 
@@ -17646,14 +17666,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LochNessUrquhart.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/3157162bdeadd343c02b4ffb5a4ae91afe78befaea9ba085a97bf4476dd3fe1a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/315d628104094bc32f7f66fd1e1eca2f780d9abf63c7f7bbc082ed47f8fd91d7.jpg
 
     Perseo con la testa di medusa, originale di età flavia o traianea, dalle terme presso porta laurentina, 01.JPG
@@ -17851,14 +17863,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Italian_-_Euclid_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/31d0591774cd5efc03e6ddfaa9a598e4792f2a09d9d799f3eed4eaa1304aa71a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/31d472c1aedc584eac5cea9346823698a2348c3e5695ce10418fa5307f28730e.webp
 
@@ -18214,15 +18218,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brit_Marling_TIFF_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/331c6dd4702dc2d74aa73edac58f2de4192f872476d21f454e09d3737e7e132d.jpg
-
-    Letzigrund 2024 2.jpg
-    Seasider53
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Letzigrund_2024_2.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/331d1a237690932fa0eed0b2e690f69c5f4c3ecfec8b5ef46bf4da779dca5263.png
 
     Nucleus drawing.svg
@@ -18555,6 +18550,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aebleskiver.jpg
     Wikimedia thumbnail as supplied.
 
+## media/33fa187916ad13a95e19d475c5a4ba89cea9ef275c2cb8b8c296e26b90df1600.png
+
+    Newell's escudo 2016.png
+    Estudio Shakespear [1]
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Newell%27s_escudo_2016.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/33fceb33ea98850566322505f33e4fc37e17c6adcb5fb94da8e40d015068077f.webp
 
     AlgerCasbah.jpg
@@ -18768,14 +18771,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/349658fe61d91b73bbe4b222a2c9a919eb6422a4e73cd78ebdad373e35f120ca.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/3498886bda1d90a3bfb6488b04694e68131785b448e5276f3e87738af489cc33.jpg
 
     Charles-Rennie-Mackintosh.jpg
@@ -18783,6 +18778,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Charles-Rennie-Mackintosh.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/349a5ce4fd00c0bb6d9acb4fc8ac04184391fce133d363e9d2750e529808f591.jpg
+
+    Switzerland-home-football-shirt-2006-2007.JPG
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Switzerland-home-football-shirt-2006-2007.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/34a2f7a04b134ccec2631a9cd51a939bca947a478ac25f3acd8b977a8d98769d.jpg
 
@@ -18944,6 +18948,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/34f295c3346f4347acf10da6757f93bf03c92c31da4ee9f57a25aad9c6159b05.png
+
+    Fútbol Club Atlas.svg
+    pescudo
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:F%C3%BAtbol_Club_Atlas.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/34f40fb1087f12dc2eae8e9c779d61adfd37f0aae3726f5e4877a46a300aa0fd.webp
 
     Henry Cavill (48417913146) (cropped).jpg
@@ -19084,6 +19096,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:EH1218679_The_Ranger%27s_House.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3549d691c1b2754f85433ff7ed4ad9a5b9a270448757d941e2d8e6b58b257f53.jpg
+
+    Camiseta Uruguay titular 01.jpg
+    Juanchocarbonero
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_Uruguay_titular_01.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/355362ac1d487a4a126b3ce2255dd796841d38c611808d08b9cfb2e10e7a8fc3.webp
 
@@ -19506,6 +19527,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Chad_Michael_Murray_at_Nostalgia_Con_Anaheim_2026.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3689f8c0aa09ce94ac19ec2b3ad72a7143057da470d7f3b27c9ab32318656f91.jpg
+
+    Boca shirt belonging to Diego Maradona.jpg
+    Kinsella
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Boca_shirt_belonging_to_Diego_Maradona.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/3698ed93c6db1d4a0629b3274f3070bf0451ae9bedb2460c37dac100a4d2c917.webp
 
     QuizReady study diagram
@@ -19629,14 +19658,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Drew_Barrymore_in_2019_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/36e9033384f2d2deeaebc7112f079367820348fd2d79a006fd72306384b4e21f.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/36ec000edcc04970ede41b08bac983f26f1bf17015c34986e9261e304f8035f1.webp
 
@@ -19889,6 +19910,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Glasgow_Royal_Infirmary_-_aerial_-_2025-04-17_01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/37764b9ddf057d6513b1f07f2e6fdd8f3dc2c536083bf4d3fd1f0e43954442f9.jpg
+
+    Camiseta argentina v inglaterra 1986.jpg
+    Fernando Martello
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_argentina_v_inglaterra_1986.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/3779fffda52b3500760729efc8ac4e9e32ac2917cc2d053dfcd0e636d4de10b4.webp
 
     Regional flags · Loire-Atlantique
@@ -19971,14 +20001,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/37d67122cf74f8f1d6462672c0da2f1a77277f1b518145f926023a64edaa7f7f.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/37dee30dc89317fb173717eac0657f903604dd03fe5cf24350e9f964267f7545.jpg
 
@@ -20113,22 +20135,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:William_Gao_2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/381e0257a36deacb4090ee3cd8c2b60b35e06d15661d8c03cc02f7c4ab585d43.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
-## media/381f5098f79102307241972384f6f150c028cfe09f56d852aad12950199586f6.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/3820bcc05daa4890012caf8ca20025f8ae9309e9e12db3de59673f665486d97c.webp
 
@@ -20358,14 +20364,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/389fabacbf1233ddb31ea12f11c1dd22f77c40283c2a750edf6b5374d5ee2216.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/38a1b0eb225465eaa1c1adfa4e9fdc1f51f3ae4e612bd7d6f8f9c976e8825985.webp
 
     QuizReady study diagram
@@ -20428,13 +20426,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mark_Cavendish_TDF2012_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/38d4d85ca45b593998e6fc3b3eeaf21f7411bfd84d78ebedadc6c34395697020.png
+## media/38bc9046cff5ff838bf6d2d846a1289c00c0b7ff0d00deec1cbb842a63e3df7a.jpg
 
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
+    Camiseta Local Deportes Quindío 2021-I.jpg
+    CamiloB4
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_Local_Deportes_Quind%C3%ADo_2021-I.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/38d614a45c57b26ccf1e89c6692602a9960a0f7dbd425ddd6ee743ccb2da5964.webp
 
@@ -20570,6 +20569,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/392e70c49024d47078d0f443ba424a3d4d8f236527c60142cd5436f67f98905e.jpg
+
+    Guyana Away shirt 2012.jpg
+    Nick Warrick
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Guyana_Away_shirt_2012.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/3932a888c4d3190a7981c3b92bdea4727862133e73218d296c26e196d9444a58.png
 
     City locator
@@ -20667,6 +20675,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/3989289d3f2cbd5ccaa6aa801f08aeb28408b01df7559c909b5fb62c11da1b33.jpg
+
+    Camiseta de sanlorenzo en shooping dot.jpg
+    Fernando Martello
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_de_sanlorenzo_en_shooping_dot.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/39898afc91676630b8684f9a6bcb791bcaa6d0e7d03286d986184f3837f1afdb.webp
 
@@ -20971,15 +20988,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/3a526e9dc7615c29ad76ba473a858427e062cb10dce7e14bb599eb9ac540bdb9.jpg
-
-    Orlando Stadium.jpg
-    2010 World Cup - Shine 2010
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Orlando_Stadium.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/3a580dccc57f51c825054e875b9e3412607bc005425de2ac726f33dcbb04e7ab.webp
 
     Haboob Ransom Canyon Texas 2009.jpg
@@ -21263,6 +21271,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/3b10e4446dc81531fa40eceee190efaa1ab5686ee1169ef9bfe2eed329de4c34.jpg
+
+    Slovan dres 1994.JPG
+    Fabuloso
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Slovan_dres_1994.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/3b1662d26266349c6be59f5dc22e569522ceb28dd53622ea856c7e1b6deb326b.webp
 
@@ -21600,14 +21617,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/3c0fb857cef570d9d5450611acccc76389f440bb9cca102d0cbf95d534d9e96d.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/3c1196a3e723da0e1a8102d3b61550ea6c14ec821435d3834d27077bf665a77a.png
 
     QuizReady study diagram
@@ -21899,14 +21908,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Olympus_National_Park_30.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/3d0477a5d26afe5ecd511d852916bff8ce18600d5aa129dc6cfa375bf3bf0eda.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/3d04cbd045a381580f1cea63b3b3b14d50c6ac7eae0a4b6c6b85997b547c1ad7.webp
 
@@ -22202,6 +22203,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Arizona.svg
     Wikimedia thumbnail as supplied.
 
+## media/3de466ccb5267f8be62a51aaed1a8cf04597a10a9608c63edb519d4cd88cc2dc.jpg
+
+    Grasshopper Club Zürich Jersey 2012-13.jpg
+    Klaus Schoeffler
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Grasshopper_Club_Z%C3%BCrich_Jersey_2012-13.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/3de70cbb2f285e63f520eca4255abcaf584a1bbf6e7c4c21c60a2608bbd05c63.png
 
     Flag of Northern Ireland (1924–1953).svg
@@ -22426,6 +22436,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_435_(Blake_Lively).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/3e720a2eacf400af4df23de8071fd82b487d73562dbfccd3303addde39d20673.jpg
+
+    Maillot OM 1993.JPG
+    Matieu Castel
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Maillot_OM_1993.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/3e744f931eba7a22a86e1f62505954c97004f84de62347226c784b7a4738cb6b.webp
 
     Richard Jenkins 2015 (cropped).jpg
@@ -22453,15 +22472,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Water_strider_(Gerridae_sp.)_Makiling.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/3e8f081e9286455e030a61d1a6b985bbd394c994e3379e249c9354a67333eade.jpg
-
-    Estadio Benito Villamarín 2018001.jpg
-    Anual
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Estadio_Benito_Villamar%C3%ADn_2018001.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/3e92f398fc9f48da187c6af7ef83dbbc439b3305daf59ad5f54e8523cbf7cf1a.png
 
     City locator
@@ -22479,6 +22489,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Space_Camp_Hab_and_entry_gate.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3e99cbe03dc529a9d73be380cdbb3f528e92b8c855c2368587c3516b8106eed4.jpg
+
+    Cssa-2003-2004-home-shirt.jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Cssa-2003-2004-home-shirt.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/3ea37d335a8c9cf250c3e2a33a4e75fdec7bce2ff21f1e7b68d4cfa264e7b8e7.jpg
 
@@ -22834,14 +22853,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ely_Cathedral_from_Quanea_Drove_F.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/3fa200660dca44316079271f3cac2712d0f103639ea7ee499e2a34acd6c8e1d7.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/3fa2cc5f50ba68b19ec958acbf98cb19daf3ce26dcde86df664597616dd04ccc.jpg
 
     Fideua - xurde.jpg
@@ -23053,6 +23064,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/403c4ac821187622df9981bab8c3132de3f2c18341bd4c0e4eebec3bb6e56bb5.png
+
+    RosarioCentral.png
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:RosarioCentral.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/403e5ce3fc8f21d968eb3b202ef9d02e7c5a9f691df21d487ef24bbcd4cd6e8a.webp
 
     Alexander Hamilton (NPG).jpg
@@ -23069,6 +23088,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Blair_castle_-_facade.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/403f7fa38e6a49bba8c9dbf40e0a7276a4439322f24de3362ff4e8d92c29c7e3.png
+
+    Club de Fútbol Monterrey 2019 Logo.svg
+    Club Deportivo Monterrey A.C. (Club de Fútbol Monterrey)
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Club_de_F%C3%BAtbol_Monterrey_2019_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/403f9f960495f52e9e3f11e82481753ea6ab879d4cedcdb88cb3c84cf14052e1.webp
 
@@ -23217,6 +23244,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Colossi_of_Memnon_May_2015_2.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/40ce8f22efd98ad9cc7701ca33bb7383ee8dbbfc1bbf504ac499910f23857863.jpg
+
+    Maillot domicile RC Lens 2015-2016 Ikoko.jpg
+    Supporterhéninois
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Maillot_domicile_RC_Lens_2015-2016_Ikoko.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/40d1013a5005c86fab3a1a24d7e934f0b660156797dfcd5bbb729a0060cc458e.webp
 
@@ -24204,6 +24240,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/43990c32f8a7f478b26d9756422244fc171f4259aa9295ae08713053a5b1ff42.png
+
+    Escudo del Club Atlético Peñarol.svg
+    Club Atlético Peñarol
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/4399f612303520bee8350183876f04d9f66b83b08e5a1bae2dd5b48832dc998a.jpg
 
@@ -25295,14 +25339,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Boiled_Eggs.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/4702e1b24eca21150b6fd14c237bd268678bab04eadce11cec528efe1895fb68.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/470994f21f81e2fc428adf25513b749177ccb32adbfff3fdd6e180e7b29b299c.jpg
 
     Vanilla 6beans.JPG
@@ -25732,14 +25768,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
-## media/480a6d6217888f85da4218c0f62cc1f0f8be0cea5b96707223b87f4647508dd1.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/480d08216700de8dd87956e5528d81cd9239980b1e37d1c22d7242662d9bbed5.webp
 
     Photograph of Muttiah Muralitharan.jpg
@@ -25776,14 +25804,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Elizabeth_Olsen_in_Paris_Fashion_Week_-_Jacquemus_Show.jpg
     Wikimedia thumbnail as supplied.
-
-## media/481965b47ab05ff48150178ffb82cb97811a98b0ceddcc09d58c9e7fb012af2d.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/481cc590a0a5bc4fcb05fdafa082b8690a8fde145d6cef91f0097e5f71285132.jpg
 
@@ -25836,6 +25856,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0072.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/4833d510db584cba48a849f6d065cf6aae5663cd6e365ecfb40515830a9af94d.png
+
+    Santos Futebol Clube logo (with stars and crown).png
+    Santos F.C.
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Santos_Futebol_Clube_logo_(with_stars_and_crown).png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/483772757e39106aedc7d5905332925776a76ca5a89c8903f7388c589cfcdd01.jpg
 
@@ -25935,14 +25963,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5/
     https://commons.wikimedia.org/wiki/File:Cerro_torre_1987.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4892667b964e12aa09260379a2aae0cf0f31c0ebf596ceb5f2f2e93b199b241c.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/48930023c568dd4141b7926f46b475b6e0f70d44b4855b4deb4f393f2f6696c9.jpg
 
@@ -26140,6 +26160,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:CaraSeymourOct2009.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/48e19c36af32512a2638fc76a93c2fd66861f05431920ba634235d5fd8b3bc15.jpg
+
+    Thailand Away shirt 2014.jpg
+    Nick Warrick
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Thailand_Away_shirt_2014.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/48ebd01e5545763eced516866235e3c3403c24d69c243ed5bc8bba82f69c2301.webp
 
@@ -26370,6 +26399,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:First-page-first-folio-tempest.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/498e48da616426c6a97992d07c537d58675f5b0f32b02d81242758810dab829b.jpg
+
+    Scotland national football shirt.jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Scotland_national_football_shirt.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/499442fa3bc5abb07d59049a9bbd9fa85b4baa83edf1aa2215da53586cf0438b.webp
 
     Birthplace locator
@@ -26425,6 +26463,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Toasted_bagel_with_cream_cheese.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/49d9a11ba08edccf99321d0552e52fc42b5b4488231eccbb292d413417b70721.jpg
+
+    KluppShirtFCGroningen.jpg
+    Rickazio
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:KluppShirtFCGroningen.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/49dc660dfa9a4da495d19a8368e7cda9f185420f4595b6ea66001423f10312f8.webp
 
@@ -26496,14 +26543,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Commissioner_of_the_British_Indian_Ocean_Territory.svg
     Wikimedia thumbnail as supplied.
-
-## media/49fc60fbed9b5882e84862fb3fac1ecfd164052341816e8b4bc38952d6aee37a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/4a010c717c9c8a62b7235d21e67bc9e08761d42c1f266016f90a449c1715f4f9.png
 
@@ -26741,14 +26780,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mario_Lopez_by_Gage_Skidmore_3.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/4a8b24a98384cd3703d9fea704705dc2f82b9810973ed25720779617314bc3bd.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/4a8c5474fd90a01cc39f1430c51d5a17e603ba3f8b09b20ed8238071eee7630c.jpg
 
     Goyas 2025 - Omar Ayuso.jpg
@@ -26776,23 +26807,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/4a9fe8689b129718bd2ad333f25ae21031e76a6e5538ddeba13d9f35487229ce.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
-## media/4aa06512d34ce1e7006b7be9e7545a19d8e8dae6950663e6830dab2f71b3e3ef.jpg
-
-    CAMP DE MESTALLA GRADA DE LA MAR 2014.JPG
-    Valencia CF
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:CAMP_DE_MESTALLA_GRADA_DE_LA_MAR_2014.JPG
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/4aae479e70de3d94982f871ab38a1e05b6c6f57abd3845dca6f7d1f6fbb76e9f.webp
 
@@ -28013,6 +28027,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Vinland_Map_HiRes.jpg
     Wikimedia thumbnail as supplied.
 
+## media/4e5eb7719faa6ddff40b7ee899c0fed5827c3f884721292ff644c5315b7bd686.png
+
+    Portland Timbers logo.svg
+    Portland Timbers
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Portland_Timbers_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/4e67cce32cf19a20ea98a9dc01d7be90213246020f103654fb0450be1857e67e.webp
 
     国家游泳中心夜景.jpg
@@ -28948,14 +28970,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:To_pot_the_red.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/5152f141aa7345e8ba873cdc6b3301d8f86d1ae85d2d152c5a91021a14489b58.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/5159696d1a752d405cca3178f9631e6503e53722951f4f60e683af17beffe4ef.webp
 
     Birthplaces and final resting places
@@ -28983,14 +28997,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:St_Andrews_from_Regulus_tower_-_geograph.org.uk_-_254003.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/51709e0efca292b10e8dc8b8f38efbbaea937c9df747b654b158096aa7eea7c5.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/51773e4b61c603c858ad082b36099c7bedb9ed8fff2f0ee9f98f211366e01905.webp
 
@@ -29107,14 +29113,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/51d52d1aeac124df91e2d4f958fefaeb435f67baa1dbfbb558e0334b48089706.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/51dba2d87d086a0440248fe5cc28d1d8d0ea86cfaa3f740eb38a4de566b5bc8a.png
 
     Flag of Rotterdam.svg
@@ -29186,6 +29184,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:KaceyMRoundhouse140524_(11)_(53727552385)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/520cb376734e708ebafe320c5e05f31d3fe9e383282f8b2be59f136aff98d5d6.png
+
+    Escudo del Club Atlético Vélez Sarsfield.svg
+    Trandos
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/520de6a0299deff2319a0d1bf9e30fa5b8790f3a60c75a5db0daeac3b21c59cc.png
 
@@ -29568,6 +29574,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aoraki_Mount_Cook.JPG
     Wikimedia thumbnail as supplied. This copy is provided under the same licence.
 
+## media/53111c9a87da3d83ea335260a9145741927f16951728421ac5d589e7ba76e065.png
+
+    Logo GNK Dinamo Zagreb (2019).svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Logo_GNK_Dinamo_Zagreb_(2019).svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/531c373b53e18ff02bb18c0d2c1885dec42b510f067d76b1f89313781c722fbb.jpg
 
     Stephanie Simon & Taylor Kitsch - Sept 23, 2019 (48788474567) (cropped).jpg
@@ -29742,6 +29756,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl_(flickr).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/538233ac4e66771aebd9e9817715a29a692fc1f1dbccdf7b88ed8239a8656ec4.jpg
+
+    Shirt met handtekening -1622122501.jpg
+    Diane Boer
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Shirt_met_handtekening_-1622122501.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/538692e98d7c25c065845c1559a6c68df3fd34d94c3b7e15d74cceef9f0aaa84.jpg
 
@@ -30087,6 +30110,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/548c4b43c6901ef999047d2629d6f17eba10c114eefcd495035d9b5b3f09f9d7.png
+
+    Club Atlético River Plate logo.svg
+    Club Atlético River Plate
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/54901741e5bfd9cc3c101da58f0b4b1bca288a3703a4d5b0d48e6223c259f259.webp
 
     Cities from space
@@ -30358,6 +30389,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Sarod_001.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/553aa949f215f18b7cf21452eae4a17ddcc66e9e1bca3aeee953f30035e9ba82.jpg
+
+    Maillot extérieur de l'équipe de Nouvelle-Zélande de football en 2010.JPG
+    Xavoun
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Maillot_ext%C3%A9rieur_de_l%27%C3%A9quipe_de_Nouvelle-Z%C3%A9lande_de_football_en_2010.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/55446cec973900db480d7480ac66d7ccdc69ee482037a3a5ebfb131d620abc14.webp
 
@@ -30631,6 +30671,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Food_at_WIkimanian_2017_02.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/5609ced2e0e8ecb4ceae4eda7b7c0d2206fd1eb119350d98a572c4cc7eb168bd.jpg
+
+    Netherlands national football shirt.jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Netherlands_national_football_shirt.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/560b70a7086dc43863f020f4c09344acfb41b42a11c9c2e4513af41fb5923346.webp
 
     QuizReady study diagram
@@ -30871,6 +30920,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/56db81f6f04076945b49d6bc566279b0a4cad096463eb7beed406abaa918262f.png
+
+    Botafogo de Futebol e Regatas logo.svg
+    Botafogo de Futebol e Regatas
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Botafogo_de_Futebol_e_Regatas_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/56e354a0043f97cb8b405618ddea12eb383a1215ced1c6e09625e2a39fd2b94c.jpg
 
     Bank-of-England.jpg
@@ -30942,6 +30999,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Rendering rights unverified. Study only.
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
+
+## media/570ece2505e844240cc4fe84ae0b6fe7fc57c7871d17ec5411b1be636258655a.png
+
+    Millonarios Fútbol Club logo.svg
+    Millonarios Fútbol Club
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Millonarios_F%C3%BAtbol_Club_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/57117df6108c8757a8c5b0493f7c7287484ad97d902f280ef524922a837de79c.webp
 
@@ -31281,13 +31346,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/58250c1532e5c6d1c501563b5e2905c3c166b5ee35f53252f794a1c82526524f.png
+## media/581fe2a3cbdbf67c7b8c43984c485ecc554ecd41b33aaa9e0965712595f9cbd1.jpg
 
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
+    Admiral england shirt.jpg
+    El Pantera
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Admiral_england_shirt.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/582d192744fd24b2752dd1723e831178ba4f9a6cdc41fbf707aaa5733597ec8d.webp
 
@@ -31493,6 +31559,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf%2C_14_July_2008.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/589f7f82809e2f040462460df24b66b965c7ea53524e0f28af22962a9f5cf678.png
+
+    Fulhamش.png
+    Mossab92
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Fulham%D8%B4.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/58a475e8dcf439dbb7ff3e53a64a2cec0235bd4fb68f7ca0270df09305c1d6c7.jpg
 
     Chris Williams 2022.jpg
@@ -31527,6 +31602,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Rendering rights unverified. Study only.
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
+
+## media/58cb591b5d6821b9483012fd368703c3497bc98578b9a26424cd18aa142f5bb1.jpg
+
+    Maillots fc barcelone.jpg
+    Howard Lake
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Maillots_fc_barcelone.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/58d060d7dc74c38e53cd00ca657be44098267b33d41ae6dfb4e74ba58cad031b.webp
 
@@ -31891,6 +31975,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/59f34533622bf1f14c7413a1b0e8b9d15864fdbda3beceab7a9e7a8b9d3af12d.png
+
+    Logo AS Saint-Étienne.svg
+    Association Sportive de Saint-Étienne
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Logo_AS_Saint-%C3%89tienne.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/59fde6a8a294f8acb616905c3d7c19534383f9213b243ea52d5d236055823bf6.jpg
 
@@ -32626,6 +32718,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Holyrood_Parliament_Edinburgh_(6096619764).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5c05ecfb64e9591e0efa1e1cc485cf19f7b32f003856191062098aa72af4f58d.jpg
+
+    Lazio-2005-2006-home-shirt.JPG
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Lazio-2005-2006-home-shirt.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/5c09e40f4696706312d73cdc6ff7e3fa5e50f2850cae531ed83192fcc1edd4c8.webp
 
     Piero di Cosimo - Liberazione di Andromeda - Google Art Project.jpg
@@ -32670,6 +32771,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Gareth_Edwards_by_Gage_Skidmore_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5c14d369e0b801edd503b3a8ad5114187ddad51e9a475abb9e0b26da6654f570.png
+
+    FC Internazionale Milano 2021.svg
+    FC Internazionale Milano S.p.A. / Bureau Borsche
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/5c150f03cb5f632f4f4cd1509a3f1bbd79724472eaea00df6d87c910d83175c2.webp
 
@@ -32758,6 +32867,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flagge_Stuttgart.svg
     Wikimedia thumbnail as supplied.
+
+## media/5c76d06de297a71311d74c4957f0ff0c859668b88042c9de76dd2e5a24ed9173.png
+
+    Estudiantes de la Plata crest (2025).svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Estudiantes_de_la_Plata_crest_(2025).svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/5c7b1285e3f2e42f6e4fdf0d2c499c33343fe307803065b69128ca456c563ea3.webp
 
@@ -33200,15 +33317,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Cessna_172_Skyhawk%2C_S2-AFH.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/5d927eb52158d40f98984d0a815cfcb7a2692f6f650f694c6660c1cbf0c2cd81.jpg
-
-    Stadio Olimpico di Torino.jpg
-    Asgaw
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_di_Torino.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/5d98c705d1f393072c4006ec3eff9f26677e0dfc46642c814d81443cd28cc957.png
 
@@ -33747,6 +33855,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/5efd33819807b0d75a267fcbf3e9ae40f9fd06fffe1482881cb77c79ec7f7fe9.png
+
+    Escudo del Club Atlético Independiente de Avellaneda.svg
+    Unknown (Vector graphics by Trandos)
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Independiente_de_Avellaneda.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/5f02a9e7f6a5c174014bf23cd42a24644f7e717bee3d3fe63aaa228a76b27cfd.webp
 
     Birthplaces and final resting places
@@ -33861,6 +33977,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/5f4db28a477b989246b32c73c459e4d2837f157fc8db53bc1a6666c269922316.jpg
+
+    Camiseta Brasil 1958 A74276320241123.jpg
+    Rjcastillo
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_Brasil_1958_A74276320241123.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/5f4e266c899b631b581db034e5d17a228f6fc63ddbb21054831ee85c6dc06bb3.webp
 
     QuizReady study diagram
@@ -33914,6 +34039,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/5f6d2df362a263e890d62ea16e28147d03fdfce2b7d623f8e76c63a5df3666e6.jpg
+
+    Jersey 1982.jpg
+    Puepue11
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Jersey_1982.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/5f70f36625defedd7f81f6edd70889299691ac9c173c237d5829d6a4e8af2179.webp
 
@@ -34091,14 +34224,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Maroon_Bells_(11553)a.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/60015451508b447c2c1fe1ef102e182f7694729e151cc7f780cfbed21749db98.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/600a40d42aaabc0bbae97f003ee2359e8c6dff181a36d9e0275ca0fca4b48538.webp
 
@@ -34450,14 +34575,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Ottawa,_Ontario.svg
     Wikimedia thumbnail as supplied.
-
-## media/60f2cedb97dfaae4b0d56110cae16bdeb6aca3ee8c963fdb7b7cf174693b0cfb.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/60f83c4a7504d9f52aabe598c7cc4b40209167c21eb7e0345d55bc9a82305b49.jpg
 
@@ -35455,14 +35572,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/63a0678bae7065de989f4b8c339e9db04bbe7f722ec36b6cfba8f1890fc3dac3.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/63ac34aa040153dd7fe9637681de7449d6ebf03b82a325b838372b0f56d63f42.webp
 
     2018 - Christiansborg from the Marble Bridge.jpg
@@ -35634,14 +35743,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Ivan_the_Terrible_(cropped).JPG
     Full frame resized and re-encoded by QuizReady.
-
-## media/6411558a2243a6468f3f6d4b6cc2b7d8a46a739708b636c3e3e51b22f3c1fb47.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/64125dad82294ae01bd72ea3ccef1a8ddf20c9360e8a67952b68af01e06b30c9.webp
 
@@ -35861,14 +35962,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/64ac346bc2a7d537168ae6f5190ac7c72dbeffdac034127c572fb113f52485f1.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/64af4e29ba918f128ebf64bcf32552880a70c07bb04c92f134e8b1271f4d092b.png
 
     QuizReady study diagram
@@ -35982,14 +36075,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Spaghettoni.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/64fb680bdc4c964848e0b8f71c7c2113ada5694f8b6fb9210a4693f7fe728c0e.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/64fe4f1183dee474d85dd4a249612ee4f2e706800408486bff32c45293d4e726.webp
 
@@ -36366,6 +36451,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:2013-02-23_03_59_28_Graupel_(snow_pellets)_in_Elko%2C_Nevada.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/66616925617f238824ccd3363c2f767ed0b613d8a922a9a12cae66245f0ace69.png
+
+    Trabzonspor logosu.svg
+    Arda Tuğra SESLİ
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Trabzonspor_logosu.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/6667d692c78f259b47b1740d7b3f4fde9335d8aee5646910e60810831b36342b.webp
 
@@ -36921,14 +37015,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/67d4a62642cd2583270c4e35661b713db0bdb6f80dfd00365d460b21fe475f14.jpg
+## media/67d1fa5ae36661c0e6289346bb9bea7afb034e1ccc0c0194bf43094018c9512a.png
 
-    Kyiv NSC Olimpiyskyi 5.jpg
-    Валерий Дед
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Kyiv_NSC_Olimpiyskyi_5.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
+    Logo 1 FC Kaiserslautern.svg
+    1. FC Kaiserslautern Gmbh & Co. KGaa
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Logo_1_FC_Kaiserslautern.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/67d801d2d5632b59f7526d5baf458dea7d588815ea9d911493a9dde4628f68f6.webp
 
@@ -37108,6 +37201,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Twickenham_Stadium_aerial_view_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/6848f790a3a0f0eb2d9e3b8aa29236dd1ff481b89e66cac38043b942ac69b84a.jpg
+
+    BSCjersey2011.jpg
+    Tiburon95968
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:BSCjersey2011.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/684e434e057a78c6ad66799202279cfe4431ba3a877a15a849d41ebcbc4bb423.webp
 
     Giant's Causeway 2006 08.jpg
@@ -37259,6 +37361,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/volans/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/689e8cc6ec01eadf6bfb0acd18265141db96304adb1bd7b030d26aa0a8b34942.jpg
+
+    Maglia Inter 2009-2010.jpg
+    Aky il grande
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Maglia_Inter_2009-2010.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/68a0eabca2db99e1ba482d729a267b73955990086501978c04f371b150915afe.webp
 
@@ -37465,15 +37575,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jeff_Garlin_2024_Curb_Your_Enthusiasm_premiere_(cropped).png
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/69020af5f1f90f260b907f4aca0b7a179b41335a0dcf01b62cb8f0efb25e54fc.jpg
-
-    Mercedes Benz Stadium time lapse capture 2017-08-13.jpg
-    Atlanta Falcons
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/6914ea48c4276db7aa5e280406ebb6249abc6408008e0bbdfbe1be9c16dcc930.webp
 
     Character colour palettes · Luigi
@@ -37597,6 +37698,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg
     Wikimedia thumbnail as supplied.
 
+## media/69a86e986cef60480de943eda0e7c1fb645bc0c131e9ed7b01b131a38bd3245d.png
+
+    Escudo RC Celta de Vigo.svg
+    File:Coa Illustration Shield Heater.svg by User:Madboy74 File:Corona real cerrada.svg by User:HansenBCN File:Cross Santiago.svg by User:WarX derivative work by Elisardojm
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Escudo_RC_Celta_de_Vigo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/69acc6264fb5a4381bb6a1b3ac49c223cb099a47f17802edf585dec2c55014e6.webp
 
     Kim Kap-Soo from acrofan.jpg
@@ -37667,6 +37777,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/69f0bb6fc754af9b6e72476963dcb9f7b03a1a7806e05b0d8c3593560f44cc03.png
+
+    1. FC Nürnberg logo.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:1._FC_N%C3%BCrnberg_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/69f54c62b552321cbe5bc15724eebf71143d59e2b633b7ffaf7fddd64faa8e81.jpg
 
@@ -37817,6 +37935,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/6a98e12cf160696457a123dfd50b43387cc34c776b6973637b5d7739790a8edd.png
+
+    USG.png
+    www.rusg.brussels/nl
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:USG.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/6aa518b79924c98883d1dde8b3e14e3839b80d4a2f5469831ef01c223750435f.webp
 
@@ -38101,14 +38228,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Martin_Compston_2026_(cropped).png
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/6b810a423ad4fde057453298f8dc1cdda2f69b0bfea8b7a6d65a71e958702520.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/6b844efe64c8fedb8d341723e37fff24862670f72c994e2e56d64f65c7812a97.png
 
     Flag of Guanajuato.svg
@@ -38224,14 +38343,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/6bdce28125c5b476502cfdcd0a3b0807f4ae10c7882876968c3ba6e6b1eb455e.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/6bdf02da867a573af820cef9c5507413e405392a547f2cb2114180dac31e15fe.webp
 
     Brenda Blethyn at the 2014 Berlin Film Festival.jpg
@@ -38267,6 +38378,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Bill_Haley_(1974).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/6c19ea7cdee78c10c3b10a15307aa739fa7522bd9196677308b396f05d44d677.jpg
+
+    Camisa da Seleção Brasileira de Futebol usada pelo goleiro Taffarel, 1994, Acervo do Museu do Futebol - Frente.jpg
+    Ciete Silvério
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camisa_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol_usada_pelo_goleiro_Taffarel,_1994,_Acervo_do_Museu_do_Futebol_-_Frente.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/6c1afcfb5b4e3284ee29aba146545263078f8f459863197738e7061cb8dc2df2.jpg
 
@@ -38370,6 +38490,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Gran_Teatro_La_Fenice%2C_Venice_(30906998336).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6c7e7f97e46567adcffc30f8909b094e37d5ee2fc277d93d55befabe4d3c7b58.png
+
+    Club de Fútbol Cruz Azul logo (1927–1964).png
+    Club de Fútbol Cruz Azul
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Club_de_F%C3%BAtbol_Cruz_Azul_logo_(1927%E2%80%931964).png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/6c8214a72f02df51e40123891c8b03fe7d9e82eb5ae6ebbc8b492bece61b5253.jpg
 
@@ -38524,15 +38652,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Santiago,_Chile.svg
     Wikimedia thumbnail as supplied.
 
-## media/6cf138ada28852c849c0f78c87bec31eb2bbea4e4ef1f82fb4b633f60ebf3109.jpg
-
-    Celtic park 2.jpg
-    Zhi Yong Lee from Glasgow, UK
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Celtic_park_2.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/6cf55aeeae7269e95e327c6f51b2ef792203ae17c31738dd07c17073a81cdc78.webp
 
     Cinnamomum verum spices.jpg
@@ -38676,6 +38795,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5/
     https://commons.wikimedia.org/wiki/File:Demosthenes_Polyeuctos_Louvre_Ma237_n01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6d73c32f4a3bf27641d2005e6d03b6f08d6a5736feb4d8b1176f3a9dcd526fdf.jpg
+
+    Eng1966 football shirt.jpeg
+    H4stings
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Eng1966_football_shirt.jpeg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/6d82d6b2fe7ffe97c8f0db0a86603a7e4d918ccd95d583b6d4e94129798dc038.webp
 
@@ -39329,23 +39457,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/6f764049a4ec5d663ab18a4d897123d178b62f8ec2280bee94790da1bfc56009.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
-## media/6f82237d9c89f94d5903485443362973e3169df7ff1c5be7cd5735984b972634.jpg
-
-    Estadio Olímpico Universitario - 2026 - 04.jpg
-    ProtoplasmaKid
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Estadio_Ol%C3%ADmpico_Universitario_-_2026_-_04.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/6f82f9e6f80082f957953a280aa53be9682732478938cdf8bcdd9e8d650fd852.jpg
 
     Bassoon MET DP218094.jpg
@@ -39575,14 +39686,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/70177260c635cf9a75b1164c88db4b73efafff4ecb03411399fd72d48ea2d3dd.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/7027b7696a4ecc1f7e4fcd393824a401f819e276014ff148491e4fc567067fd4.webp
 
     Ben Mendelsohn by Gage Skidmore.jpg
@@ -39779,6 +39882,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mediterranean_chart_fourteenth_century2.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/70c608e2354bc8ef286cdcc050d50ff304ae88080bfaabd692554e56c242b5bf.png
+
+    Borussia Mönchengladbach logo.svg
+    Borussia Mönchengladbach
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Borussia_M%C3%B6nchengladbach_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/70c6502e42f8ec0b03f8157058446ae059aa867ee77e5a070a30815a619bca47.jpg
 
     Mapledurham Church and House.JPG
@@ -39928,14 +40039,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Sam_Raimi_Photo_Op_GalaxyCon_Raleigh_2024_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/710dba945fb82f319843f674e0c15a31ae838433b6f88de8b4c09d9f0fae5976.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/710f7ae13e16bf2b3b2403bd3fe2037f9c61dd601b0d8b2eafb12aab0e539746.webp
 
@@ -40144,15 +40247,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Wes_Chatham_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/717bb2f5ea59d912cb46577778bc6d20fbe07f33eebf4062dc066b56384a8adf.jpg
-
-    Galatasaray Arena North-West Corner.jpg
-    1886kusagi
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Galatasaray_Arena_North-West_Corner.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/7187b252ce1d3cbe3b3bde5c1388c68e22969d6eeb32d6b5fa4430059eda5ab1.jpg
 
@@ -40499,6 +40593,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Epson_V850_scanner_open_20230920.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/72945b75adde87f30f7fb50f572071eed0e4979a44d30c3d0da8142aa3fd2cf5.jpg
+
+    Shirt of TPE Football Home 2015.jpg
+    Dai Yuliang
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Shirt_of_TPE_Football_Home_2015.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/7296ed215b1198ffb69735649cedb11d260c9bc9e49bf4bf9c897b12b33f19cf.webp
 
@@ -41052,14 +41155,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/7488b6dd71ea73a1a2cdeb9c43ce27c9483c42a8d177e83a1b35852404fdbc8f.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/748930e082ec17f1ced77b7cc90ba9b40babf26a49182726cbfdc6c531504edf.jpg
 
     Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg
@@ -41184,14 +41279,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/74f72dc94e37ff8444144748b0fe0cc0ca65989c92a356ff8be3ced690676373.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/74fcc36301f46d2ad63579d213fd7b3944b7e3f9984e394fe651523525d9c814.jpg
 
@@ -41652,6 +41739,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/76656f0bc322285ce8b43ab4cbed6c758f486d65dec9f83aad4658a03c297c42.png
+
+    Gamba Osaka logo.svg
+    Gamba Osaka
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Gamba_Osaka_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/766888efb4a96756087471567a25088055c78889d008925198043a4c2eb71147.png
 
@@ -42286,6 +42381,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bandeira_de_Mato_Grosso.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/783678b9d19abd1129e29499cb228f2865108e7eb8f1850b45bc3cc4c3f9593b.png
+
+    Bologna F.C. 1909 logo.svg
+    Bologna FC
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Bologna_F.C._1909_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/783a75a7a8d7c46f4f7bb30b6a4314b61b5384819e5020dc5347926986a570b5.png
 
     Kingstown locator
@@ -42304,6 +42407,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Image_of_5_Drachma_note_cut_in_half.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/784ebbee4845ace71aeeacb374f887967e9e0c8e69dcb441e2fc009d898a7374.jpg
+
+    Trikot infotec 81 84.jpg
+    Terramobil
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Trikot_infotec_81_84.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/7850ba72cc825734cb1bc236281449f473030eef5a68f9f39558af1a43291109.webp
 
@@ -42494,14 +42606,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jack-Kirby_art-of-jack-kirby_wyman-skaar.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/78bf37c8feb1dcefad19c2cb0a778388cf34a49235f00f57eca372958da80146.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/78c69cc5508d317b3a91d30b4ed9890b59a10b342efecb03b9e18999b0c2d041.webp
 
     Birthplaces and final resting places
@@ -42573,6 +42677,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/79016b5af542a56f0aedde6b6e27e445f0ce605c79a7b60e6f93309e4edefd8f.png
+
+    Atlético Nacional.png
+    Atlético Nacional
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Nacional.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/7901e6f963ccfd07eff809ec3974be44fceba4737ed978fbf245078651f49ac0.png
 
     New Mexico flag
@@ -42589,6 +42701,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up province and international border map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/7902c36efa425805d7734dcbce6659eb1dfabb1bde4ac0ed5bd02ade85a68479.png
+
+    Real emblem 5.png
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Real_emblem_5.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/79058c3454c27646800b5885258f6337da6ff99e539499e9ba1ff42a725c3d5b.webp
 
@@ -42627,14 +42747,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/7921e625f85d1ed8d51854ece100bfab48c84514be19612cbe8db881581ebeb4.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/7923794566409337adb93ebf66451d6216781a2429053b2613d8cf12bb2df97b.webp
 
     All Gizah Pyramids.jpg
@@ -42669,6 +42781,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/794c2618ea5d0b46a9611de65050c90c3530067e09936ed0f58544f49151a938.jpg
+
+    Fútbol Diseñando una pasión - 53.jpg
+    ProtoplasmaKid
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:F%C3%BAtbol_Dise%C3%B1ando_una_pasi%C3%B3n_-_53.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/794d08f7eae5d3da277c03ce50068e0bcd3823f85e2248893387e7e265d68acf.jpg
 
@@ -43037,6 +43158,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Unlabelled outline from map units. South Africa and Costa Rica show the mainland only.
 
+## media/7ab8ce6d65e099b553b850a95f545555418d2c8ae2bbc77d4eefae327c1ee668.jpg
+
+    Camiseta curico 2018.jpg
+    Javier666rock
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_curico_2018.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/7abbc772c3f9e833c34bfdefe72ded6fa7588de5c35e99d252dc77cd48a0c4fd.png
 
     Kenya flag
@@ -43156,6 +43286,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg
     Wikimedia thumbnail as supplied.
+
+## media/7b114e093b18c5cbf04b237124cddf3e813cad7524249b1ccc10947b35a610fb.png
+
+    Hamburger SV logo.svg
+    Hamburger SV
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/7b1335599e0cd9722441e348930d8d15c0b78723d4f301a4f87e462641e8632f.webp
 
@@ -43416,6 +43554,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7bbf0bdd4b84312408803c4be03e65302befd5888e036ec6fd8cad3ea8b9a3d4.jpg
+
+    Equipamentofcporto.jpg
+    DanielCBarbosa
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Equipamentofcporto.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/7bc2423e7ae75d7c277077e8d59214ef8a3e2793cad4866e3e58685be473a49a.jpg
 
@@ -43742,6 +43889,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/7c8b2ad28f85b0a8e04f74ca3a3470335064f5e237e6a674a1d67a67b354dbc1.jpg
+
+    Peru vs Australia (camiesta peruana) Vamos Peru!.jpg
+    AngelRichard775
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Peru_vs_Australia_(camiesta_peruana)_Vamos_Peru!.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/7c8ff32c8f95da49b69e1b426ac1d6415da80e1740b6d91667110ec8bcdd9e72.webp
 
     QuizReady study diagram
@@ -43947,6 +44103,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/7d0a82c7787a7aa1ed2724a469c01e96afda3c31ecfa1c5ed020ee5abfdd46ae.jpg
+
+    Maillot de l'équipe d'Allemagne de football durant la coupe du Monde 1998.jpg
+    Le roquefort
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Maillot_de_l%27%C3%A9quipe_d%27Allemagne_de_football_durant_la_coupe_du_Monde_1998.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/7d0ac0900a03c1cacc65c605bb6af087849b2abcd60c3588510f841b304a0238.jpg
 
@@ -44230,6 +44395,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Pair_of_mandarin_ducks.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7da2cd89bbc55cb2522e49965efc2413d88db1afcc4a36eb9c1bc172dea0eab6.png
+
+    Chicago Fire logo, 2021.svg
+    Matthew Wolff / Chicago Fire FC
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Chicago_Fire_logo,_2021.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/7dacc459a385c25283e794d9605395db80810269528227973a35fdc0f29f341c.jpg
 
@@ -45132,14 +45305,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/805ba82d654304bb092cd0a91a1f8eb9d8d7ba7349611875152a8dd971c7cc82.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/805bfab0bd5b64b9a01381a19c329c01afa5ed13465724ea355a3bcb47f54856.webp
 
     Red Squirrel Tracks in Snow.jpg
@@ -45308,6 +45473,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/81088e82e645c11c991fb15ee338deb424fdc85d6fde7f9fbda99403b99573a4.jpg
+
+    Divisa River Plate.jpg
+    Triple 8
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Divisa_River_Plate.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/810fea867cbb45179e3c446648ea3b385b62659001b8dc8779880fd77ee8804b.jpg
 
     James IV of Scotland (2).jpg
@@ -45375,14 +45548,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:John_Masey_Wright_-_John_Rogers_-_Robert_Burns_-_Auld_Lang_Syne_crop.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/81436a649a80b68b39a5dc7e009e6fb82e0ee30e0fab4e5bb5cf1a811f68698a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/8155d79011661c0308558aa10b5467b1e2878e36616e8357a68ff9112a7b026e.webp
 
@@ -45696,6 +45861,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:PDB_6DU9.png
     Full frame resized and re-encoded by QuizReady.
+
+## media/8220810152d4e15d73914cccf7c194b6c0b630682a5187437c670887ddd95763.jpg
+
+    LitmanenAjaxShirt.JPG
+    Blacklake
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:LitmanenAjaxShirt.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/82316641ede966b5f386a9d914c679ea355ac12d143c3043108e5bfffa756321.jpg
 
@@ -46065,6 +46238,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nyonya_Laksa.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/833772dbfc3a901eed53005b750ef76b85689bbd49ee10457aab5e0a41453e8b.png
+
+    Juventus FC - logo black (Italy, 2020).svg
+    Interbrand – Global Brand Consultancy / Juventus Football Club SpA
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/833ab0ceabcf25f2e4f3af293a6db4510dbdb35f61c1a2901f057e5bb17f1497.jpg
 
     St Sebastian Curtain (cropped).jpg
@@ -46339,6 +46520,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/antlia-ann/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/840019d53b7f9dad8d7ff3c1a5b8d323de311d6f1b24d9798957e6ff70a55672.jpg
+
+    Puma Cameroon national football team home jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Puma_Cameroon_national_football_team_home_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/8408a3a5bc15f9d6cae2c81c0c1817dc175dc7e4209359e845f0f2b9a630369b.png
 
     Flag of Vilnius.svg
@@ -46384,6 +46574,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bust_of_Claudius-Ancient_Roman_busts_in_the_British_Museum.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/841f88b596e196580485c90e1d611874ec82cdb33102564d98bc795dbfb3bf5d.png
+
+    Galatasaray Sports Club Logo.svg
+    Ayet Emin (died on 29 September 1931, Galatasaray Logosunun Doğuşu), Vector drawing: Turkish Wikipedia @SAİT71
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Galatasaray_Sports_Club_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/842053a91d5bab105898ea5ff20ee86612a65e43e1c3b7936deffd498919442e.png
 
     City locator
@@ -46392,6 +46590,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/8421aaad99ca272b79630befba8df246cf27ba5afe5981a26f8455716a39e660.jpg
+
+    Camiseta do Deportivo da Coruña no Museo Etnolúdico de Galicia.jpg
+    Estevoaei
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_do_Deportivo_da_Coru%C3%B1a_no_Museo_Etnol%C3%BAdico_de_Galicia.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/8421c300e5d5c59eccc93347dd3dc26d9966a079b7bc811fd0ffe92305cf97c3.jpg
 
@@ -46815,6 +47022,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/85499b91905989cd1559773721d0fad6d655765d3b7b2a0e3c78918934793adf.png
+
+    Liga Deportiva Universitaria de Quito.png
+    Budoki / Liga Deportiva Universitaria
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Liga_Deportiva_Universitaria_de_Quito.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/855a0d0027389a81aedb40923835ef3a72a2e8e419bdc470589ee128768ced4a.png
 
@@ -47338,14 +47553,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rugby_Posts_at_Guildford_Rugby_Club.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/86d964e367ce62593d702321c582d115fd9437aede66762ac9cb6dddc7c11d94.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/86dd8092abb1f13141f7258527eab7a3994136f49f0cee94ab50c1e836325ea3.png
 
     Praia locator
@@ -47496,15 +47703,6 @@ Flag designs are study material for identification. They do not indicate endorse
     CC BY-SA 4.0
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bianco_Sardo_Granit_mit_polierter_Oberfl%C3%A4che.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/873bb71b5b9c71216310ee03d2a31a1c7dfd93946ef2eb8d861082a23be33f27.jpg
-
-    Mineirão Aérea.jpg
-    Rodrigo Lima/Portal da Copa
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Mineir%C3%A3o_A%C3%A9rea.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/873ef01107ee70aff84d4da26d507777ab3ba1ec6152840cba9a9b19b8b91086.webp
@@ -47782,6 +47980,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Fleet_Foxes_Coachella_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8842175972079fe1e21c80e97991375b30c20c2da5401b1b6cc7311cc0276d33.png
+
+    Logo FC Lugano 2025.svg
+    FC Lugano
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Logo_FC_Lugano_2025.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/88434c892e3479e1a9bbcf89b0db3ac51498d5debe21470927a6510b648156ac.jpg
 
@@ -48125,6 +48331,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · equal-tempered keyboard diagram
     None
 
+## media/896ce94c3debbe17a24581799ee2b638435c38b09e53bf7bbb062c98a6f34de0.jpg
+
+    Jerseys of Zamorano.jpg
+    Дмитрий Кошелев
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jerseys_of_Zamorano.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/897a4ffcac9a3b94378db1e58d6947785cb4ca73da03cd2dc15c9752bcd49dca.webp
 
     Birthplaces and final resting places
@@ -48284,14 +48499,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Vga-cable.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/89db929cd2c660aff604813a4fcce1f36ffafb356d7f9bd6c20b90ed3b09adfb.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/89df8e3abae646bfef808aff598037332090a37d317eb1163e1d4c6b7d02aaf2.webp
 
@@ -48694,14 +48901,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/octans/
     Resized and re-encoded for study, CC BY 4.0.
 
-## media/8b12a710c30da11af0bfeff2b51231986f147c89aa273d2b681ce41f52a5d3f2.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/8b1c5885456d665c23abc32aa679241677c8c798b404399907b35297d92e4743.png
 
     Lesotho flag
@@ -48764,15 +48963,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/8b47787c15af1dc0951232f0cbc5362a421589d794017440f60c2bf5a6fce190.jpg
-
-    Allianz Stadium from above.jpg
-    Arturo Pardavila
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Allianz_Stadium_from_above.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/8b4fe4424d7c482302170a68b18a03f2ad3eda6d45f523d0b3b9b2c2add5fd45.jpg
 
     McCaig's Tower.jpg
@@ -48807,6 +48997,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Texas_Longhorn_cow.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8b657fd908ae9d353271745869e99cebc71c3f91542fec76d3a282e06b71ed64.jpg
+
+    Camiseta Blooming.JPG
+    yo
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Camiseta_Blooming.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/8b682475863e66748aba06f9b57c8db5b44e42abcf0e16fb4cc5d25c6fbcba2b.jpg
 
@@ -49451,14 +49649,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tracks_of_wild_boar.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/8d1c9c0679fc47145027c91cb6fab81a3ebe1fa2784c0dd688262ff0c542d754.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/8d24807b0ebf67bca798f94eb9e8fc1b94ed2632e7286899321b36b21da48d47.jpg
 
     Bataille de la Rochelle.jpg
@@ -50056,15 +50246,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Estadio_mas_monumental.jpg
     Wikimedia thumbnail as supplied.
 
-## media/8f0b52db775cd1cdecc4f804a18d3dfff5fd1311f7bfd41c532c56bc53ffa7ea.jpg
-
-    Germany bremen stadium.jpg
-    Arne Müseler
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Germany_bremen_stadium.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/8f112e7ddf603ad18f82b4711a043f56612dd06d9306e607f0be1f2fefb8fe3f.jpg
 
     Ignoto, c.d. solone, replica del 90 dc ca da orig. greco del 110 ac. ca, 6143.JPG
@@ -50413,6 +50594,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/9032417a7aedc2872eb83519f4fe7a97057cd0fab1664d8b4f5a5b58f1053601.png
+
+    ACF Fiorentina - logo (Italy, 2022).svg
+    FutureBrand Creative Agency / ACF Fiorentina S.r.l. a socio unico
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:ACF_Fiorentina_-_logo_(Italy,_2022).svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/90430cae5491580cb2384675a2d391347074a4c94228ba1f32a4320f99e6c808.jpg
 
@@ -51028,6 +51217,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
+## media/91f8a6f0c7fc859d652feca5ea28c7a74d38ef0e4f00ce38a9db9d85f3f0296e.jpg
+
+    Maillot A.S Saint-Etienne champion de France 1976 avec liseré tricolore.jpg
+    Elgwendo09
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Maillot_A.S_Saint-Etienne_champion_de_France_1976_avec_liser%C3%A9_tricolore.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/91fed3df76d90af725d0d57d74de89cbee0463a4b8175df7804bc2b0cbdd16d3.jpg
 
     Billy Crystal by Gage Skidmore.jpg
@@ -51071,6 +51269,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Hugh_Laurie,_from_a_bit_of_Fry_%26_Laurie,_http---en.wikipedia.org-wiki-Hugh_laurie_(9450843901)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/920851f5decc59132f1e53590295ec940999f65ebf5c59c0fd456db98733eea4.jpg
+
+    The 2002 Croatia's football home jersey.jpg
+    DaKa
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:The_2002_Croatia%27s_football_home_jersey.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/92093c5dcacd591ddd64d2d10905340a117243bf4cf494d80f4850b030c51720.webp
 
@@ -51223,15 +51430,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:VictorGarber-byPhilipRomano2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/926396709e60c2f37ef08f5f18a56f313863cd3d28a1755751f65bc358103c9d.jpg
-
-    Monaco Stade Louis-II 1.jpg
-    Валерий Дед
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_1.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/92666f80918b4f7ec1c673c971ef23e772e480050bda87c8ea036c4337143985.webp
 
     Rho Ophiuchi cloud complex (weic2316a).jpg
@@ -51313,14 +51511,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Connie_Britton%2C_Ally_for_Equality_Award_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/92aef700eec36976b5f6c7afacafd31aa65424b520fe56bb14befb13f71375b8.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/92b8372fc6c9ae22adf8ecad76cd232b1670181a95b186e507f7a144646e1e5b.jpg
 
@@ -51860,14 +52050,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Paul_Gauguin_1891.png
     Full frame resized and re-encoded by QuizReady.
 
-## media/947841ffc3db6b362b3f86b3a63694efe15540796587a579f6315306d7c34240.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/947afc5556ac60722e527b2b35126917950966ec7e243b561b67702f416d015b.webp
 
     Birthplace locator
@@ -51912,14 +52094,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · character_palettes.py
     None
-
-## media/948a7e593660c5bc2ac4a5ea19f0c86d5cd3ad027edb074edbd53259f1bac6e5.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/94970856c0d293209be5ccb7b1794bda9c371c2596f8085cb199faa1710084a5.jpg
 
@@ -51975,6 +52149,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Queens_of_the_Stone_Age_-_SSE_Arena_Wembley_-_Saturday_18th_November_2017_QOTSAWembley181117-29_(24730972488)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/94ba482f4890252c6505450ebcfb4df7c2447284899b44c7350aa6a60996cf3b.jpg
+
+    Stade-reims-2003-2004-home-shirt.JPG
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Stade-reims-2003-2004-home-shirt.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/94be79fd3d3c9fe0ee225bb7e793dee113bd470a1a54bc6bc704c44f97591576.png
 
@@ -52548,6 +52731,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Hannibal_Barca_bust_from_Capua_photo.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/9634e4a670b63e700b49f8b3b4f242dc9edd4e65458a9774fc33a4117a2b7be3.jpg
+
+    SK Slavia Praha Club Museum Trikot 02.jpg
+    EL Loko
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:SK_Slavia_Praha_Club_Museum_Trikot_02.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/9637cd8262c3958d63f6c1c6f9192fd8a298253e7296751ee2a1624301e53366.webp
 
     Birthplace locator
@@ -52600,15 +52792,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:National_Museum_of_Iran_Darafsh_(785).JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/96690851aab82227ee594dbd13c42c168bca8ead4912008e3e269cf87dc353b7.jpg
-
-    Elland Road Stadium panoramic view from its southeastearn corner.jpg
-    Lufc83
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/966a022332df3ad1cb1eaed2b976a93194dca025d072cc97cc91eda84347d6dd.jpg
 
@@ -53188,14 +53371,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Katherine_Waterston_(43001990584).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/984088b2a0f557e4c42866f3bfdcb2edb43b7ca3a781afe7ec7f24c9d0e42f1a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/984640e155a7e2b1fbfd666b222c0f2833d0c7ab50c4ff9413e5e10f0889de9e.jpg
 
     Corrugated Cardboard.JPG
@@ -53695,14 +53870,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Tallinn.svg
     Wikimedia thumbnail as supplied.
 
-## media/9a1fee67134d2f3148ca623d20cc8b6c15d578343be4f1118f0582fb7b251a24.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/9a24038629d895ee147c57f6ddf1ff6666a632e5aeca0a8875523af027e9e008.png
 
     QuizReady study diagram
@@ -53932,15 +54099,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aracataca%27s_church_where_Garcia_Marquez_was_baptized.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/9ac6d398ca3d322a9a47539494263c49ce4c226afe1e5045ffeee53e351a8d79.jpg
-
-    Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg
-    Sailko
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/9ace511501793cd35b8dcdb3cda33bf71e60e41b3a86dd3202e1b93af63a91bd.webp
 
     World capitals
@@ -53993,15 +54151,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Brittany_Murphy.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/9af4f6c817a5ffcaed1e8427000861e4ae2ad7220533b85352ccb37cbc204946.jpg
-
-    ColosoDelParque.jpg
-    Juanmanob
-    CC0
-    https://creativecommons.org/publicdomain/zero/1.0/
-    https://commons.wikimedia.org/wiki/File:ColosoDelParque.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/9afebdb4e86b1a21baa52721377e9eba5db4a56328935382710cd4d38a3a0022.png
 
@@ -54117,6 +54266,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/9b52351507eafa76e5ffe4e745bb40c132a807caa41f9a8fda62e7153631f99e.png
+
+    Sporting Clube de Portugal.svg
+    Woodbeatcool / Sporting Club de Portugal
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Sporting_Clube_de_Portugal.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/9b696d95f82b963ff1742e1c4c2958d29b535efc20b6e6f1a20f170ffb4c733d.webp
 
     Drake at The Carter Effect 2017 (36818935200) (cropped).jpg
@@ -54125,14 +54282,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/9b6c15a23703ad0f0701b297cc11f862c41e896f00453ffff315e37e79ed1792.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/9b6c8ef839c743cf016c26829667621b0bb1a523ea6d7bc970fe5ec8958d1fe5.webp
 
@@ -54284,15 +54433,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Penang_(Malaysia).svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/9bb48d67b1a8f75dd78bd2a5569648087d957564941ceebece00c5836c353686.jpg
-
-    LA Galaxy vs Houston Dynamo- Western Conference Finals panorama.jpg
-    YoTuT
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:LA_Galaxy_vs_Houston_Dynamo-_Western_Conference_Finals_panorama.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/9bb4cc7ea40935fd53650db8051253d32deefd8b49d37cc2f819c62f7f8cc593.png
 
@@ -54460,6 +54600,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
+## media/9c1ca85b7b4d220472b78855e6ae49f308871ca47e841cc3b4ab277c80f621b0.jpg
+
+    Hellas-verona-f.c.-home-football-shirt-1992-1994-s 28164 1.jpg
+    Giulio tegaz
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Hellas-verona-f.c.-home-football-shirt-1992-1994-s_28164_1.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/9c23bfc63376d930acac604df914cad0ea39896bd8a91e9025a140577b1baa3c.jpg
 
     KateWinslet (cropped).jpg
@@ -54559,6 +54708,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Farnese_Bull_front.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9c7abd5bcba743f2f4bae08be982979bb951b9181a08f8136c553aaaadc4156e.png
+
+    FC Zurich Logo 2022.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:FC_Zurich_Logo_2022.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/9c7c3ec5d4f3d4c3d051663d7476e9db912290aae68308cbee1c5978279d5f28.jpg
 
@@ -54897,6 +55054,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:PlatycryptusUndatusFemale.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9d57b71bdc2a639ffd0548df36161102fb854a8982df329ada63a2c44186316a.jpg
+
+    손흥민 토트넘 홋스퍼 저지 (앞).jpg
+    Explicit
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:%EC%86%90%ED%9D%A5%EB%AF%BC_%ED%86%A0%ED%8A%B8%EB%84%98_%ED%99%8B%EC%8A%A4%ED%8D%BC_%EC%A0%80%EC%A7%80_(%EC%95%9E).jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/9d58f270be7248425db817833fabfe03c63e702a2aa187fc02ffc6991feacfa4.webp
 
     World capitals
@@ -54924,6 +55090,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/9d7f7fd56daa7f96261526044488b05a50b1fc768ff23c463183e39eb01ca551.png
+
+    Fluminense Football Club.svg
+    Fluminense FC
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Fluminense_Football_Club.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/9d83093ac33c241ac88af530f811b2c3f1df73fc6ef02f89255b74d20adca9a2.jpg
 
@@ -55083,6 +55257,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dick_Van_Dyke_May_2024.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/9dfd81d4503b244151c22780ac4d82a3b08aef8097b100e13f2fe8f1bdb7ced9.jpg
+
+    Camisa do São Paulo Futebol Clube usada pelo goleiro Rogério Ceni, 2001, Acervo do Museu do Futebol - Frente.jpg
+    Ciete Silvério
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camisa_do_S%C3%A3o_Paulo_Futebol_Clube_usada_pelo_goleiro_Rog%C3%A9rio_Ceni,_2001,_Acervo_do_Museu_do_Futebol_-_Frente.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/9e01d7955d012a3ea8cccf16e8d523eb66114410c10d307f2e8280b3ae855a1a.webp
 
     Zachary Knighton 2016.jpg
@@ -55136,6 +55319,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:South_American_tapir_(Tapirus_terrestris).JPG
     Wikimedia thumbnail as supplied. This copy is provided under the same licence.
+
+## media/9e3615b15423ddebe45d78542176bfab1935f18ddfd085f4d9a23e79b001118e.jpg
+
+    Camiseta de Colombia para Rusia 2018.jpg
+    Futbolero
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camiseta_de_Colombia_para_Rusia_2018.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/9e42c81a84bc923442a0b222ea34be56fd23407205e0ade20710619f1a13d5ff.png
 
@@ -55315,14 +55507,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Drosera_spatulata_KansaiHabit.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/9ebaaa713ccc6511a9471580d03ddf91b617e4114e8cf09ecd657a79b698f09b.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/9ebb943dca7eb636bb5c5e2759d30b4a39fcfde58c1ec5d17d0ece110ac3246f.webp
 
@@ -55524,6 +55708,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/9f9f129684a3c12a23428659cc7493c24c80c87be8261e33d790fa1d11a1caa9.png
+
+    Boca Juniors logo18.svg
+    Estudio Shakespear
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Boca_Juniors_logo18.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/9fa0f721ae8b01d644c4782b4539dbf6f050baac6fda718c14b65bbc1abd9e82.jpg
 
     Bolivian charango 001.jpg
@@ -55701,6 +55893,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Eric_Carle_kinderboekenschrijver,_1988_-_28.jpg
     Wikimedia thumbnail as supplied.
 
+## media/a0032224608b4d911153b352ccd61950a1375237db8e7efec6a03ca3442b9f90.png
+
+    Escudo eintracht frankfurt 1957.png
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_eintracht_frankfurt_1957.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/a0109687fd4d4e8ea49ebd08f20d542821a35c91686cdd1528afa1700ebce3f0.webp
 
     Birthplace locator
@@ -55754,6 +55954,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Vuiamor2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a02f5b76619a4c76ba090683f2a54b06e85bf88a73fd364457ac94e050cadb16.jpg
+
+    Official Djurgårdens IF home jersey 2002-2003.jpg
+    Johannes Scherman
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Official_Djurg%C3%A5rdens_IF_home_jersey_2002-2003.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/a03c85bf20859139a4216a39b8c8e1477714b8e4b2c69b16b8c6d20c61546f4e.webp
 
@@ -56658,6 +56867,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:VTR_Happy_Hour_-_Boulevardier.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/a2ea1b89c345df4b4deafe0905a7a42160a0dcd43146e836ea1547ba613bd28d.jpg
+
+    2010-2011 Belgium football shirt.jpg
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:2010-2011_Belgium_football_shirt.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/a2ef9f69ef8e46607a5793475b9bca0396522b51fa79d7efd239c6410f51fc86.png
 
     Gotland regional detail
@@ -56798,6 +57016,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/a3954ec37e5d7f5994a4ada5a9d90cd52cefb9ed7d623aaa8c6e34b9cfce7d57.jpg
+
+    ArgentinaShirt1978WorldCup.jpg
+    Sportingn
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:ArgentinaShirt1978WorldCup.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/a397c80f09dbd62b2b74047d171639e83344479c8e9bfa610df09bcfc32d0eb3.webp
 
@@ -57081,14 +57307,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Neuch%C3%A2tel_Flag.svg
     Wikimedia thumbnail as supplied.
 
-## media/a46cdd19bf42e770c1114b99cff33152ba486d83b642212ddcdf56ba4383d55d.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/a475109c061f03626e966e6ee32a225b7786d70c7c0ada00c08f99979f93d899.webp
 
     Birthplace locator
@@ -57273,14 +57491,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Quercus_robur_acorns_in_Tuntorp_1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/a4e68454447e6579e271eaaa29172d502bbd0a7dc9e2c2c19339b4758a91e24b.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/a4eaefd6a04b2101a25d370ce4a48845c1e1c68ae96162a90df4805bd0f1cd29.webp
 
     QuizReady study diagram
@@ -57343,14 +57553,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
-## media/a512f03cd76fae72a00e5d14e066daae2ae2586efc2461a9b1280374afc7fdb9.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/a51709ddfdba80fecc4cd583858441f6c17227af1a469a55046c6cfed1a7bc1d.jpg
 
     TomHanksPrincEdw031223 (11 of 41) (cropped).jpg
@@ -57395,6 +57597,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/a52b702512c59b152f6782f2777624531946057a6a0559c8b321c632fd061e6c.png
+
+    BesiktasJK-Logo.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:BesiktasJK-Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/a52c284a91607a67c99a278c4449715deca6566b2b0939bb72f2ec902af7364e.png
 
@@ -57465,14 +57675,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/a564fc4e715c2bd5cedfad67c6fc3ad9918e11be23a058f1325a0a1586cc77c9.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/a5660349ee6d7099d7a94bba624e5edc67e04458b43ab3e7d0836d0a5ba0ba7d.png
 
@@ -57741,6 +57943,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/a62d0e403cf2ad8777ab01422753f534123aa5f52c926b60f8daca2543379948.jpg
+
+    Maillot FCGB - 1985.jpg
+    Me
+    CC BY 2.5
+    https://creativecommons.org/licenses/by/2.5
+    https://commons.wikimedia.org/wiki/File:Maillot_FCGB_-_1985.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/a62e2a44ee53dd63224f40bfb8f6ecd16f31d823cea5c9fa25bf26811bebba65.jpg
 
     NoraRoberts.jpg
@@ -57881,6 +58092,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/a68cf2e162cf3244d23e23795444905f0432d5d3429ba82840e8dcc64bfeb590.png
+
+    Karlsruher SC Logo 2.svg
+    Karlsruher SC
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Karlsruher_SC_Logo_2.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/a696d3d60b76bd150af90b2d5782a3706fc5eee0674be3501dcea301b6d8a7ad.webp
 
@@ -58144,14 +58363,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/a7472a020df9290ea80a03eddb52c34b02fea73726cc094f2d52f37c27deab1c.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/a74972e1ad19d6fcf6938486acb3e736bfe4396483dbf37d2e1d2768ec643d12.png
 
     Alabama flag
@@ -58337,6 +58548,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jennifer_Saunders_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a8052a18a087a9010c2b66b8aec7580ea2f76408edc386e30be2f98a644b50d2.jpg
+
+    FranceShirtEuro2004.jpg
+    Sportingn
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:FranceShirtEuro2004.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/a811ccb0795d8aaa629c14dd07cb64580288cab5f9740b2c098ea665cf238b74.jpg
 
     Friedrich der Große - Johann Georg Ziesenis - Google Cultural Institute (cropped 2).jpg
@@ -58440,6 +58659,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:George_Stubbs_-_self_portrait.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/a85e74bb89e7aa76659439a809f268ea9e9e21a97d5972633b49e8f88ad71174.jpg
+
+    Samarreta del CE Sabadell 2011-2012.JPG
+    Kippelboy
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Samarreta_del_CE_Sabadell_2011-2012.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/a86624385bffade6440c79326f9b237a3a16d965c8907bd3b4a96891db1edf05.jpg
 
@@ -58583,15 +58811,6 @@ Flag designs are study material for identification. They do not indicate endorse
     CC BY 3.0
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Prime_Minister%27s_Questions%2C_24_July_2024_15.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/a8af86dda8b66ed77e4d844c4d4916e8550ad2d8a34238d5e1a38f28d523e149.jpg
-
-    Entire King Saud University Stadium.jpg
-    Alina.chiorean
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Entire_King_Saud_University_Stadium.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/a8b3481193f527589eeab7f601391287893d7e5e257f3285644d87d644cab766.jpg
@@ -59258,14 +59477,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jaroslav_%C4%8Cerm%C3%A1k_(1831_-_1878)_-_Sv._Mikul%C3%A1%C5%A1_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/aa8b4645903238476dedeb42c8a5fd566f6de61790c9fa5fbab8d3c4cfef409a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/aa8c6292c76b6936ca2d472138e49eeac35506acb8125c27b4d956855b8494e1.jpg
 
     Gaztelugatxe en espagne.jpg
@@ -59397,14 +59608,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/aadfb72b5637f711fc5655c410f6a0fbe56407830950b427842e2afc0fbcb3ea.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/aae270105e19af1150b3ddc23c33b4f127d6abae762965fb0dd0f623ad4ccef1.png
 
@@ -60065,6 +60268,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Pnyx_Bema_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/accc455730c21bc8d34dd4b53247b5fbc9563d7d0295a6779f20b22256999ff3.jpg
+
+    1920s Wales Junior Football Shirt.jpg
+    Jmc00
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:1920s_Wales_Junior_Football_Shirt.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/accc8795e3786123a6b84ab767c7f4f1cbd1b2f9a3aba62d31bb658ed57e8eab.jpg
 
     Ana de Armas (54462619561) (cropped 3).jpg
@@ -60204,6 +60416,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_FLNKS_(black_disc).svg
     Wikimedia thumbnail as supplied.
 
+## media/ad06ad4e588b0d6783435cb46a0077527a36628053148f0f3d49d5d38f6f35e2.jpg
+
+    Camisa da Seleção Mexicana de Futebol usada pelo goleiro Jorge Campos, 1994, Acervo do Museu do Futebol - Frente.jpg
+    Ciete Silvério
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camisa_da_Sele%C3%A7%C3%A3o_Mexicana_de_Futebol_usada_pelo_goleiro_Jorge_Campos,_1994,_Acervo_do_Museu_do_Futebol_-_Frente.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/ad0ab1c3d64390ef3b002c237ad4f45c8fc4209cbb417298f827cff2d96a9e38.png
+
+    SSC Napoli 2007.svg
+    SSC Napoli
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:SSC_Napoli_2007.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/ad10df8b8e71bd1ef68ff718d2f5b8d8a68e12cdcefce64f3b94a200755f0562.jpg
 
     10.2.10NicholasBrendonByLuigiNovi (cropped).jpg
@@ -60317,6 +60546,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Charles_Martin_Hardie_-_Curling_at_Carsebreck_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/ad5c9b7efde9a2e47338ed78f04d5c8d022e287804a563dee24011ebbad9fb87.png
+
+    Logo Mainz 05.svg
+    1. FSV Mainz 05
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Logo_Mainz_05.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/ad6c0dbd6189c5101baa353886101f056857f1a3dcf7a9ab2a8f5cfcfdd81723.png
 
     Federated States of Micronesia flag
@@ -60414,6 +60651,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/adb5340b0179350785a9558cb18feb3e55e9588caec37d68b0b24fe3ee5ade0e.jpg
+
+    Celtic jersey with European Cup.jpg
+    Thomas Nugent
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Celtic_jersey_with_European_Cup.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/adcee0a13c6de2ea92ea8bd2bda6af63979203fb512c1c30df2207339ca4bf55.png
 
@@ -60554,6 +60800,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/ae4db30647b615d147fdcb2526bd7617504e7ec3d25ae134fde933d6ed23c166.png
+
+    Borussia Dortmund logo.svg
+    Lispir (Lispir)
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/ae54b2cbb928833ceb556ac14e2a76e51ad864277bda2371e11aaa3712b38dd9.webp
 
@@ -60898,6 +61152,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rory_Kinnear_2012_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/afb200e5982760855c6c75836d8261cd8a90cd882fa2644a790fa36d45625cc1.png
+
+    Stade Rennais (logo 1960).svg
+    Stade rennais football club Kilyann Le Hen (vectorisation)
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Stade_Rennais_(logo_1960).svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/afbf82d8ab9ecf95d41f43d5d1f8146f3e0e34fab39ba84a977cf5b224e4e037.webp
 
     World capitals
@@ -61152,6 +61414,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rue_Jeanne_dArc_Tramway_Orleans.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b0552008530df8e530426a5ed8840ed07f9661ad210e104e6732144c884030c0.jpg
+
+    CamisetaAL1997pecho.jpg
+    Rdcc1201
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:CamisetaAL1997pecho.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/b05cbdc83236700bb5c58f72db09f2376f3e5484ce316cc4860f8d74d7f00c64.webp
 
     City flags · Magdeburg
@@ -61342,14 +61613,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Palace_of_Caserta_(view_from_the_south).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/b0c8a875d09aa22d88932a79c7ea508e1d18c3e5339f8dcd6d824e9a9b38050f.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/b0cb24b387ae40ba56a28af7b969674bfa8b873debb09ac8398b77ea0a4a51f1.webp
 
     Debra Jo Rupp (40443370043) (cropped).jpg
@@ -61416,16 +61679,6 @@ Flag designs are study material for identification. They do not indicate endorse
     CC BY 3.0
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Justus_Lipsius_tout_le_nord-est_689.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/b109c4190292112afafba970bb17d3211c8bdafe168d15f95450abe2ce29444f.jpg
-
-    RK 1009 9831 Volksparkstadion.jpg
-    Reinhard Kraasch
-    Foto: Reinhard Kraasch , Lizenz: CC-BY-SA 4.0 DE
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:RK_1009_9831_Volksparkstadion.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/b1131ce9033ebc93f984a5682d141ea10b7b0145068d2db7fd0a222147b40bed.webp
@@ -62196,6 +62449,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/b3075dc44af3efcd81e4d1aff1515fdf10ae489ea0236a2cd993cf09f73f07c9.png
+
+    Escudo real betis 1941.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_real_betis_1941.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/b309f0e2371a3cd2a6438ca8e97814bf0d99e6bb319a9d3f5ceef9a5903182ea.jpg
 
@@ -64580,14 +64841,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/b9667c891c4d345dff578905b534d747149b1aae51875aac6ec2985dbcff73a4.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/b967c5e15720e54424d144b0eb13172bfbd04d8036da8a774bfe857a9948c908.webp
 
     Holbein-erasmus.jpg
@@ -65023,14 +65276,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/bae0d8a1c269e2609b3de714b2d70befb7f22a14088ecece340aa4f86638f87a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/bae28a0335f22dd9678b54f3a3729f1302e226918d55a50f4ae446a6c2da55f8.webp
 
     Amatista Laye 2.jpg
@@ -65048,15 +65293,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/baefb488aa8d6e701331c0fae107539ca051fb31802f7460441f2577288628f3.jpg
-
-    Arenadabaixada2.jpg
-    Gustavo Paolo
-    CC0
-    https://creativecommons.org/publicdomain/zero/1.0/
-    https://commons.wikimedia.org/wiki/File:Arenadabaixada2.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/baf34b8d96698f4abe720a75c37e5b51b82ca36af08e05b4b57e1be74480203a.webp
 
@@ -65293,6 +65529,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/bbaa9218ec75feaeaf9b78e172f7577a5b62933a013298c8ee4e19bae3235428.png
+
+    Al Hilal SFC Logo.svg
+    Cergun62
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Al_Hilal_SFC_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/bbad4063a7dbb23196e6f00e5d902519becce5ab8b19e2370ea08d516fb616b2.jpg
 
     KendrickSZASPurs230725-144 (cropped) desaturated.jpg
@@ -65409,6 +65653,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Julie_Andrews_Park_Hyatt%2C_Sydney%2C_Australia_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/bbdab5ff9e01c933a2969e2cc198c5ba750aec9a907104a82b9a74a641f19d21.png
+
+    Red Star Belgrade crest.svg
+    Unknown
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Red_Star_Belgrade_crest.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/bbdbc0f5d96549e52c42eb953be0a98cc9361ee1631a2713f5f70cda8dd373ef.webp
 
@@ -67179,15 +67431,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
-## media/c0af5e7eb3fed5a01c4a27171247fe6ab483f7dd40ec432ab1448d2787bcebef.jpg
-
-    Arena, Ajax stadion, Amsterdam.JPG
-    Alf van Beem
-    CC0
-    https://creativecommons.org/publicdomain/zero/1.0/
-    https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG
-    Wikimedia thumbnail as supplied.
-
 ## media/c0b61222a025c850ab9fda51ec2b93e0e52bc26e4a13ba5920c1d8d0f7c30624.jpg
 
     20200110 Tiananmen-3.jpg
@@ -67196,15 +67439,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:20200110_Tiananmen-3.jpg
     Wikimedia thumbnail as supplied.
-
-## media/c0b93063264b1ee3509a15f875d3063df4557c17abf2ebb16aaba25399d7c318.jpg
-
-    Stadio Dall'Ara 01-02-2020.jpg
-    Beric Dondarrion
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Stadio_Dall%27Ara_01-02-2020.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/c0bda43e418995b7f7e80ccbeb302a88e612cc737a864ebe264d6986b18913d4.png
 
@@ -67570,6 +67804,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/c18116d2433d004d0cdf17a2b20d7a8edb1eb4510a7d2a4b047c392b93ce0756.jpg
+
+    Lesotho Home shirt 2012.jpg
+    Nick Warrick
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Lesotho_Home_shirt_2012.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/c18172fffe4c258277c33a66f30072ce4c1019c2b7e69f8bccfa209da75b28f5.webp
 
@@ -68390,6 +68633,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aj_Wej-wej_I_(2017).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c3dd41d9a7cf4b444cd192c8d64dc61d426dc7f269e2844da34f4ccd57f11aee.jpg
+
+    Maillot Jamaïque Coupe du monde 1998.JPG
+    Xavoun
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Maillot_Jama%C3%AFque_Coupe_du_monde_1998.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/c3dfe4657d609561dc43da34de42921893b929ac036d1951670179130ca520a8.webp
 
     NMSLewisChessmen28.jpg
@@ -68511,15 +68763,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Magnetite-118736.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/c4113ee2c0831e307403e7a5f6bb2cae93f168bff8ae4b1082a758c108a62373.jpg
-
-    Etihad Stadium.jpg
-    Cléria De Souza
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Etihad_Stadium.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/c4156f792dd26138f44ca363a5f251395bad7dd8f81488e71e3f80b714199b23.webp
 
@@ -68828,15 +69071,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/c4e726ff3c1ebde0b496d46d517adf6562c90a90b20c26e295c3a6ae95f3204a.jpg
-
-    Estádio José Alvalade antes do jogo Sporting - Arouca.jpg
-    Megutim
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Jos%C3%A9_Alvalade_antes_do_jogo_Sporting_-_Arouca.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/c4e88c3933c58dc07b0b3e5d967c49cdb52ea4463a39586b18c49b7411924e0e.jpg
 
     Luxor, Tal der Könige (1995, 860x605).jpg
@@ -68926,6 +69160,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Rage_Against_The_Machine_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c5091f6584a85d78cc157c51e33fc264d9b79f0e9d189e35db979cc8ca807673.jpg
+
+    Shirt Worn by Ryan Giggs (Manchester United Museum) (262772785).jpg
+    edwin.11
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Shirt_Worn_by_Ryan_Giggs_(Manchester_United_Museum)_(262772785).jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/c50c1beb0f709acb5a9c7ad419e1a834b197121cb4bbffa3ff333a614080742b.jpg
 
@@ -69026,6 +69269,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg
     Wikimedia thumbnail as supplied.
 
+## media/c54250e1fe37d9e3e313aa1c04403dad95f1980beb8c7f95ce72504823be2f82.png
+
+    AC-Sparta-LOGO2021.svg
+    AC Sparta Praha
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:AC-Sparta-LOGO2021.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/c5635352af3498822545b3e342b19f0a453dbec6b3d28e57c2b7ad28a6f15416.webp
 
     Andrew Scheer with Wayne Gretzky (48055697168) (cropped).jpg
@@ -69068,14 +69319,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Drapeau_des_armes_de_la_ville_de_Paris.svg
     Wikimedia thumbnail as supplied.
-
-## media/c56d035892856fdbf595980183e14f1823ba62387c1af79f02779b05a31ad905.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/c57697de3ae1d58c1bfed13683ef420e492dbe81067418f872567455f4501db2.png
 
@@ -69128,15 +69371,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/c59a73536985085bb673bac96a4df0a514577515e47c2f2ebc07642733377a94.jpg
-
-    2022-10-25 1 Estadio Ramón Sánchez Pizjuán (Sevilla FC).jpg
-    Niels98
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_(Sevilla_FC).jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/c59dd2022bef24bb471757e28fe5646c8b46f000226d6cec1a4b4944e59ad780.jpg
 
@@ -69319,15 +69553,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Male_northern_cardinal_in_Central_Park_(52612).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/c601f4fff5bc3a6b1ebfb25393f0c4113eeaa42818dceef0539b1625d74e300d.jpg
-
-    Blick vom Rotenberg Stadion.jpg
-    Xocolatl ( talk ) 09:17, 21 June 2011 (UTC)
-    CC0
-    https://creativecommons.org/publicdomain/zero/1.0/
-    https://commons.wikimedia.org/wiki/File:Blick_vom_Rotenberg_Stadion.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/c603054adf2ce3e45e455acbbc69f5af35acf82b245c6ef30aaa5c631d9cf7eb.png
 
@@ -70172,14 +70397,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/c83883098d860bc45e3cff148f9e48e74649db031bd9cd5266b9a889c817a190.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/c83b36e39bc1efbd12df9a9d934436399e4a9b53a2a409a717323408b5da9ac8.webp
 
     Musca
@@ -70271,6 +70488,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:DarknStormy.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/c8627f998deaf079e3818d419873c73c2c0f01e89c1880ddc0ae0301aa6dbf73.jpg
+
+    Real Betis Anniversay Shirt.JPG
+    Morten Nærbøe
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Real_Betis_Anniversay_Shirt.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/c867908668056867ce008a6acad3c2da699e2f1c3fd07757c1eb8dced4c00421.webp
 
     Scott Bakula by Gage Skidmore.jpg
@@ -70279,15 +70505,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Scott_Bakula_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/c871e6e97e47d2d2c22bcac9acd3cd62e7aa31570fab18225f56e35a70f8db98.jpg
-
-    Estadio Jalisco 06022022.jpg
-    Alejan98
-    CC0
-    https://creativecommons.org/publicdomain/zero/1.0/
-    https://commons.wikimedia.org/wiki/File:Estadio_Jalisco_06022022.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/c87a2a3473033c71065e785f753fadd585fa1c0939e7426500fef6073fa8ef23.webp
 
@@ -70475,15 +70692,6 @@ Flag designs are study material for identification. They do not indicate endorse
     CC BY 2.0
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Lascar_Municipal_Theatre_(4608017466).jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/c8f6274a28708c46e521fe2f305cc2dbe4857bc7fac5c02b6e0889b7b53bcb8b.jpg
-
-    Vila Belmiro pre-match Santos vs Grêmio 2021.jpg
-    BrazilianDude70
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/c8fa4a9fc75abcc4b80430bd8054e8a5ea666cda46d2ff41f993b9370ecd6094.webp
@@ -71374,6 +71582,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Emma_Roberts_After_The_Hunt-06_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/cb96bcc2388a3d9a85645baef4ae1d599b40a8656f036ac8eaaa93a8984575cd.jpg
+
+    Tricolor river plate 201213.jpg
+    River87LosPiojos
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Tricolor_river_plate_201213.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/cb9a5d513115aeead6d8cfa35ee0586279acb3c919ee3f4a04f812d312af33c5.webp
 
     Flag of Bourgogne.svg
@@ -72091,6 +72308,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg
     Wikimedia thumbnail as supplied.
+
+## media/cd7b8f166790ecf599f28ea913d375014bde2f1826d3a65a249651ee549f0170.jpg
+
+    Camisa Náutico 1985 Baiano.jpg
+    Smcf92
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Camisa_N%C3%A1utico_1985_Baiano.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/cd995cb8840ec6b52ecf1aee13d4b7a6abbef2ca9219c2e8c082e56e5c3e8c3d.webp
 
@@ -73122,15 +73348,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_the_City_of_London.svg
     Full frame resized and re-encoded by QuizReady.
 
-## media/d07e35eb2c41308a598dcba129d8fee3de357de86321a4da101b79c5a7e8549a.jpg
-
-    Vista aérea del Estadio Azteca - 2026 - 02.jpg
-    ProtoplasmaKid
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0/
-    https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Estadio_Azteca_-_2026_-_02.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/d07ffd68374b7d4a2696bb6703db6beeb9422d5d78db1df11a8f325723980094.jpg
 
     Bellis perennis - flowers (18739573142).jpg
@@ -73220,14 +73437,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Ian_Ziering_at_CCR_Ontario_2026.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d0ab22b368182e407fbfc3e2bde14ff2577a315a3b78b3fc2be8ed286ffef4e8.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/d0b1d5e955179afe503834691c24198bdad12cbbf54cd1c044967749fd5bf071.jpg
 
@@ -73520,14 +73729,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/d16569270f508bc25b60453da1b1fb09a9b0dbb1b81cced241ac28131c16df35.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/d16577eb9d9008a6a87c0c0249b7e809fec09788872d5edf75b86ba52c3e9d92.jpg
 
     Ramsis, Aswan Governorate, Egypt - panoramio.jpg
@@ -73573,15 +73774,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Paisley_Abbey_from_the_west_-_crop.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d1839b6e1550e3c9df6e78e318ed4a2aeb49d3ab8990b63d0856b9badc1083b0.jpg
-
-    Estadio Campeón del Siglo setiembre 2021.jpg
-    NicoCDS
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Estadio_Campe%C3%B3n_del_Siglo_setiembre_2021.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/d184cbd5208886e007353ab8b7b94f19c59d3c79dac3b2da739d161893237b30.webp
 
@@ -74048,6 +74240,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Carlo_Collodi.jpg
     Wikimedia thumbnail as supplied.
+
+## media/d2e493845dce90cb163825c20e753a5ec4b47341e60d4d08b651d4c17b35735b.png
+
+    Rosenborg Trondheim logo.svg
+    Rosenborg Ballklub
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Rosenborg_Trondheim_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/d2e4ddb0e3d3b7f8319aee4ce91ba9ee55e66f988f192049089f5c3e22b1e60c.webp
 
@@ -74516,15 +74716,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Rome_(with_Lesser_Arms).svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/d4506868a864d3f702cff5218c2744617039706cdaa7870239e8efee75acb687.jpg
-
-    Hilldickinsonstadium.jpg
-    Everton FC
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Hilldickinsonstadium.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/d4532a8fd6118fd9929ea3c6eb7eebe855d8d78b38e1a986eb7ae1c32588c917.jpg
 
     Hairy dragonfly (Brachytron pratense) male close up.jpg
@@ -74989,15 +75180,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
-## media/d5affe6ef5ff8426e1926a739d3c29642bd9542edc729c2759f8fd1040fa9a20.jpg
-
-    Philips Stadion.jpg
-    TaraO
-    CC BY 2.5
-    https://creativecommons.org/licenses/by/2.5/
-    https://commons.wikimedia.org/wiki/File:Philips_Stadion.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/d5b89f533801897cbc63403623e788dedaab61ec89a0f6a3d0eb5f3e02260146.webp
 
     Olympiastadion 2 2020-08-12.jpg
@@ -75370,6 +75552,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:J._J._Abrams_(23175170706)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/d70369f8b796fecceffc25de4f29b422d8a5804b33e031ffd02e88560b05019d.png
+
+    Futbolny Klub Dynamo Kyiv logo.svg
+    Futbolny Klub Dynamo Kyiv
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Futbolny_Klub_Dynamo_Kyiv_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/d709dbb4898bbbc0a00fa28011467fc0615edd945cc9f42d71e3b5e3f6267173.png
 
     Flag of Nyasaland (1925–1964).svg
@@ -75592,6 +75782,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Simbang_Gabi_at_Las_Pi%C3%B1as_Church_in_December_2024_02.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d78fdb20aeec91791a2f9369fd0cdb7660dd77b03cc7782a20a2724402fe97ad.jpg
+
+    Uniforme tercero Boca Juniors 2021-2022.jpg
+    BugWarp
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Uniforme_tercero_Boca_Juniors_2021-2022.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/d796adb851f4c9884a3ad400e871910483904a596b850f3e52d85ad846be33cb.webp
 
     Caspar David Friedrich - The Sea of Ice - WGA8270.jpg
@@ -75703,14 +75902,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/d7d32ac93c244e35bbdb2c202f24b880eaf334ecd285193a4b66825b13ef25e7.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/d7d75f43f9595f66be1ee3e82f01b6df7119834428bfb056152216e3f44265e5.jpg
 
@@ -76194,6 +76385,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Shoshone_Falls%2C_Idaho.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d91c885522b7a84d4eead479415dec5c871a6ed7318d8fe8b7f6148f36223084.jpg
+
+    Maillot domicile AJA 2011-2012.jpg
+    Chronosis
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Maillot_domicile_AJA_2011-2012.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/d925e1919eb3180577715de140c599e0756cd8bb2ad078452ca40986f98b01d5.webp
 
     Pulitzer2018-mia-farrow-20180530-wp.jpg
@@ -76219,6 +76419,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Shiitakegrowing.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/d9379a3604d65d31bc777af54701b7d6f0153f9c0453170e9985046c08231d3e.png
+
+    SV-Werder-Bremen-Logo.svg
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/d93b7fc6f5b4837fdf88c275c5ec56a163a8941dbc3cf7ebf72272c128623fe5.webp
 
@@ -76264,6 +76472,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Proposed_flag_of_Doubs.svg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d95d3eec68a9fd08dfb066921d5940edaa5c4d33231931fcfb7e9af3f4865d12.png
+
+    São Paulo Futebol Clube logo (2022).svg
+    São Paulo FC
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_(2022).svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/d96aa6730635e9116cb4e703672dbe4259651537b0ffc9de1ee4215ac29b6197.jpg
 
@@ -76734,6 +76950,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/dab61df1aee8258faa99ed61974ddf191f7e8e61eb8e1ceb7009d488d45f2c8d.jpg
+
+    Camisavasco.JPG
+    EdgarFabiano
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Camisavasco.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/dac3f953e2efaf51a45d7af2d342935fdf9d386c9c43d728c118323e956a3f86.webp
 
     QuizReady study diagram
@@ -76751,6 +76976,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Dry_brining_chicken.png
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/dad238287157ef5f2dbc65ab04c317d7f1b2cabb62edc197213d4ad20ff0b65d.jpg
+
+    1Equipacion Barakaldo CF 2021-2022.jpg
+    OtsoBeltz
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:1Equipacion_Barakaldo_CF_2021-2022.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/dae10a0c5df056ae6e482f8813a238eb709a78b414ecb004e2852febedea2c71.webp
 
@@ -77475,15 +77709,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bakay_headshot.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/dcf82b0cc882f51d86e2a9085896757d7ff32b7e5077b1dbab23c70375440706.jpg
-
-    Zvezda stadion.jpg
-    Isimic
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:Zvezda_stadion.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/dcfe24daed44d527c79e2737ab2f74672a84aa82d5be42373d7ee44e697bebc4.png
 
     City locator
@@ -77754,6 +77979,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg
     Wikimedia thumbnail as supplied.
 
+## media/ddc0484cd911ce29cdf6686ed897eaf5a360b2a16867aaa8a95601b92ed1d93a.png
+
+    VfB Stuttgart 1893 Logo.svg
+    VfB Stuttgart
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/ddc208e0b4297903aeb9e1c62d01b1034cafe1d69964d20bb16c83f577dbdf76.png
 
     Country silhouette
@@ -78010,6 +78243,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tim_Allen_2012.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/de7555a328b6b7dbe7c8dcc375e89477a79980efdf1a6388d149898954e7c31c.png
+
+    GC Zürich Logo.svg
+    Grasshopper Club Zürich
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:GC_Z%C3%BCrich_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/de77aa624e5d14e56a801648760d2148b393af72828d243030fbbe6f6ecb6e22.webp
 
     Aesop pushkin01.jpg
@@ -78138,6 +78379,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ded92613bc0427d8b450ba1f745c13e5e8e3d5438672f8dca56ec4241f9a8996.png
+
+    VfL Wolfsburg logo.svg
+    VfL Wolfsburg
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:VfL_Wolfsburg_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/dee9d40d9516176268dac8d76656062c2204d35c034c61482465babd4e0eada1.jpg
 
@@ -78676,6 +78925,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Primal_Scream.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e02ec0f7cca3354301be8a555e64074a2821244c3b4b1084bcac1df03680f08c.png
+
+    TSV 1860 München.svg
+    TSV 1860 München
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:TSV_1860_M%C3%BCnchen.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/e03b26d39f7d6c9f0f6b35a20265ef5b459a47e9a39111110efbbab181ab39dd.png
 
@@ -79251,6 +79508,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Auchentoshan_Distillery_-_panoramio.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e1d3d6a9849163d87830c44ac81b072f0e7817989db9bc85edb60760cb523ab9.jpg
+
+    Camisa do Club Atlético Vélez Sarsfield usada pelo goleiro Chilavert, 1996, Acervo do Museu do Futebol - Frente.jpg
+    Ciete Silvério
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Camisa_do_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_usada_pelo_goleiro_Chilavert,_1996,_Acervo_do_Museu_do_Futebol_-_Frente.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/e1d5d68a0ba5da4713871d398ec4a17f91629b005034bb4a4f3c4f1332013b99.webp
 
     Birthplace locator
@@ -79455,14 +79721,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     https://www.brailleauthority.org/sites/default/files/2023-09/alphabet.pdf
     None
-
-## media/e27c4665832fc38cfb3df760394fd0f800657c7cc9e6e7955855806f7d340226.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/e27db4f3357bac4160d5a1bad954c8d2883c0a8db13c617af3a1bc53f42fe199.webp
 
@@ -79706,22 +79964,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png
     Full frame resized and re-encoded by QuizReady.
 
-## media/e37a5768dc21fe39be48b922e5d7c106666944ffcff478c01acc25cddea15c77.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
-## media/e37e171373972651bd2da32f7a4540f0a861faf9d924d1ef8775301e673a8727.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/e38280ed3dd5e0488cd6feeccf4487b1a454a774ad004ae45832034be952b5d2.webp
 
     Cities from space
@@ -79747,6 +79989,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/e393998abc044f1d1801ed0879568b124b9c2370689bc55e917be16cc1c1c05e.png
+
+    FC Basel.png
+    Unknown author
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:FC_Basel.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/e39dfb2c6408eef71a8f2426ef0f749e455cae3fafc512d1054fc27f23738008.jpg
 
@@ -80088,13 +80338,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/e4676ee4398fc625d57cc1c2ae2884c025976aea4da8bd1b8aa1dbb63a2952cd.png
+## media/e46790794f8b07c8244ad5e326daf65d7c7cb89b0d4cd73cfaf9ab4f57c435d6.jpg
 
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
+    Adidas Spain national football team home jersey.JPG
+    BrokenSphere
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Adidas_Spain_national_football_team_home_jersey.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/e46a72f8fcaa72cc5d9f1d5eb768bbea39337304b9fce4db61f8bb1214c3c357.webp
 
@@ -80122,14 +80373,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Dan_Stevens_by_Gage_Skidmore_3.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/e47d1dae4b2b39de9db6d6c29f37e56c2321dfd3a6464485ecac30b97d48a9b3.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/e4809fb4aedb2849d0bb5f9978922b381d726508f5c2154840aae90319decbbc.webp
 
@@ -80840,14 +81083,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Vancouver.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/e66ec55479cede04b31f046ff6df73e4eeb2913570eb266bb32db88e218f67c9.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/e672638863e68fe6ab9ef94a0909b3cdd8033fff2f04b362dcccd2e8c240bac0.webp
 
     Cities from space
@@ -81142,15 +81377,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Grace_Kelly_1956_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/e7632f156fbeb9a1f85ab4e6bbea102c5d8483953061f3411713511868a26964.jpg
-
-    Paok-spartak (2).jpg
-    Эдгар Брещанов
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:Paok-spartak_(2).jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/e76e9ed661d3dfe0fa1679e2edd3280d4fc83d8265a3c874e4264a2b9f63e03a.png
 
@@ -81543,14 +81769,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Cappella_Sistina_-_2005.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/e8699953bfd4df850f473f1f7d83df71bb9315d8d0b61c2ed2e444c089f6b1f1.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/e86ca209eabecc97db94ba9322ad4d2bde14a283a9d9bdebb7934b2a52865329.jpg
 
@@ -82390,14 +82608,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/eb3614f3ebffa99ed639e40d9a35579d0b89de8665a009ae12197a9843e05cc4.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/eb38556b88a1576b9f2582e2eb3e53c714a48eec3d20f154d1e69415de42016c.jpg
 
     Aidan Turner 2013.jpg
@@ -82759,6 +82969,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Flag reference collection
     QuizReady study copy. Original processing details unavailable.
 
+## media/ec2cc1caab8ed10947dccce8beaab7577a3caf754ac4248dfea8a0a9858870f3.jpg
+
+    SCInternacinal T-Shirt 1997.jpg
+    Leonel Rocha
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:SCInternacinal_T-Shirt_1997.jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/ec2ebac4d25caca691641d48110f2f96a116fdc59560e33eab231ba180788882.jpg
 
     ColonialEraChestMayer.jpg
@@ -83008,15 +83227,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Daisy_Ridley_Our_Movie_Guide_2024.png
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/ecdd37c94583b39995e2f5b2c7cd8707c67c45f769ec355efe1b8f31833f58c7.jpg
-
-    Estadio El Sadar.jpg
-    Visma17
-    CC BY-SA 4.0
-    https://creativecommons.org/licenses/by-sa/4.0/
-    https://commons.wikimedia.org/wiki/File:Estadio_El_Sadar.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/ecddf5a8e7d77205094e12154c1caca94950eb7e5cda457369b6bae0ad1043b1.jpg
 
     Dubai skyscrapers at night 2011.jpg
@@ -83132,14 +83342,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/ed3087659eaaca9c18a11c3160fd9be97b559a804e91307582d9f0a6239138fb.jpg
-
-    NCFC Geoffrey Watling City Stand Apr07.JPG
-    Mls11 at English Wikipedia
-    Public domain
-    https://commons.wikimedia.org/wiki/File:NCFC_Geoffrey_Watling_City_Stand_Apr07.JPG
-    Wikimedia thumbnail as supplied.
 
 ## media/ed34cec01bb0e89d746998da6f87ddc78cb16d830e22f47d66fdfba8a3786044.png
 
@@ -83304,6 +83506,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Kevin_Alejandro_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/edb56783f15a712051214d61afc746064b982820be9b6655afc09857bc5ccbb8.png
+
+    Hannover 96 Logo.svg
+    Hannoverscher Sportverein von 1896
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Hannover_96_Logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/edb7f486a418cfb564e995035f5494a95dba05cbc53b343aba4562d2c9ae1934.webp
 
@@ -83681,6 +83891,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gem%C3%A4lde_des_Hieronymus_Francken_-_Die_Compagnia_dei_Comici_Gelosi_bei_einer_Auff%C3%BChrung_in_Paris.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/eeb944ffce39c4fff6fa3631011a6445c6d79fee2b3a88d4df9ae4be96feea9f.png
+
+    Club Nacional de Football logo.svg
+    Club Nacional de Football
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Club_Nacional_de_Football_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/eec208ee020ee1cf551adb8b55170951e58cdd1abff95a4f2eefc7bfa3a292e3.png
 
     DeLorean Replica Kovacs Time Machine.png
@@ -83981,15 +84199,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Marianne_Vos_2015.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/efb9f4017dbcb33f6d36adb6e5bca04e064de83b223a4d35f80cfd686c94e146.jpg
-
-    Juventus v Real Madrid, Champions League, Stadium, Turin, 2013.jpg
-    forzaq8 from kuwait, kuwait
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Juventus_v_Real_Madrid,_Champions_League,_Stadium,_Turin,_2013.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/efc4773c7b92268a1c33598b81363007b0ff59754db66f780fdf990b98446e71.png
 
@@ -84341,6 +84550,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/f0b5f12dc0377fae3b10c52bec6b817859bba5ed34652cc7f5aaf2ae11dcfb52.jpg
+
+    Camisa retrô do Botafogo (cropped).jpg
+    Jonas de Carvalho
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Camisa_retr%C3%B4_do_Botafogo_(cropped).jpg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/f0b6ee0ed985301f8165256fb5601493a91912c53467d3e0b5861f2ee1ffe8b9.jpg
 
@@ -85447,15 +85665,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/f446764b85239232031adaad22881ee70001b95aff39c8d3f4b1393a59f69d29.jpg
-
-    Grada Río.JPG
-    Jsmq
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Grada_R%C3%ADo.JPG
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/f44c013a7439a16048c9f3594188d4702ccd7ebec847971f7ab1d59c2914cc1a.png
 
     Côte d'Ivoire flag
@@ -85567,6 +85776,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_Port_Louis,_Mauritius.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/f4c78c3e9d9c27dbf2ad13f081431eebe4044e06c5af12c6d8526555c73af1ee.png
+
+    Clube Atlético Mineiro logo.svg
+    Clube Atlético Mineiro
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Clube_Atl%C3%A9tico_Mineiro_logo.svg
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/f4cacd969c9ae7d443f9e3e6518fdfc8d4cefee8f48ebe743fc2713c8bdc99fd.webp
 
@@ -86179,6 +86396,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Herriot_Museum.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/f6b6216b55625f2684e85c911ba7d3928459711b80fe2df578a00b9f7925dec0.jpg
+
+    France-2008-away-shirt.JPG
+    Strologoff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:France-2008-away-shirt.JPG
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/f6b63b457c8c080f5756741f61d758d6890a46090227f1100fd21d79fe3dd1b8.jpg
 
     Glasto2025-41 (cropped).jpg
@@ -86274,15 +86500,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/f6e4ee6205bb23a3da2bd1edc303858d50187082054b217f0710443362b6c5f0.jpg
-
-    Gelsenkirchen - Schalker Feld - AufSchalke 26 ies.jpg
-    Frank Vincentz
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/f6e7f74efa96970c17ccff46fa9cdafb797d75ffc8e4083bba981a8f80113681.webp
 
@@ -86469,14 +86686,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:John_Goodman_(30383991304)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/f7327924fd618d0a90572e9634ab75eaf71e5c79421d95959f7b74d0b75146eb.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/f7343a64426495a5be9963e62d1e6c5ec542e4e6bb5435cf87d0deb785e154f3.jpg
 
@@ -87487,6 +87696,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dirk_Benedict_(1).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/fa0d8471c47df8a1c847a3ecab56ee312ad3ba853e064ee0c5bb05c80c0652a8.png
+
+    Escudo Vasco 1920.png
+    Club de Regatas Vasco da Gama
+    Public domain per Wikimedia Commons
+    https://commons.wikimedia.org/wiki/File:Escudo_Vasco_1920.png
+    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
 ## media/fa12bd1e286e9a6615245f01b62600c471e4f2036d9d7b2205bf9e99719b0737.jpg
 
     Pouring liquid mercury bionerd.jpg
@@ -88018,14 +88235,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Z%C3%BCrich_Flag.svg
     Wikimedia thumbnail as supplied.
 
-## media/fbe4a734264af400b2a17636144ec7e403436bb2b8b967ae6028f8b79ad177b7.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
-
 ## media/fbe680275f31939079e766b3a4fe751717d6bd7ed4724c1577ab5a7c38eadf8d.png
 
     Hong Kong flag
@@ -88069,14 +88278,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Metalist-Inter_(2).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/fc12ae474ac486b986175f04a70c0d28b14e6e2ad4b0da9d5923d921a9f3892a.png
-
-    Kit colours
-    QuizReady
-    QuizReady original diagram
-    QuizReady · Original colour study
-    Approximate colour families. No source photograph or logo used in the diagram.
 
 ## media/fc16e201d82dd6fb4c8ac9e9ebf638954616d21126a06229ecf1042f22e8caba.webp
 
@@ -88254,15 +88455,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
-
-## media/fc95e5b7119bd998427c560fa270460000acf30b367f9f895979fc589f44f3b3.jpg
-
-    Qwest Field North.jpg
-    "Smart Destinations", GoSeattleCard.com, and Go Seattle Card Blog
-    CC BY-SA 2.0
-    https://creativecommons.org/licenses/by-sa/2.0/
-    https://commons.wikimedia.org/wiki/File:Qwest_Field_North.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/fc990acf91f2563a2597d3cce014b3ec34f196d34445f3cb516106f57e17ea26.webp
 
