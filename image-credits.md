@@ -4,7 +4,7 @@ Each file is identified by its SHA-256 name. The source, author, licensing infor
 
 Maps are for study. Boundaries and labels do not express a position on sovereignty. City coordinate exercises use Natural Earth 5.1.2. See https://www.naturalearthdata.com/about/terms-of-use/ for source terms.
 
-Flag designs are study material for identification. They do not indicate endorsement or affiliation. Photographs of public figures are editorial study references only. Flag identification includes archived renderings with unverified rights, labelled individually. No blanket licence applies.
+Flag designs are study material for identification. They do not indicate endorsement or affiliation. Photographs of public figures are editorial study references only. No blanket licence applies.
 
 ## media/00060e5737b7d3359d06995b40e07c87e7daadaf0ff16b6cfd3415a0a9027e82.jpg
 
@@ -147,13 +147,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up provincial map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/00740c8279bfe0d4233004977fb7f3507e6db232988279d89059e51e0d8e088a.webp
+## media/00749cb8ceb013faae6a5e56f15e357c38998cde6939df5ba6004a51c4e92ce1.webp
 
-    Regional flags · Närke
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Evl53201b pic.jpg
+    Journey to the West, historical edition · unknown illustrator
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Evl53201b_pic.jpg
+    Converted to WebP.
 
 ## media/00796aa4964e3bb5daae6c74d77b7fca71780b26df6464d3ccd85d3f1466dcfe.jpg
 
@@ -234,14 +234,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson
     Rendered as an unlabeled map illustration from source boundary data. Re-encoded as lossless WebP at the original dimensions.
 
-## media/00a25b1e5065425930e94582e033e1e843442e67bc88439f7aa40b4973301f3e.webp
-
-    City flags · Saint-Étienne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/00a347498612fe9f6eb998e9bc8f1b0ca18477457b8158897d246975df004073.jpg
 
     AV0A6422 Henriette Raker, Jane Campion, Petra Müller 1.jpg
@@ -259,14 +251,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Catherine_Keener_2014_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/00b0c14a49e92110faba35cc84d6b411ea35e849ba789e73edcdcc9b76634690.webp
-
-    Regional flags · Meuse
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/00b383a93ac6106e4ad149c9a70e93375e2298d5542cb445dcb73ccc9138b067.jpg
 
@@ -379,14 +363,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
-## media/01070f7a71bea7aa2cc657900ce632be650e5d4f68d14dfaa55642bf547cc520.webp
-
-    City flags · Rhode Island
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/010bf4ecb770d5317014c2ab3bd1abe77bb90e8bd06f0f5421fb0ef6557dcd82.webp
 
     Allison Mack (2018 crop).jpg
@@ -440,6 +416,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tycho_LRO.png
     Full frame resized and re-encoded by QuizReady.
 
+## media/013a5dd8d11d99da572aef31c22f9dbe036cdcc65863f18fe1a3660ff6bd7c22.webp
+
+    Black Mask Cover (September 1929) Maltese Falcon.jpg
+    Cover Artwork: H. C. Murphy (1886-1931) Publication: Pro-Distributors Publishing Company
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Black_Mask_Cover_(September_1929)_Maltese_Falcon.jpg
+    Converted to WebP.
+
 ## media/013b36fe821a3b533e0fc50d50800271830ed8ac35fdf1ff4c48d4338ff27fa7.webp
 
     Bendgenratoro-kun.JPG
@@ -448,6 +432,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bendgenratoro-kun.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/013b4f07fd6bc1507218745fbbc4b1b8bf2b671fc85735f92f18630d0e2684a7.webp
+
+    AUSTEN(1894) Pride and prejudice (15811958311).jpg
+    National Library NZ on The Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:AUSTEN(1894)_Pride_and_prejudice_(15811958311).jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/013c529cd28cc0f32c91b85ddff8fba502b82b6a8eb5980fb11ce5c4c36de318.jpg
 
@@ -495,14 +487,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/015b21155955f5aef1e8cfd3970715a261361da4864fe847ddfc56f15eae6456.webp
-
-    City flags · Belém
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/016108ea4675f8178c1eecad9ebf374785f12790569c9e64ef53b9d57a99e3f6.webp
 
     World capitals
@@ -512,14 +496,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/01660ea6f912eaa549d905b3a93f087f132459f5eb9b39e3f47d01f9e467ecb0.webp
-
-    Historical flags · South Vietnam
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/0166ecbc416bbd12d5f98379e23880cc1f096a9c3551cdcda89d6512c463b151.png
 
@@ -758,6 +734,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Juliette_Binoche_at_Berlinale_2026-2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/02125097ed21d4e77fceb718cbfb56e5ef4c1350b4fa0630a79bf1edee370ba7.jpg
+
+    Bercy, Paris 01.jpg
+    Mortimer62
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Bercy,_Paris_01.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/021bcc073bced1d2d473373421f842e9e915535a7bc786f72e7cbcce34bb486f.webp
 
     Three Surveillance cameras.jpg
@@ -837,14 +822,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/025162079da5c4422718bee242b49009ca25f28ea8ec3e2ae62c86c855f232bf.webp
-
-    Regional flags · Creuse
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/0266fbc79e997ce8667a87e5e3ac9e1281368c73ee31d463f1b6fc1eecf50641.jpg
 
@@ -979,6 +956,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/02ba703b24bcd6d24db36ed45296003aa07dcde1f6f7a977dc0f696ea9dceab2.webp
+
+    JoyceUlysses2.jpg
+    James Joyce
+    Public domain
+    https://commons.wikimedia.org/wiki/File:JoyceUlysses2.jpg
+    Converted to WebP.
 
 ## media/02bffb79d227e034c5d69310257d914ecf31ccdceb7bbccffc5e86086585dc4a.webp
 
@@ -1231,6 +1216,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Richard_Williams_at_Acura_Classic.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/03aa7bd7c8ed0a8b87c2c839e0ed343ca9647b7859ecc11d28cc984c0b9e4135.png
+
+    CHE Luzern Flag.svg
+    Cantone Ticino
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Luzern_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/03ab79467abda49530f83567d82bb48a7daec4a3810876739545aa45468baa2b.jpg
 
     ZXSpectrum48k.jpg
@@ -1335,21 +1328,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
-## media/040d412a2fe6a63349565be10c68923e38d702f441c55de47bf065bcda6e5dd0.webp
+## media/041ca6c375fbbb3e31219a4aeab853c764dae48fe57f93b67a99b5a6ab58cd61.jpg
 
-    Historical flags · Champagne-Ardenne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/041c1f7a4c47e79bb4036d0cb866f614c7fdfce9b5e1152cc9652b4f9148e380.webp
-
-    Regional flags · Corrèze
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Georgia O'Keeffe MET DP230868.jpg
+    Alfred Stieglitz
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Georgia_O%27Keeffe_MET_DP230868.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/041d72f18246fd30cd7b1a99220993ea4d12fdcdaaf80254c5537361feaf9160.webp
 
@@ -1360,6 +1346,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/041db01e3cb5ea167bfb783dace4bf892b9d5ac48ad307af809b72ea56b4040c.jpg
+
+    Caesars Palace Casino (7980362756).jpg
+    Sean MacEntee from Monaghan, Ireland
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Caesars_Palace_Casino_(7980362756).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/041ea468ca25abbca8ba01bd419e1686a0c7e3a6649164d036e458ba265420ba.webp
 
@@ -1388,13 +1383,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:177-bodhran-playing-hinnerk-ruemenapf-0067.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/042ba1935e13b4a7803891bc0288e47e61f4fe9a7db3f598a48097ae57b24876.webp
+## media/0426dedda24a5810a739b2efa3eef541f605060a3b135789bee2be6ff8150c3c.png
 
-    Regional flags · Guadalajara
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Territoire de Belfort.svg
+    VateGV
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Territoire_de_Belfort.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/042ef8b667472b5916328d50f73ad6f8b1e1d2c854c882494b37b3f265b4c9cb.webp
 
@@ -1547,6 +1543,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/04833e3e3e2991502bb544000e14bf22cf3f4c62f8d0140bfa53782e8f8591da.jpg
+
+    White bread clip on cloth- 2013-07-03 21-35.JPG
+    User:Danielgamage
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:White_bread_clip_on_cloth-_2013-07-03_21-35.JPG
+    Commons preview, unchanged. Same licence applies.
+
 ## media/04845bd00cc3915ac7e900223aa66da8044e0ecf435c3d26fb5d42d909f1fda2.webp
 
     Flag of Styria.svg
@@ -1616,6 +1621,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/04a246e9cece59e150f2fe07c6df46b451220e99764d806f2a0df3ef5533a6d3.jpg
+
+    Statue of Khufu in the Cairo Egyptian Museum.jpg
+    UserPpPp
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Statue_of_Khufu_in_the_Cairo_Egyptian_Museum.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/04a4833a24777a6cd67ddc5bd375a186a22948040077f4ddc8f08d8f58937118.jpg
 
     Michael McKean 1999.jpg
@@ -1660,6 +1674,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Giotto_Ognissanti_Madonna_white_ground.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/04b497038c9f05e380f512c8f397562550dda86ca91713bd41db6e3bc1f3735c.png
+
+    CHE Chur Flag.svg
+    Original: Toni Nigg Vector: Wappenkommission Graubünden
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Chur_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/04b726068dae9b8a3e5010932164f0d3d046612171c8b35b18132a047bd644d4.webp
 
     Birthplace locator
@@ -1678,6 +1700,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Panther_National_Jack_and_Justin-8452_(3x4_cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/04c42d2415535edcc458b7bbfd8ce0b2ea9ddf36f919d8ad791704be15de7028.webp
+
+    Robinson Crusoe 1719 1st edition.jpg
+    Unknown artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Robinson_Crusoe_1719_1st_edition.jpg
+    Converted to WebP.
 
 ## media/04c73172654adb6a08bf0a96053dde277d4f95ed007fc3f880bd6076baaef61a.webp
 
@@ -1779,6 +1809,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/050e0c5ddc009bdd101dd902fa59a97d9d6355f036e85d855102434578815e4d.jpg
+
+    Vassily Kandinsky, 1923 - Composition 8, huile sur toile, 140 cm x 201 cm, Musée Guggenheim, New York.jpg
+    Wassily Kandinsky
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1923_-_Composition_8,_huile_sur_toile,_140_cm_x_201_cm,_Mus%C3%A9e_Guggenheim,_New_York.jpg
+    Commons preview, unchanged.
+
 ## media/0517f2149c82aee03072b229c46f647799e090bbe19c3897467480a55fbcc2e5.png
 
     City locator
@@ -1824,6 +1862,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sudetendeutsche.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/052f4fdd383969a61c3e4dbc0929972cf3d40ef8ddab471a417b156ad84b894e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/0535100574c0181428730d36444986b6ba477c3ef0e3f0e19712845a2401cfff.webp
 
     QuizReady study diagram
@@ -1841,6 +1887,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/0539a7c35cd0207bfaddf37372dd793d16c453910ae236a124b5bf5b1ea1eed8.png
+
+    Flag of Cape Town, South Africa.svg
+    City of Cape Town
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Town,_South_Africa.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/053c1c4768f0117aef9ab988352ab0fb20d21b6f4fe98817f1544ca37f569deb.jpg
 
@@ -1914,6 +1968,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lee_Remick_4_Allan_Warren.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/057f9778fc29bfb0589605fe3109bd4d5ff0ab6847a20eeb29c9ffae1a671346.jpg
+
+    Royal Navy Sikorsky R-4 on MV Daghestan 1944.jpg
+    CDR John C. Redfield, USCGR
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Royal_Navy_Sikorsky_R-4_on_MV_Daghestan_1944.jpg
+    Commons preview, unchanged.
+
+## media/05821487f17967010537c3b7d2d1f6cb1dd53fbe22601f7225f4a5022c7e0390.png
+
+    Flag of Mayotte (unofficial).svg
+    from the xrmap flag collection 2.9. modified by Ryderpedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Mayotte_(unofficial).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/05845d56ebcedc130d284b49af506fa8143f3a360c371f9e4f14b579967edfe6.jpg
 
     Brian Austin Green, 3 April 2025 (cropped).jpg
@@ -1922,14 +1992,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Brian_Austin_Green,_3_April_2025_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/058876aafb025cd5cfce615b1d54031bc07de7b3264167ac476d3283cfe203cd.webp
-
-    City flags · Iran
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/058939ec9596bb63ee441dbc1d613ef45571fb4cd0658c901007170b1001ba3c.webp
 
@@ -1940,6 +2002,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/aquarius-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/058d9c2813d72332fc5b1191b34ac961367f7c0f1f6d2faba0bac6d4e4018ba6.jpg
+
+    Midnight at the glassworks2b.jpg
+    Lewis Wickes Hine . Restored by Michel Vuijlsteke
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Midnight_at_the_glassworks2b.jpg
+    Commons preview, unchanged.
 
 ## media/0592b422587689e2287f1d67b6c60bd803f6a053741f58e64187e04d7511c84e.png
 
@@ -1975,14 +2045,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/059d74b99f5e07ed431d2d364a5e97a8d4cf2726019ff76d0a395ff96a276065.webp
-
-    Regional flags · Grand Est
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/05a1410342ea761ccdfc739f3ef1a8eabf3ee641a815b8672bec3271410f12ff.webp
 
@@ -2146,6 +2208,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Part_of_Tabula_Peutingeriana.jpg
     Wikimedia thumbnail as supplied.
 
+## media/0606ecbb72c283caffd882be5e23b8afee534ce635baa399caf68bc727aa7981.png
+
+    Bandera de Ourense.svg
+    SanchoPanzaXXI
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Ourense.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/060774cb4a50704b37b6fe45498aca9b9149d07f82ffefb0af375c4d92ff5968.jpg
 
     Rooibos geschnitten.jpg
@@ -2215,14 +2286,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Rotarydial.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/063176d0eaa3f41cfdc991c20b9f014a9c6de0c96602a18b607cd13ec450a496.webp
-
-    Regional flags · Bohuslän
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/063385edc0217f87f4c083ef2739445272319127608cb61d1c644291ee751504.jpg
 
@@ -2339,14 +2402,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nike_Portugal_national_football_team_away_jersey.JPG
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
-## media/067c9a6a659f47f8bddc96617d7133fd78b6406bd849d0d1254b95b9bdec663b.webp
-
-    City flags · Schwyz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/067d05fa6ff605a3e5bf354b18f7b3a04df33da7ce8f02bca25f03ef8e852165.webp
 
     Ed O'Neill at 2015 PaleyFest.jpg
@@ -2416,13 +2471,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Wales.svg
     Rendered for study. Where applicable, the same licence applies.
 
-## media/06cb165cad5f9feb683436f362bbca6037d975776018c2f7238f9d434a110d05.webp
+## media/06c6ce798318451aeab329984bc69470ac3628174eea548dfcf300e90b8c12d3.png
 
-    Regional flags · Wiltshire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Bandeira de Macapá.svg
+    ViniciusBR11 ; Prefeitura de Macapá
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Macap%C3%A1.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/06cb4f8caef487f7068c9e8e8105b0ed5200c3987d9249c903c11b5205c9639d.webp
 
@@ -2432,6 +2487,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/06cc8b4f596ad90bb3602c242f13038176f3bf7eac679a4267e8802cd6ecb7e1.png
+
+    Proposition de drapeau fr département Seine-Saint-Denis.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Proposition_de_drapeau_fr_d%C3%A9partement_Seine-Saint-Denis.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/06d2d3c6bb46f92ba8b7f50cba6f33e8704cbd8560681a9e20e415163e48504e.jpg
 
@@ -2764,6 +2828,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Wild_aye_aye.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/07defffddda9872ec64372f5e9b12afbf629f287ec461f7bc37c6936b87ad820.jpg
+
+    SnowyOwlAmericanBlackDuck.jpg
+    Chuck Homler d/b/a Focus On Wildlife
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/07e432d0a6d9127663834ad57402cce2990c4cef3b5dc1101ff89edf28e2779e.webp
 
     Marlborough House.jpg
@@ -2771,6 +2844,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Marlborough_House.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/07e9d42ef9b2891b8271298807d876af4a7c22dc49b251e5d1de50cfe607c366.jpg
+
+    Nairobi skyline from Gem Hotel.jpg
+    Daniel Case
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Nairobi_skyline_from_Gem_Hotel.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/07eca2e23e8b32b887ba501d34aee16f344ccc8eceded8ba2f74ba3345a8724a.jpg
 
@@ -2808,6 +2890,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/08100f3a9570e77142385fa159ea1abe9d77b7f3061f421f0a6e639c1033af8a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/0810d663d53314e3d7e024b1511fcb422688096a44e5c03f8243081cefcad347.webp
 
     Bill Pullmann at Berlinale 2026-2.jpg
@@ -2834,6 +2924,22 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/08265366c53de7d650285fc247cc2471eee36bb2863b5181c068584f2051f74d.png
+
+    Bandeira de Recife.svg
+    BrCaLeTo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Recife.svg
+    Wikimedia thumbnail as supplied.
+
+## media/082698a6675986bed2be13a3f12ef411c19ecbc5360e07f81c9b8e00cada9375.jpg
+
+    First flight2.jpg
+    John T. Daniels
+    Public domain
+    https://commons.wikimedia.org/wiki/File:First_flight2.jpg
+    Commons preview, unchanged.
 
 ## media/082fb8d3abbb9bdd3924c19e7c401a8a05a243e853e81866a8831a2f9fdeb080.webp
 
@@ -2889,13 +2995,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Caerlaverock_Castle_from_the_air.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/084d8756c06b01260b34bb805ddea5279285b10e1df75c6aa21f82aa4ddffbfd.webp
+## media/084ac3282a1d419186ae9e4c0e774bd79bfa6fbc75fd219af360c8b489c3c64f.webp
 
-    Regional flags · Loire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Tales serial.jpg
+    Chapman & Hall
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tales_serial.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/084ed61b3678723a71e2d28754c73a8800f89543587439380843cc85be8da5ec.png
 
@@ -2993,6 +3099,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_2_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/087f205a7e205f85f6e1936ced469b1184dd6c329c82d2561ae8f27c1b113f6b.webp
+
+    La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg
+    Eugène Delacroix · Musée du Louvre
+    Public domain
+    https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg
+    Converted to WebP.
+
 ## media/087f22e267851d0e6dced67aff947a99fe5dfed3438e2242bc1e9f8cb77b8df2.webp
 
     Liv Tyler (2016).jpg
@@ -3010,14 +3124,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Cyclocross_runup.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/08892cdd228b64302ea8dff1bd24285543b1e836b8b55061c1040c03c3bda84e.webp
-
-    City flags · Port Moresby
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/088a4081c89337b9cdde185238a898a3d56faa419de7dfa4b21ab446de665235.webp
 
@@ -3090,14 +3196,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/08c5a9162ea6900830a34db22d4ed59fd9a92ec1698ab4ba4fcfe2d2536bbc32.webp
-
-    Historical flags · Singapore
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/08c5fa85e7760e6dd90b331a44d55e16728bcf8812d887a419be6b8f1b7984ad.jpg
 
     Northeast View of the Cutty Sark in Greenwich.jpg
@@ -3132,6 +3230,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/08da07c51b7b05032f0c37c5805abe8e006bcffae1a049cdfd3b853e0dad3578.png
+
+    Drapeau fr département Cher.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Cher.svg
+    Wikimedia thumbnail as supplied.
+
+## media/08db19003bc491f001a1f7d65aab205e1645f5f769a3b60120a7ce9726bed39f.jpg
+
+    Formation of a Legacy, Heritage flight merges aviation past and present 86-16-51-22.jpg
+    U.S. Air Force photo by J.M. Eddins Jr
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Formation_of_a_Legacy,_Heritage_flight_merges_aviation_past_and_present_86-16-51-22.jpg
+    Commons thumbnail as supplied.
+
 ## media/08e8e8f27319e22a4c34f4ea1f207d2ecac56e992eea28853eaef868b1ea27dd.jpg
 
     Erling Braut Haaland Norway.jpg
@@ -3140,6 +3255,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/08ea46fda5e68cbacdf6fed03e345a10c6de2d744d71776790662716fea0636f.jpg
+
+    FolsomStatePrison (cropped).jpg
+    Vidor at English Wikipedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:FolsomStatePrison_(cropped).jpg
+    Commons thumbnail as supplied.
 
 ## media/090151c79921588576b2b1980f4d0a56cd80b12ed4bb31b9376c20cc97a563c4.png
 
@@ -3257,14 +3380,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Randy_Johnson_2016.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/093b19652fa831074e6ebd4c3c54302249450fcb60e531daa76d87f43bfaab78.webp
-
-    Regional flags · Morbihan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/094468c4fe89ac2efc350508f0049b8beda787b437a5ed35014cf8ac8689a386.webp
 
     QuizReady study diagram
@@ -3346,6 +3461,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Eurotas.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/099375518c30e452c0dd23f85d24807c859b5dd0b68a9fc32495b5c6940bfe2a.png
+
+    Flag of Kumamoto, Kumamoto.svg
+    Original: Kzaral Vector: Ch1902 , Xeror
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kumamoto,_Kumamoto.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/0998b0d00431f0c4a90a3d223b579679834aa85b25fb996878583866afad0ed1.webp
 
     Western Isles Council Flag.svg
@@ -3363,14 +3486,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
-## media/09a115e52a49db51f2ce9a1bc511a2593bd3b48d18b675f9757cf8387a909a2b.webp
-
-    City flags · Belo Horizonte
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/09a1cc1eb99a38d7f0c5e44798164315beb393b90b9aafedd14108d265b15324.webp
 
     Birthplaces and final resting places
@@ -3381,6 +3496,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/09af9c558b0e35870bacd6d34de04a4d3d4d0b41f364b0e0cadfe02669acef22.png
+
+    Flag of South Sudan.svg
+    Achim1999
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/09b7079bfa7da188a9d95e698780fbf6fe2e12629f95c5f8ddf23b06840ff8cc.png
 
     Flag of Kuala Terengganu, Terengganu.svg
@@ -3388,14 +3511,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Kuala_Terengganu,_Terengganu.svg
     Wikimedia thumbnail as supplied.
-
-## media/09b9bde062f97b33e5d8e7396d904cc64251caa7a814acc747b02ad3b53c6454.webp
-
-    City flags · Kiel
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/09c3891178f40f541f0990222265f496ae0e3fd975e1bb04f948241705e6addc.webp
 
@@ -3448,6 +3563,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Drapeau_propos%C3%A9_pour_le_d%C3%A9partement_des_Pyr%C3%A9n%C3%A9es-Orientales.svg
     Wikimedia thumbnail as supplied.
 
+## media/09e99557fc720322178fb209dfb90beccd7f3f080369e2249ce0f91e7e445311.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/09f317c9d8e54cb1676fa11ba62267d82fc28252b94a80454d92ab18276a37e6.png
 
     Norway flag
@@ -3483,6 +3606,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/0a08986e180e82b65cefdd7f9b78c88413a73f0315701da2110a498f99401b86.jpg
+
+    Ilex-aquifolium (Europaeische Stechpalme-1).jpg
+    Jürgen Howaldt
+    CC BY-SA 2.0 de
+    https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Ilex-aquifolium_(Europaeische_Stechpalme-1).jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/0a18ef22cbbf365d8e14427dacb127f7183813ba53dd539701ab7de03571c42c.webp
 
     David Wenham April 2016.jpg
@@ -3491,6 +3623,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:David_Wenham_April_2016.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/0a301ff9804405e2b9839587076de033aa36ed1a1937e82eb054051785931887.jpg
+
+    Mainz Gutenbergdenkmal 2016 (cropped).jpg
+    Kenneth C. Zirkel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/0a3f61b20c2b8de7fe90323e17a0456fa4e971132c354acfa0ddcd7e32b6b9b6.jpg
+
+    Tremezzina - Villa del Balbianello - 2024-09-08 16-26-39 007.jpg
+    Emibuzz
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Tremezzina_-_Villa_del_Balbianello_-_2024-09-08_16-26-39_007.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/0a4d7570df1aaf799928f8f35490ee712199ad68c3c3fb33ffe2aac16da1cb5b.webp
 
@@ -3501,6 +3651,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Ogham_Stone_Rathass_Church_Tralee_Kerry.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/0a4fc61f1f00a4fe114561c1dee6d9b61500897d0a2bc5dcba59b2e9b3898459.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/0a5d31575c11ef6bf67ecd88dd81b2a8afd8c4f98274f1d4647309e1f58aaad1.webp
 
@@ -3600,14 +3758,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Paul_Wesley_by_Gage_Skidmore_5.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/0aa00fe1ef25c4f8bfeb1aa0ddbf77e0ac3f54455b1a87e1fd20eac367e37658.webp
-
-    City flags · New York
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/0ab6f2a0681c239a8681b2eb0abb71c4d4ff81cd7c6a561b1a917e444846d71f.jpg
 
     Instrument perkusyjny TABLA firmy Meinl.jpg
@@ -3679,6 +3829,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Zostera_marina_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07663.JPG
     Full frame resized and re-encoded by QuizReady.
 
+## media/0adba104946ba9913190829a4078e50525a1f30485aa00965d5b976d281b8359.webp
+
+    Dartagnan-musketeers.jpg
+    Jules Huyot / After Maurice Leloir
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Dartagnan-musketeers.jpg
+    Converted to WebP.
+
 ## media/0ae2aa0db78b662d242884a5a9e8187c45de9690b981a4e0252d992f4875065f.webp
 
     Birthplace locator
@@ -3743,6 +3901,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/0b08d9808a1b520fef3c70ed0073154b97dd89acd2a2daabc729a29179a17cf2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/0b08ee552ab40959f724c727408be9a71ac32d8a3403311813c02ec98cee5452.webp
 
     QuizReady study diagram
@@ -3778,6 +3944,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/microscopium/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/0b220eb800b72201f264eb7c1b6cb247be81063a2ddb71a1c97b61d0c25845af.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/0b2634359f7afb93d01caf780b54de2dcefba716ad118f097c26b3469cc15b05.jpg
 
     Greek revolution collage.jpg
@@ -3795,6 +3969,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/0b31d1078ce04fa439b4a40804e23cbd7e606a73774e78a4323413f6621eb242.jpg
+
+    Vincent Willem van Gogh 127.jpg
+    Vincent van Gogh
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/0b4268c4334788168972a6b4fc15b056cf79ad62340202e5510e1265ed8e060c.jpg
 
@@ -3858,6 +4040,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/0b7c5189c4480546ce5644f2ed25cbb18fadf6c37c36b0d3ccaeecba36319771.png
+
+    Drapeau fr département Ardèche.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Ard%C3%A8che.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/0b7d9d3a4bbc29f2ce6cc6b313fa615938563a161ae42898827afb4e743e486b.webp
 
     Jeffrey Jones.jpg
@@ -3866,14 +4057,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Jeffrey_Jones.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/0b892b8f051d9eded983de220a1742327bdccf71edb0bca93b8e778e0e73b187.webp
-
-    Regional flags · Gloucestershire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/0b91513bd44031ac652f69d2ea307f51886b0cb612ea8d11dc61c9e3c35e961a.webp
 
@@ -3947,6 +4130,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/0bd1330137238a9e852a60dbe8b1cdcc5501add51a561619d956e13fbae62460.png
+
+    Flag of Tamaulipas.svg
+    Heraldry
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tamaulipas.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/0bd6166c7011fc7179c3bfc48aea0f5b9f1e7d6827a85268b49113ba82416e95.webp
 
     World capitals
@@ -3975,14 +4166,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Marcia_Gay_Harden_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/0be2e0f76da8f8fa0b5de5f2fab1811d1914308dbf89f589a8107c4b5e7d5934.webp
-
-    City flags · Frauenfeld
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/0be41ac799189301f054bea72e243db78f897a5387e672f78cc0e86277efede1.jpg
 
     European Parliament Strasbourg Hemicycle - Diliff.jpg
@@ -4001,12 +4184,28 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Banding_Marbled_Godwit_on_Bowdoin_NWR_(12820314955).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0c00f51aa0cc2e15e9c18e48119c01e9574b0fb810f0d422bd5385590fb7ee87.png
+
+    Flag of Yamagata, Yamagata.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Yamagata,_Yamagata.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/0c04c540435621929dcb4621596e9767487d057b4f081662871d0b325c0ff9b0.jpg
 
     Thomas Hardy Restored Portrait 1910–1915 (3x4 cropped).jpg
     Bain News Service, publisher
     Public domain
     https://commons.wikimedia.org/wiki/File:Thomas_Hardy_Restored_Portrait_1910%E2%80%931915_(3x4_cropped).jpg
+    Wikimedia thumbnail as supplied.
+
+## media/0c10117723daec83ad3d22ba142e136454439b6c0a635a2235747a96d6dec47d.png
+
+    Flag of Miyazaki, Miyazaki.svg
+    Kzaral (original raster), Ch1902 , Mike Rohsopht
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Miyazaki,_Miyazaki.svg
     Wikimedia thumbnail as supplied.
 
 ## media/0c154f4b1e4981a580ba33714b44d882f7f197e5fce8eb6bfda18478c9755544.jpg
@@ -4213,14 +4412,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/0c9170bb416f68c34e046a400616e09adad30eb4f0a4657274e909f156e6541e.webp
-
-    Regional flags · Marne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/0c9dc7f2efeacd4260ee9ccda035d0806629ee84869e758c9f7de2240ac1d1b7.jpg
 
     Samuel etoo.JPG
@@ -4238,6 +4429,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/0cb1d3665af85a04ed4f43c0f697832f35137a08cf8a5c42afb49c033032abd5.png
+
+    Flag of Kanazawa, Ishikawa.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kanazawa,_Ishikawa.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/0cb4aaf1c720b360de89dbe7acd0972cac94ca9d383e49d2a198b2abc8b6408a.webp
 
@@ -4281,6 +4480,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Fukuoka_Prefecture.svg
     Wikimedia thumbnail as supplied.
+
+## media/0cd57a7be6234c50d78b42d59477e6b1532d442dfe69cd7c0730b17067bf515d.jpg
+
+    SÁM 66, 74r, Auðumbla and Búri.jpg
+    Jakob Sigurðsson [2]
+    Public domain
+    https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_74r,_Au%C3%B0umbla_and_B%C3%BAri.jpg
+    Commons preview, unchanged.
 
 ## media/0cd74d31a48caa4692e5905ebd2bb13aae2b053c687fa45d54f12c87c354cbfa.jpg
 
@@ -4336,14 +4543,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/0cf1b78305787ccf5c8a35fbe5d93f9bdbaee1136d61059fa02e202f90f4995c.webp
-
-    City flags · Manaus
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/0cf310e7f8a700fa336c5f962a22ab708c8793dcc7169a4be2df1aff8518ef6a.jpg
 
     Fountain pen writing (literacy).jpg
@@ -4379,14 +4578,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/0cffaf694a67b5703dc28990b7adcc5fe7c8929da7e6016cabb6afd2dd53c33c.webp
-
-    City flags · Columbia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/0d00cce3650486784a2794ee7d49b0716ed802e123bc4ef40ad63e4150002434.webp
 
     Dawn Charles V Palace Alhambra Granada Andalusia Spain.jpg
@@ -4396,6 +4587,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/0d06e4d20c317dfb605991b361bbda20a622fb211b230096d856ef5cb67ceb19.jpg
+
+    Atleti vs Villarreal - September 2025.jpg
+    Elwin594
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Atleti_vs_Villarreal_-_September_2025.jpg
+    Commons thumbnail as supplied.
+
 ## media/0d09f5ac990b459a422ce91befe1f0d196602043b3aa90edc8ecf506465b4644.webp
 
     Vince Papale January 2009.jpg
@@ -4404,6 +4604,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Vince_Papale_January_2009.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/0d170027bfdb191cb95939e9218326bbfc47488f7dc0001f7af1a173c6e4b2a3.webp
+
+    Montgomery Anne of Green Gables.jpg
+    George Fort Gibbs (1870–1942) (Note: M. A. & W. A. J. Claus did not illustrate the cover)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Montgomery_Anne_of_Green_Gables.jpg
+    Converted to WebP.
 
 ## media/0d2a197d14d95f1e97e56ec42cc997730b17e4499e481677c1c323d77b478ddf.webp
 
@@ -4483,14 +4691,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Peking_Grosse_Mauer-20071019-RM-115708.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/0d50c975a2cbb82b7ed9e336fec48aa2ce855d704206572f905f68d775151847.webp
-
-    City flags · Rabat
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/0d52236b94a9c7a15c5ec9f4f84aa7674a6c932298814aa7b2b83b2246f0c9aa.webp
 
     Pseudocreobotra wahlbergii 03.jpg
@@ -4516,6 +4716,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Gachet.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/0d5a2dca8d45c5c2983253316e0d24043258e81f841e1ad8d6186bc0861dbc3c.jpg
+
+    Sitting Bull by D F Barry ca 1883 Dakota Territory.jpg
+    David F. Barry, Photographer, Bismarck, Dakota Territory
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg
+    Commons preview, unchanged.
 
 ## media/0d5c838c38a970564be9ca6113c32fc9a5ae026ea1e2f6046b21c71bb407ec95.png
 
@@ -4575,6 +4783,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Wolfenb%C3%BCttelsk%C3%BD_kodex_%E2%80%93_Gumpoldova_legenda_%E2%80%93_18v_cr.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/0d80eb157f8d2a919bd6e4da569909b0587cf252eefbb7fc57b5183b4fa2724e.jpg
+
+    Venus Flytrap showing trigger hairs.jpg
+    Noah Elhardt
+    CC BY-SA 2.5
+    https://creativecommons.org/licenses/by-sa/2.5
+    https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/0d825837d09e35bc55f0766a3deae94e2904f50081870985558af6d0feac7510.jpg
 
@@ -4831,6 +5048,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Potsdam.svg
     Wikimedia thumbnail as supplied.
 
+## media/0e407cde8ea3c994f614d5ecf992868b573c98da407967571d5fd60129fa7cd4.webp
+
+    EmmaTitlePage.jpg
+    Jane Austen
+    Public domain
+    https://commons.wikimedia.org/wiki/File:EmmaTitlePage.jpg
+    Converted to WebP.
+
 ## media/0e51670b270703bdbc291275c1b5a88c986f78a3d2bcda8d397645198e71aaac.webp
 
     Schlosskirche Wittenberg I.jpg
@@ -4848,6 +5073,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:USA-NYC-American_Museum_of_Natural_History.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/0e59f18a4bf37216a0dda982141eafe844a27c2a4351ab7fb60dfb39d23f6659.jpg
+
+    Ystad stortorget.jpg
+    Mickaël Delcey ( Silverkey )
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Ystad_stortorget.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/0e651e83822c93458214e6e45f9242e28da2005bc0cdfbaff0a0cd3923ca62a4.webp
 
@@ -4885,6 +5119,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Julie_Bowen_PaleyFest_2015_(17045838362).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0e85403f68402aeefc9da5cef7eeff4fb495bdc5e09513672b68eb159c7251e9.png
+
+    Drapeau non-officiel fr département Ille-et-Vilaine.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_Ille-et-Vilaine.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/0e87ce2a7c116dd8e3026965437863e708d8005945aaf429bf903c5de6641819.webp
 
     Ansel Elgort in 2019.jpg
@@ -4903,13 +5146,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Centro_de_Medell%C3%ADn_en_dron_04.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/0e94545622c91b0c90ebad6051ea28c811534f45a02683e36ebe2f126f22a435.webp
+## media/0e922db6915d1daca5d4d6e0ffbcfdf0b8ea9ec06e6cd8fe55a6ca2d71e49ff1.webp
 
-    Regional flags · Ardennes
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Around the World in Eighty Days (1873) front cover.png
+    Jules Verne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Around_the_World_in_Eighty_Days_(1873)_front_cover.png
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/0e955e21b535a4e55da7f6f76aba41b179131030d21f37dcff15d53f79ce78bc.webp
 
@@ -5000,6 +5243,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jay_Hernandez_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0ef91e1df8fc9b42d6a395b1542d7eeb8bd305991cbf2510bbce0517d45a0b50.jpg
+
+    Maracana 2022.jpg
+    Arne Müseler
+    Arne Müseler / www.arne-mueseler.com
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Maracana_2022.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/0efdf4882ce66db9a382ebe513a265dd3d9374184c5cb61bbc817e78fe599e28.png
 
     Flag of Ishikawa Prefecture.svg
@@ -5081,6 +5334,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Coccinella-septempunctata-15-fws.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/0f18f45fbf0096ec0f4d4a56ffeb7d8b1b384d26fb582c9f45bf24e513587cb5.png
+
+    Bandeira-de-Belo-Horizonte.svg
+    Torimem
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Bandeira-de-Belo-Horizonte.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/0f19ec62e17bea175beb8a693f5ac1a5af52809a7cedc6746ebd89a1a719196b.jpg
 
@@ -5332,14 +5594,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Nicola_Adams_-_Our_Greatest_Team_Parade.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/0fbd107987ae744d3422d9fa376e7e30f984d7fe597ea5adce0517f3528c6747.webp
-
-    Regional flags · Islington
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/0fbea9a6ce0613a2743c6b5fbab0ac4acc2b05e447551f500d128d4a05d1ca1d.png
 
@@ -5714,6 +5968,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up provincial map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/106ae2cca5fd6efb3a4004b7155549b05172ff32d9f96c656bc530cb07dca385.png
+
+    Flag of Tlaxcala.svg
+    Javitomad
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tlaxcala.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/106f5d25a9e808988bcb62e9c869d35c81343a9d7d43776df7caf0269cbab58a.webp
 
     Valentino Rossi 2024 WEC Fuji 6.jpg
@@ -5768,6 +6030,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/fornax-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/107afd2acd5c48f3d1efc4dc8aa140b35f21f6a8008f5d2de90b7b838d61eb41.jpg
+
+    Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563.jpg
+    Artemisia Gentileschi
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Judith_Beheading_Holofernes_-_WGA8563.jpg
+    Commons preview, unchanged. For identification only.
+
+## media/107d2315a107e08c864bae31f51966364245d7d82de812eaec0464b0e59cf093.jpg
+
+    Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg
+    Antoine-François Callet
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg
+    Commons preview, unchanged.
 
 ## media/107dcc2601b25acf863f65afc744fb0b1ad42b3013c0a23e4e19d0b4e47b18ca.webp
 
@@ -5939,14 +6217,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Alexander_ludwig_(51307023797)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/10e1d978faa2492cec2cfc4e475b6f6dd105ffb3a41f8a8bf08cb052a9697f52.webp
-
-    Regional flags · Indre
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/10e399aefd6469b0caa70d178a019ffa30b01e0eb790635ba10729c40597474c.jpg
 
     Omari douglas 2022 3.jpg
@@ -6091,14 +6361,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Archimedes_Directing_the_Defenses_of_Syracuse.jpg
     Wikimedia thumbnail as supplied.
 
-## media/112a4448a509388c8626dd52391f6fde5b41d5e26fb5f443812f644e65346bad.webp
-
-    Regional flags · Aisne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/1141b1198efadc21a19bd60a68c22e7933451cc7b61413f28a6725956c12186b.webp
 
     Great Wave off Kanagawa2.jpg
@@ -6177,6 +6439,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Minze.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/1187c672d22cf106503d87e538bf9e148ad7f9c25ad596597e5c52e0210381ce.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/11895d40d423584b185c0363d6f8fcb3aba14a47ac743474f00956deef71da04.webp
 
     Countries and borders
@@ -6213,14 +6483,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:55_Central_Park_West_(Ghostbusters_Building)_by_David_Shankbone.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/11a12edee39acfe1c534eb8cba53c36fdefee3b4aea2f1258c37f68ca041816e.webp
-
-    Regional flags · Mayenne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/11a9795c941c9a396456f1cb95d572d255162237d005769f93b608cebd4d27e5.webp
 
@@ -6310,14 +6572,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/11f019cc032e8241619c89a2fd93a6558dd3da729f9b9f41fb82154d5d957930.webp
-
-    Regional flags · Biscay
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/11f646fde99ec05a460ea7902abc246b78a6eb5f5c02004e81e2be82f32f4932.webp
 
@@ -6410,13 +6664,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gustave_Wappers_-_%C3%89pisode_des_Journ%C3%A9es_de_septembre_1830_sur_la_place_de_l%27H%C3%B4tel_de_Ville_de_Bruxelles.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/1226a2e5cb17a5daf12d0452495d2fe1f86b604d8c467285ce8d5f1100b152ca.webp
+## media/122526cb8fb7a0a9cb6337657284dfc84b7bab29992abe653e41e101ca9457b1.webp
 
-    City flags · Solomon Islands
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Fragment Odyssee 2245 2.jpg
+    Zunkir
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Fragment_Odyssee_2245_2.jpg
+    Converted to WebP. Adaptation under the same licence. Same licence applies.
 
 ## media/122d05bb91315a099cae85cb48ebb6c1b55ab22b612724aed60e816639516ed6.webp
 
@@ -6455,14 +6710,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg
     Wikimedia thumbnail as supplied.
 
-## media/123ba3b635dcc22ff1a5d454d53580c772bea32d5f526463683838bb020fd935.webp
-
-    Historical flags · North Borneo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/12403523f8a2fd102ff033336e312f0cc300c30158f726b2a89223ee23da6673.webp
 
     Joe Spano in 2022.jpg
@@ -6472,6 +6719,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Joe_Spano_in_2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1240aa1a821841f17c1ab3f6f8b49bc35b006ccfdfae95f7c8e6b93dec52b38b.jpg
+
+    Madison Ave NYC looking nor.jpg
+    Photography by Leif Knutsen
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Madison_Ave_NYC_looking_nor.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/12448433cecb10f3d34a1156c0a8152bf8e1b8a81bd1763c0072f8b2a5e57a95.jpg
 
     BeltaneFireFest.JPG
@@ -6480,6 +6736,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:BeltaneFireFest.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/12469484617a68024802d85eaf80d1c9f7a63ebe8e17c27306bd97949c9d1e32.jpg
+
+    Mary Wollstonecraft Shelley Rothwell.tif
+    Richard Rothwell
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Shelley_Rothwell.tif
+    Commons preview, unchanged.
 
 ## media/12483a3095e2a6aa4e870dedc4206676b40d201a0e220fcc84c38188bda27974.jpg
 
@@ -6522,6 +6786,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gabrielle_Zevin_2024.jpg
     Wikimedia thumbnail as supplied.
 
+## media/12759c0c2d738e03c377d2644f9169f18c7b72b206cd09b5e2d673f6d3b4feb7.jpg
+
+    Skellig Michael03(js).jpg
+    Jerzy Strzelecki
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Skellig_Michael03(js).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/12824f87b63f061b90654f6692894fac9fd904b94381cd28a1eab18ccc3a2799.webp
 
     Jeffrey Tambor June 2015.jpg
@@ -6557,6 +6830,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson
     Rendered as an unlabeled map illustration from source boundary data. Re-encoded as lossless WebP at the original dimensions.
+
+## media/12a0b67058a0884b80c136325a9848ace999171ae576bc13940452681365b614.jpg
+
+    Tiziano - Venere di Urbino - Google Art Project.jpg
+    Titian
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/12a18dec844379b814769091d3ddc64ca126dbb6fdb49ca2a393b8adafe72064.jpg
 
@@ -6643,6 +6924,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/12e09f35306f5f5a3d24c857132bfae21f0ab2df0305ee6ecb56f0c8374872dc.jpg
+
+    Image-Grand central Station Outside Night 2.jpg
+    Fcb981 ; Eric Baetscher (attribution required)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/12e152b485b441f4b63c73a976142847d50d59848385bb2c9f31e0143e15daad.png
+
+    Flag of Austin, Texas.svg
+    Alex Microbe
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Austin,_Texas.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/12e306443d73048a19154243fe8c7e513d92b05c8358472778002d32b7e8be8e.webp
 
@@ -6794,14 +7092,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/1324e1dfe3ee3aec87cb16cb1248b5563f38fd64a8eed675f8289f3166874c3d.webp
-
-    Regional flags · New York
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/132ed30be4d4f94b776becbb27dde4fb63582b4208cd27b754eaf6a5105ca5df.jpg
 
     Berkeley Square - geograph.org.uk - 911963.jpg
@@ -6846,6 +7136,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Erik_Knudsen_at_FanExpo_2012-1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/135ead763365ede1d07f229d24cfa43ac3d72b5ae2e25a086c1e8f38aabd1843.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/1366fdde0908592b498f54752d0070b8d538dd6c7cd62e4ffe4f0fcc407489fc.webp
 
@@ -6935,6 +7233,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:0464_Fuji_Instax_210_Polaroid_600_Spirit_Fuji_Cheki_(7159344382).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/138b7c6f268dcfe8be1b519e8cd5c25d69dd135f8f227c29cf80d2e6604330a0.jpg
+
+    Jean-Honoré Fragonard - The Bolt - WGA8080.jpg
+    Jean-Honoré Fragonard
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jean-Honor%C3%A9_Fragonard_-_The_Bolt_-_WGA8080.jpg
+    Commons preview, unchanged.
+
 ## media/13952088a0db2cb2a4fba60c3ff9fd95f8478931f50f60d5f8c5b44b9fbe01b3.jpg
 
     Charles Dickens-A Christmas Carol-Cloth-First Edition 1843.jpg
@@ -6960,6 +7266,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/139ff9b4746f1809fc6343077bdc1ba424ba1ff67fcc27f211794db91523f191.jpg
+
+    Mary Wollstonecraft Portrait.jpg
+    John Opie
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Portrait.jpg
+    Commons preview, unchanged.
 
 ## media/13ab2adb5b35b1401d870566dd2feeaab14b84173e93fb9278e293973c523f0b.webp
 
@@ -7014,6 +7328,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ClavecinRuckers%26Taskin.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/13cb4c7edb23bb24c21d6dda2ec30dabf48e4e99d88f21bf08cd09290dcf9c3e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/13cc40b7a1d9053c0a4e8412989c507dfcc1758584e11be06bc2cc5df1259ae3.png
 
     Cambridgeshire Flag.svg
@@ -7031,14 +7353,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/scorpius-ann/
     Resized and re-encoded for study, CC BY 4.0.
-
-## media/13d1ed7fab5c9b79396c965ae7d15a546789d9823430d11a749127560467f51e.webp
-
-    City flags · Sapporo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/13de656897d7d4b060042226f83811c0ab185b91361fba661e7ef8979328368c.webp
 
@@ -7066,6 +7380,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Lime_plant%2C_Wyoming.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/13f7aa44a79efc182aa5c258891f91b463e275ff420bf25ae39e2f29a26e7d74.jpg
+
+    El Paso Cityscape (cropped).jpg
+    WmCheez
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:El_Paso_Cityscape_(cropped).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/13ff83b46239602b39c2caec704469f07eb41c38faf8fd0ef21519395f30d544.webp
 
@@ -7157,6 +7480,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Swilken_Bridge%2C_Old_Course_geograph-6310525-by-Gordon-Hatton.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/142d0a67d2d27665262dc864ae5b1ab8918eb5b2a0a4f5a95830113d3af57ec2.png
+
+    Bandera de Navarra.svg
+    Miguillen
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Navarra.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1441f2edd69c9bd5715cdb0a321392404e5715d4305b1b104d7d23f5b9c569f9.webp
 
     Piscis Austrinus
@@ -7166,14 +7497,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/piscis-austrinus/
     Resized and re-encoded for study, CC BY 4.0.
-
-## media/1448a74482eb4a6727fc435516dd26b955b33a80003fc5a7b5ee19d1d6ac67af.webp
-
-    Regional flags · Oise
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/144e6c938b6ba7dd4ce8c3f84583d6d7b6ae48537d0951db9db64b1e759a2c59.webp
 
@@ -7629,13 +7952,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
-## media/158ac93bf6aaa41420c1a6212676c9664706dad76d743695bf4e4de445392edb.webp
+## media/1596badad40ebbab7a83e915613b11578f0ae10547110717ea3c486803eeed4f.webp
 
-    Regional flags · Bouches-du-Rhône
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    The Jungle Book (1910) cover.jpg
+    Rudyard Kipling
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Jungle_Book_(1910)_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/159709448b359aba12d5efcfd5b4710a4a09642988532adf96cb6b5319d54f7d.jpg
 
@@ -7680,6 +8003,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/15b6909ba54f17497b80797086bded99cf90cd86fe24722e3ab3dd9be68af428.jpg
+
+    View of Salzburg Fortress from Mirabell Gardens.jpg
+    The original uploader was Amiodarone at German Wikipedia . Later versions were uploaded by Rseyfrie at de.wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:View_of_Salzburg_Fortress_from_Mirabell_Gardens.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/15bb02e568e755a4dca2e1e45e750ce41a4370b560be031d156189972905c003.webp
 
@@ -7773,6 +8105,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nori.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1603dd81fed0bbcbed4e06b1abb7edd4ff18e53363bd42b3518648f9dde6802a.webp
+
+    Beowulf Cotton MS Vitellius A XV f. 132r.jpg
+    anonymous Anglo-Saxon poet
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg
+    Converted to WebP.
+
+## media/1604fcce1d1e0f055cd10a92b3c6f6bd7c3f1d29dbb90a5925d15f161fe9a725.png
+
+    BG Sofia flag.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:BG_Sofia_flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1606100c556abdade6c5b091a7ff5bc2ea9c9e209585bc15e264c49aae1441a9.png
 
     Angola flag
@@ -7796,6 +8144,15 @@ Flag designs are study material for identification. They do not indicate endorse
     CC BY-SA 4.0
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bandera_de_C%C3%A1diz.svg
+    Wikimedia thumbnail as supplied.
+
+## media/160958f1bbcdaf9329bc91e24271e426d1249ec1cad1924bad1d6c6ee32467e0.png
+
+    Drapeau fr département Meurthe-et-Moselle.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Meurthe-et-Moselle.svg
     Wikimedia thumbnail as supplied.
 
 ## media/1610f9cd9b7b2be69646126bb403105b8b9193f17b6b5306568840fd0eda6bcc.jpg
@@ -7923,6 +8280,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.5/
     https://commons.wikimedia.org/wiki/File:Marmo_z17.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/1669011c853e7b8b67dfa27f28d8b65a705c0b58ecd03d38b2fa2d895512a00d.jpg
+
+    Henri Fantin-Latour (1836-1904) - A Basket of Roses - NG3726 - National Gallery.jpg
+    Henri Fantin-Latour
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Henri_Fantin-Latour_(1836-1904)_-_A_Basket_of_Roses_-_NG3726_-_National_Gallery.jpg
+    Commons preview, unchanged.
 
 ## media/16692d562d3f16f55e17e86f33b80c26068ef5c3ca1a0cd010a4d449d5999cec.webp
 
@@ -8056,6 +8421,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:7_15_BroadPeak.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/16e4a2defe272766a5d98fd003d4002ad4d20cec5cee68d16c08f6c23d81d401.jpg
+
+    Bertolt-Brecht.jpg
+    Kolbe, Jörg
+    Bundesarchiv, Bild 183-W0409-300 / Kolbe, Jörg / CC BY-SA 3.0 DE
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Bertolt-Brecht.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/16e616dcb0d481c32eb34d75a009880a0bfcd742143bbccb86343c398361d87a.jpg
 
     Panama Canal Gatun Locks.jpg
@@ -8093,6 +8468,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Adidas_South_Africa_national_football_team_home_jersey.JPG
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/16f400a29a5001ebebcabc35c43fe249eb18360ffbf4f3216bed352bf548a158.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/16f7cf53ed2f62c935edb7fd05fef88758076f82671106e33236e7d5fcb9a100.jpg
 
     Henrik Larsson.jpg
@@ -8109,6 +8492,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/16fff557d2b73e426b88f9da54b575eb831e16a88f227d08c59c6845d9779c83.jpg
+
+    Tyrannosaurus Rex Holotype.jpg
+    ScottRobertAnselmo
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/1706e2a89ccec0eb9ce54b7cc9d70abc3c50a62a4459f96434e1661b086c00f0.webp
 
@@ -8154,6 +8546,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/1716153daa887387848c4143fe29ab707a1c4a52a5dcba80a755dbce0d56dee5.jpg
+
+    Elizabeth Tower and the north front of the Palace of Westminster, London.jpg
+    Christian David
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/1717af09d0df80ab2cb43cebcea89696f1709e79235029676bd723ec93ab42a4.jpg
 
@@ -8407,6 +8808,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tamarind_fruits_(Tamarindus_indica_%27Si_Thong%27).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/1807c0c7bb7696e9aef8f51c30508e6c87f1a3659f0a81ce96a47fc25d3a64f3.png
+
+    Drapeau fr département Loir-et-Cher.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Loir-et-Cher.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/180a00d3bf28d025f1095005ec30fe2b6ec6beed4d5c99611069e34d1c8bb729.webp
 
     Olivesfromjordan.jpg
@@ -8468,6 +8878,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.5/
     https://commons.wikimedia.org/wiki/File:Watership_Down_From_Northeast.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1831454c667beed72013e3d917eeb10f63da4270f754b49ac251fa2f717003ac.jpg
+
+    Salem witch2.jpg
+    Joseph E., ca. 1837-1914, artist.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Salem_witch2.jpg
+    Commons preview, unchanged.
 
 ## media/183154c38a745f1975837b16182535572e0146839b6c3788c3b441fd982ede37.webp
 
@@ -8593,6 +9011,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/18621c69ef5ea3a0e7b2a3f2d0ed9987626d99cc1f83a84e61054165b3469de4.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/186fe95932d33ffdc52c4da9a7108f31a65bf698d48781aae00de9fc18213155.webp
 
     QuizReady study diagram
@@ -8628,13 +9054,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
-## media/18963389a0f64b953b1cc3e6be02ccac2b66e64022b7f1e6710393a20536c074.webp
+## media/18a899514e7c158a7de52b1ec8ab4c87417d6dd22ffcf8a2c135a450cb083c50.jpg
 
-    Regional flags · Nièvre
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Coney Island beach and amusement parks (June 2016).jpg
+    MusikAnimal
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Coney_Island_beach_and_amusement_parks_(June_2016).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/18aaf854ae01973121598c7494eb2819eddf640914c2541b8d21c73a0a40362b.jpg
 
@@ -8662,6 +9089,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Claire_Danes_in_2015.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/18b66d3f085b75d800da5f900f050e7656b22917cc87dec205900a213463611e.png
+
+    Drapeau non-officiel fr département Indre-et-Loire.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_Indre-et-Loire.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/18c463df0f2127551acedf95adfb0b570531e09aaa1a9d921c0e2532d29161fa.webp
 
@@ -8699,14 +9135,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Portugal_national_football_shirt_-_Duda_-_World_cup_2010.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
-## media/18dc99a2ecf38bc9457378fb38e6fd0e59084f23be5557701ba2b021f9988eb9.webp
-
-    Historical flags · Democratic Kampuchea
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/18e3981b8feaf22b183ff1e567ab7e11460aa7d533f4cd8d42415be686618d38.webp
 
     Birthplaces and final resting places
@@ -8725,6 +9153,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:B%C3%A9ryl_var._%C3%A9meraude_sur_gangue_(Muzo_Mine_Boyaca_-_Colombie)_2.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/18e5112389cbb485654c87ae0cfe7f883b568541652b0e043934d9fe198a6859.png
+
+    Proposition de drapeau pour le département de Saône-et-Loire.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Proposition_de_drapeau_pour_le_d%C3%A9partement_de_Sa%C3%B4ne-et-Loire.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/18edabf3673b7ef116d20d738368d6c18bb0a37b4413e413f9be806ee8528137.webp
 
@@ -8785,14 +9222,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Ivory-coast-2006-2007-home-shirt.JPG
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
-
-## media/1917b5133306d5ea4f2d7179ea84ea2a9c229e72c09b9a4a5abd3e3df9da0a58.webp
-
-    City flags · Toyama
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/191f1253c97a03363f958e03d3bb5e006d96cec67bfcecc8207ae9ad8448377a.webp
 
@@ -8873,6 +9302,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/195254c22afbe1bfdd8bfa56621af1838f067ba003118bd66ca022a8ba2a32c4.jpg
+
+    North Korean Peace Museum (1976) - Panmunjom.jpg
+    Wbfergus at English Wikipedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:North_Korean_Peace_Museum_(1976)_-_Panmunjom.jpg
+    Commons thumbnail as supplied.
+
 ## media/1957eeac8675e73921606051c581d6285f97f9a0d3047eecdc1c81f4498e59bd.jpg
 
     Ripe Zinfandel grapes in Dry Creek Valley-8958.jpg
@@ -8899,6 +9336,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/195fe80658143b1e2c6f78c021d1ca8393c1e9bfa0be3797e9e5517ba8ff3002.jpg
+
+    Clifton Suspension Bridge and the Observatory in Bristol, England.jpg
+    Chris Lathom-Sharp
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Clifton_Suspension_Bridge_and_the_Observatory_in_Bristol,_England.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/196633ef7613d7c9b6a2379611d61e212d7a886d8949fd5f5e060a1151df2291.webp
 
     Danny Masterson (cropped).jpg
@@ -8907,6 +9353,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Danny_Masterson_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1968d8ffd0eb699858d0a736183e3f0ee411f7b8c8fb64af645a138229e89b8d.png
+
+    Bandeira de Natal.svg
+    ViniciusBR11 , Prefeitura de Natal
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Natal.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/197214cd3eb55fe361cf584cb98ee66c1a5f4337acabb655b6d85084ef1eef42.webp
 
@@ -8926,14 +9380,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Plaza_R%C3%ADo_de_Janeiro_Colonia_Roma.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/1998f3e387fde6da8c3c606e7f38cdb63a5e6b59dfccdb4cea7286f0c08b7d08.webp
-
-    Regional flags · Oklahoma
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/199ef1654c33d5354ed6ff84f6a97462eacc71621ffead302207e1d4f1ed0203.jpg
 
     2023 09 09 arne mueseler 17 18 07 00743-Verbessert-RR (53283239217).jpg
@@ -8943,6 +9389,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:2023_09_09_arne_mueseler_17_18_07_00743-Verbessert-RR_(53283239217).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/19a26903992acd588f54fb6008da238e24484dfa443b11141699d6741846ddad.jpg
+
+    Portland Oregon Aerial, June 2025.jpg
+    Spicypepper999
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Portland_Oregon_Aerial,_June_2025.jpg
+    Commons thumbnail as supplied.
+
 ## media/19a52e7d36e3df178328bf4254ac0827c28afd33dcd8deda87ef8866c9fa03c7.png
 
     Gabon flag
@@ -8950,6 +9405,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/19af71a1d56350c69281c85bb3bf83f2bab4ae8a9a600f626b2da1e3db7dfd24.jpg
+
+    Aston Martin DB5 (Skyfall).jpg
+    DeFacto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/19b3cc17d781cb00a3d977f0aadff89f39881931e720cc8f49d108f3026fdcc9.webp
 
@@ -9188,6 +9652,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/1a3f10009cdbd1960e55a15a3d35dae56a5b579806669bb926b718748f51effe.png
+
+    Drapeau fr département Landes.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Landes.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1a43ef63043bcd07d2ac01b2ca19a4131909880a59bf7de85d0a65cbc15a1047.jpg
 
     Albert Gleizes, l'Homme au Balcon, 1912, oil on canvas, 195.6 x 114.9 cm, Philadelphia Museum of Art.jpg
@@ -9223,6 +9696,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/1a56e6084eac3b2c92d0e3dfc3883e1ce0c72a6d25c290e2bd1a60677c914762.jpg
+
+    National Mall, Washington, D.C. (20100325-DSC01310).jpg
+    Matti Blume
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:National_Mall,_Washington,_D.C._(20100325-DSC01310).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/1a5810f2ec238729a9ddb1c556550f14eb4a77c01780d20c45c49a756db3c9cd.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/1a66e877a32661e77d692c420c102ad96340ea8b06cc5c2d15724abe99fce9b7.png
 
     Flag of Bratislava.svg
@@ -9257,6 +9747,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Lauren_Ash_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1a95e5bf7c421d831fcaa6dea808de0f05f5dbb425eb375bd3bce87778218806.webp
+
+    Cover, Bleak House (1852-3).png
+    Hablot Knight Browne ("Phiz")
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover,_Bleak_House_(1852-3).png
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/1a968d2138f24ed884e8f41da1e671f711e534e183c66d422986cc23898d8665.png
 
@@ -9501,6 +9999,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/1b41ed176af27dcef48c51ed5bd8cfe22b8ef5a8fef99b15725643699fbbeff5.png
+
+    Flag of Kenya (1921–1963).svg
+    Oren neu dag
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kenya_(1921%E2%80%931963).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1b440254ba71ac1aa9822e0309a9a01469ddbc61bf5310b363693a349cfab69a.webp
 
     Harpia harpyja 001 800.jpg
@@ -9572,6 +10079,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Salman_Rushdie,_2024.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/1b70d76babb21f64fe8f7d7e7d6df24cad9f80ef69ac055701504610e12b5c47.png
+
+    Bandeira de Sergipe.svg
+    E2m
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Sergipe.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1b745b0d120b641b79e45a181333b6af06a9c444094c8b1ae02e936f615e8ab4.jpg
 
     Robert Zemeckis "The Walk" at Opening Ceremony of the 28th Tokyo International Film Festival (21835891403) (cropped).jpg
@@ -9626,14 +10141,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/1b937bb3733684d9a29cb6dcf368e90a8903515454f5deea5042ea7381fb24d2.webp
-
-    Regional flags · Aube
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/1b95279c6e8928e72a7016bca361e0bd31834dbe8ea3cd6382e7da9fb1bc96cf.jpg
 
@@ -9732,6 +10239,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/1bdb92abb6c37d9a81430ab661c0b44824e543125817794af2f8595b2976721b.webp
+
+    Blackwood's Magazine - 1899 cover.jpg
+    William Blackwood (Life time: November 20, 1776 – September 16, 1834)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Blackwood%27s_Magazine_-_1899_cover.jpg
+    Converted to WebP.
+
 ## media/1bdefc45b329ccf763251f26443fad818b0498180e6ab46bb13d496d85b40442.webp
 
     QuizReady study diagram
@@ -9750,6 +10265,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/1bfc3355a6db1c91c63da43529b60145c204c8e255c039957ab6fa78a54fb9a2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/1c02740136691a0f3c4dcf55bec5c6fc1d40d318a6eb4e9a7c7c04e8fac1e456.webp
 
@@ -9802,6 +10325,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1c2e63f0d3712ffd6f1729d6a23601886effdd65b7bd393c0eac67fad52a4058.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/1c2fafdcb01157eba46320f61587eda6216521b258d030c2940ad88353d0187a.jpg
 
@@ -9882,14 +10413,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:SDCC_2015_-_Colton_Dunn_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/1c5b8982b591930b6200d238ee2b87d6c7de596c92da4e0c79e97f06a023bedd.webp
-
-    Regional flags · Norrbotten
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/1c5e28c84f638c2e603e8ca3632cc31fcc6c74e885fab14f1cd7a408a18af604.webp
 
@@ -9990,6 +10513,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Terence_Stamp_Allan_Warren.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1ca9933adc297ef83c218826a5db5c1b7465a0ccf54339b94f1f3d37c9f79dd1.png
+
+    Flag of Zaire (1971–1997).svg
+    User:Moyogo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Zaire_(1971%E2%80%931997).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1cb2c56170ffaf2310d6343759f6583489f53e2deef4779e5696925eb5e47640.webp
 
     Charles Babbage - 1860.jpg
@@ -9997,6 +10528,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/1cbea9f37f737214215aaef81ba19c67827d27ed4b33903422fa3f9d2abf5ba2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/1ccb9ef83bf42f46cff1c51a2164e5afbfe3fc5661e8407f7e788177a22ff44c.webp
 
@@ -10097,6 +10636,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/1cfeeb1589745a053dd098f09817c4f56bc01d956ae1216c7b820bddd5dd2d43.png
+
+    Drapeau département fr Haute-Loire.svg
+    Chabe01
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_d%C3%A9partement_fr_Haute-Loire.svg
+    Wikimedia thumbnail as supplied.
+
+## media/1d05bcb421d820466ca2fc001ba8d87679379436a19dfcbf1e0226d296c864d4.png
+
+    Flag of Syria (2025-).svg
+    Modification by AnonMoos of PD image File:Flag of Syria (1930–1958, 1961–1963).svg (previous non-vector versions were by Coup de crayon 2011)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1d068a6f986de659762fb1a0b0a8e50aad0d8d33f2edb7758141ae1e411fe0c9.webp
 
     Sir Robert Peel, 2nd Bt by Henry William Pickersgill-detail.jpg
@@ -10175,13 +10731,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mount_Washington_Hotel%2C_Bretton_Woods%2C_NH.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/1d453e3a7d8964614d57246bb0b3216661b21397cc1ba818d8494e72acea42ea.webp
+## media/1d48d6b915f1ec35c5d1279affb8b2904dc78489226ca63768df5d82932dffbb.png
 
-    City flags · Port-au-Prince
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/1d4bd70f48a4aa6c04321206d8b98f604a43aaa729f326d70ee3c07544d87981.webp
 
@@ -10265,6 +10821,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sofiahublitz2023.png
     Full frame resized and re-encoded by QuizReady.
 
+## media/1d81c0608846b4b74196d573d224c376805d4f5a7f478eaadfd73c644c478f78.jpg
+
+    Glenn62.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Glenn62.jpg
+    Commons preview, unchanged.
+
 ## media/1d821b6e00fb258171043e73d73d809c61299262b2a96f8f9a0fb1f79f1cafc3.webp
 
     Victor Hugo by Étienne Carjat 1876 - full.jpg
@@ -10345,6 +10909,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/tucana-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/1dac7955d27097deddfb5cb0e46ab8b91c4c8b21dc16a9cb0ded1007ccff6995.webp
+
+    新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 002.jpg
+    周曰校（Before 1640）
+    Public domain
+    https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_002.jpg
+    Converted to WebP.
+
+## media/1db29c72077c39c6cd33ea6824eee8e5e9461e30f4ed6e2d416e1fb6737a3414.webp
+
+    Cover of the first edition of Crime and Punishment.jpg
+    Издатели А. Базунов, Э. Прац и Я. Вейденштраух, 1867, С-Петербург; автор романа Ф. М. Достоевский
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover_of_the_first_edition_of_Crime_and_Punishment.jpg
+    Converted to WebP.
 
 ## media/1db685f456aa48a6eeaddbf27f6ccccf2aba86a1facdd7320cf146c3aae62f67.png
 
@@ -10515,6 +11095,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Max_von_Sydow_1992.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/1e10213d582f28e0a2b81747d015d080857b2fdff9664730208cdb1c79898c26.jpg
+
+    Harvard Yard in autumn, Boston, Massachusetts, 2015.jpg
+    Nina R from Africa
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Harvard_Yard_in_autumn,_Boston,_Massachusetts,_2015.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/1e135e657ebf64d461ca44f0d69a7404fcd5ad350b6fe8b4c7a1ac4520919911.webp
 
     Christina Ricci at Los Angeles Comic Con 2024-2.jpg
@@ -10633,14 +11222,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Judy_Reyes_2012.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/1e50a0047dee5c99a1d13e1d02ec47132ff47e2e46b4d6f7137329e89476fbce.webp
-
-    City flags · Vannes
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/1e523663d5c0dab65a4194e00720298eb4cb31d032ca4bb56d5d1e2a975c0a7d.webp
 
     Cities from space
@@ -10703,14 +11284,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · character_palettes.py
     None
 
-## media/1e6ccacb31bf90547de0b50fdae54b7ba25b8fb96b0aa798e2d73256a62bf4a5.webp
-
-    Regional flags · Angus
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/1e7797ab55ea6a9f22a61fc147e9334143014f1fc3a0ffe9a01aa7bc69112082.webp
 
     Ursus thibetanus 3 (Wroclaw zoo).JPG
@@ -10737,14 +11310,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Depardieu_(Berlin_Film_Festival_2010)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/1e8405d15a30580ec05bb17f094d7abd72f6ff92959c0ca9f3d3dc63ac0ec513.webp
-
-    City flags · Thailand
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/1e84aef37fb4fcd344d0cc3352b66bf7fdd46d487e49aaae0fad7ee0215e8241.webp
 
@@ -10879,6 +11444,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Cocoa_Pods.JPG
     Full frame resized and re-encoded by QuizReady.
 
+## media/1ed10becab11f87a578a59612d0097f55c7159ea7f67c3816258ffc676039269.png
+
+    Flag of New Orleans, Louisiana.svg
+    Bernard Barry
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_New_Orleans,_Louisiana.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1ed5e0360d7aa7387471c6529684773b2defa998cc37cf09bdd815279bc6be1d.webp
 
     Randy Quaid (1).jpg
@@ -10887,6 +11460,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Randy_Quaid_(1).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1ed683396a80a3f8cb89a6b35be1b3cf5a1bdf036eb7ed99b177cc8bfd32b03d.webp
+
+    SenseAndSensibilityTitlePage.jpg
+    Jane Austen (1775-1817)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:SenseAndSensibilityTitlePage.jpg
+    Converted to WebP.
 
 ## media/1eda064bb4ba303e79fa32d039ddf3e0c9d13f95714af39d0ece9b665de97d59.jpg
 
@@ -10913,14 +11494,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Lars_Eidinger_at_Berlinale_2026-1.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/1eea7ce99be117bf5573ca46ed0c7eb556aaa181115ed7b9f7963af9e80c6c76.webp
-
-    Regional flags · Málaga
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/1eed04bc10610f81e76c612e818851f6c654d1e50d96aa54eff18eb2801f34af.png
 
@@ -11046,6 +11619,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:George_Foreman_(1973).jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/1f337f477ab8aa03ee25d364f7da6d7bee7a10e4b55028d618c1fe516aa211c7.png
+
+    Flag of Mito, Ibaraki.svg
+    Kzaral (original raster), Ch1902 , Mike Rohsopht
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Mito,_Ibaraki.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1f358621abd369385915f6b922956c478507459e76c1657fdf79675fa6a6c396.webp
 
     Ryan Kwanten by Gage Skidmore.jpg
@@ -11082,6 +11663,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mary_Steenburgen_in_2009.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1f48d6620c6464b83c3cc4dfcd50ced404d745575df9e0e16f881104720234a7.png
+
+    Drapeau non-officiel fr département Lozère.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_Loz%C3%A8re.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/1f4c13093a6c54833b7a9d9b70f709687a6a3e6c560da96ee72818d3613cb7e1.png
 
     Majuro locator
@@ -11109,6 +11699,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Astrud_Gilberto_1966_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/1f556ed439470f928c83a026710cafc3825699ea6c1e6d7bb81c922d35581cb3.png
+
+    Flag of Helsinki.svg
+    Drawn by Ivangricenko
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Helsinki.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/1f5d043a21a776bfd471b242604371f194d0e1ba8b97c5e01c6e0a29e1647fba.jpg
 
@@ -11193,6 +11791,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kathryn_Hahn_Agatha_All_Along_Premiere_01.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1f702cf1876cbee85976d4642193bcbeaa683340c769a4385d88d72ebf5af055.webp
+
+    The War of the Worlds by H. G. Wells (US book cover, 1898).jpg
+    author of text: H. G. Wells author of book cover: UnknownUnknown
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_H._G._Wells_(US_book_cover,_1898).jpg
+    Converted to WebP.
+
 ## media/1f732feb8a6d3b8db23969eca450a129c886196e402e55a299d765ab7e550b6b.webp
 
     Sean Hayes (portrait).jpg
@@ -11239,13 +11845,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Juliancng8851obverse.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/1f9e16d041f20c3fc0c22cc6e6ec2d60ae3f98750197b1ebe6593fb9331c0fed.webp
+## media/1f9be7423fc3941f2a73ada0a07283721c52978b8a1c77d6add412b210e59f56.png
 
-    Regional flags · Val-d'Oise
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Saga, Saga.svg
+    Kzaral
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Saga,_Saga.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/1f9e7d1fcbd91890f8b78bf01e2c9de6a6d38e639735c3f56e231625a6c38715.webp
 
@@ -11373,22 +11979,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/1fdbe788f60a963a5288384fb35fb3b40e47ff239dece1cb08bc931dc8eec8fe.webp
-
-    Regional flags · Lozère
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/1fe22f04eb9a4ee8f1084a36fb33f3fc8cc4a8331c888bcdfa3ba5513b990d19.jpg
-
-    Jules Verne by Étienne Carjat.jpg
-    Étienne Carjat / Adam Cuerden
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/1fe8343fab7593abe9c7b83f40b6e233b022eaa9fcfb14f621485f3be7f38ebe.webp
 
@@ -11630,6 +12220,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dalmore_Distillery_-_geograph.org.uk_-_958488.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/20772fad5d82d06e1af3249a567bd0bf9c7bbb3f65905b192728a98306414ca1.png
+
+    CHE Schaffhausen Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Schaffhausen_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/207b71a74fedc5664ea6ed48ebbe15fb25fddc26f79f72fd61abaf9973ea77bc.jpg
 
     Dunnottar Castle - geograph.org.uk - 8057610.jpg
@@ -11715,22 +12313,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/20a4c124f4d0c2b9e8734d92fe4b854069c18566aa4d95e582c56ac99a002040.webp
-
-    City flags · Maputo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/20a5b111c12e1a92d48b5e68d3c778a2709aebd490f2ae24d7ed1d1dd07a559c.webp
-
-    Regional flags · Almería
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/20a85b08e44952b4ec984a122b7c106e4e90d0f0e89f525eb266ef30efe915a9.webp
 
     Mammatus clouds in the Nepal Himalayas.jpg
@@ -11739,14 +12321,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Mammatus_clouds_in_the_Nepal_Himalayas.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/20acbb6c98f19a9855734903fa424b726a01fbecd9071d59abaa978989689215.jpg
-
-    Regional flags · Södermanland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/20ad3a541b57d82f4450d7c0e87919d9732e508b6b27226cc9a7f36cf7b5bf36.webp
 
@@ -11915,6 +12489,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Amatista_Laye_2.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/212f25d29c0e5ba60c740a7bf71550ca4744912f89b01bd098f43dc722d4c0a2.png
+
+    Flag of Yerevan.svg
+    City of Yerevan
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Yerevan.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/2134dec06e177d9ad7ea0e8aa84c0c3fe627d500668d269563713fa1f1562ac8.webp
 
     Christmas Tree 1848.jpg
@@ -11922,6 +12504,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Christmas_Tree_1848.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/213ed2524d9dc9223ad3df62bd49cd8fbf5ac30d860a25f15d9d48bde3d3c41a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2144301faea1263fbbdffe63112a89a67ba966ed17acc7b04b78f866c0879fe0.webp
 
@@ -11958,6 +12548,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/21591612f032a9969428a12a025ea206fb0a832230c586ab294123b67ebf891f.jpg
+
+    Local Flag of Port Au Prince.jpg
+    Fernandolouverture
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Local_Flag_of_Port_Au_Prince.jpg
+    Wikimedia thumbnail as supplied.
 
 ## media/216c45679917ba7649c5b321cbe1b3241e1eb1ae295f5fcf252afe044673ca7f.webp
 
@@ -12291,6 +12889,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rachel_Luttrell_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2238140f757c8a91b475fdf18ebee8fe872fce3a3a220ab4ca70873b38df2adf.jpg
+
+    Front view of Statue of Liberty (cropped).jpg
+    AskALotl
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg
+    Commons preview, unchanged.
+
 ## media/2239963fe166d7d5ee0fc3490bbea5afef20a19108eee00eb94c851bfd3b4499.webp
 
     John C. Munro off Hong Kong.jpg
@@ -12468,6 +13075,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/22bb3d32be7f58d3f3ef4f6b8ae08c07ab5c0d378173181ad3fc01ee9680b863.png
+
+    Flag of Strasbourg.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Strasbourg.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/22caab39a1d2e54dcdc3f56b06582fff804289b6d761c347224f3fa5a5b0a578.webp
 
     Risgrynsgröt.jpg
@@ -12599,6 +13214,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tamura_Jinja%2C_Takamatsu_05.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2338a2bd0be8b20298922e8ca69a2885f6e3a1875419803396d1f93784dc6f7a.jpg
+
+    Global Citizen Festival Central Park New York City from NYonAir (15351915006).jpg
+    Anthony Quintano from Hillsborough, NJ, United States
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_(15351915006).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/234154b0e900a1db13a05a13a398c51954fbf33e888a0be5b10f669b76f7c9b8.webp
 
     QuizReady study diagram
@@ -12636,6 +13260,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson
     Rendered as an unlabeled map illustration from source boundary data. Re-encoded as lossless WebP at the original dimensions.
 
+## media/23580fcc5c8c5e8201ae9ba1260f454018202744d19597296704065cbf82420e.jpg
+
+    Ballet shoes in fifth position.jpg
+    Lambtron
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Ballet_shoes_in_fifth_position.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/235999c0fd6c40cb6032cff51b1dc4c2297b65b5b709dd2e273dfed99fdd3497.webp
 
     Willem Claesz. Heda - Still Life with Oysters, a Silver Tazza, and Glassware.jpg
@@ -12643,6 +13276,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Willem_Claesz._Heda_-_Still_Life_with_Oysters%2C_a_Silver_Tazza%2C_and_Glassware.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/235a46135b6367f55a7e706c1450520feb5f3f9903b24f42753fb781dfcbc48d.png
+
+    Flag of Teruel (province).svg
+    HansenBCN
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Teruel_(province).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/2366196782a0b8e36903adba1b4691ef5b2e23371d9f86f185570b0e1f0fc615.webp
 
@@ -12718,14 +13360,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/23813c4f2983b581c9581d4985bb7bdecd5fefeca2ef62e43407f846598ed13a.webp
-
-    City flags · Wiesbaden
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/239711dab893ffdf122322fb92d217baefe87b1e521b0371f2778f89d894a402.webp
 
     TenaciousDO2160623 (38 of 62) Jack Black.jpg
@@ -12777,6 +13411,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:MatthewBroderick-byPhilipRomano.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/23c3936547172f1f7788d01b96a828b3fd5106f95079a297fb78127802fe9b7a.png
+
+    Bandeira de Curitiba.svg
+    ViniciusBR11 ; Prefeitura de Curitiba
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Curitiba.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/23c4433af467e80dcef09dfaa98bdf54c6e292751e1cbe39b08bedafbdd966bc.webp
 
@@ -12851,6 +13493,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brian_Wilson_of_the_Beach_Boys_in_West_Los_Angeles_1990_photographed_by_Ithaka_Darin_Pappas.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/23f658f71c8c5a2a368aa23e7a9c9d75fd0f00e463b4eba442ef7d71e21f6453.png
+
+    RUQ2unlabled.PNG
+    Mariana Ruiz Villarreal ( LadyofHats ), modified by Madhero88
+    Public domain
+    https://commons.wikimedia.org/wiki/File:RUQ2unlabled.PNG
+    Commons preview, unchanged.
+
 ## media/23fb44466d97c6ba0e9ee2150d08803bd397b06a47b3288c87c0763441778c68.webp
 
     Emily Watson.jpg
@@ -12895,6 +13545,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/240ff516ccc6945d7377616f2e4796bc525592de729dfa86ffe0832338aad75f.webp
+
+    Lippincott doriangray.jpg
+    Unknown artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Lippincott_doriangray.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
 
 ## media/241b8d2d86efd61e231048c11dfc3c183703692cf1d017fe57485bf27c1e9196.png
 
@@ -12966,6 +13624,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:The_sandstone_pillars_of_Wulingyuan_(53963199701).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/245ad1729d02ba93169e9da13caa5507e1361526fc252a9c604fe81f142ae8e6.jpg
+
+    Little Havana, Miami, Florida 2021 - Welcome.jpg
+    Sharon Hahn Darlin
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Little_Havana,_Miami,_Florida_2021_-_Welcome.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/245b24b294d5b7a27172bb62b997bdb52af32b9eccc72eacee1984f37c5bcafc.jpg
 
@@ -13187,6 +13854,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/24db5828f6581508538484def1e1dc8c57320f059e005c0ccaa5c476f758a4d6.jpg
+
+    Wpdms terra uppernewyorkbay.jpg
+    Decumanus at English Wikipedia
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Wpdms_terra_uppernewyorkbay.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/24dbfebc80eb0943a2a77612cd6c1f33b5a6b972daf565788114474e3f50937d.webp
+
+    Christmascarol1843 -- Cover.jpg
+    John Leech
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Christmascarol1843_--_Cover.jpg
+    Converted to WebP.
+
 ## media/24e8d399a947bc49d6b8f5024b59f835e9edae2d303f7f04d40db92dabb531ae.webp
 
     Mitarashi dango by denver935.jpg
@@ -13195,14 +13879,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Mitarashi_dango_by_denver935.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/24ec072cab758e5a4aa9225ed538c268f8be5b5dc6ab0f49e996c2f414b44938.webp
-
-    City flags · Yamaguchi
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/24ec1d34692bd9474a419914b7f94582e95f3eacc66f00d414648f84861e407b.webp
 
@@ -13292,14 +13968,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · character_palettes.py
     None
-
-## media/2514f7caa1c9b04dd6a1e45baf7add75606a13a1ab337e862c2a68d1ee096488.webp
-
-    Regional flags · Lincolnshire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/251929556c7ce2ada11ab69d7d57cda85580110fdeddda7d8c485754813b522c.webp
 
@@ -13498,6 +14166,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/25c8ca62d980b574c104f1dc750de76e9719609c2269953e237d9c53f7294d82.jpg
+
+    Brooklyn Heights (55268557434).jpg
+    ajay_suresh
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Brooklyn_Heights_(55268557434).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/25c9682d247b5ce399ced8ed6256c93b13286a3bf44cc9699912e7ee83d99b20.webp
 
     Chuck Palahniuk (21962) (cropped).jpg
@@ -13566,6 +14243,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Sir_Thomas_Lawrence_(1769-1830)_-_Sir_Walter_Scott_(1771-1832)_-_RCIN_400644_-_Royal_Collection.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/25f658a16a4faa9b15399e631c15c823955ea853994453f893243c1f14fe542d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2600115a2fd76bb5e8048fbafef33f5d09484820ce2a1a69cdf7efd5e4927da1.jpg
 
@@ -13765,6 +14450,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CanisMinorCC.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/269b0321a0e8a833aa7d0cd23644691524f869cf22ffb52a73ecd8b2d20715d7.png
+
+    Flag of Jamaica (1957–1962).svg
+    Thommy
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica_(1957%E2%80%931962).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/269bbbcfc7c5ffe0f76507a3517c3c3af10bccbd4353be61dc050a37dbc4b5f6.webp
 
     Van Gogh - The Night Café (1888).jpg
@@ -13872,6 +14565,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jonathan_Demme_May_2015.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/26e2f25db2daa2c9860f4eb39b5a797c983ed4eece6bae67baa7f01e16c4167a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/26e5192a881ce134a90edf416e2bf91ff799a9d1091e3cb738ddbd457d5d7e7e.jpg
 
     Peter Billingsley at ATX TV Festival 2014 Sullivan and Son.jpg
@@ -13880,6 +14581,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Peter_Billingsley_at_ATX_TV_Festival_2014_Sullivan_and_Son.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/26ecd5d5dc87bf896ff2379a898bbc26535cf57f3e60abecda45c98878cda4b7.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/26ed5cb34cf727b541e9a4301b35deaac6998ed1a5a2959ffe19315bfcf920b8.jpg
 
@@ -13925,6 +14634,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Turtle_dove_(Streptopelia_turtur_turtur)_Hungary.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/2712b8123d35fefcb4db6f5409a668880aa979598e91d59382629e3c36bcff14.png
+
+    Flag of Toulon.svg
+    Amit6
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Toulon.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/27153d2afdd2e971f5f1593c842892fd6df6662479ac126a3046f8ee4dc11ce5.jpg
 
     Plantronics headset.jpg
@@ -13942,6 +14659,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Dioniso_scopre_arianna%2C_da_casa_dei_capitelli_colorati_a_pompei%2C_9278_(cropped).JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/2718fc2d441a4c205cb9429b8c4c1e93abdf478103071870490085b7112c0bcb.jpg
+
+    Manhattan Bridge, New York City, 20231001 1051 0959.jpg
+    Jakub Hałun
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Manhattan_Bridge,_New_York_City,_20231001_1051_0959.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/271cc544c187c49e034672fd46bea2584554aa0b04db03e6b02c9cab787d7045.jpg
 
@@ -14031,6 +14757,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Diane_Keaton_2012-1_(cropped)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/2743fb52559ca024656542fb66e2ad4ec832c43ccc383bb2635da15536f4c63a.jpg
+
+    Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg
+    Kazimir Malevich
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/274ac398d271d2a7c5551dea720ca0ce9c43dfde3b8d138694d736b93a3dee97.png
 
@@ -14124,14 +14858,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/277374bf371fa87989c765a1083229f05492e724f923766a9db4b455ed855a56.webp
-
-    City flags · Cuiabá
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/2784f1315603b3814532125e174cec3ad3c16a18cbed43c5d1fe536e0caa8149.png
 
     City locator
@@ -14158,6 +14884,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Marcello_Mastroianni_02.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/278e9c858dd4f9af3e326cf335e63c7c66318abd8477708ef1c5105aff1dc19c.png
+
+    Flag of Tottori, Tottori.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tottori,_Tottori.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/279718719af68acfe1383a97689a19237fd775bddaceff67f863f50bd399c9ab.jpg
 
@@ -14228,6 +14962,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Ed_Sullivan_Theater_(48047407856).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/27ca190bdc07aefaca8d5db1fe94f857f36d0a058c0bd95a1fa1c17edd16e6e4.jpg
+
+    2009-11-19 Flammulina velutipes agg biolib.cz crop.jpg
+    2009-11-19_Flammulina_sp_biolib.cz.jpg : František ŠARŽÍK derivative work: Ak ccm
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:2009-11-19_Flammulina_velutipes_agg_biolib.cz_crop.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/27cf6cfd0413db43f6dbe239b5a8ddf92d9b3d3d211482effd5a38b5b8c5b5d8.jpg
 
@@ -14311,6 +15054,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Alcatraz_2021.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2813d06ef7ae76dd3823fcf6f539de59f3840f53e0131bbcb5b53b486a1fa7f2.jpg
+
+    USS Yorktown (CV-5) is hit by a torpedo on 4 June 1942.jpg
+    USN, photographed from USS Pensacola (CA-24)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg
+    Commons preview, unchanged.
+
 ## media/28141d8b715f3e4ba9dbfda5ff1f5d3dbb813453923811128b6704c01f193751.webp
 
     World capitals
@@ -14348,6 +15099,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Bourg-en-Bresse.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2835f11cb7ba2b4eed8c0f612dbbb66821de216b288694cb5ab23360e7d47131.jpg
+
+    Radar antenna.jpg
+    US Army
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Radar_antenna.jpg
+    Commons preview, unchanged.
+
 ## media/28387a5453982520889295d249b475c948d0c3bbb031be2a40898e25c5312819.webp
 
     Martin Sheen (54429290460).jpg
@@ -14382,6 +15141,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg
     Full frame resized and re-encoded by QuizReady.
+
+## media/284661fbb90769ab433fb4cd74538bfe400ed2cdc0fc4ddbb3dc9b66021482e8.png
+
+    CHE St. Gallen Flag.svg
+    Original: Everilda v. Fels Vector: ARK
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_St._Gallen_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/284e7403907a9343f93da2dd2e91360ad652b9c36f4d479de5c919f914c4b963.jpg
 
@@ -14420,6 +15187,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Arundhati_Roy_W.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/286033c8346b7470bb9f3f27eec654086be2f0d0ccce30bda9326cc6b2a935e5.jpg
+
+    Valencia Hotel, Santana Row (cropped).jpg
+    Payton Chung
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Valencia_Hotel,_Santana_Row_(cropped).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/2863c3843b2cdcb98ce4e3925bfcbf93ba0778722916a4f3e670b70a08ad63cf.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/2867a2b2072b00dea1ff7dc5ac90ff110d5481493d649755838c9b954f36d32f.png
 
     Schaffhausen regional detail
@@ -14439,6 +15223,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/2870f09b2d205587875dd079db20e200f3f7ff57ec4f4cc4441ca8770ec8baed.png
+
+    Flag of Saint Paul, Minnesota.svg
+    Dyfsunctional
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Paul,_Minnesota.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/28711055e10d4cb22ad20c24d117dbef0e94a2786d5be8892cf590d3df4b925e.webp
 
     Peacock on tree (52077240794).jpg
@@ -14447,14 +15239,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/288bc9c302db9d3d07a995766bbfdf8caa86e20c1d9b48f85bdd23be46b08c12.webp
-
-    Regional flags · Uppland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/2898433e6e3b93f03d99416ca6210d6206545a73e168c53ad97b07bb2ea04d21.png
 
@@ -14670,6 +15454,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Wassail_(4221293123).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/29266b4796975f5c007059b34f565c0854e0c9f2bfd2cfa9a850a5f0140cc28e.png
+
+    Bandera de Salamanca1.svg
+    Miguillen
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Salamanca1.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/2927c5179851bce5306773b4bdbe66d3bb5b541e99408bed2947422dff850a81.webp
 
     TheKillerBFILFF051023 (8 of 22) (53255176376) (cropped2).jpg
@@ -14768,6 +15561,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Blekinge_landskapsflagga.jpg
     Wikimedia thumbnail as supplied.
+
+## media/29666822e336d65352b8e7e4804001a88315c5b5a3bf80b4fdaef189182c7112.webp
+
+    Twist serialcover.jpg
+    Bradbury & Evans
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Twist_serialcover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
+## media/296a5c0b808e15855eaee87e8053e936aa6ae397d5270ab122c60ce197be2858.jpg
+
+    Skyline of Los Angeles, Downtown Los Angeles, California 13.jpg
+    Levi Clancy
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Skyline_of_Los_Angeles,_Downtown_Los_Angeles,_California_13.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/296aa2742d41aefb29263ba1f60059ea97cf2a4a1bdb2c670d27ab430ddf41bb.jpg
 
@@ -14874,6 +15684,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/29a3ab139b93ede77456338f8788c5623ea5b6c82bb61e9958cde70a504d2b6a.png
+
+    Portrait of Henry Purcell (cropped).png
+    John Closterman
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_Purcell_(cropped).png
+    Commons preview, unchanged.
+
+## media/29a9a716b8dd1fa9168277a9e807b3553c54cf9080e283c31c25e019d8cde31f.png
+
+    Flag of Bangkok.svg
+    Own Work by Uploader
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Bangkok.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/29b277338f46cf6f5d2dc9f861cd78fa0b15fba8f28694d4cebf4faea286d560.png
 
@@ -15074,6 +15900,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:SuedeAudleyEnd010824_(35_of_122)_(53898504675)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2a5ba9e7646cd0c20675309146cc5dfd9d5162764b80de75d39c7a436ca42927.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/2a5cbfd1acde731e211d648cd807ce6541eb52b350d5aa8f63a49aa0c7eb7fda.webp
 
     Birthplace locator
@@ -15129,14 +15963,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/2a6efc5967a774f4d66cc23bda0fbd75937c5f864ac15819af6d89f204e0de54.webp
-
-    Regional flags · Aude
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/2a703ac610788fb7c1a1c21d3e072dc1d5bc4d2720a7aee78261937f187ca0d6.jpg
 
     John Cleese (55268018069).jpg
@@ -15154,6 +15980,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/2a8443fb4a8dfaddc3c5c857fcb3e8eae1249c3907a30492cd42e905926044cf.webp
+
+    "Alice's Adventures in Wonderland" by Lewis Carroll, 1907 book cover (cropped).jpg
+    Charles Robinson · Lewis Carroll
+    Public domain
+    https://commons.wikimedia.org/wiki/File:%22Alice%27s_Adventures_in_Wonderland%22_by_Lewis_Carroll,_1907_book_cover_(cropped).jpg
+    Converted to WebP.
 
 ## media/2a844868219363b4c56a1c30de4e7ec91711f73f05a4a73bd98bc9418462e6ec.webp
 
@@ -15324,14 +16158,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:SWonderBSTHyde060719-72_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/2ac191478e8f958d8dd18992eba8b6c2ec7b091ed4165e1b9fea7aa0d38d107c.jpg
-
-    Jonathan Swift by Charles Jervas.jpg
-    Charles Jervas
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg
-    Wikimedia thumbnail as supplied.
-
 ## media/2ac457bd74d75ab4d654b437c0337ce816d050363d332c40dfaac1e5bb38e13c.png
 
     Emblema del Club Universidad de Chile.png
@@ -15413,6 +16239,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Candace_Cameron_Bure_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2aeb98c8818b3bcf9e7b726361cb322d6081e41b25059a2f64a90d36a392036e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/2afd28435466d98e1aff16865e82fc4d50ab219cfa68b4895e71bd9ab996a5ba.jpg
 
     Sam Neill 2010.jpg
@@ -15475,14 +16309,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/2b23af5172a57608230ec30e36c40ab2e959b63fd64f20b4c5428c4acfd4671a.webp
-
-    Historical flags · Zaire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/2b2458ee0b124bb0d10b42661a3d5bcc94f3c3121198607f1229d24682686162.png
 
@@ -15580,14 +16406,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Reichskolonialflagge.svg
     Study rendering. Where applicable, the same licence applies.
 
-## media/2b798bc64d946d78469b9842b173cce63e722d3aaba941de6b6be3b7dbaa7be8.webp
-
-    Regional flags · Vosges
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/2b7f4011cd5fea05f07af0295761f5e6c6ba70caa6dd0f1c3fc0c99142a871f4.webp
 
     Birthplaces and final resting places
@@ -15597,6 +16415,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/2b8414ccc5e9fa921aa579260b7fd431ff357d708280b2da23d3847b9ab4bb86.jpg
+
+    Alps 2007-03-13 10.10UTC 1px-250m.jpg
+    Terra (EOS AM-1) satellite
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Alps_2007-03-13_10.10UTC_1px-250m.jpg
+    Commons preview, unchanged.
 
 ## media/2b8451ff9aaac67932bac1f9d172f420d5e6800d78d3af9cc5b33d4cc710e28c.jpg
 
@@ -15721,6 +16547,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:QTXP_20121019_Destination_Star_Trek_London_MG_2144.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2bf9f081fc3599a7fda40548f585f02de14ca56e9f06dbd827d1be37f8f78979.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2c0c4427a39edcce06963183420a617b77e82ab59e29d0b80b87d34f8c446271.webp
 
@@ -15943,14 +16777,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/2cb93c9276bf45bfc9671140cd665173479a332daedc0073f7941179bc5ac9b9.webp
-
-    Regional flags · Cher
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/2cc51dc0838ab656ccf9321c1b35e031c7185a8f90ed925c75938931e9912748.png
 
     City locator
@@ -16004,13 +16830,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/2cec191dc5aeb4f01ad85a54d005a4132ba53422377c606f658ac916e4e9d38a.webp
+## media/2ce3fcf82895a61edeb73053e24e17b381afde470a1193b109d2510df429b126.png
 
-    Regional flags · Somme
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2cf3c16afb67617384210d990d06303813a2bb01cc3ddef6bf9c275078056c95.webp
 
@@ -16020,14 +16846,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:David_Ortiz_on_July_27%2C_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/2cf47ee771da886350a01897d8213ed93369be8f7c2116e235f3bcf4fa89575f.webp
-
-    Regional flags · Nayarit
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/2cf92388a5bf9ab7f7175c9047ed9da3b1844b7f10ab9ef6fa1b39c5ba26088d.jpg
 
@@ -16136,14 +16954,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Jackie_Robinson%2C_NPG_97_135.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/2d33e31ea00fd89a2338a500931252966d9c03c9090e11919d0418fc6f7ad9ad.webp
-
-    City flags · Argentina
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/2d383be6bf87ea240bb5f7e0e51a2b339b1bd334877aa1ca9b4a4bcda0d15ccd.webp
 
@@ -16432,6 +17242,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/2de7266aa0a3e43d0490a5c49ed666c7acf27121d771526ef86a5d4da5ec4268.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/2de93ac87bf4fc72d876b68c56c21f6a4cbdbea7cdf33d1b223e98043b216c6f.jpg
 
     Jollof Rice with Stew.jpg
@@ -16449,6 +17267,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Acherontia_lachesis_MHNT_Female_N%C3%AElg%C3%AEri_(Tamil_Nadu)_Dorsal.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/2df171dae5efaf547b92a2c0e35820928245cd81eea476172efbb9f816278219.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2df97cba6bfdc15ce9c0110ab8d764dcb11bd2968673037913a6878b19901b26.webp
 
@@ -16502,6 +17328,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/2e2c09cbd068b59c6e7d4b167bfbd103c43bfa1b3f1cf139731198f47c785192.webp
+
+    Louis Français-Dantès sur son rocher.jpg
+    François-Louis Français
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Louis_Fran%C3%A7ais-Dant%C3%A8s_sur_son_rocher.jpg
+    Converted to WebP.
 
 ## media/2e2dde4f5065c7b57cd84bbaa89993a65c9381103e62a3ff60d8e147462fb932.webp
 
@@ -16592,14 +17426,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/2e46bb5195b855ec29b214a8a92113a2583449860ef7ed58cdd31fbffdd147d0.png
-
-    City flags · Warsaw
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/2e5fa2e8f017e31788fb6ed5e9d11113992fa62752b8f0bb35e6bd664de785ff.webp
 
     Barium dome.jpg
@@ -16663,6 +17489,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/2e7293dd278cceacd1492214a549d59755a45a062bfa1ffb4910613eae8dfecb.png
+
+    Flag of Saitama, Saitama.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Saitama,_Saitama.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/2e794fe269ae765910e898f4a76255b97c57266de96b08a6999681bd1c0a617c.jpg
 
@@ -16770,6 +17604,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Montpellier_Place_de_la_Com%C3%A9die.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/2ee446811a0bb2b8de500ce28c5f3d6f92ef878246434a69c4db76a184081aa6.jpg
+
+    Sinterklaas 2007.jpg
+    Original uploader was CrazyPhunk at nl.wikipedia (Original text : Gaby Kooiman )
+    CrazyPhunk at nl.wikipedia & Gaby Kooiman
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Sinterklaas_2007.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/2ee6552feb6d77b8e159f3c4e3efdcd89b490214ce1cd125748409f7391bcee3.jpg
 
     03-BICcristal2008-03-26.jpg
@@ -16787,6 +17631,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/2ef677ee3005b3c3f8fa824349cbd3956c4879a1a92a5b58abf65ff2fdfdf079.jpg
+
+    Johann Heinrich Füssli - The Nightmare 55.5.A-d1-2019-04-15.jpg
+    Henry Fuseli
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/2efa0caa8e2f31ac7e2f331fc98611c5edacde2e262fdbe1b0422ca36f12edc1.png
 
@@ -16823,6 +17675,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Glasto_2025_(46)_-_Alanis_Morissette_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/2f0b068ec022eda8d515ec7baa57bd29595c498a7279720491dc18dc127161ae.png
+
+    Flag of Tabasco.svg
+    Heraldry
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tabasco.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/2f0dda6bc0dca29ac7efeab733ad173221269af606fe524b1d6fa0bebe70d3d4.jpg
 
     Michelle Branch @ The Fonda 10 17 2023 (53423855235).jpg
@@ -16831,6 +17691,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Michelle_Branch_%40_The_Fonda_10_17_2023_(53423855235).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/2f0e127cc16d25931dfd0b37d22495a3b5b94866b7d671a8b22cabb78eb71a5f.png
+
+    Flag of Matsuyama, Ehime.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Matsuyama,_Ehime.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/2f0f34c2923f3c246bb9c3406989e0d27820a01c4b60f3d313f98def01215f8d.webp
 
@@ -16841,13 +17709,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/2f10993b4a38c55793411e22251c38c670648f558d2752e87c430643eaab37c5.webp
+## media/2f1165f528a24a343115cc1cb0b123ace256abfc2fa8369ec1db8f210409cefe.png
 
-    City flags · Albany
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Yonne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Yonne.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/2f17d433938a3a80412a530e9f31a8a9ed6f0c67ddd4835ba687876a91f16766.webp
 
@@ -16893,6 +17762,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/2f34fdc3ef6fc3678346a7525451420490b7a6a46704a97cb6c9cbb2d8c38151.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2f380d5cd55cd34c4eb4a19854d5d398cda98813aff4a2a4cc3974595c737ed0.webp
 
@@ -17070,14 +17947,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg
     Wikimedia thumbnail as supplied.
 
-## media/2fa10ff55730b33bd6ec76167e80fd85b746d0fb792b1bfdabdfbdf1d4a62e4a.webp
-
-    Regional flags · Yonne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/2fa151e20cd4c6b115bd52480440d0f22d067fe0ce3d129a4f3bb98dbcbd7d13.jpg
 
     Bhutan Home shirt 2002.jpg
@@ -17104,13 +17973,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Celestial_Sphere_-_Eq_w_Label_figures.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/2fae1cfda4976388d7563dbe0181a571387befa5dfa6192d10b52a6bd0fcb389.webp
+## media/2fb700759353fe9c6b7f955a3951ae93f472df329ab8c7d2af1b3f7607b25f31.webp
 
-    City flags · Appenzell
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Louis Français-Dantès sur son rocher.jpg
+    François-Louis Français
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Louis_Fran%C3%A7ais-Dant%C3%A8s_sur_son_rocher.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/2fb7bb0d1bcb2e9c069241b471c17b681a5e30efb8131ddba25c1375726409b7.webp
 
@@ -17129,6 +17998,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Jason_Reitman_by_Gage_Skidmore.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2fc4abf3ecd4223b0f3272a2cd09f3bae09feb02ea77a6bb69dc941f36da04f9.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2fcd76b5653f6637efafe6a83e70ad46c1acd54ef23d8fb772ee0dd37a776738.webp
 
@@ -17157,6 +18034,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lancashire_County_Flag.svg
     Full frame resized and re-encoded by QuizReady.
 
+## media/2fde5e2670d6ec7e2425862343be0fe9f9e02ed4aa5fcd63d601b5bdedb4e818.jpg
+
+    CourtGavel.JPG
+    Jonathunder
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:CourtGavel.JPG
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/2fdf626da77337665d3d4ea29d2af0c51b19b6533e837b87e39f69e79f8f0b3c.jpg
 
     Prostate Cancer Roundtable with Sir Chris Hoy (cropped).jpg
@@ -17184,6 +18070,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Maxim_Gaudette_par_Andr%C3%A9anne_Gauthier_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/2fe9288112b7ff741864e2adbc1ea552f81c01251ae8d27c2154f31da10f3fca.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/2ff3ba96039071074385a57fbae4e7983ebfba468bdcb9682d0312f62a701f31.webp
 
@@ -17257,6 +18151,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/300ad4667f34ff4b5bd3a46c736bab74088db59e8ea2bda33631b3fe2b781534.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/300e67ffa3fc3ed12deb89c04d9e5515009ba6f7d4b107063d131d651de9ac6e.webp
 
     QuizReady study diagram
@@ -17266,13 +18168,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
-## media/30143be6ea9297620f42cc4b392e1de6b5ee476b3891a83b85d60564ebfb7190.webp
+## media/3010bc3fc107a89f4f3e73925ab44d32da20896ef8febae571f5c5d995b61ec6.png
 
-    Regional flags · Härjedalen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/302b260e729c1dd1f599f01923855a1b36e57fd8850771b9a25afa1367ec3c00.webp
 
@@ -17334,6 +18236,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:BlackPeppercorns.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/3056fb755f26adffb1905b0c8de2e8b9229e10ca47ce2878e241e7b18601d627.png
+
+    Drapeau fr département Morbihan.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Morbihan.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/3058f29e03c6ded466d88c863c0d0ad901a41cf808bc4c4f2d2f7434386a5fae.webp
 
@@ -17421,14 +18332,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sir_Humphry_Davy%2C_Bt_by_Thomas_Phillips.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/3094a6318a0529e1b2eb308e2c54bf15beec25891ca48f8bbc51d8efb2580d3d.webp
-
-    City flags · Hamburg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/30a43d570645adb88503a5a536670aa0e49fe9f5f5c7f13c54c7d151e933bac5.webp
 
     Sloth Bear Washington DC.JPG
@@ -17509,14 +18412,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/30d5bb803704138795475a6c41aeaaaa5299fa3d8109c9f2395e9a13915f4e62.webp
-
-    City flags · Phoenix
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/30ec50021caee3a25336ea206bb343801937cda106274adb4256905d7d3bb23e.webp
 
     World capitals
@@ -17551,14 +18446,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:HolstStatue.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/30f925ae0262025eedebfffe8e113ee84d03a1b9097aae05d284048b399e1d94.webp
-
-    Regional flags · Wisconsin
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/310e8c3963d7bb452aca745f203b51b9695ee8a8e731869524ec59b11af9368d.webp
 
@@ -17612,6 +18499,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Peru_Machu_Picchu_Sunrise.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/312282d0eb52989542f27c7a512f709da17ccc3247517d041f3bf34d87ee3465.jpg
+
+    Ascending the Duquesne Incline.jpg
+    Dllu
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Ascending_the_Duquesne_Incline.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/3130677405f5edd43a6cf55495436cf11a94a26efa58a8a919054ab4c693712d.png
 
@@ -17675,6 +18571,30 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Perseo_con_la_testa_di_medusa%2C_originale_di_et%C3%A0_flavia_o_traianea%2C_dalle_terme_presso_porta_laurentina%2C_01.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/316180a3c09489946023ee98287600e2a704ef30760641dc187d8991eec600e5.png
+
+    Flag of Addis Ababa.svg
+    Addis Ababa City Administration
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Addis_Ababa.svg
+    Wikimedia thumbnail as supplied.
+
+## media/3161d58ed9e89012f101dcdc232ec8e293755152aa4067454316a1155d4ce6dd.png
+
+    British Raj Red Ensign.svg
+    Barryob
+    Public domain
+    https://commons.wikimedia.org/wiki/File:British_Raj_Red_Ensign.svg
+    Wikimedia thumbnail as supplied.
+
+## media/3162b41b39601b360ed7f19d1ccc0cf5d899fc971ccad86f5f17373d800f50c3.png
+
+    Flagge der kreisfreien Stadt Erfurt laut Hauptsatzung.svg
+    Stadt Erfurt
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_der_kreisfreien_Stadt_Erfurt_laut_Hauptsatzung.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/3164a30c0e8ff64a8b600a47853b5003cb7560b198613ff4813c9117609a0ed4.webp
 
     Andrew jackson head (cropped).jpg
@@ -17682,6 +18602,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Andrew_jackson_head_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/316bb456a4098cdc3edda1f62376f6d6f2caed80adbb8194e1deb028bee07d6b.jpg
+
+    King Alfred ‘The Great’.jpg
+    Samuel Woodforde
+    Public domain
+    https://commons.wikimedia.org/wiki/File:King_Alfred_%E2%80%98The_Great%E2%80%99.jpg
+    Commons preview, unchanged.
 
 ## media/317cd764b37fdc9743e916084dbaff0378817bb7375f40154edd644a8d6b14e4.webp
 
@@ -17737,6 +18665,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Jemima_Kirke_headshot.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/3195a799ead649a633cc7867ca00205c6d6647bdf69cea61b40aee9719fc46b5.png
+
+    Bandera de Guadalajara.svg
+    David Ll L
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Guadalajara.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/3198eb3d4dc79056ed0fd943711ab15b93c5872de491fbfdd2880e4462712540.webp
 
@@ -17827,6 +18764,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_Denial_of_St._Peter_-_Gerard_Seghers_-_Google_Cultural_Institute.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/31b704229efb996c6435c9732fb779b839f002d0104d42ad282903a6d9eaedc6.jpg
+
+    Snoqualmie Falls, Snoqualmie, WA.jpeg
+    Meher Anand Kasam
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Snoqualmie_Falls,_Snoqualmie,_WA.jpeg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/31bae11bee38bbd675aaee8b5a17f5b9bc5d09a7c2d23fdc5f5e780fc4e0a3ba.webp
 
     Birthplace locator
@@ -17836,6 +18782,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/31c7a93fbbe0a4827ac7d04aeee3b9738c49fe50ce430a470fd5044e92afb7f9.jpg
+
+    Pieter Brueghel the Elder - The Dutch Proverbs - Google Art Project.jpg
+    Pieter Bruegel the Elder
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg
+    Commons preview, unchanged.
 
 ## media/31c7c30c53a81eef5c544029f0c5adcc81f7ce6e2b8b217f3d19a38694eb53f1.jpg
 
@@ -17873,6 +18827,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tom_Daley_London_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/31d6e2ec6a6090098f0744a116b920c86b6a2ba5a07c907ee2427d8867dfdb9c.png
+
+    Flag of Yucatan.svg
+    Heraldry
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Yucatan.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/31f1680024266cc890758babe7f91196ba99adddeec297dc99062ce63a9f4b9c.webp
 
     Jay Ellis Sundance 2024 Cropped (cropped).jpg
@@ -17881,6 +18843,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Jay_Ellis_Sundance_2024_Cropped_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/31f48263e53627e1fc001e98f40c7d6b1516662670c6e0eaabbc55eb2c1b660e.png
+
+    Bandeira de Teresina.svg
+    BrCaLeTo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Teresina.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/31f5739c0b9fe85debbab25875cde3e36736bcea94e4d3ab9679b88dc58f2c4c.jpg
 
@@ -17899,6 +18869,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:3A9A0218.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/32077dec38b673c3c5c7e10d94f6e5da7fa02974cb0519c44c7f6dd792c22aac.png
+
+    Flag of Moscow, Russia.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Moscow,_Russia.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/320afadb11ff9f63792d5c4a7399cf5faf34514af14daf66cd3ceb95e7e31e94.webp
 
@@ -18209,6 +19187,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tilda_Swinton_at_Berlinale_2025-2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/330a98a8d248b4d416acba06f00abd5eb22a06c2735a1a3ca727ce98256debc3.png
+
+    CHE Sion Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Sion_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/330af89ca63d27fdf738198b1d095f12f0935dace5726c056bc32bd216e41365.webp
 
     Brit Marling TIFF 2014.jpg
@@ -18217,6 +19203,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Brit_Marling_TIFF_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/3318f9cdd02d5d2d648f117a7f04ea130e3efde2920e69f9631affb3e19ad7be.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/331d1a237690932fa0eed0b2e690f69c5f4c3ecfec8b5ef46bf4da779dca5263.png
 
@@ -18288,6 +19282,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/3364e5aacc25f66694f603f49f8b36c492923fd1e95ea825224092c0e41cd9ae.png
+
+    Flag of Sacramento, California.svg
+    User:Henry W. Schmitt , User:DevinCook , User:Svgalbertian
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Sacramento,_California.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/336693a537480a955f774c9719c279caeac78e7e07590e1843636d3ca43f554f.webp
 
@@ -18425,6 +19427,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Turkish_egg_dish_Menemen.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/33b6942e52e888967183268ecad5dcbf2accf9492c080726b85d95fe37200a3d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/33b6fe37a73cfd15fed030ec6bfe02c63914dc2792ec24c63be93a3396cf0dc7.webp
 
@@ -18667,6 +19677,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/34310d16fc319e28769f9ebeae6cdadcb3c0c312b886f3bcbf83320067b1520b.png
+
+    Vanity Fair D041.png
+    William Makepeace Thackeray [ 1 ]
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vanity_Fair_D041.png
+    Commons preview, unchanged.
+
 ## media/3434a6ff8e41bbabd221fef01ffafda49e2c10755c4e405c7397d59e2767bed5.jpg
 
     Neville-Chamberlain.jpg
@@ -18691,6 +19709,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
     Wikimedia thumbnail as supplied.
+
+## media/344a337a0130ebce837d22a4dbfb37d17c46ee135f428996e6f03b82853c5efe.jpg
+
+    West facade of the Cour Carrée, Louvre Palace, Paris 5 October 2017.jpg
+    Ali Sabbagh
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:West_facade_of_the_Cour_Carr%C3%A9e,_Louvre_Palace,_Paris_5_October_2017.jpg
+    Commons thumbnail as supplied.
 
 ## media/344ba5cabb2495331b5e34fdf4ece9e2f7c4f25d7760744b715380dee09d55cc.webp
 
@@ -18823,6 +19850,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Donald_Sutherland_(cropped).JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/34af0ef7dade4f5602b009ffb8e8b9aa3abe79b036d1d84eaa2fd228c9535c0a.jpg
+
+    Max Beckmann, 1918-19, The Night (Die Nacht), oil on canvas, 133 x 154 cm, Kunstsammlung Nordrhein-Westfalen, Düsseldorf.jpg
+    Max Beckmann
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Max_Beckmann,_1918-19,_The_Night_(Die_Nacht),_oil_on_canvas,_133_x_154_cm,_Kunstsammlung_Nordrhein-Westfalen,_D%C3%BCsseldorf.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/34b5135f572d2f60b56c2bdb7279623e5f6e22fbd4f2452376e0d401798c9a6e.webp
 
@@ -18991,6 +20026,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/34f98ea3ae8ca88e9e979b00665a3eacb34def98e72deb13b4b50f8442231b51.jpg
+
+    Goya Maja naga2.jpg
+    Francisco Goya
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Goya_Maja_naga2.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/35066a4cf312ff79164f9d144ebe70e75526a499a9b01abe7a5a5e532bcfbfdb.webp
 
     MichaelShannon-byPhilipRomano.jpg
@@ -19008,14 +20051,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Giancarlo_Esposito_SXSW_2017_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/3510eb93a473c8027031fe862729a5cdf106ff7aaa02bd1bb9c9f356369d91f0.webp
-
-    Regional flags · Småland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/3512ae61641cdb565199002ba3355351a1ca659c8985bb83bdb8a853031c388a.jpg
 
@@ -19184,6 +20219,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/359801944ad7097bf2cff9e5408532049124a0d6cc3133f836029a659b54e016.png
+
+    CHE Bellinzona Flag Cambin.svg
+    Original: Gastone Cambin Vector: ARK
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Bellinzona_Flag_Cambin.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/35a3b7002e0aeddeb8ef78c5acc90af45b4a763c0731ceb848a6fe4f65b6f65e.webp
 
     Birthplaces and final resting places
@@ -19218,6 +20261,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Utah.svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/35bee250ace463f35fcda585fe60657fb7979b5c24e796d290b8277a7bc237e9.jpg
+
+    La grande odalisque - Jean-Auguste Dominique Ingres - Musée du Louvre Peintures RF 1158.jpg
+    Jean-Auguste-Dominique Ingres
+    Public domain
+    https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/35c8c6b948672d9fa7fef430c58773d8755036f2cd98aafbec192ebe1600fbf0.webp
 
@@ -19275,6 +20326,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:India_Ennenga_Bio_photo.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/35e8d3290b07ef68ac2bb2fab0ef8c2fdb402763bb0dfb85fbe12388655f3344.png
+
+    Flag of North Borneo (1948–1963).svg
+    Sodacan This W3C-unspecified vector image was created with Inkscape .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_North_Borneo_(1948%E2%80%931963).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/35f0ab179cd07e5a89a02ebf878b9cd49ef24e5e235b6d6df9bd0c1778ad17d9.webp
 
@@ -19411,6 +20470,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:James_Earl_Jones_Baltimore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/362e296d53e92d4b07faafca39119ad3090e6d1e3eb9f20fd1dee8ec1ee1d4ac.png
+
+    Flag of Carinthia.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Carinthia.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/363802fb5938fd4cede21934a2a18fefc11b34ee5e84a7d1057c450767e04904.jpg
 
@@ -19569,6 +20636,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/36b2a8a64438dd5c86d2cd8d93044567267460bd78114f8a4e3e78d9d0755bc0.png
+
+    Bandeira da Paraíba.svg
+    SVG implementation by E2m
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_da_Para%C3%ADba.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/36bcb3c38e72aa6d90329f8d0445e39381e7c017b48984693ed6666a8fb988a9.jpg
 
     Peter Jackson SDCC 2014.jpg
@@ -19676,6 +20751,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/36f3fdd96c79847ecd80350ed8346a35553e5e37bbe77775aa8388234c04e9ce.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/36f8ee86faf09b179723ab3dc6161291f2a5af0845a020bba65a5d708a5eb946.png
+
+    CHE Aarau Flag.svg
+    Original: Unknown author Vector: Staatsarchiv Aargau
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Aarau_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/36fb64f6d3c762a8d86cccb3514c7a6c7ee6141ae02bc783c0e83543a90b9233.webp
 
@@ -19875,14 +20966,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_over_Warsaw%2C_Poland.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/3767f5346d3630b2f158493b64773c20e942932b626bb766b7e0a826721feca8.webp
-
-    City flags · Long Island Sound
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/376ca9c32a699865c124f760e452f8e65bae96d1112f26cee499c4bb39b6cbfb.jpg
 
     Shane-MacGowan.jpg
@@ -19918,14 +21001,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Camiseta_argentina_v_inglaterra_1986.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
-
-## media/3779fffda52b3500760729efc8ac4e9e32ac2917cc2d053dfcd0e636d4de10b4.webp
-
-    Regional flags · Loire-Atlantique
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/377a8cf5b1dfde2c65aea6f23997c51a71d149073e5af404f64627646f962eb3.png
 
@@ -19993,6 +21068,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dick_Van_Dyke_May_2024.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/37c2e91cbb66320787c58ffc9d450be271285e5169e3599998c34cfe905d6255.webp
+
+    Jekyll and Hyde Title.jpg
+    Robert Louis Stevenson
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jekyll_and_Hyde_Title.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
+
 ## media/37c317584ac60a0ea645653b2823c2d6c2351eaa25bd705ceb653589b4ecb067.webp
 
     QuizReady study diagram
@@ -20001,6 +21084,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/37d334a0a59038d86898d9f634448531a68cbb4a772d42f9faf81cbf76b67641.png
+
+    Drapeau fr département Allier.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Allier.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/37dee30dc89317fb173717eac0657f903604dd03fe5cf24350e9f964267f7545.jpg
 
@@ -20136,14 +21228,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:William_Gao_2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/3820bcc05daa4890012caf8ca20025f8ae9309e9e12db3de59673f665486d97c.webp
-
-    Regional flags · Ångermanland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/3823175702e7e34724cd612cd4a9b0a455377b69fd64efb321015dea3273da4f.png
 
     Morse exercise
@@ -20214,14 +21298,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
-
-## media/383f12e7deefa4b88bbc69cf418cfe2959d219836ec0e6a4995d5da29fe4cffe.webp
-
-    Regional flags · Ariège
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/38408c2d8e35bc6678043a3ade127af3914ca152fe0a5f94fff4c579be097ae1.jpg
 
@@ -20303,6 +21379,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jemima_Kirke_headshot.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3873a5c69d4e292b549deb9c461f25a3602736e0bb600e8d8a0b897b7442a8b1.png
+
+    Flag of Extremadura, Spain.svg
+    IgnisFatuus
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Extremadura,_Spain.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/387923cdc90c5820a1eb3a703f18a0cc528c61a5fa1a6687da0242b8b2798066.webp
 
     Cities from space
@@ -20312,6 +21396,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/38812e13f19d8185c9a2d5f890a1049b42c7df6a86a56d9f498b44941ba7f5cd.png
+
+    Drapeau département fr Drôme.svg
+    Chabe01
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_d%C3%A9partement_fr_Dr%C3%B4me.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/388487881d88dbd9991b74b7f55929d8b209f31bd60d9a72cc01cbdfa5b3838b.jpg
 
     Cèdre du Liban Barouk 2005.jpg
@@ -20320,14 +21413,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5/
     https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/3891b60cb2f6f264a40070089da689135304165e2150053adc9c4d10144c7968.webp
-
-    City flags · Matsue
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/3895eabd680c3b59b255e6e59eaf96fd7e76c27ba51e9fc1f91225455f463c45.webp
 
@@ -20400,14 +21485,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:JoePesci-2009.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/38b15cd03786fd889156edda027c339bd3dfc5f81ed28776f5b5c371855f98c5.webp
-
-    City flags · Valladolid
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/38b6501e77664818b8fa7668023bdb59a6d96139cb554df32244da438f78d364.jpg
 
     Seattle Center as night falls.jpg
@@ -20479,14 +21556,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Signing_of_Declaration_of_Independence_by_Armand-Dumaresq%2C_c1873_-_restored.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/38f996812290b692fd059258e82f9056876118c80bea3e4772dd84337f37a4e9.webp
-
-    City flags · Springfield
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/3903793f576dc9781b16079519e76a6deb3d5ea29ca0ed2935f886662f7bbd8c.png
 
     Nagasaki regional detail
@@ -20504,6 +21573,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_(23229).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3917c8fe46cca2749d45fed074092f69332065edb19ea82ed3a16e3b18c41351.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/3918be198f87bcdb5d7fbf8be87af85faba0695dc6afab24ce832dc2d8a03b1e.jpg
 
@@ -20666,6 +21743,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Sara_Gilbert.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/397032d58401359110bd70ca65af4e570f5b872ee1d87ccaa8c2058d5c388ae0.png
+
+    Bandeira de Manaus.svg
+    Prefeitura Municipal de Manaus
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Manaus.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/397ac5c6f6472e505c8ca9ebae33457b3be5dda313c2d80cfacc4f263c5fc066.webp
 
@@ -20836,6 +21921,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Willow_Fire_AZ_7_8_2004_SE_burnout_035-001.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/39e51104accef1a309f60bd23d35a015f9d1f772140f9b1e43ce3348d6a053c3.jpg
+
+    Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg
+    Sandro Botticelli
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/39e720eeaafa39cfe8eed205b57e223e3edbdcda343e29ea30cc26c6570650b5.webp
 
     Flag of Ceredigion.svg
@@ -20988,6 +22081,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/3a489daf9e081c0a137a00f9e9dba319ea0fc29ce312a03d3b8718a91f960809.png
+
+    Drapeau fr département Hauts-de-Seine.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Hauts-de-Seine.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/3a580dccc57f51c825054e875b9e3412607bc005425de2ac726f33dcbb04e7ab.webp
 
     Haboob Ransom Canyon Texas 2009.jpg
@@ -21032,6 +22134,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli%2C_Earl_of_Beaconsfield_(3x4_cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/3a72ff8ebe2200ca49412c645f4c0b8d99c582a0a74e471a7d5c9c3b0e468757.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/3a775e4bdb9686e183b5134232a0fd2b742e96b86a0ce4649a212ed45c897267.jpg
 
@@ -21087,6 +22197,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Jeffrey_Wigand_(178631094).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/3a90caa85a243caf8ca114f04fa2033752801b12d4978b779885609b77f558aa.jpg
+
+    Galileo Galilei (1564-1642) RMG BHC2700.tiff
+    Justus Sustermans
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff
+    Commons preview, unchanged.
 
 ## media/3a925624a13f0d75111d8767a3e13a0f5ab7ca969f5209fd074c9795f7f8173d.jpg
 
@@ -21159,6 +22277,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/3abc43e34a932ce0c996b1612ff914ec5d7084dd3b2b2c3174fb4ef1c451debf.jpg
+
+    Brandenburger Tor abends.jpg
+    Thomas Wolf , www.foto-tw.de
+    Thomas Wolf, www.foto-tw.de
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/3abcf8cac8e1a179529d79b71e7d0d8a7c8d4e4b29aae4ef3639eff86e79ddfc.webp
 
@@ -21254,6 +22382,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Jack_Lowden_at_the_England_Is_Mine_Q%26A(Genesis_Cinema).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/3af22a8ff69c52cdcb36a805f21010e11fd2958bd88caa17a04880374dc58b66.jpg
+
+    1965 Ford Mustang 2D Hardtop Front.jpg
+    Kroelleboelle
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_2D_Hardtop_Front.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/3af2e03cfefeda23e9cd22e062afa581bcb9591cb814674ee057416c70532734.png
+
+    Overfitting.svg
+    Chabacano
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Overfitting.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/3b028875e719bc06299a1ba5df3c4417aea4622465bfe31243b1deab6a3c1661.webp
 
@@ -21352,6 +22498,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Haley_Joel_Osment_TIFF_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3b38ba3432b8947760f35640f1ce70036e0fb296149842e54f2334e06276053c.png
+
+    Bandeira de Campo Grande.svg
+    BrCaLeTo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Campo_Grande.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/3b3973d6b42c6b2e24ac18f3d7599f7c9f022ce61de2ac15fe1466efe3c35e2d.webp
 
     Clarence Seedorf Introductory Press Conferences, 2 June 2025 - 40 (cropped).jpg
@@ -21441,14 +22595,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/3b6d0a304d731e774dd807902f517eda96fae389bd7d1736b6368d6babe64621.webp
-
-    Regional flags · Córdoba
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/3b70fb1a73b0f1119fb2babf4529579c4ff2edb679457432b3db50b316ed8f68.jpg
 
     Eric Stoltz-2009 cropped.jpg
@@ -21504,6 +22650,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/us-states/download
     None
 
+## media/3ba31824d0f1576bacf11ffcaba4de29d557957d5d66c7fac7a4e6a7bf9d815e.webp
+
+    Houghton AC85.Aℓ194L.1869 pt.2aa - Little Women, 1878 cover.jpg
+    Louisa May Alcott (author), May Alcott (illustrator)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Houghton_AC85.A%E2%84%93194L.1869_pt.2aa_-_Little_Women,_1878_cover.jpg
+    Converted to WebP.
+
 ## media/3bb0a13a1757e7e0ab723e2a6a26eafd127667dde77903f330b51040f07722f3.jpg
 
     Louisa May Alcott, c. 1870 - Warren's Portraits, Boston.jpg
@@ -21538,6 +22692,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/3be01afcc0c0f3f9cc6ac3732dc976f6a0b23353029b42a17ff4855997846d9a.png
+
+    Flag of Matsue, Shimane.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Matsue,_Shimane.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/3be5dc0290cd708e617b2915f866c210aa58fa89476efc2ca791d045970ac08e.webp
 
     Language samples · Vietnamese
@@ -21545,14 +22707,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · language_samples.txt
     None
-
-## media/3be81735c5f63e730b6f92f6590d3d61e70692234abdd4e97a7095f0246bb253.webp
-
-    Regional flags · Saône-et-Loire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/3be9962838d6e95381be7dd7289b4d68820225ff46e9bae2434eddd16ffec800.webp
 
@@ -21662,6 +22816,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Castello_di_Duino_0904.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3c37c260bebb6cebce35651146e9d185324e8ee0c8d067063ad271ff737c3d6d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/3c3ecaa742db4290648e506828233df23c2dc1701b58ac01c01c0a1cb7ce868f.webp
 
     P1050763 Louvre code Hammurabi face rwk.JPG
@@ -21679,6 +22841,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:BillyJoelHydeP070723_(57_of_112)_(53031688782)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3c4f17ad76b64ca01ac06231383a8cc5d9206164acfc3fdac481842585619e6e.png
+
+    Flag of Belmopan, Belize.svg
+    Flagvisioner
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Belmopan,_Belize.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/3c54149e02937d634d6ac31bd3334a98f6611f96889e47ef17359a2405925846.webp
 
@@ -21732,14 +22903,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.PNG
     Full frame resized and re-encoded by QuizReady.
-
-## media/3c65ba77fa7bd0ba60ec9449c842c86ba501ca14c54fed612ec5d7845fe193f9.webp
-
-    Regional flags · Navarre
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/3c6819af15ae8b57949dfd7995af7b02473de1e542b5b3e68636f7c9dc407d30.webp
 
@@ -21883,6 +23046,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/3cdc58db24d8fe0c14cfdc1116868edcfa10ee2c2bcea8d43cf2cc346d3a9f16.png
+
+    Drapeau non-officiel fr département Gard.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_Gard.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/3cedb2544c6e8283b0f6fbb822d15eba4cfeb43d9bbea12093e107d46d3f0f73.webp
 
     Mare Tranquillitatis (LRO).png
@@ -21935,6 +23107,30 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/3d1f6fad27acdc7f38371cabb013485ddad32ac5db8c48238b2110d1f2d6e0aa.png
+
+    CHE Zug ZG Flag.svg
+    Original: Unknown author Vector: MarianSigler
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Zug_ZG_Flag.svg
+    Wikimedia thumbnail as supplied.
+
+## media/3d21a943208747eb7453e2ff65636671581f7619eeb10d32710f1985829df454.webp
+
+    Around the World in Eighty Days (1873) front cover.png
+    Jules Verne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Around_the_World_in_Eighty_Days_(1873)_front_cover.png
+    Converted to WebP. Answer text obscured for identification.
+
+## media/3d238a9a790b0ccfe4da9e3a1c3f719e85d2a5a2348ff7d1063f02acc7fee6ae.png
+
+    Flag of Saskatchewan.svg
+    Kooma
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Saskatchewan.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/3d2ad2ece2fe5ff1121506b5a9593c6b7bca375a4d06be4af1a6532db8901100.jpg
 
@@ -21989,6 +23185,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Downtown_Roslyn_2026.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3d47e535cace7970d3a07f19816134bcfc175639b11d13377203670f8c3258e8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/3d4941265a94c72781ae300c76f70ef93666c09050988c419ef0afb20ca0572c.jpg
 
     Toronto Skyline from Snake Island, September 11 2026 (01).jpg
@@ -21997,6 +23201,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3d54499187459c57086d7d257828cf1a55ba4c77014214be1ef1f2d75545ab06.jpg
+
+    Commodore Grace M. Hopper, USN (covered) head and shoulders crop.jpg
+    James S. Davis
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg
+    Commons preview, unchanged.
 
 ## media/3d570b3ca42d0bf0d5e15b98ed470efb0b1742a6cf29a85f3f003539d92b85d8.jpg
 
@@ -22108,13 +23320,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:William_Zabka_Photo_Op_GalaxyCon_Richmond_2019.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/3d7b7044ca39391b8d260b39af72b0b348d4d8d2d5b3c18505f9e6ec7fe01a52.webp
+## media/3d8df021406efcf525ed66ee99e97ecc60436f7eecf7ad74e95ba40fab4b5808.png
 
-    Regional flags · Roraima
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Bandeira de Vitória.svg
+    ViniciusBR11, Prefeitura de Vitória
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Vit%C3%B3ria.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/3d9cd2aa022e42a626d1a1bd7ec9af9080253e45e7f2ce1b402bc63358fff9f8.jpg
 
@@ -22158,6 +23370,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/3db1daea18bc74ba877171b0b8055aab922cfd37ff7dc913661419fbd8b303e9.png
+
+    Flag of Edinburgh.svg
+    Nik Naks talk - gallery - wikipedia
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Edinburgh.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/3dbbd85442f9bdd2dfa25d98d2dab8fd0e15be943b5b4bc0ab1dbb663c21c3bc.jpg
 
@@ -22616,6 +23837,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brendan_B._Brown.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3eedb58039e878f1d95572e62603b9b4ad26f3d942339dac0d42c43253cbab26.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/3ef84029a90dcce420e652cd0c5c2fdc6c9b4b3344f45eeb7fca0a96f38ac32c.png
 
     Flag of Salem, Oregon 2022.svg
@@ -22658,6 +23887,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/3f1629aa8f49c8f8181723e78af0f2953ac3a94458a3a65849f7e4c1bd7aba60.jpg
+
+    Berlinermauer.jpg
+    Noir
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/3f16925ee0d48bf5285869d89320bbb9baf94e251710be9a30b85d35fb5f9af1.webp
 
@@ -22763,6 +24001,23 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/3f592eea3bdbcdec89539b862e0cce624e6c878ca9f585e2c162889c24030891.jpg
+
+    Dyrham Park lower park.jpg
+    Rwendland
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Dyrham_Park_lower_park.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/3f5ab2ec620f22092f1c0011052aeb44ed267a56381c01fd4692800e74804609.png
+
+    Flag of Canada (1957–1965).svg
+    Denelson83
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(1957%E2%80%931965).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/3f63702e9c6fe1f665198144d1f0e6acc617f145700645992bab8a3c40e460e5.jpg
 
@@ -23028,6 +24283,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/401f8a751633499bc02f37d731c6f00151424aff5a1730b91cb086539c38bf99.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/40245f780a68a19309d03dcd554a1a7b2c86d2649a3579980b51cde881418e87.jpg
 
     Bryan Adams 2026.jpg
@@ -23044,6 +24307,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Yugoslavia_(1946-1992).svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/40320ff508024ca19106144f892d3b9c906d5fbf1d7127822c5688ebe76adb72.jpg
+
+    Leda and the Swan 1505-1510.jpg
+    Cesare da Sesto / After Leonardo da Vinci
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Leda_and_the_Swan_1505-1510.jpg
+    Commons preview, unchanged.
 
 ## media/40347b8e97742b0369e1ee2365688aae0bd90babd13f51814bb7b46824616fe6.webp
 
@@ -23175,6 +24446,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg
     Wikimedia thumbnail as supplied.
 
+## media/409aa259afef55e598076f28d23273a62236657a6940ed9a543713275af587dd.jpg
+
+    McLaren MP4-5.jpg
+    John Chapman ( Pyrope )
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:McLaren_MP4-5.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/409d11c8fa3a0e6e6d13e5ee2d9a91c4bbb63addd2149084f53819b904b6aac4.webp
 
     Aron Ralston on Capitol Peak Winter 2003 (cropped).JPG
@@ -23191,6 +24471,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/40b66eb7184f47381308e56ed2bf507981e24d5123d286063fea2a10eff807cc.png
+
+    Flag of Montpelier, Vermont.svg
+    Original: Chet Larrow Vector: Jack Ryan Morris
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Montpelier,_Vermont.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/40b67c2b5e2b45e68cd696d337dada7c33203f869d0d05a619775a411a1a3467.jpg
 
@@ -23314,6 +24602,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/4109bc985a53a9da5ee6affc424da59189eb2fa6562558c7dd4d9ed49f866098.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/41137594493aa16008b0cd97b8c10ab08fa9f194e2ac0fc556bb2197db496f91.png
 
     Iceland flag
@@ -23420,6 +24716,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ColwoodKeirin.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/413fceece46a6de1db892fcbadcb670af30482e8b20fc5d7d114af1fa98378f0.jpg
+
+    Boheme-poster1.jpg
+    Adolfo Hohenstein
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Boheme-poster1.jpg
+    Commons preview, unchanged.
+
 ## media/41472d1ff3e99084bec138866638a7bd5eca47f36a7903a4e2ac93f5f9c36c77.webp
 
     QuizReady study diagram
@@ -23437,14 +24741,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4149afbb9993b79e61caef86e040e9cc6419f0ea8000918936ee3fe30a29982f.webp
-
-    Historical flags · Republic of China
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4156f1f67ea35a3ca576c277c838040b70c71c165cf9873d50b507f7dfab1be6.jpg
 
@@ -23493,14 +24789,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Muscle_Shoals_Sound_Studio.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/417600ba6fb34357c1615246cf093531058a06000187880ee0816ebac0aef9c4.webp
-
-    Historical flags · South Yemen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/4179a0513526dd642adc3e48d839c896c0a69d9b427f6979b8d95684ad97817b.webp
 
     Tilda Swinton at Berlinale 2025-2.jpg
@@ -23526,6 +24814,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Several_corundum_crystals.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/41875cce7ce7811086ab47fc2d3c9d5c3186c96424f6c7e55dc344ab848d3a73.png
+
+    Flag of Durango.svg
+    Heraldry
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Durango.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/418a210ae033dd0a2197370d1046e16a5e146ac388d7d16586b01798cbf69301.jpg
 
@@ -23873,6 +25169,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/us-states/download
     None
 
+## media/426fb4e6e33010ccae390a18ed19fdff9a1decb4c3e9ceeb7f0e3393fd2632d6.jpg
+
+    Otto Dix, May 1955, by Hans-Joachim Koch (2).jpg
+    Hans-Joachim Koch
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg
+    Commons preview, unchanged. For identification only. Same licence applies.
+
 ## media/42717d8310a46f1733a80ce129b2a9c5731dca9c5c4661d9d97a7cf9e9672056.jpg
 
     Kirkwall Harbour.jpg
@@ -23934,14 +25239,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Cairngorms_National_Park%2C_Scotland.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/4290a93a3aa4a835836171d4956e6235a7e232013823513ecdfc2a70808bfa60.webp
-
-    Regional flags · Pontevedra
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4297c9210d1130e7f2ebd986365ee28a4ac64b52187b35511906b6538cb27553.webp
 
@@ -24042,14 +25339,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Trifolium_repens_-_white_clover_on_way_from_Govindghat_to_Gangria_at_Valley_of_Flowers_National_Park_-_during_LGFC_-_VOF_2019_(1).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/42f8a93213562dca827791dca9aa5850ba0f6bea7785f2bcc5b91cca5103ad9e.webp
-
-    City flags · Kumamoto
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/42f98f5fb9407093b6d1dbe2a5223e0ef672f17ac9577abb4d92529d372facd3.webp
 
     Dustin Diamond 2012.jpg
@@ -24086,6 +25375,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Operaglasses.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/43082f0e3b42fa748fc944bb22a49f114456371d93d91d347a7b78f6dcd7e7ce.png
+
+    Flag of Osaka, Osaka.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Osaka,_Osaka.svg
+    Wikimedia thumbnail as supplied.
+
+## media/430fdf96a7c86cbaaba2fd213a49c7cadc85ad8679c44d4395c02b6a22622f26.jpg
+
+    Fell's Point Aerial 2022.jpg
+    Matthew Binebrink
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Fell%27s_Point_Aerial_2022.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/4310743b657d0c7625b599903fefbdeec14e1ec13e711f02bcf9b5783777b9fa.jpg
 
@@ -24213,6 +25519,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/4373d3b7cb0f68952515dc4e0e9c2ba13c617c5a7aba68b618f8674e7dfcf0bc.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/437fdf332dad71edda9eff7425b192d423e8d004a453e8e4423ee8677761f468.jpg
 
     Soundgarden at Paramount Theatre.jpg
@@ -24221,6 +25535,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Soundgarden_at_Paramount_Theatre.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/438972d7059b1d7c895f1187d49ba563dd998e511ffbcdf911910ce7c2697300.webp
+
+    The Time Machine (Heinemann text) - front cover.jpg
+    Heinemann · 1895 edition
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Time_Machine_(Heinemann_text)_-_front_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/4390ebeb70ee7b8f42241b5c57b4c81ec90c7a57259687561f385c9227707297.jpg
 
@@ -24330,14 +25652,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Takoyaki-1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/440b62d81ee090ec3e1b39e0508e667077400ff2a0aae21f768596dd05865928.webp
-
-    Regional flags · Rio de Janeiro
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/4411bde69eaa2abdebdbebc1933ff8c2a7900f9a4174a06d8ad480a65ad81b93.webp
 
     Birthplaces and final resting places
@@ -24373,6 +25687,14 @@ Flag designs are study material for identification. They do not indicate endorse
     CC0
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Jan_de_Bont_(1973).jpg
+    Wikimedia thumbnail as supplied.
+
+## media/44292efa77e0a51457a92e034dae119da5d7bf0069ac494fdf7bd9de9cd63479.png
+
+    Flag of Canton of Obwalden.svg
+    Rudolf Münger
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Canton_of_Obwalden.svg
     Wikimedia thumbnail as supplied.
 
 ## media/44298639eb990ce93460da0bd77fc2b0fc0fc33c425537d6bb95b97eab5b10c1.png
@@ -24436,6 +25758,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/445a3e90f8ccdbde88416566c4c4279614ac8d9b0d55cb70aecad514e24a471f.png
+
+    CHE Fribourg Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Fribourg_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/446537d60bd01ea70903d42b7effc78148abfd2c54924c8a9ffc05eeab862b94.webp
 
@@ -24523,21 +25853,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
-## media/44b963ba8a7a81b5a8702dc6dfe5e24f01895000bff913a694cc4e5c7640acc6.webp
+## media/44b1895471569acd68abb18d7073fa359fdcf8fdaeef9ad201831737c85daafb.jpg
 
-    Regional flags · Isles of Scilly
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/44bbc0ceb704f374622fcb72db9807ffb24839ffc528973b79a38ecdb4f56b29.webp
-
-    City flags · Burgos
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    JEAN-FRANÇOIS MILLET - El Ángelus (Museo de Orsay, 1857-1859. Óleo sobre lienzo, 55.5 x 66 cm).jpg
+    Jean-François Millet
+    Public domain
+    https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/44c21c61f4d5bb1e26ee38cf1f23ef7ea39190864448790342cb5d37162cf5cc.jpg
 
@@ -24556,6 +25878,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Actress_Freya_Allan_in_2024_(53704843534).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/44d15a67a4e37c8a64e6b531e488e9b3e3ab938e384b17ada9fba616d7d018b3.png
+
+    Flag of Tallahassee, Florida (2020–present).svg
+    Cityoftlh
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tallahassee,_Florida_(2020%E2%80%93present).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/44e993da84e7c800693fe0619f2d77a10030dfd88837527fc6abf9eb0d182f7e.jpg
 
@@ -24585,6 +25915,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/44f8df63cf72d55530f5349afbde2d4cc1af9df2fc477fd60af0e27f73bd4ed3.jpg
+
+    A2ATL20250614-0721 (cropped).jpg
+    AtlChampion
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_(cropped).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/44fd8c670df12972c49129453637e546ebfca9dff58c139a82023791485e023a.webp
 
     Birthplaces and final resting places
@@ -24594,14 +25933,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/450e433581146b2e9af0f0d308fffa0b0ebedf6af61f669ae610370961f740f6.webp
-
-    Regional flags · Chihuahua
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/45169716d3118a8b6e61f1c7b8ccbadabee7a86a5b65e04bc2145c064896ccb7.jpg
 
@@ -24672,14 +26003,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Actor_Matt_Dillon_at_the_Cannes_2024_World_Premiere_of_Being_Maria_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4545b446ddf9bc632d6cc87a215c4fc225ed4a6e4c5309e12adc165951ddf80e.webp
-
-    City flags · Winnipeg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/455e1ac9e6a98a5c7eeb6d3fa209140a1a4ea1d3776d47a1567a19b02e2ef1b3.webp
 
@@ -24948,6 +26271,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Peach_Melba.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/4602a1949b980a64b90003a44e9782cdd1c0dfc15e3ea8e6f311b2741c2fe3f5.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/4603a5168476203af109341446b6ddb576e648cb77b4ef0c386ff7b467cfd71e.webp
 
     John Cleese (55268018069).jpg
@@ -25081,6 +26412,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Rossini_young-circa-1815.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/46549b6a8bc2e00202a461f3ad2ff687210015c6f7d9bda0c8393dfb1a7ba0f6.jpg
+
+    Valley of the shadow of death.jpg
+    Roger Fenton
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Valley_of_the_shadow_of_death.jpg
+    Commons preview, unchanged.
 
 ## media/4655d963f54ef87cfab8cc6975d2473cf6f2eb8938e0d6f572fa27897c53a23b.jpg
 
@@ -25366,13 +26705,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/471acf29afa57755a951a9ce17f7183380716cfbcfeaebaedd66c6965253d407.webp
+## media/471b5dfe21c2fa04f65ee3e8b62f07483d290846cf3cfb472bd688ae185239e3.png
 
-    Historical flags · British India
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Hamburg.svg
+    Greentubing
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Hamburg.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/471d2391fe42cf3e1a5ada25939fa9e25ca98f7b6e902b9ae2086a19e3e92b5a.webp
 
@@ -25429,14 +26768,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lindsay_Lohan_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/473e9bfd4f2a182360b4887eab6d7e12b71ed6253ca70ac8076d058df21c8bc6.webp
-
-    City flags · Budapest
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/474d5617233ed2c0bc3245b140619f1c01095368a045e595efb1b96e2cee05a2.webp
 
     PulpEventim290723 (67 of 130) (53082349174) (cropped).jpg
@@ -25472,14 +26803,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4761124455b9f8abd8dbf6f67e97913ad9253ca73936b84ff93740b1d753e1d0.webp
-
-    Regional flags · Tarragona
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/47618c6872d235d3ae5833a18b3d1bdc3ec9f4645240aaf4d4812842304ba197.jpg
 
@@ -25734,14 +27057,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/47f68b511c008a63887680b3a3968b56c2424c74ca57f6f49561f6e9569697ec.webp
-
-    City flags · Charlottetown
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/47fe4e3345a978f6a46f4e7af34373e0edc1ab3a30730a0211cc6efa5cc34d1c.png
 
     QuizReady study diagram
@@ -25760,14 +27075,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/4801c493bdfcfb529f324e530403073ac3d7773b493daea0154e544ae9969ff4.webp
-
-    City flags · Shizuoka
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/480d08216700de8dd87956e5528d81cd9239980b1e37d1c22d7242662d9bbed5.webp
 
     Photograph of Muttiah Muralitharan.jpg
@@ -25776,6 +27083,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Photograph_of_Muttiah_Muralitharan.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/480d24fc289609adf5e46221da99c8408a9551ce12d26d993a1ecae31e170bea.jpg
+
+    Apollo 11 Launch - GPN-2000-000630.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg
+    Commons thumbnail as supplied.
 
 ## media/4811eeba829b2f4b7ae0cfb05f8b4d57a4a0b70135560b99dc8402abb01cae0e.webp
 
@@ -25981,6 +27296,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:St_Magnus_Cathedral,_Kirkwall,_viewed_from_the_Bishop%27s_Palace.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/4895f0ca6a6f5064b9f0035721ea4ac50a74b61a8a9ccdac471f1382b13c4397.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/489828eba8b6070a9f204a1095d55f590cebedfb2b09a56e4ae5caa9d1d65e11.jpg
 
     London (44761485915).jpg
@@ -26051,14 +27374,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Sydney_International_WTA_Players_Cruise_(31974227527)_(cropped_2).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/48aebc40b68c332c75ba369a912999ce5f39201a8ddbab176df916ee43cfbff4.webp
-
-    Regional flags · Lugo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/48afda1e0f2750d892f485df27bba5e429c4e76297fa5e8dba4cc373ae6989b2.jpg
 
@@ -26142,6 +27457,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LisaLeslieDec10.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/48d4746af58f35f251f70798b259e83515037dcd89f0cc32af5a2891aa6abe26.jpg
+
+    Yamaha Aerox 2011 .jpg
+    Thomas Wiersma
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Yamaha_Aerox_2011_.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/48d4f28621ed800fa49a3b39057747eaa3c61355717e63478e3d432733822b8a.webp
 
     QuizReady study diagram
@@ -26169,6 +27493,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Thailand_Away_shirt_2014.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/48e9c85c431bdd99170a0341f3e55b2c6ba2301d2ef4c9f2d20e40e2e4d6b41d.png
+
+    RP1357 p64 Salyut 1.svg
+    NASA/David S. F. Portree
+    Public domain
+    https://commons.wikimedia.org/wiki/File:RP1357_p64_Salyut_1.svg
+    Commons preview, unchanged.
 
 ## media/48ebd01e5545763eced516866235e3c3403c24d69c243ed5bc8bba82f69c2301.webp
 
@@ -26364,6 +27696,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:WLM14ES_-_25072010_124643_F_9736_-_.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/495daf6a4beb91c9a9497d908e8df169b878639f797ba964a95b6bc8566f4825.png
+
+    Flag of Charlottetown.svg
+    Svgalbertian
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Charlottetown.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/4960ce9162af98ad85915c27c2b85f2f5708b7973763dc54c1a504ee8d06dfc3.webp
 
     BillieEilishO2140725-39 - 54665577407 (cropped).jpg
@@ -26381,14 +27721,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:2026-06-10-Mole-Antonelliana.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/496e6ef85cd2b32b8c19a0be90d3f2cd5037b97e7825553a1cee3def2047f751.webp
-
-    Regional flags · Ticino
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4975c36dfb070f593c32b683cee55e8f5975166d7ff0b6671acb2c998f0e21ae.jpg
 
@@ -26417,6 +27749,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/499ca39f09cc6650f8e39a07bc47e9637aacf01b9b8f8998841a8fb984d5063f.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/49a63dad31968897eecf93bdd2a6e411e66bc8deba59ed73cabb324b00cc0d4c.webp
 
@@ -26544,6 +27884,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Commissioner_of_the_British_Indian_Ocean_Territory.svg
     Wikimedia thumbnail as supplied.
 
+## media/49ed2c99d1f9809bc64e672378ae8270aa3c8e2d369b75d3e41bdfde47d341c5.png
+
+    Flag of Dorset.svg
+    Stephen Coombs & Dave White
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Dorset.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/4a010c717c9c8a62b7235d21e67bc9e08761d42c1f266016f90a449c1715f4f9.png
 
     Blekinge regional detail
@@ -26562,14 +27910,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kiarostami_Boroujerdi_(3)(Cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/4a18e5a61a66df9ff3bdd39c2b67823984636b0eb9fab97ad443ab07e96a9b87.webp
-
-    City flags · Jackson
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/4a19b4ec2a60f5917a66a694a96b7b117b8263f3aa7c3f37175555749e4c8b9f.webp
 
     Aaron Burr Portrait (cropped).jpg
@@ -26586,14 +27926,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4a2f4807e1757584efda072c1131d71fc7fec131f128489d0371e0a7ee27cbaf.webp
-
-    City flags · Morioka
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4a33b18056c31d2baf66a0b1d2ff765d98753e680a02485d06760e786c5f3fc0.webp
 
@@ -26639,6 +27971,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:George_Saunders_at_2023_National_Book_Festival_(53123054136)_(cropped).jpg
     Wikimedia thumbnail as supplied.
 
+## media/4a470ff3ca82e2d9b9eab80858afa38a0acdd760ae2883def8c11c35c5e726ad.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/4a4b53028e4801169e9a448b09f82f364cd1d91a2c61f31b693cc4c4c8f64521.png
 
     Seychelles flag
@@ -26665,13 +28005,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/4a6020188a17bf25c32841cdbcfb10ea33c4ca714446312637bd4eeb130f2564.webp
+## media/4a6a4036347efaffd5a85ba02debfb9327e5e3aa46d0de770f3dbf6382a6681d.jpg
 
-    Regional flags · León
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    St Louis night expblend cropped.jpg
+    St_Louis_night_expblend.jpg : Daniel Schwen derivative work: ← fetch comms
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/4a6c9aa8808212f41dc2449f24f853fc307279451d6db16651cc184eb86d93f1.png
+
+    Bissau City Flag.png
+    Aml-401
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bissau_City_Flag.png
+    Wikimedia thumbnail as supplied.
 
 ## media/4a6d54ddb8e6abe98b5648e4b5db64e74b5664bf0280c0a1950f570fddce03eb.webp
 
@@ -26699,14 +28048,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_New_Jersey.svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/4a751dfb5614fee838d0ecf46cf6863c4ff68159288fa2b38ca3ae5e782cd399.webp
-
-    City flags · Recife
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4a7e3a1cc6a7bb58f0e49af4740b1c966eaebd3ef8f944cd51b4847961dd8cb3.webp
 
@@ -26788,6 +28129,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Goyas_2025_-_Omar_Ayuso.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/4a95edec45cc96d89206e5b51b2b4ccf4b56b87ebbbd424327d3ba0609efc349.png
+
+    Flag of Kabul.svg
+    Han Mi Nyeo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kabul.svg
+    Wikimedia thumbnail as supplied.
+
+## media/4a979e7845faf2028d38afa14e42da4a966e53ec1bff47305be546008edfd52c.jpg
+
+    Henri Matisse - Dance II (Hermitage Museum).jpg
+    Henri Matisse
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_(Hermitage_Museum).jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/4a99112077e2c9c22b8a74af04ff179b2d75c826fc04f7876d07bf4b1646b8eb.webp
 
@@ -27132,6 +28489,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ACTV_31_at_Fondaco_dei_Tedeschi.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/4bbb633b65461b45fbf9db3dc9a8647dd957d08be87990a2a2a0907a3fcf3735.webp
+
+    Cover, Bleak House (1852-3).png
+    Hablot Knight Browne ("Phiz")
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover,_Bleak_House_(1852-3).png
+    Converted to WebP.
+
 ## media/4bd9e7395d4483a1bba30167f6ccfbe14ef99944778f66345391e031e7376dc6.webp
 
     QuizReady study diagram
@@ -27185,6 +28550,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Annotated_plumbing_trap.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/4becdd3c6611a184f3acb3803fa3aacf2fd76e548da4aafc3d92e1533e3d7c95.jpg
+
+    Common house fly, Musca domestica.jpg
+    USDAgov
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Common_house_fly,_Musca_domestica.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/4bedcddee1cd7a634b059bdf905d7a607228d6c90a08bc5082aab16bbb4839b5.png
 
     Flag of Yamagata Prefecture.svg
@@ -27201,14 +28575,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4bef90a3173e77656a1aa6b86da842ca1edb19393d10e2eaed95c07e3229c7b0.webp
-
-    Regional flags · Edinburgh
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4bf1d4bc988346de88362195351851c0ebb0968926ae22137e37d08356346600.png
 
@@ -27235,6 +28601,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/4bfe16373f7858f67a31c8dbfcf953038e3977fbeadbb4197c911c2cacbdea52.webp
+
+    A Journey to the Centre of the Earth-1874.jpg
+    1874 edition · unknown cover artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:A_Journey_to_the_Centre_of_the_Earth-1874.jpg
+    Converted to WebP.
+
 ## media/4c03348ecb75787ba16314573a51aed96c7ba3d98b3a063d9fe70b7a5375e414.webp
 
     Cities from space
@@ -27253,14 +28627,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/4c1c7f938d068795e7de58da1bf9bc3d942c625ab33d7ea03adb335506e60ae7.webp
-
-    City flags · St. Gallen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4c1ef003eca6d00b4b7c08e4855bd5995c57cbaa7119ccd196899fc5bcedecd1.png
 
@@ -27438,14 +28804,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/4c979f500f25ceb33fc9cb5de8a37f700295404157a4770545bbc4f0535825be.webp
-
-    City flags · Saint Lucia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/4ca9bb8e592809982b9f905822beff83e7898e15e07df97a27712ae3635bc41f.webp
 
     DannyJohn-JulesPlaycomLive08.2 (cropped).JPG
@@ -27472,6 +28830,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:3D_still_showing_Sciatica_nerve.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/4cba36eeae0acf7a980a1f93336842106235fd74a189b67458b905d16fa7d6da.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/4cc3700cd987fc920e5768cbcf91a773b3b0f22d2a64ffe5f63f9b5918f9e16a.jpg
 
@@ -27562,6 +28928,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/camelopardalis/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/4cfd68af0d7c4203c2151f91ed46f1a5c3ae5b324a0df6152a028c383231d9c5.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/4cfdf96ad2e592d6982d2c758bede50143a54952cb333a2ef24b6542af5cf1f4.webp
 
     Birthplace locator
@@ -27571,6 +28945,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/4d093a5600d2f1a9e8cc802a439965ecb6982979f84d56e80dc0a851052c340d.png
+
+    2023 Las Vegas street circuit.svg
+    Valentin JJ.
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:2023_Las_Vegas_street_circuit.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/4d1033a8798210300069f662293ea8ca781740f1de9d7549866c306edf204db0.webp
 
@@ -27589,6 +28972,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_(NPG).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/4d19cedb619530fcab1fd4553e849e50ee69fcedc0f1b9cb104b3c4276b5a6a9.jpg
+
+    117th Infantry North Carolina NG at St. Vith 1945.jpg
+    U.S. Army
+    Public domain
+    https://commons.wikimedia.org/wiki/File:117th_Infantry_North_Carolina_NG_at_St._Vith_1945.jpg
+    Commons preview, unchanged.
 
 ## media/4d1b325c17a17bca8f2954df5e065b629fbb3555aaadb9b63f8820615afd9802.jpg
 
@@ -27635,13 +29026,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:France-000296_-_Paris%27_Grand_Palais_(14525102530).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/4d50e7f5da4abc0afe8e9fb8395f1f7527052840fa9e37d40c7a70dc79edd5c5.webp
+## media/4d503ea91e2b65a4fc801ca8bb4bca3282e93ea06e7f45fa83ea01e84e20fecd.webp
 
-    Regional flags · Durango
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Hardy - Tess d'Urbervilles, 1891 - 3657925F.jpg
+    Hardy, Thomas
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Hardy_-_Tess_d%27Urbervilles,_1891_-_3657925F.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
 
 ## media/4d52d87fc385ede3177beca5366cf195b729124edf7e000586b770cb110de7b6.jpg
 
@@ -27948,6 +29339,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph%2C_Bestanddeelnr_905-4605_(2).jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/4e2238eeaacc556aa11744e5e769c03b2ad9a13d5607e896ce21ff2ad07b4eaf.png
+
+    Flag of Accra.svg
+    Misteal3478
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Accra.svg
+    Wikimedia thumbnail as supplied. Same licence applies. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/4e25684d7b175d76f77324e5246da1075ca8497c7d828842a659fb745301e40e.png
 
     City locator
@@ -28095,14 +29495,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Kaitlin_Olson_at_the_2013_San_Diego_Comic_Con_International_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/4e8cfedc5efe7b31a146b2b97e93bcbadef4d11c242286b2748d2a5405d496bf.webp
-
-    Regional flags · Uri
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4e912b77a961f2d4f9e27a08ebfd86a30f5e66dfafc80530ac00e3d6833ab32c.webp
 
@@ -28320,6 +29712,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CliveBarker_(cropped2).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/4f1decdb3894cddccfe4f1cf6768685fde73ce44b82264a6e8f7169ab8b2e04a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/4f227525d0067788a51775b69e03b491abd0730ba78b8cd17f366834a9823afd.png
 
     Peru flag
@@ -28327,6 +29727,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/4f37a47ef64312a3c11d6b886c613bf74678d0e0ce9199fc0e258c3c66c2b7e6.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/4f3c6f8a38f2fa2b6a39a2cec354104d8ba7e18d61db2421c1043a27a6b91df2.jpg
 
@@ -28410,14 +29818,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Catherine_Reitman.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/4f73e76dca9e1cb0cde5037c0cc7c12cf3a22f751d3f3201de47b9118335e750.webp
-
-    City flags · São Tomé and Príncipe
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/4f7d962577e06ebe99f82843d29ba58e82d04621fd79d76e5abeb9a6100e001b.jpg
 
     Palace of Westminster as seen from Westminster Bridge.jpg
@@ -28426,14 +29826,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg
     Wikimedia thumbnail as supplied.
-
-## media/4f7f1d081046a73d547535d0fc6463a5f32577b2d1db53186683f8099d378dd7.webp
-
-    Historical flags · Manchukuo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/4f818e8c32f3c14d7cd7ef32fc07ed4bab7ab98449e325d0d38749b23aaa80fa.webp
 
@@ -28558,14 +29950,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ChappellRoanRockES200825-198_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/4fd6bf4df1c01fe17aa3e8b713272fbe405d58866e1a3202304699a64ee28aba.webp
-
-    Regional flags · Hauts-de-Seine
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/4fdc5609e9a19f99a68910526f97cc22a114b17856eaa5ad7cc5bcef13bd9aac.webp
 
     Sofía Vergara 2019 by Glenn Francis.jpg
@@ -28593,6 +29977,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bjerka_Motel_B.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/4ffc3497ea6d7ec52fba60c06d3d94b4fa6db647c4b7143f55e3c030bb5d301e.jpg
+
+    Isla Tapu, Phuket, Tailandia, 2013-08-20, DD 36.JPG
+    Diego Delso
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/50032ac36227ec18448e27345f28949b0f49659e4befb8b530ef68c865c97438.png
 
     Schwyz regional detail
@@ -28610,13 +30003,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/502ce92a4e104f7029d4addeda0f22f8d064d297c4d5445200d825ed08407be6.webp
+## media/5039afcfb3d517b35b655d5953492ece3c0bad06698d811ff24262f5fe5b6e9e.jpg
 
-    Regional flags · Ourense
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Athletics track.jpg
+    Elaron
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Athletics_track.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/503bbf1dfbe3498c9d1402d1068aba90ad0171e0356a3224194338867c5e30d4.jpg
 
@@ -28774,6 +30168,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Roger_Allers,_34th_Annie_Awards,_2007.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/50b0db843c5588abdf3fbf82503bd9515eba8717346a0422df3454a5bbfc7b93.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/50b50ba7b6405bb086ae5bb6d0cdbb0b937357a013fb5ad0d476c62efaebd76a.jpg
 
     Korenveld met kraaien - s0149V1962 - Van Gogh Museum.jpg
@@ -28863,6 +30265,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/510e401d2cec75914406df7bf0db3b6827c2ff6fe2de4933c3c756e24ae1f7a1.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/510f90213ccc66bfe772c8f356b0a31299fc0c5fabde97c4fa2c039307ff0269.jpg
+
+    New Orleans from the Air September 2019 - Central Business District Skyline (cropped).jpg
+    George Bannister
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/5110358599b79867f96450e8a32873eba123f4e1b8909c07740070e239b93842.jpg
 
     DC-1914-27-d-Sarajevo-cropped.jpg
@@ -28926,14 +30345,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Xian_Shaanxi_China_Bell-Tower-01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/5125f4f9159a50cd9f279ceacc52562e05a7e75d7b4b5dfe66bb33405cdff77d.webp
-
-    Regional flags · Hiroshima
-    Unknown
-    Rendering rights unverified. Study only.
-    https://commons.wikimedia.org/wiki/File:Flag_of_Hiroshima_Prefecture.svg
-    Rendered for study. Where applicable, the same licence applies.
-
 ## media/512b9fe9bdbb4d65ef2f3a47896d6847b689528b0fb35d692e2a69f9cdc4a487.webp
 
     Jennifer Morrison (55267980278) (cropped).jpg
@@ -28979,6 +30390,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/515b517f7537ac49f7e4ea3c5224c6a536905a8bf46734e6baf4fb1ea333d521.jpg
+
+    Aerial image of the coast of Taormina (view from the southeast).jpg
+    Carsten Steger
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_coast_of_Taormina_(view_from_the_southeast).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/516697204948bbf183d96c0d4f51a37eb475d4380943fc1e7e2bf450bcc1e62e.png
+
+    CHE Appenzell Flag.svg
+    Unknown
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Appenzell_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/516712aba3da25b577201d74c8cf87e2d854f4452607e100700bdeb91dfd4624.webp
 
@@ -29079,14 +30507,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/51c29ba94d4d30a833a1aca187c049eb3e9f8ac88d8dfaf81373ed7b2d94ad3a.webp
-
-    Regional flags · Australian Capital Territory
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/51c5f28b2854b7ef0632780399bdd5294f6396d6751a5786e0dd4172c6978980.webp
 
     The Windmill at Wijk bij Duurstede 1670 Ruisdael.jpg
@@ -29103,6 +30523,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Zazie_Beetz-4134.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/51d15eea460a44675a379150fdf2f497a5f8085ec9a0532f678a47732d85c676.jpg
+
+    HD Statue of Sobekneferu (Berlin Egyptian Museum 14475).jpg
+    Hedwig Fechheimer (1871-1942), Die Plastik der Ägypter, Berlin 1914, pl. 57
+    Public domain
+    https://commons.wikimedia.org/wiki/File:HD_Statue_of_Sobekneferu_(Berlin_Egyptian_Museum_14475).jpg
+    Commons preview, unchanged.
 
 ## media/51d4ed0241c78f7fcce43a69833dd58fc8a16cc14e061090f6c93d1d7a0f9d18.jpg
 
@@ -29166,6 +30594,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_004.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/520106669f301c988c8992bd004a2fab84027b49148079c67a080ef6b5419492.jpg
+
+    Robinson Crusoe Island.jpeg
+    NASA Earth Observatory images by Lauren Dauphin, using Landsat data from the U.S. Geological Survey. Story by Kathryn Hansen.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Robinson_Crusoe_Island.jpeg
+    Commons preview, unchanged.
 
 ## media/520240c536d0516e5da2de54fe6a58a1527504bab7973ae7895e8e96425b1ace.jpg
 
@@ -29378,6 +30814,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Contactless_Payment_Card_opened_to_show_RF_antenna.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5281fcaef6f8d8f048be62a34d6fe2955db6e3901778e3797937b5a9ec842fd8.png
+
+    Bandeira do estado do Rio de Janeiro.svg
+    FORTES
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_do_estado_do_Rio_de_Janeiro.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/5285a39e6780f2d04b36f3f7e4314d343aa86e25251cb5b896bae4c9b2932207.jpg
 
     Golden Gate Bridge as seen from Battery East.jpg
@@ -29387,6 +30831,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/528a39c413ca70eca6744a770a1f1f5b781064ee3573ad33c91950988f7916eb.jpg
+
+    Anton Chekhov 1889.jpg
+    V. Chekhovskii, Moscow
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg
+    Commons preview, unchanged.
 
 ## media/52a297e6353a3516d63943c363eeb7e45ca9f26f4dde3cbf73442305fbcaa88e.webp
 
@@ -29414,6 +30866,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/52b15c3c9cb5d6ded1d4d1d671fa9b6d78cfd446a3d3250e9b6ab3b5432ea55e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/52b42c45c542c477433b4761cbdb9751010a517a151a20fdb653d2da5dae4d94.webp
 
@@ -29467,6 +30927,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Beth_Riesgraf.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/52d561a0172c43ff98fb6ea654876fd7dd930eb1165666fdac504361799a9534.png
+
+    Flag of Wisconsin.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Wisconsin.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
+## media/52d6cc941357187ad86dce161e503d97a863f3044e7870a68a413c265960d706.png
+
+    Bandera de la provincia de Palencia.svg
+    HansenBCN
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandera_de_la_provincia_de_Palencia.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/52dff5b40902530c41e57985e8c853c082b399824cb06d0dcfec8ad84922bfdb.webp
 
@@ -29662,6 +31138,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:NBF2024-ernest-cline.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/5342672f2dea2c5cf2c5699b0cfe9f2164a6d84209cc317ad5e9ddbbe3b58d7d.png
+
+    Flag of Niigata, Niigata.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Niigata,_Niigata.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/534c2d02a11607eb3ad6a4b07b8895372bb2612a57ac0c6df08000b96e39f0a1.webp
 
     Gabriel Byrne 2010.jpg
@@ -29731,6 +31215,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/5376899d84ea420ad36e1dec542e9c7f82c724a47759f80b220142bfff76a614.jpg
+
+    Rom (IT), Kolosseum -- 2024 -- 0610.jpg
+    Anil Öztas
+    © Anil Öztas
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/53797c97528c3b7f83c0ae3a162885c298227102a8b62d565893d430a3ddf614.webp
 
@@ -29844,14 +31338,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Basel-Landschaft_Flag.svg
     Wikimedia thumbnail as supplied.
 
-## media/53c38138b1df7c4ac6bb1cee3aeca428c01b2588fa7a0cb8699541762a384ff7.webp
-
-    Regional flags · Orléans
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/53c841297f63ca0f867180507a6d39fb164eb86317580c8ea6732af0af1f7143.jpg
 
     IBM ThinkPad 720C.jpg
@@ -29932,6 +31418,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/53df6001f8d2309912b991a0e080b62ff51147abe5abd0446c688c08c5dd96a7.webp
+
+    Canterbury Tales characters around table — traced.svg
+    Woodcut from The Canterbury Tales · DemonDays64
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Canterbury_Tales_characters_around_table_%E2%80%94_traced.svg
+    Converted to WebP.
 
 ## media/53e184ec1811aec9e92ed370f7c4edc5e9d05ed56a8b164e4cbd0a4075fb80d6.webp
 
@@ -30022,6 +31516,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:La_mano_de_Dios_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/542865c0e4e077c14b9aba960c5b579725f196821c723d8c795d6754533b24e1.jpg
+
+    Matisse-Woman-with-a-Hat.jpg
+    Henri Matisse
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg
+    Commons preview, unchanged. For identification only.
+
+## media/542d6d7fe0109d5af1731740889d8690bc537da237204578ae8ce562eb523eb1.png
+
+    Flag of Oregon.svg
+    User:Denelson83
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/5438c61a8f132f13f5eb0728d4bc9f1917f30f229e7f205ef4561e2e21561f87.webp
 
     SWonderBSTHyde060719-72 (cropped).jpg
@@ -30038,6 +31548,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_the_City_of_London.svg
     Full frame resized and re-encoded by QuizReady.
+
+## media/5440aaba3fc6cff14affe278bfc3a9a0f62da59710ba3b7200db2d94f5a0a1fa.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/5443d713686ca6cee1b3acb8456b984fcdfa9676121a9aefeebbfb31ba9bd2e4.jpg
 
@@ -30101,6 +31619,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/547baad26831cd32f3ade906de3d5fdbc62b232ed375952f4bec3f44326517c6.png
+
+    Flag of Montana.svg
+    N.a
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/548bee71eb95b2d09311dd977257a9318f8a4552c5fc1140fb733431bb803dae.png
 
@@ -30221,14 +31747,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Vanessa_Marshall_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/54c7613f53c33aea0a6b406f2e86a489b84ecac7e0758efc7340219cc05b9f7f.webp
-
-    Regional flags · Montana
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/54de36281589b73659ab0ba42b69703c30ee9f93f15ed7909cde746fec18acd5.png
 
@@ -30372,6 +31890,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg
     Wikimedia thumbnail as supplied.
 
+## media/5529365b802197decaf3d5a8621d3197b71894d801869497120ca57ee6760cd2.jpg
+
+    Historic Handshake - GPN-2000-001052.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Historic_Handshake_-_GPN-2000-001052.jpg
+    Commons preview, unchanged.
+
 ## media/5537018cdb04cf2204c194fbbd9b639a817088e4d10d5cd9f26ef6c80c6c23a1.png
 
     S oregano.png
@@ -30416,6 +31942,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Robert_Picardo_Photo_Op_GalaxyCon_San_Jose_2024_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/554641aeb0473ee9ca183d1b0daa5cc890f2eb000bebe1b014aafabac3e14771.jpg
+
+    Gold bullion 2.jpg
+    Szaaman
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Gold_bullion_2.jpg
+    Commons preview, unchanged.
 
 ## media/554aba48f8b0d5ce62206c742b5d70880a626897fbf97174c08e30a5529e1f2b.webp
 
@@ -30468,6 +32002,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Cadbury-Dairy-Milk-Caramel-Bar.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/5569957ac10735be63432159e6df6e10071af145236cefcb3b400378ad4d5fe8.jpg
+
+    Nantucket-08-2004.jpg
+    The original uploader was Bobak at English Wikipedia .
+    CC BY-SA 2.5
+    https://creativecommons.org/licenses/by-sa/2.5
+    https://commons.wikimedia.org/wiki/File:Nantucket-08-2004.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/556e49f782a2b979bc1d364f963f79487f4a7edbb36a6053799f3581c5fee9c9.webp
 
@@ -30533,6 +32076,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Fox_Bruin_Theater_(Westwood).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/558fcc109dc723dd6dd86fa66954e1e54df3ab9eefda1d1c20da7f5c6598010f.png
+
+    Flag of Baghdad.svg
+    Tomislav Šipek
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Baghdad.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/5592afaf85d0336ae3c6270fb6e17a0e3da450e10e6384f0042175aa07c235a0.webp
 
@@ -30614,6 +32165,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:JamesVanDerBeekSept2013TIFF_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/55d3fa18c37904d90d89439fef6daefba89528fa0086fa7d9a79d466c8f678eb.jpg
+
+    Jacob Grimm Daguerreotype.jpg
+    Hermann Biow
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jacob_Grimm_Daguerreotype.jpg
+    Commons preview, unchanged.
+
 ## media/55dc9073b92f2ff70c52ab4d4018df97cd5380b63cfd3da298c847be73f00315.jpg
 
     St George's Hall, Liverpool (2023) (2).jpg
@@ -30632,6 +32191,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/55e119f4b8ceeaf46fa9094ae78c0ea25dd581aa45b742c6ee84ccc2a7b76c2b.jpg
+
+    Meat thermometer.jpg
+    Bev Sykes from Davis, CA, USA
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Meat_thermometer.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/55e8273f903d83e0dd137346ef9f81d347c7b869b9ab7a1d14fc2c20e4ed008b.jpg
 
@@ -30688,14 +32256,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/560bc9870c9311b477d54a4daf5661c257fdda9aa355435374cf12172eb5fbe7.webp
-
-    Regional flags · Segovia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/560f46552f91805ee8e3bc5d09d513937524ae0b51a67a8f48ca1625ba63341f.jpg
 
@@ -30793,14 +32353,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Kiziba_refugee_camp.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/566ca36c2ec329a8b99701c352f7c474fe638d4499118f07cbde608c53941261.webp
-
-    City flags · Saga
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5674bcadff97be53feca33d2360c16a773a7fa05f3e32f373ab3362c6ed50eb6.webp
 
@@ -30928,6 +32480,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Botafogo_de_Futebol_e_Regatas_logo.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/56df4ec0e2dbfc8e003358544f985657cbfa834ec52f8cf229f8640a476793a8.webp
+
+    Bertha Mason illustration - Edmund Henry Garrett.jpg
+    Edmund H. Garrett
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bertha_Mason_illustration_-_Edmund_Henry_Garrett.jpg
+    Converted to WebP.
+
 ## media/56e354a0043f97cb8b405618ddea12eb383a1215ced1c6e09625e2a39fd2b94c.jpg
 
     Bank-of-England.jpg
@@ -30965,6 +32525,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Max_Riemelt_at_Berlinale_2026.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/56ef6014e4f89193a95fa3679842f44f182f1378f247fe80e18ebf8671357b08.webp
+
+    Cover (Hound of Baskervilles, 1902).jpg
+    Alfred Garth Jones
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover_(Hound_of_Baskervilles,_1902).jpg
+    Converted to WebP.
+
 ## media/56f2eb8c784cdc648318c29b70819396be3dce1d26382c6a8f298aee6261d3a9.webp
 
     Ben McKenzie - Everyone Is Lying to You for Money.jpg
@@ -30991,14 +32559,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/57086d221c485ef5eb9ca2bbe4c700b7ca1f145efe6361240bfc00b761b20ab4.webp
-
-    Regional flags · Värmland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/570ece2505e844240cc4fe84ae0b6fe7fc57c7871d17ec5411b1be636258655a.png
 
@@ -31062,6 +32622,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/572c13411024c9e4949d07be380a5332dce8dc5bdbf60a50f8edff238b798b05.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/572c4be75fc9112046d6b0820d3b3eca140f22f17e7bff2e180219902a93e0c5.jpg
 
     Raekoja plats at night.jpg
@@ -31079,14 +32647,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/57420f3d36b71e9a08b9021ae559f66df1fb5063f28be410122c12d797906bc0.webp
-
-    City flags · Fukui
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/574432feeb840bf3942910049c0131e1f9654fbfb6f1f6d36ccc88266394899b.webp
 
@@ -31114,14 +32674,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/5759839fcdff86589a27dcf7313eb508dde86161a4de4010a431fef870055ef0.webp
-
-    Historical flags · Kingdom of Portugal
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/575d767f2e14e05888d81cc2227185bba7e91c50d9890d8b7fdcccf47112cdf8.webp
 
@@ -31222,6 +32774,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tractus_intestinalis_intestinum_tenue.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/57b1c324cbab5223774d68a6ab1f36c899103953ab33f5370230f63cdd63ea95.webp
+
+    Wells - The Invisible Man - Pearson cover 1897.jpg
+    1897 edition · unknown artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Wells_-_The_Invisible_Man_-_Pearson_cover_1897.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/57b37dbc1821c78a3ab686e6986cda3c402a146690a67af19a3fffd0f111aabe.webp
 
     Toggle bolts.JPG
@@ -31293,6 +32853,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Breaking_Bad_Locations_(17351686340).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/57e71768de55a99f60f4451740b5e621fbd1dd9af52a1507daa7701dc26f94d7.png
+
+    Imola 2009.svg
+    Sentoan
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Imola_2009.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/57f01c4ce6c0e31170cc43f1eec3af520007c5acb0f3974760ade54e717edde2.png
 
@@ -31469,14 +33038,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Self-portrait_by_Edgar_Degas.jpg
     Wikimedia thumbnail as supplied.
 
-## media/587871e25a07d7c93b228d37a3b69f7006741188f8c5a16cdeee31764bfd6d61.webp
-
-    Historical flags · Kingdom of France
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/587d26c5a31504fb037d98edfbf4b15da68118c95f7fa623cfd3f33df92371f1.webp
 
     Dorado
@@ -31532,6 +33093,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/58950204a232ab7cbbdae667fb0e1ff158f8990ee386f42ab23b11b5551a9d65.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/589b4ae288afd3d032793a82e593cd4bbe69fd3ed2ebecde73c53820364d6e9d.webp
 
@@ -31595,13 +33164,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Diaphragm_Structure.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/58ba815957c1774c591578b535e185eb7d230751e577f1b42041faee93027747.webp
+## media/58b4e80cb18f6b92804e7a8d4feb0afc461d77e34a85de271ffb8b1cfbd7e0f5.png
 
-    City flags · Podgorica
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Takamatsu, Kagawa.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Takamatsu,_Kagawa.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/58cb591b5d6821b9483012fd368703c3497bc98578b9a26424cd18aa142f5bb1.jpg
 
@@ -31637,14 +33206,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
-
-## media/58f037b54b016e0a8dd25133921772ba26a37c6f977791c58c05d236d60768d9.webp
-
-    City flags · Takamatsu
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/58f280d382e8030b754904d0fce05956fe837b6dd5dea75457948788a28b8a29.jpg
 
@@ -31688,6 +33249,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/590d3cc38b52fd6a059cc15263b54cde24a80a16923daf1b1700fe2b20afccea.png
+
+    Chicago Loop.png
+    Euphoria42
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Chicago_Loop.png
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/59150e2e249971560c02f35a61f08188cd11873b3a043be8f9a9acc602cf1de5.jpg
 
@@ -31780,6 +33350,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/5977b50aec32dd1e18e76d9f3eee881978343ab58c1e6388c3f159c977bb1e3b.png
+
+    Bandeira de Natal.svg
+    ViniciusBR11 , Prefeitura de Natal
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Natal.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/5977cc19b32c02dd9bb0877945227ded38db24bed4042845d9d3a685e765598e.jpg
 
@@ -31897,6 +33475,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Corsica.svg
     Full frame resized and re-encoded by QuizReady.
 
+## media/59a940e95e03d6cdea41cdd2393ef59b76a461ce894b693c866ea5e8cbd320ce.jpg
+
+    The Age of Innocence - Reynolds.jpg
+    Joshua Reynolds
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Age_of_Innocence_-_Reynolds.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/59b286544b61bb88155d4c48b0222524179e2d9e3c732b90415b7c4bd7caa2fb.webp
 
     QuizReady study diagram
@@ -31924,6 +33510,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Senadores_da_57%C2%AA_Legislatura_(52689451805)_(cropped_-_3x4).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/59c4f2dd1527b0f5f253ff7a1a0fd036b6a7da5e513f1bbe0735ef471ceadc14.webp
+
+    Monsieur Madeleine par Gustave Brion.jpg
+    Gustave Brion
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Monsieur_Madeleine_par_Gustave_Brion.jpg
+    Converted to WebP.
+
 ## media/59c8516b8dc29d7a8493ed21d35daa6ea1149cbab4dab12a84d24ba3bb5c9c9e.jpg
 
     Billy Connolly (8464868764).jpg
@@ -31950,6 +33544,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Nevada.svg
     Study rendering. Where applicable, the same licence applies.
 
+## media/59cdc0a51f462778091a9dea8be927283325604dfc01172199fa396305c636e0.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/59d408031ca846be40f1f39d888618cf776f76ced281fa20280a68ebd46a208e.jpg
+
+    Portrait of a red fox in Rautas fjällurskog (4×3).jpg
+    ClaudiaTen
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/59e0efb474eda7ab7e885d01157c54721ab3f05a7523549ec15d7a9222ec8624.webp
 
     Ricky Tomlinson at the Liverpool Irish Centre, November 2nd 2025.png
@@ -31958,14 +33569,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Ricky_Tomlinson_at_the_Liverpool_Irish_Centre%2C_November_2nd_2025.png
     Full frame resized and re-encoded by QuizReady.
-
-## media/59e8fac1edb375807621b5be63ef42dafe0444b4227bcbde91de2a1ba71f03aa.webp
-
-    City flags · New Orleans
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/59ed58b50c863ff5cedbd1067055d856278b40e6bc8bb6efeca3db96d9567814.webp
 
@@ -31984,6 +33587,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Logo_AS_Saint-%C3%89tienne.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/59fc75f72506e0046c32b74228646b5f9d37f422c074d4e8da3aaecdb12a7aff.jpg
+
+    Michael Schumacher Ferrari 2004.jpg
+    Rick Dikeman
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Michael_Schumacher_Ferrari_2004.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/59fde6a8a294f8acb616905c3d7c19534383f9213b243ea52d5d236055823bf6.jpg
 
     Saturnalia by Antoine Callet.jpg
@@ -32001,13 +33613,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
-## media/5a0b02b1535e19f2fd72c1d39ebd6e5224198b885a4dc1c188e98d2c3b60ee71.webp
+## media/5a0c060a32fa6c2a6aa9b80a9ec4c9e24bcdf7205ac7f56edf8b7fd08bf7e513.png
 
-    Historical flags · South Sudan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Wakayama, Wakayama.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Wakayama,_Wakayama.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/5a0df0c3d37831d219ef10174907b8f1f10d21e88b0fd6ec76722ea2ec536ae4.webp
 
@@ -32043,6 +33655,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/5a190dd8a03031dd2c4982fd5a480f3f938baba76288db57db0007678277f4ce.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/5a197f6bb3bf4c1be2d97f4c119483dddbf20b46c3bc70d76980b11254e354fb.jpg
 
@@ -32134,6 +33754,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Il_cratere_del_Vulcano_-_panoramio.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/5a335ef9cead3d776d0ca84f177fb1f7fd5f1de7cb59883f4cd74872d0c5a69b.png
+
+    Suva City Flag.png
+    DjLeonard14
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Suva_City_Flag.png
+    Wikimedia thumbnail as supplied.
+
 ## media/5a557ee3c5e1458e2dde1eb242cf6270d4fc561853b0310fd30ef4643b978fd2.jpg
 
     Hemky Madera at Queen of the South at ATX.jpg
@@ -32187,6 +33816,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Osaka_Prefecture.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/5a7613df5d7d0cee10a71c092eb66ff51583692cfff5a188d8ceb5bf724001a3.png
+
+    Bandeira de Belém.svg
+    BrCaLeTo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Bel%C3%A9m.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/5a7b3d65d4d03e0a02b77cd48d27349f565a6ea24c92340dd4c6c028e1a80d1d.webp
 
     Steinway Vienna 002.JPG
@@ -32204,6 +33841,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bill_Camp_(51526)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/5a89285c73c1a0f3b8d183a47a425e957eb2d09782ed481c772637c4b98b3a6a.jpg
+
+    Paris Court Philippe-Chatrier.jpg
+    Arne Müseler
+    Arne Müseler / www.arne-mueseler.com
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Paris_Court_Philippe-Chatrier.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/5a8acfece0a130542b3658b5b5a0ac9cfce68a3a9a14e9822310ac1f8f3652bd.webp
 
@@ -32231,6 +33878,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_(IMF)_(53844898894).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5aaa066e1c780635f9a6ddac1acc89d78dd656fa79f1ba8bf34cf58f269b71d1.jpg
+
+    Dunrobin Castle -Sutherland -Scotland-26May2008 (2).jpg
+    Dunrobin_Castle_-Sutherland_-Scotland-26May2008.jpg : jack_spellingbacon derivative work: Snowmanradio ( talk )
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Dunrobin_Castle_-Sutherland_-Scotland-26May2008_(2).jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/5ab123cf1f634b0c18e984961c20c965c36a842211b1398057d2c84eee6eb5fa.webp
 
     Concilio Trento Museo Buonconsiglio.jpg
@@ -32248,14 +33904,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/5acc9817186f31116df185a5b3c4af09cd7361547cecb21fb27615c58fbc6b5a.webp
-
-    Regional flags · Salzburg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5acce00d8b4baaae17ba6f165f374e69a1224c83d4853ff7ea58f8984a0eeb86.jpg
 
@@ -32306,6 +33954,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:John_Callcott_Horsley_(1817-1903)_-_Portrait_of_Martin_Colnaghi_-_NG2286_-_National_Gallery.jpg
     Wikimedia thumbnail as supplied.
 
+## media/5b047e537a51a8d5927a035f1cb4ed4a1590440354ea72cb488f32ee56986005.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/5b0a5199ae1c9e47119e07818ed0fefeacbcb016626af178702d759e16d23756.webp
 
     Kirkjufell in Iceland.jpg
@@ -32332,6 +33988,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Idolomantis_diabolica_-_0063.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/5b179a00920cd3e7bbc36e71430ae9ffe718116f79bdbc985b3e81a86e012b69.jpg
+
+    Market Square Warsaw (22594p) (cropped).jpg
+    Rhododendrites
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Market_Square_Warsaw_(22594p)_(cropped).jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/5b1c1399a83e7e52ed0366f474a5bf195feec334bfa970ff833a60f329326e98.jpg
 
@@ -32506,13 +34171,21 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jason_Dohring.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/5bba29d2a4caf65d72961b7fed9840ccac6584f36bf366575580e0e95957a06c.webp
+## media/5ba5e9264ed9d1dcdafb7e7bd083cc4567d8cd8f35d4e515a778d01b98a2fce8.png
 
-    City flags · Saint-Brieuc
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/5bb297b960977d27a6ee534875ab8c804866d949907589c11ad3ac9104af6b44.jpg
+
+    Theodore Roosevelt by the Pach Bros (4x5 cropped) (3).jpg
+    Adam Cuerden
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg
+    Commons preview, unchanged.
 
 ## media/5bbd9b3e63575ebe22549c37daae5c2ef076b96ed030c2454a187a478572ca56.webp
 
@@ -32594,14 +34267,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Mike_Leigh_in_2021.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/5bd2aa9e50dddb97bba887a041f26bd7ed95df2e34d8f690b2ade6ec11b9a177.webp
-
-    City flags · Granada
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5bd5dd0019205b701bc1a0fa2d45ee46c8b1928e94e84248474058a2bab343bc.jpg
 
@@ -32860,6 +34525,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Cong_Mayo_Main_street_2119.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/5c5e7998d5bf1b39ba3769800f52ce4468a929eb89b16d901630f59a67ee1d39.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/5c6912d8db2fec35e551074d6e91b68f95111f99834cd11a3d938e2f26daba6e.jpg
+
+    Aerial image of the Palace of Caserta (view from the south).jpg
+    Carsten Steger
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Palace_of_Caserta_(view_from_the_south).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/5c6b5c20a7e70bf8fde2c1dfd06b765264c663ec892919787affd40fa9bba22e.png
 
     Flagge Stuttgart.svg
@@ -32918,6 +34600,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/libra-ann/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/5c946896ce61c309be2cefe98b9f4b3a39d8156cf502fda0938ab503b917b4a7.png
+
+    Sepang.svg
+    Will Pittenger
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Sepang.svg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/5c9a30495a7eb3cf1a68e13b9bfb0bff60b6872ed019c8450dbcc706a02df096.jpg
 
     Michael Phelps Rio Olympics 2016.jpg
@@ -32942,14 +34633,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
-
-## media/5ca8678b5e40d47ebc4d02505ccdf485cee80d705f2082bbed82fe4aa60eb573.webp
-
-    Regional flags · Paraíba
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5cb4259ac39ee55d0bfc64b9330283bef872451f36d81bd29055f53adf916e38.webp
 
@@ -33121,14 +34804,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:A_glass_of_rum.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/5d229359f148753bb90d13f686abf19eb87acb1ab4089f6d60708c522a7dad6d.webp
-
-    City flags · Clermont-Ferrand
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/5d2772ac4418e6e66bba0caac49fdc15febb9e3139f18af4fccc8335680e10c6.png
 
     Kyrgyzstan flag
@@ -33172,6 +34847,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_(012).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5d37d107d504d7c735bbbe7ed7ce923dec185d5d44f41829ec7f0da2e93565c1.jpg
+
+    Meteor Crater - Arizona.jpg
+    National Map Seamless Server
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg
+    Commons preview, unchanged.
+
 ## media/5d3869073f69576273b5e2f7f8d183cb0b8d6ec293a70297c46dd992cbe6f3c1.webp
 
     Triangulum Australe
@@ -33190,6 +34873,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/5d3a7aa67b060f61a7e5bf91309cfc43a812e08a20d0e58d22c415eae97df1d5.jpg
+
+    Diamond Head Hawaii From Round Top Rd.JPG
+    mar1865
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Diamond_Head_Hawaii_From_Round_Top_Rd.JPG
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/5d3bc94d9d932554a46efd6672df574dbdea2300be148a658773bcee6c81b483.jpg
 
@@ -33373,6 +35065,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/5dc0501820c236783064f3502d5299f7118f90e18c6e982f8d5e399a1cd277c0.webp
+
+    Dante Domenico di Michelino.jpg
+    Domenico di Michelino / After Alesso Baldovinetti
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Dante_Domenico_di_Michelino.jpg
+    Converted to WebP.
+
 ## media/5dc458a6702fa47dc56c1d725cbc3f11df45be9e030446c7c99834ce4b999e39.webp
 
     Richard Harris 1985 (1).jpg
@@ -33499,6 +35199,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/5e0a4135dc863936120289598317b8ef05e1b1a894fa36a8db19131e28c2061f.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/5e16fc15b93e55f56f1dc675cf911f777b45068325c303d421eb92a2207d0100.webp
 
     Lords-Cricket-Ground-Pavilion-06-08-2017.jpg
@@ -33517,6 +35225,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/5e28906ced72240ed1fb648e82ca4449d44f3d81c1640282d4ce284cbe0d6d0e.png
+
+    Drapeau Rennes.svg
+    GwenofGwened
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_Rennes.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/5e404f6efb61219a65d1836c40add4e81accbd896ef0a1a3bfd959ba7817674a.webp
 
@@ -33555,14 +35272,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/5e57bc1f2c0f8e2e931ebdbb90580404469bf2a58cf323902eb1474564169316.webp
-
-    City flags · Sri Lanka
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/5e5a8f78aa318eb95f1c91398ad04729941fa4f5d6ed5943280802e2c7924e7c.png
 
     Flag of Kyoto Prefecture.svg
@@ -33596,14 +35305,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg
     Wikimedia thumbnail as supplied.
-
-## media/5e62642c2746dafd11001f785783a3430b45c7a8393327f2bd9a5e6dc52ce304.webp
-
-    Regional flags · Medelpad
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5e64d36b6752dea6264f7256a1b926ea2e827792f53e992db1cbbe492bfee9a1.webp
 
@@ -33723,6 +35424,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Donal_Logue_at_NY_PaleyFest_2014_for_Gotham.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5ea41b52eb784e80ca3424370802b1288dea2b68259f9d06d21a2af891197d1b.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/5ea58bdef9d54669a67e7f6042f8c47b38c2edb4aa76eccbbbb706c0f11c1c5b.png
 
     QuizReady study diagram
@@ -33739,14 +35448,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:OrangeBloss_wb.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/5eb2278b547b5493a87937599bd0c525b46af591e124722f7019d66749adfc93.webp
-
-    City flags · Teresina
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5eb6dbfa4f0878023710afbed388302f9f51c367cb40bf2c3e0bff6803dc26a6.jpg
 
@@ -33827,14 +35528,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Terry_Gilliam_(32703418337)_CROPPED.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/5ee98c8c4f317bd1c140381b07d014bd0b3c0ffecbcfb2fc9ffaf8ea48e62f6d.webp
-
-    Regional flags · Valladolid
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5eea95f47f279117b5a31dbe7fedd67bd32ce58e77b2d3aed5a9c83b1414d920.jpg
 
@@ -33926,22 +35619,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
-## media/5f260a4118188ee57c91aa1ab2522aecaabb1d469f83ef49086defb70e6c9b8a.webp
-
-    City flags · Delémont
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/5f29a1a0d481854cf5216b0b0f2231d0cc646bbfecebcb76fa904af97cd9b2e4.webp
-
-    City flags · Suva
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/5f2e4a0d14fb3a7710c3e886a3764b70a99b610efca922cef043c94b8e7d8c04.webp
 
     Joseph Gilgun by Gage Skidmore 2.jpg
@@ -34031,6 +35708,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Muay_Thai_Fight_Us_Vs_Burma_(80668065).jpeg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5f661fca83e112117047c403dcbdbea76e8e2736092f48b90e5f4a4f55d3caf2.jpg
+
+    Sports Model John Quinlan Autographed Muay Thai Boxing Gloves.jpg
+    Julieb2768
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Sports_Model_John_Quinlan_Autographed_Muay_Thai_Boxing_Gloves.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/5f6b62bc5c14ab0037204e5ce32ee89811a4e5c47630eeb379f72d25a87ce79c.webp
 
     QuizReady study diagram
@@ -34064,14 +35750,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Sun_over_Lake_Hawea%2C_New_Zealand.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/5f7bdbf51cf8633b443bc0dd86163e6c200e2b11136a25b1df6cb23209b3aaa9.webp
-
-    City flags · Saint Paul
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/5f7de0468df36c589df0a23a379911629cd93f4fda3b471a74f356ac069afa73.webp
 
@@ -34153,6 +35831,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:1946_Ford_Super_De_Luxe_Greased_Lightning_Grease_Petersen_Automotive_Museum.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/5fc638d28d812e98ca11b1db1d578a3605fd91bb27b1e2127315eca1cc1344e1.jpg
+
+    The Entombment of Christ-Caravaggio (c.1602-3).jpg
+    Caravaggio
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ-Caravaggio_(c.1602-3).jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/5fce4c9ba1383bda5fd22793f86f4c9fd7104d56098c0e0debb1a111644f90dc.jpg
 
     Outlander premiere episode screening at 92nd Street Y in New York 17 (crop).jpg
@@ -34206,6 +35892,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Maleah_joi_moon_2024_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/5ff7c30148c47746ea7b8572f3b4a691014e54d5443376ab91895d9e324a8dc0.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/5ffbaf0c36f3709c586d2accc56d359e36f0ef62dcf17aa362f8e15c65039e45.jpg
 
@@ -34270,6 +35964,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Yarrow_(Achillea_millefolium).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/603e03921d11440cf356891babc1d01b602440117c458a7ecf68de6dc7bd05e3.jpg
+
+    La Mort de Sardanapale - Eugène Delacroix - Musée du Louvre Peintures RF 2346.jpg
+    Eugène Delacroix
+    Public domain
+    https://commons.wikimedia.org/wiki/File:La_Mort_de_Sardanapale_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2346.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/6041db0d164c6ef9be26fccd7f69f53576141b53182df533a72f6eb21932ffb3.jpg
 
     Denis Diderot by Louis-Michel van Loo.jpg
@@ -34295,6 +35997,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Dario_Argento_at_the_Brussels_International_Fantastic_Film_Festival_in_2007.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/604f3053c3ac112e2e2d609b618adb4d7473d8ca69d0e62748dcc3d05df8343e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/6053c8da3bbba1bdb03a2d9c397373bfdd334817d134956cfe21d460d5f04e0e.jpg
 
@@ -34345,14 +36055,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
-
-## media/606d956310672156d48b43a5564f8a36b05e87399ba281580054b7919b63c1a2.webp
-
-    City flags · Maceió
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/606fa1e096ea7367a339f0de11c15271224ca2e247db0f7d930cd6b1e378a33d.png
 
@@ -34658,14 +36360,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brie_01.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/6125728b71ab689655b155dd8d866ff0a5cc45f5262a5e5d25cfa1e7ebfc6b16.webp
-
-    City flags · Buenos Aires
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/6128b335915b597ebb236680e1f56b8d24d3dc87eab7febb4825c1828ab9bdff.webp
 
     Kilimanjaro from Amboseli.jpg
@@ -34684,6 +36378,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Irrfan_Khan_still2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/613e820d78c66783f3b124f2aea4e9a10a27816812bf1a86e183efe6aa7bee54.png
+
+    CHE Frauenfeld Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Frauenfeld_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/613f05f9704abe66d17eaf4b9b6ab133976028b390f2bf6aa401d8c628e0e3b1.webp
 
@@ -35186,6 +36888,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Saffron_-_premium_spice.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/62727ff825be4fdb0bb61e198ad6d592df27376d3ee14d21b5c62aeca997a440.jpg
+
+    Lincoln Memorial east side.JPG
+    Martin Falbisoner
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/627b37d666ce42035f3ca3d13389633ab59f5596c12e2c31841f907674935bbd.jpg
 
     The Forth bridges from the air (geograph 5835049).jpg
@@ -35268,6 +36979,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/62a8d7e7f9de351355aa45f2a3b44205fc9fadef06baf81cd8b027ae07464490.jpg
+
+    St Michael's Mount View.jpg
+    Werner Wilmes
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:St_Michael%27s_Mount_View.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/62ab8029dc84451c50d2e941c7959da8a0ddb49985755b35f4d0f1a4b6518b0c.jpg
 
     Aerial view of Wells.jpg
@@ -35331,6 +37051,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/delphinus-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/62df2680751953effc3acbe3ef76443fe0d5fdcc14dc73b8d8b8cc2440b9afe1.jpg
+
+    Staring Down Hurricane Florence.jpg
+    Alexander Gerst
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Staring_Down_Hurricane_Florence.jpg
+    Commons preview, unchanged.
 
 ## media/62ee93256d2e708b21ef1de8b9299a8a2f712de59a524731ad4679c50fb6ca3c.jpg
 
@@ -35413,14 +37141,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Chris_Cooper_2019.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/632929cfc8694e922ce4a01c267e7f5bef00f08ed0e72c18e38f003978ddc156.webp
-
-    Regional flags · Carinthia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/6329744f4e2a349e40c789b8cac42b66b235301e25214817a99ffaf5e9c62522.jpg
 
     Large bonfire.jpg
@@ -35429,22 +37149,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Large_bonfire.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/632d2b5a2f2334f66a8e22b555676e58bb5dad9ea53335259c2e49a2dad06d18.webp
-
-    City flags · Badajoz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/633219db722a3d8bcfa5e7181589389d29f6e50a0ec1ed1789ddb56d6e67c920.webp
-
-    City flags · Fukushima
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/63443eacf0fec8091a887234aa0e961f53f6fa2f7eb7bddc6949facd99e4a710.webp
 
@@ -35490,6 +37194,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/6372f254d91dc9a808a2b6339465432a312b71cd9f2dd23c84ca19b1fc4fafee.png
+
+    Drapeau fr département Loire-Atlantique.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Loire-Atlantique.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/63795e9b71a41bbbd8e7dd5b10303641b2b020a6c2fb59aa5441ccf6effc10f2.webp
 
@@ -35544,6 +37257,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/cassiopeia-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/6387482b5ce253b0617c3c8cb73be2f35b33fc90ad5f0ffd7ca9163ea732b4f4.jpg
+
+    Oahu.jpg
+    Earth Sciences and Image Analysis, NASA-Johnson Space Center
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Oahu.jpg
+    Commons thumbnail as supplied.
 
 ## media/638bf8a7dc499c6d6c5c8ba11b8b37feb297c38bd285f9c5b4c5b9406245e102.webp
 
@@ -35640,6 +37361,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Circe_Offering_the_Cup_to_Odysseus_(2457_x_4023px_ed.).jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/63dc47b4b7bc97b9090b9f8b2210c77f2c801849e77368a9040e131fab0dd296.png
+
+    CHE Ticino Flag.svg
+    Cantone Ticino
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Ticino_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/63dc798efc95cf23330cf25aceabb01ad4812d72d2c515992cb148f93749243a.jpg
 
     James Wan at Sundance Film Festival 2026.jpg
@@ -35700,14 +37429,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Massachusetts.svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/63f7c815ba12378f384820989947a0455709a6028a655bb47d11ff6bd873d220.webp
-
-    City flags · Bison
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/64018f18ca58a43d87e32664ed6392f85463c76ae9fdef448efc95d9b42cf489.jpg
 
@@ -36032,6 +37753,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Inconel-Tilting_disc_check_valve--The-Alloy-Valve-Stockist.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/64daee46f49c8aa5c46e4d4110355389e43ba0ecad00680dbd380dd44480a26d.jpg
+
+    Portrait of a Young Woman in White A14142.jpg
+    Circle of Jacques-Louis David
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Portrait_of_a_Young_Woman_in_White_A14142.jpg
+    Commons preview, unchanged.
+
 ## media/64dd38dfafaaf09e0c108d09fb4261c5b55a052ab81242210da927fc28af9080.jpg
 
     Azadi Tower (29358497718).jpg
@@ -36057,6 +37786,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Adam_Gilchrist_of_Australia_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/64f2350f4aa8082413ced175559f9194a27d8f24d5b69da40b0f1ae02cb4c2d6.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/64f8cfc4f055ac2b579171265a02a3c1f6d664df482b356279a3b036867eaf56.webp
 
@@ -36102,22 +37839,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/65085208619c1240d0fe399efb609cd1a01a8612fcd5bf86d2b7526512c5e205.webp
-
-    City flags · Lincoln
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/65110e3bc94f042d9a3ccfd5751e2951042d0c305a0094f009e465652a2aeb79.webp
-
-    City flags · Boa Vista
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/651c0c25ca0986b5a4b33d3eafe78011056e9a2d00961b5f302b3f63eada9fc0.jpg
 
@@ -36293,6 +38014,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/65b434496d958e0c19185a4d7d74caebeff86488e5523cd5ae8e3b5c003d4398.jpg
+
+    Aerial panorama of Lake of the Ozarks MO-JDugger.jpg
+    Jay Dugger
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Lake_of_the_Ozarks_MO-JDugger.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/65bafbae614934906c1022730e112e8db4e7fa6d2b2e0cffe3bbe292b1510110.jpg
 
     Somerville College.jpg
@@ -36335,6 +38065,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Ray_Stevenson_March_18,_2014_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/65e16dd8020e6e5f8fb2b923a1f50bf45b642ab6397f49bbe3be0d4e3e8d3c9f.jpg
+
+    Ham the chimp (cropped).jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Ham_the_chimp_(cropped).jpg
+    Commons preview, unchanged.
 
 ## media/65ec13b6aba9c347af0bd54014294feb67cf5f4b34593ccfaf9552421d417463.webp
 
@@ -36516,14 +38254,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/667bd1ea5b4fbd123d850fd3d6bb409560633c15e82384f0c8b9866e2347fb2b.webp
-
-    Regional flags · Loir-et-Cher
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/6681781449062c49484ca0944ba8dfb7590b34f7b5debd04901f9521274f9f32.webp
 
     吴司马孙武.jpg
@@ -36549,6 +38279,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/66946ba569a58246602fe502ccbc5bc8e3183176c248c7a2239715b23e27fa6b.jpg
+
+    VH-SUF Taking Off.jpg
+    Fly45yt
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/66972d2896eca0afe4f991a1aa35a17f8a0a30f7a72794b931978232f784d0fc.jpg
 
     020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg
@@ -36568,6 +38307,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_Santa_Cruz_de_Tenerife_city.svg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/66a4e06bb9b1be17468bb56f4310af055854900906339d7daf8586d7c45b94b0.png
+
+    Drapeau non-officiel fr département Haute-Garonne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_Haute-Garonne.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/66af40cdb3dbdb7dca9b3c3eb2700a21a23ac776f0908b83c623ff6c4e3ce304.png
 
     Mozambique flag
@@ -36575,6 +38323,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/66aff988ade6032542e83c7b9ad0a6fc6b71194e1e9e1551b81053d1ede8e143.png
+
+    Flag of Angus.svg
+    Swiãtopôłk
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Angus.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/66b27a935230e533746fe1ab0cc2a3ff6bfcd21ac9ab3287b06edbb715721190.jpg
 
@@ -36684,14 +38441,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
-## media/66ec4b17952f4a347f1ed846010516dd7b763df33aab07b01d94013584305c0f.webp
-
-    Regional flags · Soria
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/66f81df71fa68caec15f09225b370a7d535253e9dd4953c374b84ac71618692d.webp
 
     Dennis Ritchie 2011.jpg
@@ -36700,6 +38449,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Dennis_Ritchie_2011.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/66fd96b45654fa97075f958a656b4ece55f7d9fe09c2519445f772e9ab4a0513.jpg
+
+    Low pressure system over Iceland.jpg
+    NASA/GSFC, MODIS Rapid Response Team, Jacques Descloitres
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Low_pressure_system_over_Iceland.jpg
+    Commons preview, unchanged.
 
 ## media/670244ea33d0743ba45b225b28d061eff6ab0151104dbe07789fe9c37b8c6926.webp
 
@@ -36805,6 +38562,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:County_Flag_Of_Herefordshire.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/674c1d36346d5975c81687f31dd43eed080cbdfa6195f1a3805272ef27681a72.png
+
+    Flag of Fukui, Fukui.svg
+    Original: Kzaral Vector: Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Fukui,_Fukui.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/674cedef24b215663f94fcc0c6ac2db6ed9da49315048eac9b86659d47c3d2ed.webp
 
     Madame Jeanette and other chillies.jpg
@@ -36823,14 +38588,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/67640a5d43966737259360718a12389d94a1c0d4822f373411ad2afc733d0b35.webp
-
-    City flags · Persian Gulf
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/67650fd9aedbb1152df8a6a6e11a86a35b0944d664a2510fc77c4b395b5fa77e.webp
 
     Birthplace locator
@@ -36840,14 +38597,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/676b2afc04c13558890ce4f892c24d34901cd8de327852621f2409c55cb43879.webp
-
-    City flags · Akita
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/6779b7956b2b21b306f6254a4b958b0e920b02fffe5f80d6420f04cdff7b470c.png
 
@@ -36891,6 +38640,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Saint-Pierre_and_Miquelon.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/679af4c61ddc0304ca0cbea0b5cac649c4096f85833f9d4ee2ce5269840d0468.jpg
+
+    Toulouse-Lautrec - La Goulue arrivant au Moulin Rouge.jpg
+    Toulouse-Lautrec, Henri de
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Toulouse-Lautrec_-_La_Goulue_arrivant_au_Moulin_Rouge.jpg
+    Commons preview, unchanged.
+
 ## media/679af77916a3343c15bc81958ddd1867ed033b8a9af137ebdfce96083a9e38ac.webp
 
     Flag of Orléans, France.svg
@@ -36907,6 +38664,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:PiscisAustrinusCC.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/679efe7edbff34d178245eed9866691eda77f2beb2682cfcd42a730ff7fc67ff.png
+
+    Lincolnshire flag.svg
+    Flag of Lincolnshire.svg : Denelson83 derivative work: Hogweard
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Lincolnshire_flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/67a893f20fb68b2bcc3f7519209ae1b4f281c25fff99e6d15b0b3102e69d7b17.webp
 
@@ -37218,6 +38983,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_2006_08.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/68514949d1837d6a9f6836ee349e75e397c1beca956bff0f7c81edae1ec611cd.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/685467864fe8c06c1bbe89e1a00ddfd961c50e0da00fe319045269bb33fdc3da.webp
 
     Lacerta
@@ -37280,14 +39053,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Classical_Guitar.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/6870ce9a6ed0e6a56d31c5aa63d410cc7f6f53ba403a696afe542c5cb5de42ed.webp
-
-    Regional flags · Tamaulipas
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/687226cbfef3137458919309bc25b3766441313c09e196ef56b46f8a393601ee.webp
 
@@ -37471,6 +39236,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Iverson_Nelly_2_(cropped)_(2)_(3x4).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/68bc8328fffb0103b2129532c6b2e07775f7a6a9dcd806e2697ee675e91aa9a9.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/68bd2bdffdea0f2e1efcf1c16d267ee80778c36766b2789a14ef91b91bede4f7.webp
 
     Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg
@@ -37495,14 +39268,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Ocean_surface_slick_(cropped).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/68cc1d2bd3752d1c2bdd5838748ca613633243b5ad5d2dc7f0b4943277d2c312.webp
-
-    Regional flags · Zaragoza
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/68d51da2205c469b10e1978605f9b900f0352b6038b7e1bc2c452fb1e996de57.webp
 
@@ -37556,6 +39321,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Messiah-titlepage.jpg
     Wikimedia thumbnail as supplied.
 
+## media/68f1c67c35093afedddedba7cd0633b4d787b5e848ed3985ba7b94f42ce402a3.jpg
+
+    Hampton Court Palace, Base Court, Main Entrance Tower, Richmond upon Thames 1193127 20230823 0072.jpg
+    Tilman2007
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_Base_Court,_Main_Entrance_Tower,_Richmond_upon_Thames_1193127_20230823_0072.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/68f4f2fe3e748c21fcb269dc8abf217c541e0c27705c8ca8048fc7158f701448.webp
 
     QuizReady study diagram
@@ -37592,6 +39366,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/taurus/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/691d3f116bf667f5f3f2aad75e52d361393537978fb5105a380ec70bd8e1a3c0.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/691fe43247720626d7e7c210cad62824a83e75ce7c7dad0ec9e4168d456cc1fc.jpg
+
+    Statue of Poseidon NAMA 235 (DerHexer), part 2.JPG
+    — DerHexer (Talk)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Statue_of_Poseidon_NAMA_235_(DerHexer),_part_2.JPG
+    Commons preview, unchanged. Same licence applies.
 
 ## media/69201cc93d6dd0e7ce5cd9f9661d4ab31cf527f52e17a052b25f89579f5bc88e.png
 
@@ -37644,6 +39435,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/pictor-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/6969851644db0526bf524fb0a940ee8fde783e5c885d111f1b4bf5b0aedeaf87.png
+
+    Flag of Mayotte (unofficial).svg
+    from the xrmap flag collection 2.9. modified by Ryderpedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Mayotte_(unofficial).svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/697f274c7d4a7361113e7212639b1e10dfd3e8581bb1075aa843a6b01f5cca1f.webp
 
@@ -37815,6 +39614,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/6a134f22a414bddfb248baed39863256cfa03b322adf4dfa542b585c5f90152e.jpg
+
+    Iss016e019375.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg
+    Commons preview, unchanged.
+
 ## media/6a249ed8c39313e015a895f0363bc8d9420853e6dd07db05c830599d498a5aee.webp
 
     Gruyere alpage th wa.jpg
@@ -37832,13 +39639,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:NES-Console-Set.png
     Full frame resized and re-encoded by QuizReady.
 
-## media/6a2990d6ff1015df05fdb0236204ddc2ad833fe153755c4afbfa393298dab7b2.webp
+## media/6a454a822ce23df299dea3465f8aa8d8b67d60739dafbec1c9a6b6bba70247b6.webp
 
-    Regional flags · Schwyz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Huckleberry Finn book.JPG
+    E. W. Kemble
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Huckleberry_Finn_book.JPG
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/6a488492ff556c0fd1e596de6c1902bae0c4c49a098e0bc39757ffce1e74bd18.jpg
 
@@ -37858,13 +39665,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/6a5973fbc765e7bae5f6e64b5a9fa665a5e09e673d208255e680816e7285f8f9.webp
+## media/6a4ed5a7c5a92111f42c7bb8687be6150d0de7108edcaf092bad12ddef12cf98.jpg
 
-    City flags · Tottori
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Original Sony Walkman TPS-L2.JPG
+    Binarysequence
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Original_Sony_Walkman_TPS-L2.JPG
+    Commons preview, unchanged. Same licence applies.
 
 ## media/6a636621daeea041f8041b7a5caa107d61d395feb24a0052ce552d4457426573.jpg
 
@@ -37892,6 +39700,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:John_C._Reilly_(43646997525)_(cropped_2).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/6a6eef467fb13959e91673107c7f696b3de3bb200c98fe0b5e7d68ee9380c345.webp
+
+    Dracula - Front Cover 1919 Edition.jpg
+    Edgar Alfred Holloway
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Dracula_-_Front_Cover_1919_Edition.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/6a75b1827c8cddc9639b34fc7e3e0d599c4e3286337f32a408755826258fb716.webp
 
     Rihanna Fenty 2018.png
@@ -37900,14 +39716,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/6a78b1f47a04570bd824774f997913677a7bdfc88c8a7500d801c79750d84206.webp
-
-    City flags · Dili
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/6a7c4b72b2bfd2c913bee7a4b47116f122f7455a08c27516361d05c553cd7d2b.webp
 
@@ -37935,15 +39743,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/6a98e12cf160696457a123dfd50b43387cc34c776b6973637b5d7739790a8edd.png
-
-    USG.png
-    www.rusg.brussels/nl
-    CC BY 4.0
-    https://creativecommons.org/licenses/by/4.0
-    https://commons.wikimedia.org/wiki/File:USG.png
-    Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
 ## media/6aa518b79924c98883d1dde8b3e14e3839b80d4a2f5469831ef01c223750435f.webp
 
@@ -38046,6 +39845,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:A_dream_(BM_1868%2C0808.9057).jpg
     Wikimedia thumbnail as supplied.
 
+## media/6af52f8b2d6194afbd9200523243785970892e21533ab69b747264f96ee222b2.png
+
+    Drapeau département fr Indre.svg
+    Chabe01
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_d%C3%A9partement_fr_Indre.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/6b0468e44777be565f7bf604d09eff94ba28c845b81597a144d4e5599b91ccc1.webp
 
     Stephen Fry at Berlinale 2024 Ausschnitt.jpg
@@ -38072,6 +39880,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Guga_Kuerten.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/6b172decfbc707892299470cc4e2f3ca899a678f863e71cd5ccc07641b385478.png
+
+    Flag of Praia.svg
+    Demon201x
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Praia.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/6b1ed3062e3d22d72b66339092de96dc051800f5553da17d48b61454bd6151d1.jpg
 
@@ -38157,14 +39974,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mont_Blanc_Aiguille.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/6b52a1410e11492a150b4b1faa94dfa026552b645239212f84ad52265b26b242.webp
-
-    Regional flags · Teruel
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/6b5691225a6296b40a88fa63f7190d8615d3275fcb8a0b836bd3b0202ebe273c.jpg
 
     Ali Larter CC.JPG
@@ -38227,6 +40036,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Martin_Compston_2026_(cropped).png
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6b7878c16e85bca2391a89ff15311be57a018d3a56daaa00a6eb7ee110df3524.png
+
+    Drapeau fr département Alpes-de-Haute-Provence.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Alpes-de-Haute-Provence.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/6b844efe64c8fedb8d341723e37fff24862670f72c994e2e56d64f65c7812a97.png
 
@@ -38308,6 +40126,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mary_Louise_Parker_2021_(crop).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/6bbc8dbaa1349b040fbe485618353fda026c0e8dbe5858ad15126a0c0a452529.jpg
+
+    Alnwick - Alnwick Castle - 30.jpg
+    Benjamin Smith
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Alnwick_-_Alnwick_Castle_-_30.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/6bbccd9247c28387ff43fcdd526c6b19ccc115f5356a7c874f141519a5985e4f.jpg
 
     Jon Favreau 2016.jpeg
@@ -38352,6 +40179,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brenda_Blethyn_at_the_2014_Berlin_Film_Festival.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/6be5a9f617043264bd10401b3a60c9afdebf8415c0558853b8b42d5976b84ffe.jpg
+
+    ThreeGorgesDam-China2009.jpg
+    Source file : Le Grand Portage Derivative work: Rehman
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/6be674fe74973cebee2dd94f17aa5013439fec1bd666798f79461780d9cf5054.webp
 
     Flag of Tegucigalpa.svg
@@ -38360,6 +40196,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_Tegucigalpa.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/6bf35fbc7c7732f6bc0b1653a95fa8307d4fe59224501ff6aea620fc5fcd9512.jpg
+
+    Kaiser Wilhelm II of Germany - 1902 (3x4 cropped).jpg
+    Studio of Thomas Heinrich Voigt
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_of_Germany_-_1902_(3x4_cropped).jpg
+    Commons preview, unchanged.
 
 ## media/6bfa9ab07621537af8d34be5466c061b5cc4efcb8ef045c08ea7674cb0ce9752.webp
 
@@ -38448,6 +40292,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Picardie.svg
     Full frame resized and re-encoded by QuizReady.
 
+## media/6c6076a770f2c16f63d481671f39dbc8eed077ec6fda74615cd853a6ce8bd3db.png
+
+    Illustrerad Verldshistoria band I Ill 116.png
+    Evald Hansen
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Illustrerad_Verldshistoria_band_I_Ill_116.png
+    Commons preview, unchanged.
+
 ## media/6c654af50c4491edd10f33dceb4fc4fdf56573ee1234fa688af4b73d0ca7af64.jpg
 
     Notre Dame de la Garde.jpg
@@ -38456,6 +40308,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6c660b8108b26a2f7e77eeaf632124049d16970df2507c68c8b6937ccefde107.jpg
+
+    Kansas City - Downtown - panoramio (15).jpg
+    Stephen Edmonds
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Kansas_City_-_Downtown_-_panoramio_(15).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/6c684484147f3773ab438be7f75b6f85ccff2e9453598d439f06786b75dc5138.jpg
 
@@ -38568,6 +40429,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rabbit_tracks_in_the_snow.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
+## media/6caeb46a1e40eabc8cd63537604c37b64a1891940ff8fde391a9b7cd8f93d3c7.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/6cb17dc4e8377d6cde80d068a0ff5d7eaf9475d2c10b4078928dad9eaad27cfa.jpg
 
     River Shannon from Drumsna bridge.jpg
@@ -38626,6 +40495,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/6ce4bccfd0bb2800672e48e28a37683dd53cb91be189db2172c4587f060a858b.jpg
+
+    Skylab (SL-4).jpg
+    NASA (Crew of Skylab 4 )
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg
+    Commons preview, unchanged.
+
 ## media/6ceaec1ebfee754b0b000d7d91c99e9750211e9a5057411613ba4f6cd4d00898.jpg
 
     NAMA Linear B tablet of Pylos.jpg
@@ -38680,6 +40557,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/6d16d43cc1273ec5074166823b314423e105044a3f7f5078aacc928044c578c6.webp
+
+    Treasure Island (title page, 1883).webp
+    Robert Louis Stevenson
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Treasure_Island_(title_page,_1883).webp
+    Converted to WebP.
+
 ## media/6d2087667cb33140900020721d95f302c9f4cb3507b8162da49a2c8694f9e4c9.webp
 
     Tesla Model S (Facelift ab 04-2016) (cropped).jpg
@@ -38715,14 +40600,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/6d52bf7fe1003c946f0c3a76da45a5fa562b072f6917caf0a3d7fe941660fee6.webp
-
-    Regional flags · Thurgau
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/6d5f813f51ab31aa31dcb93c2960731ece7279f2f136c0179cc45685f3dc11be.webp
 
@@ -39192,21 +41069,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kempton_Park_Racecourse_-_geograph.org.uk_-_6046074.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/6e5baafba2393f4aa66ca41939f50dd2d420fc001973fd3754374e483e2cb28a.webp
+## media/6e4930565511cc28bccfe99a43ab8c0578f46027c10a0971fd368a992cd7910e.jpg
 
-    City flags · Chur
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/6e6c35377de8384681bcc717ed6c71204348bf6617cb0800c9e8e0b64bb6d204.webp
-
-    Regional flags · Salamanca
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Radio City Music Hall (51395756913).jpg
+    ajay_suresh
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Radio_City_Music_Hall_(51395756913).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/6e71db6b6f293d2b382402cf8ad072770a8b4724579fa0f40bef7c97ce594d25.webp
 
@@ -39216,6 +41086,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/6e7550933aa84bdc6ad3ac130db94a0c7c534bbede7ad3f6398e7a6245ff8d86.png
+
+    Bandera de Granada (Granada).svg
+    Erlenmeyer
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Granada_(Granada).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/6e83031b5221d38397a7a660d563eded5250cdda5488a1f4abc48cbda806604a.webp
 
@@ -39299,6 +41178,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/6ed4ea25a73e1097040d61d99b88087d7e355b873da171123eacf721423adca2.png
+
+    Bandeira de São Luís.svg
+    Srfortes
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_S%C3%A3o_Lu%C3%ADs.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/6edd5d3ab6a0821ddc5f723a42b969d520e911511d7d452ba6c1effd890ded01.webp
 
     West Sands, St Andrews - geograph.org.uk - 6096743.jpg
@@ -39358,6 +41245,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:John_Napier_of_Merchiston,_1616.jpg
     Wikimedia thumbnail as supplied.
+
+## media/6f09fc216bebcaa9b827d5ca85e4ffd830cd356091ce142f30fa4dd702f255c6.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/6f11ad6557887ea637478ee7ab58f47d61575a87a6b827d62d3d8e931eab887d.webp
 
@@ -39466,6 +41361,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bassoon_MET_DP218094.jpg
     Wikimedia thumbnail as supplied.
 
+## media/6f87952001b23453f6b3d4663a61f70667f4a08efa27ddd25bb9979f28219a4b.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/6f888f54983bda60b66ca97feaaa1dabb5585e3b81d91036c942a63acc21e059.webp
 
     QuizReady study diagram
@@ -39474,14 +41377,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/6f9306fdbcad134f7e765d357bf09de26c2a536e20e7ac2cce14a9b2bca0e142.webp
-
-    City flags · Texas
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/6f9f6c8d657a1df8b9c4802e4f41f06f9adf6e1150e9361412ff7f6bf13f579a.jpg
 
@@ -39624,6 +41519,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Gen%C3%A8ve_Flag.svg
     Wikimedia thumbnail as supplied.
 
+## media/6fe36e92dcb1091c9f788cf3cc9d843d80647509ebf244393d77a85903457eb6.webp
+
+    Dostoevsky-Brothers Karamazov.jpg
+    Russkii Vestnik
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Dostoevsky-Brothers_Karamazov.jpg
+    Converted to WebP.
+
 ## media/6fec8ddeccd09a4c0feb1e922da3e4023ee70cef9b0356fd4b4e1ec982f19f21.jpg
 
     Blake Harrison in May 2025.jpg
@@ -39755,14 +41658,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lenox_Lewis_2010_cropped.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/70598beb51ed5de63cc8c96f380917906537f4abfdd8a627e7fa0bd80d7062dc.webp
-
-    City flags · Tallahassee
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/705d8a017aff793ebb5d56b128af4cab01ddb3f073296d9d54cf46c034169f7b.webp
 
     Luke Mitchell by Gage Skidmore.jpg
@@ -39814,22 +41709,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/707d027138ad541d4afdbe402e1bb9b2510804e40533daa225b027b82ae8fbfe.webp
-
-    City flags · Jaén
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/70938109b7c983e2f01dc1a69090ef71e1da29ff30a792b837efe4e6acad4d21.webp
-
-    Regional flags · Granada
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/709706b36860faeae4a117897a9a04b144f21f617fe38b9d94d51221b840c26d.jpg
 
@@ -39970,14 +41849,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/70ed48003e92a853a1ed955bcd1e05c6570d34a4da4f89f21f8492dc33db9095.webp
-
-    Regional flags · Cáceres
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/70f366b042e6cda4f8cd7df9d339531eabc8f75247839dea52d3c287934e3842.jpg
 
     Three Witches (scene from Macbeth) by William Rimmer.jpg
@@ -40031,6 +41902,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Grace_Kelly_1956_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7109f5e973b4220d31827a11a3d1b7a0cd9af5cb400f760fdc7b75f43a951aee.png
+
+    Drapeau fr département Loire.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Loire.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/710aab452e356c48cab4fa3c8fc22bc6569757b68187b03b2436072e4157b43a.jpg
 
     Sam Raimi Photo Op GalaxyCon Raleigh 2024 (cropped).jpg
@@ -40039,6 +41919,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Sam_Raimi_Photo_Op_GalaxyCon_Raleigh_2024_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/710e699c5b07391259143f37935f703145ee028d195ec86fd66091fe92d083cb.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/710f7ae13e16bf2b3b2403bd3fe2037f9c61dd601b0d8b2eafb12aab0e539746.webp
 
@@ -40073,6 +41961,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/711b793239ed66632c908c6b497e25b6f9008ec09e808b7b3fc54d65204a8ca9.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7122cab4bb73389649051b933a524cc5201ec4368c719c144d52d5973d27d556.webp
 
     States, provinces and regions
@@ -40090,6 +41986,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan)_14.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/712b60671773f956317a829af6bb3a78c1044ed08d0df709d3722983ec4c19ad.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/712ff47c2d8be1c745212ec1ccb1f4f6f0c1d0ed0279731b7841957def8cf9e2.webp
 
@@ -40179,6 +42083,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/71569fbaf931e97e89cfa7d1cfbc9d2dfa17dfc2a803bfdb2a64b7c619d4085e.jpg
+
+    Beverly Wilshire Hotel (15676919512).jpg
+    Tony Hisgett from Birmingham, UK
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Beverly_Wilshire_Hotel_(15676919512).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/715cc6bf6894d13bc6fc94208f6a5045198b16bbe6994bc053854f8501025687.png
 
     Palau flag
@@ -40204,14 +42117,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/716b1090f152dbd452d2761ad33e791a16585b854bd4f5d91707476d3220c006.webp
-
-    City flags · Afghanistan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/71715f146e69a50a53831f1e3ea9da14e4f47797200b3e0194b6573c32ed41ed.jpg
 
@@ -40248,6 +42153,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Wes_Chatham_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7185fe9b6a099156a50ace90a72d59e7396c1dff584185dc10f91195e5a29075.png
+
+    Bandera de Vizcaya.svg
+    SanchoPanzaXXI
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Vizcaya.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/7187b252ce1d3cbe3b3bde5c1388c68e22969d6eeb32d6b5fa4430059eda5ab1.jpg
 
     Linkin Park - From Zero Lead Press Photo - James Minchin III.jpg
@@ -40256,14 +42170,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/71898f61e2a16cbf915b549987022574bf58794b18af35ff0fa3fac1ff33c8c9.webp
-
-    City flags · Sacramento
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/7189fb4c3a22e34f14c9343f40ea0499772d1d030f13662b726ed80b758a3eec.png
 
@@ -40566,6 +42472,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/7278636268109dfa1294093a35c42119eb9d423d20ccaab2f170e5a1c9140036.png
+
+    CHE Altdorf Flag.svg
+    Original: Arnold & Braun Grafik Design, Luzern Vector: ARK
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Altdorf_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/727c82b1164ca2f1ba11b32af04abeaa39b013b747fbe9014559dc62c5dff2f5.jpg
 
     Thermopylae ancient coastline large.jpg
@@ -40673,6 +42587,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Charles_Lyell_-_Pillars_of_Pozzuoli.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/72eb3043ebd23c61d54323248140d6f0137a0e23921463f7f11e63e0086b260b.png
+
+    Drapeau Saint-Étienne (Loire).svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_Saint-%C3%89tienne_(Loire).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/72f5e1b7c18cfe9f32dfe00f5f6614fbc0c405afea2c0b38d8e725b86672e1c6.webp
 
     Birthplace locator
@@ -40744,6 +42667,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/733c445982c97a97968d6df84ac15c68ede98dac7c802e66681703b8ac1f489d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7340927811f81a0e447bd6ca9464b9ed9d33cb03985b173c62cdc157c0be155a.png
 
     Historical flags · Confederacy
@@ -40804,14 +42735,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Natascha_McElhone_2014_1.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/7387cdd0982f719f07b6880c4952b3318d3d43e5d20b3d40868ffff61060f131.webp
-
-    Regional flags · Burgos
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/738eaa4080690fa66b5d3b47514e491fa09a4878785bd1765fabb4e6d66116d8.webp
 
@@ -40884,6 +42807,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Chow_Yun_Fat_for_wiki.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/73b0a56a5c61e9760cd0cc7079fa4a29cb32324e29467b5cc99f8cf03a0df717.png
+
+    Flag of Cape Town, South Africa.svg
+    City of Cape Town
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Town,_South_Africa.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/73b6ac3f70d2099228c77056eb2faa959b9f91faaceb3e7d068d49c763e3fc5c.webp
 
@@ -41003,13 +42934,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/7403d6e6a982fd9c1db75f0c16f33405d3826031b7beb161feb0ddb3736fe134.webp
+## media/73fef64c3851c0a73ccdc3c62dd0e37ddc4e70e601901d0113a881895c543822.png
 
-    City flags · Curitiba
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Paul Gauguin 1891.png
+    Louis-Maurice Boutet de Monvel
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Paul_Gauguin_1891.png
+    Commons preview, unchanged. For identification only.
 
 ## media/7409f17df9e41851f6f2e7c63c14028971f28fd614298d111bf478f271890804.webp
 
@@ -41081,6 +43012,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_(2).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/745be8560cf0c590a638436a79aadc9c1f09719402123290622fb473d232b5be.png
+
+    Flag of Tsu, Mie.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tsu,_Mie.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/746453269f5f1c78eae996ef1f7b8815339f5f2fbd7d22e22da953273aa6b578.webp
 
@@ -41348,6 +43287,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/75319b1148b7374a27c5cf214a24f05d0ccda0f03b4f643d7c29e54fe44fec62.png
+
+    Flag of NCD.svg
+    Motu-Koita People
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_NCD.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/753a870bd8c5e5d5e3bfdf7cb6c657c5dd3025a72bdcba9bb41ece4a10e40ca3.png
 
     Braille exercise
@@ -41391,6 +43338,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Anton_Yelchin_2011.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/756abfe2226f7204b149597673a096badcf8f8287ef69777f97b3c7d05393b20.png
+
+    Flag of Oita, Oita.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Oita,_Oita.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7576cf1badd072735d4a4aafbb1906c5fa7c8967fbe7574db2c23256a4d1e75f.jpg
 
@@ -41500,6 +43455,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Andrei_Tarkovsky_by_Boris_Baldin_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/75ad03ef1b1e872cae8a1303b20ac0de2793f921cf41ee6f8e5f857b42570b67.jpg
+
+    St Peter's Square, Vatican City - April 2007.jpg
+    Diliff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/75c0c3560a57ee82b0285f9d3a5f57316a91826e8918322c2a6c94a874c11f60.png
+
+    Flag of Singapore (1952–1959).svg
+    Fry1989 eh?
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Singapore_(1952%E2%80%931959).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/75c188b58d458383f754d9fba1e1b54a3b938de4776b5e1622fa14af5d51c304.jpg
 
     Corvus corone -near Canford Cliffs, Poole, England-8.jpg
@@ -41563,6 +43536,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Pier_Head,_Liverpool_-_geograph.org.uk_-_3059094.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/75f1d0f1165c36607300e91ba343bf707fb993f71b1a589ecdc891a34b32ca91.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/75f6f05d31dd68e683bfdc5faeed753d35f483a28cbe115adaa869f6a589423a.jpg
 
@@ -41688,13 +43669,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dianewiest.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/7638590a2d8d9b05b1a8b7dee2927a77960605485e9c87ceee9dadbf2798c217.webp
+## media/76393058c1ea684a49202c53ca9e375129b8f1b4985e903ce771fcb01e4e0fa2.png
 
-    City flags · Victoria
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/763daabfb2df42b825a293cdaddd081db22dc909a441cf651409c60e6ab71ad5.webp
 
@@ -41730,6 +43711,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Shinkansen_0-series.jpg
     Wikimedia thumbnail as supplied.
+
+## media/765d3d4b43518846cde14c4ea77c2f1cce0aa076776644cb2d28b87f315003c2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/7661de79e9d4e3cb206e4f8a5b591693d561f589c566f4d52a9d44b6f0bca5f3.png
 
@@ -41848,6 +43837,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/76acb5fb4b6aaaa46f7c58919dbdf6eb04ec3689540912572cd8a9a465d0b55a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/76af053eafc5400ad7c1b07728d3930ba5cbd15e571d6cb9cdd0543eace45ebb.webp
 
     QuizReady study diagram
@@ -41962,6 +43959,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Front_National_de_Lib%C3%A9ration_de_la_Martinique.svg
     Wikimedia thumbnail as supplied.
 
+## media/76dc613ad7e5aebc17b483e6f24fd7ff3a6d6206d0313af4a8d003099d4bceed.png
+
+    Drapeau fr département Dordogne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Dordogne.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/76e00de54b3c3ffe1beac67b2307ee6b78837deb8b4f1b7aa9935f43c7bce1c3.png
 
     Cello front side.png
@@ -42045,6 +44051,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/7712a108d7810f0cc9e56800357c52b9cfef9170e29b35c20e9b718fc57b073f.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/772209614c21eddbe65b9660d6def4cc0aec78a820eb524e4de2b753b8e36690.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/772bf972ee59d1e611d159bce93229f92d34cdfa280548ebb72c97742ad9c98d.jpg
 
     Hohenstein Madama Butterfly.jpg
@@ -42080,14 +44102,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/77477358fe991c8a348eadff8bc42a50f03416d4dfc5dff355f738c757b0b949.webp
-
-    Regional flags · Seville
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/7748e3346b2a096a4b7d66f5ae852001132ad34e901566ffccf8f6bfc27a0aee.webp
 
     States, provinces and regions
@@ -42106,6 +44120,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/7758edb7dc2727c66990081fa0c558a94857d19cc44efcf5ad93abc16ab3d76e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/775d9fc557cade157c294d62915e730eb598928c9355bf2f9a56f540f17caf54.webp
 
     QuizReady study diagram
@@ -42114,6 +44136,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/776c704d3f57564c0fb51678929cee1ff38173f5bdb1844ba20f3e8e5b1f0dca.png
+
+    Flagge Schwerin.svg
+    Landeshauptstadt Schwerin
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_Schwerin.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7772392eeee21794e71a9e31e37363fe74a453c755be63bab1c6b35a76b279a1.jpg
 
@@ -42174,6 +44204,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:RFK-005-Feuerstelle-im-17-Jh.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/77946f644b82f047ca10a4f057efa468edb962bb52746c210fb51d5036678d76.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/7794b77ebf9d25c9ca9ef9583a20a450d470ecb53b92f765c91b44c1847bc562.webp
 
@@ -42283,6 +44321,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/77dfc6e5fee8584897da891e05466faa013410e709f7d0b6dffe010be9b7f559.webp
+
+    Greatexpectations vol1.jpg
+    Chapman & Hall
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Greatexpectations_vol1.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
+
 ## media/77e2da9802b60add69c4c4c6c8abcd165a997c4707ac657a49b56e9b3c83635b.webp
 
     Pierogi z masłem - 2023.03.31.jpg
@@ -42355,6 +44401,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/782b1abe248413c8d402493839cc58a948187e7f3f76e03e2bb08e4561cd8f94.png
+
+    Flagge Wiesbaden.svg
+    Original: Unknown author Vector: Perhelion ; revised by Doc Taxon
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_Wiesbaden.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/782f0b1e83cfcd5717c1e706c77b53ad11c76a67124347de6a120e0ddd4b4066.webp
 
     Simone Biles National Team 2024.jpg
@@ -42399,6 +44453,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_map_units.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/783f490445cd1eec385c56a6b9b3392a5a65b352c8d422cf8129ab9aff01dddf.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/783fad52c69c72ebde15cc9bc98bdce3180d3c8b8eead458f600c4ed28c99393.jpg
+
+    Canary Wharf from entrance to Limehouse Basin - 2022-04-03.jpg
+    The wub
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Canary_Wharf_from_entrance_to_Limehouse_Basin_-_2022-04-03.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/78452fa42568558616a897ca06fe2c5b95ee712d44cb35c8a7061150f8b811c2.jpg
 
     Image of 5 Drachma note cut in half.jpg
@@ -42426,6 +44497,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/78559b9007cb4b74395f614710f014f1e38eeb72dfda2468a549072b13b686f9.jpg
+
+    Flaming June, by Frederic Lord Leighton (1830-1896).jpg
+    Frederic Leighton
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flaming_June,_by_Frederic_Lord_Leighton_(1830-1896).jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/785b308416df4875e072e17b29dd71beea8ee81d5d8c40ee0c4ae1e0472fe8ef.png
 
@@ -42489,13 +44568,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Chloezhao.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/787c20be49d7e21e32dc814c73c698724f1833c5ff717d06c714bad090fd0b04.webp
+## media/78734dc0158a2a05dbcf51dab1813d50b77f645014e731780efce130963fdf6c.jpg
 
-    Historical flags · Mauritania
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Zongzi.jpg
+    The original uploader was Allentchang at English Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Zongzi.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/787dfdd92ce525426bdeaefb6ac34fa5207f42617da45208c870712254f6b65a.jpg
 
@@ -42504,6 +44584,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Marten_de_Vos_Cana.jpg
     Wikimedia thumbnail as supplied.
+
+## media/787ea6179a15031d1133872f1dc0f0e6749f040b7d2a76d86748885f598c0e77.jpg
+
+    Chlorophyllum rhacodes LC0093.jpg
+    Jörg Hempel
+    CC BY-SA 2.0 de
+    https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Chlorophyllum_rhacodes_LC0093.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/788538c61c085bba48fcdc84f07b5cf09d445879a40796171e182ed44c8dcf14.webp
 
@@ -42531,6 +44620,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Macropinna_microstoma_illustration.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/788ac2ea68c5690b6f9d234e3b6834b21161c911fb250454ea143930473aac42.png
+
+    Flagge Salzburg (Stadt).svg
+    Flagvisioner
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_Salzburg_(Stadt).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7892412327c472b1155705912bfb2b3e9909767c5b3fc622e545312f0347bedd.webp
 
@@ -42577,6 +44674,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/78b44eedacc8923ee239bd054c67586f862fd67a691d6a257733c776140418d4.jpg
+
+    2018.06.17 Over the Rose Bowl, Pasadena, CA USA 0039 (42855669451) (cropped).jpg
+    Ted Eytan
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:2018.06.17_Over_the_Rose_Bowl,_Pasadena,_CA_USA_0039_(42855669451)_(cropped).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/78b52d72e2f9f7312678fa07edc4052ba90ada6979e640e4aca2833c9f8e9b7e.jpg
 
@@ -42651,14 +44757,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/78e4c446090169ca60a3979c606b3b3de9cc3128a6871d066584bd920b2ae5bc.webp
-
-    Historical flags · North Vietnam
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/78e55dd08c67792053cc345658d85dc865117f4b5ee6e41a0ce82c99620f67bb.webp
 
@@ -42747,6 +44845,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/791dbe91a0fc139d20313bf497bd6998823df54dd0a0e40f8894fe8054bd9aa7.png
+
+    Drapeau fr département Val-d'Oise.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Val-d%27Oise.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/7923794566409337adb93ebf66451d6216781a2429053b2613d8cf12bb2df97b.webp
 
     All Gizah Pyramids.jpg
@@ -42834,6 +44941,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Lea_Thompson_(53319047148).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/795c23deea62786d9954b88b8ac8e70c67eac6dd0b1541b5c9f3172fd2c746b7.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/7975cee233f4a425c38c7f57506d9e54d1f2b4492b9e9116f8595abfc9fc7316.jpg
 
@@ -42971,6 +45086,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Trevor_Howard_Allan_Warren.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/79e6375b3b97b5c19b46ae96f92c72d836710374133cde6c3c7ec27e20309417.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/79f25088d6ba717992d5d9afc6e88fafc39d23c8fac0d09253ce3d30d8b3e007.jpg
 
     Arctic Monkeys - Orange Stage - Roskilde Festival 2014.jpg
@@ -42980,13 +45103,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/79fb390baffded24ed94da1a267840b8ab972df214477e3be6d8cd40ada084c7.webp
+## media/7a0e66abdb0c1e8c31183bdd2f915df4fc9ab5940b6abbf10653e06e75ebe00d.jpg
 
-    Regional flags · Lleida
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Taxicabs of New York City.jpg
+    Z22
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Taxicabs_of_New_York_City.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/7a2703ebabbb36eb7b5ae8d16e65d3c8173ec6a916f4bd541cc691228d88f8e6.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/7a29be4310e2f634e9e119440a8bc90554f38f418b5a5eeb9368571924db1042.jpg
 
@@ -43193,6 +45325,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Manic_Street_Preachers_at_Ally_Pally_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/7ad7fca834ba1e0213aff4e1fe4a698c4a6f807370d15dd963b2aaf23116bbf8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7adddfb2aabb32af13632080bd9860d5443922d5cbad8f662b7244eb713533b4.png
 
     Venturi5.svg
@@ -43217,14 +45357,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Macaulay_Culkin_-_Home_Alone_35th.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/7ae9e00ba69da2e12ccdeeacb128c01179f422248ae189117dbb2ca49b363428.webp
-
-    Regional flags · Manche
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/7aeb02526ef1cf27d443987e765aa6ac58627acf3322ab4274023f047576b604.png
 
@@ -43271,14 +45403,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Allianz_Arena_Illumination_UEFA_Champions_League_2011-2012_2.jpeg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/7b0732515fbc1950510a28c2eb184fa395347d47dc2eb36b7bd88cec2aaba4ef.webp
-
-    City flags · Aracaju
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/7b0a075df3f047dfcde10d5674f4624ea6b546014f317fb23311a035dd643c9a.png
 
     Flag of Minnesota.svg
@@ -43313,13 +45437,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson
     Rendered as an unlabeled map illustration from source boundary data. Re-encoded as lossless WebP at the original dimensions.
 
-## media/7b2f5867ee210098a65350b9e347c25cf4068b9533d010a465c125fac30ee1d9.webp
+## media/7b29452c8075251903bf393ace5415e9edd11fb3a6a442feb6370048d0dd64ca.png
 
-    Regional flags · Melilla
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Banner of the Holy Roman Emperor with haloes (1430-1806).svg
+    David Liuzzo , eagle by N3MO
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7b35ec7eb3d8b7bc137cde06e42082ad951c27e06dc9554232a1540693163b65.webp
 
@@ -43329,6 +45454,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/7b384797356bdc71f3f1bdee65e0552d56a12232aa103a17542b4696de35a78a.jpg
+
+    Rembrandt Harmensz. van Rijn - Portret van een paar als oudtestamentische figuren, genaamd 'Het Joodse bruidje' - Google Art Project.jpg
+    Rembrandt
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren,_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/7b3dd787223a55e0cc9931d9993d8ef2f0d7b2c2e23d6a2ab1ab9ce91723203f.jpg
 
@@ -43364,6 +45497,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Kelly_Reichardt-4432.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7b5559444814f24a8ff999ecb96851d501ff73f96e8384b999f82bbd6c4c67a4.png
+
+    Drapeau fr département Ardennes.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Ardennes.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7b59e62633e4c42a3777cfdf6eb478ac64ac4614dfe164f0c5a9727bb65191ab.webp
 
@@ -43537,6 +45679,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/7bad8248a735a9f91d6750fa6452a836c1095f4827267a1ce7a930164edd1aeb.png
+
+    Flag of Iowa.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Iowa.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/7bb8cab7328dbe9503b025f7edd41d85fbf5077d0592ba186374bfdc2bdcc250.webp
 
     Notre-Dame de Paris, 4 October 2017.jpg
@@ -43636,6 +45786,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Reel-to-reel_recorder_tc-630.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7c0863de11db5d4ee2e5d2c31177033c5395b1fbfc2a369f7a48d7df3f0ac27c.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7c15bf7525c976e2b5b7fa413de1f9908dcf84474dca65af6704fd67625638a9.jpg
 
     Walt Whitman - George Collins Cox.jpg
@@ -43708,6 +45866,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ardbeg_Distillery%2C_Islay_-_geograph.org.uk_-_4150964.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7c35f09e4c6fa9f1b6c6ddb2d975ae3762f9e23bf1ebd40a5522a1f796628616.jpg
+
+    Marmota monax UL 04.jpg
+    Cephas
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Marmota_monax_UL_04.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/7c38f305d3ea2e1d5f77319602ef412f512784c8a9c7af3b3ebf9ea03cf3e587.webp
 
     Birthplaces and final resting places
@@ -43726,6 +45893,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Greece_Cape_Sounion_BW_2017-10-09_10-12-43.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7c3dc9a80be508b6b0b8435cb419c782477c10a5407260ea12873c975d5666a6.png
+
+    Bandeira de Boa Vista.svg
+    Own work
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Boa_Vista.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7c3edcfda178b7c2a800e523e10cfa895fe6d7fc187a86d5ea9012ebc8cbf13b.jpg
 
@@ -43761,6 +45936,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
+
+## media/7c4fe2b82af489fc9f1774d389179bdd0c473bcc18f0f027d273cc6d4fe769a9.png
+
+    CHE Thurgau Flag.svg
+    Original: Unknown author Vector: SpinnerLaserzthe2nd
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Thurgau_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7c52deb48738b860372c0da670d469f66202a413a652817163b2870da3d5772f.webp
 
@@ -44147,14 +46330,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mick_Hucknall_singing.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/7d19805ae1b61cd9d22e25ebbf8c4b303d4b51e265a9c1f609bf7baf9f0180ce.webp
-
-    Regional flags · Palencia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/7d1a4bc9c6397b64294b8eb3a0ce37ecd6b6392b1a081fc1c86f0d78ed1020fb.webp
 
     Michaela Conlin at Televerse 2025.jpg
@@ -44278,6 +46453,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/7d5290ec16932cd783e108ba4505463b5eff171ffe5320b928181995384e1f28.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7d540ba7795d35313c0fdba9c8a530c8afd8ca5f3b51782c3294b1399022691d.webp
 
     QuizReady study diagram
@@ -44322,6 +46505,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/7d70c5026569fea1f277786f3b457f9f2b31c1702c47f141593bfc4a7821c1ba.jpg
+
+    1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg
+    Ms Sarah Welch
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:1500-1200_BCE_Rigveda,_manuscript_page_sample_i,_Mandala_1,_Hymn_1_(Sukta_1),_Adhyaya_1,_lines_1.1.1_to_1.1.9,_Sanskrit,_Devanagari.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/7d71167528704b2a4d64b3f0dda8c560add35f2fb37b50955ba8922e097a40ab.webp
 
@@ -44518,6 +46710,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Claudia_Jessie_in_2024.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7df2817dcbc51061cbc993797a1a445751015677a41b2a07f7e2edac8beb289d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7df3110494bd36d96726a81aaabdd014b0d442c3a576c72126fce5ec02b0c74f.png
 
     Country silhouette
@@ -44535,14 +46735,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Ferrari_250_California_Spyder_SWB.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/7e0750635eb8e8a57b59361dc66e6ffeac87382edff758fdc0e0bed383a0b6d3.webp
-
-    City flags · Macapá
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/7e15b276bf9ec17589153bcfb17835705d26322a9e1482a9d92a00073b267f86.webp
 
@@ -44572,22 +46764,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/7e2a767c626e12c5dbc5e120b9efb774f52a70acdb958f301f2a0290bb14698a.webp
-
-    Regional flags · Cuenca
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/7e2e80b7725c75c6ccb4453135fe2440ad0f47fdf5ee743449385e1308b7919d.webp
-
-    City flags · Zug
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/7e32f92f1814962b8b4e3d5a767755e47d029ccc2c78ab421ecdae41fce842bd.webp
 
     QuizReady study diagram
@@ -44596,14 +46772,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/7e35eeb27fe3924ec1b5a6d495475fc6bd5383fefc497d0ad72964a68d10f186.webp
-
-    Regional flags · Gard
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/7e39e5dda797a0ef7e610fd95a2def73f9dfd52d721616ec76b3f005c509f3ea.jpg
 
@@ -44633,30 +46801,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/7e42830a7a82d0f70ad161888f276ae7f5bacf7840ffce69ed695b02c83cf2e8.webp
-
-    City flags · Porto Velho
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/7e5360e44c41e25d22bf7ac830041ef3b7c2228e3d3623758e035a6997332d5d.webp
-
-    City flags · Jordan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/7e544a12bc1a628d98a63fa311d01d1c770f95de075c781defa13e9ccab6fdb0.webp
-
-    Historical flags · Burma
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/7e69f366cd99097b4d85d87722f27d2e8422d540200528fedd60a0e8621eb18b.png
 
     Florida flag
@@ -44682,6 +46826,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Carolin_Marin.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7e6cf9a4d5d4a1a4def5f9d6e5ed5af00b5633aeb43df294749c27224b941e18.webp
+
+    Hardy - Tess d'Urbervilles, 1891 - 3657925F.jpg
+    Hardy, Thomas
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Hardy_-_Tess_d%27Urbervilles,_1891_-_3657925F.jpg
+    Converted to WebP.
+
+## media/7e82f9704597f40f0a448e8cbca9e987d70c42bed6f1312bc85fd2a2c96555f7.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/7e8408b38a26691feeea9c22ae32122b938bf692f9de1abd419195bd5dbd5d31.webp
 
@@ -44780,13 +46940,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dan-dan_noodles,_Shanghai.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/7eb79fe16d361f4b4db371f4a4c00f14dc0aacc9d78d1dd7009f94d69fbf3f20.webp
+## media/7ec2c6dd70defd8fc02ab77714f8c81e00f1e288d224fc172f9450bd7fd11d49.png
 
-    Historical flags · Syria
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Nara, Nara (no text).svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Nara,_Nara_(no_text).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7ed82f48657e9bc88ee6cd098d9c54b1deea10e49712110ddbfecd12f9e2b90f.jpg
 
@@ -44796,14 +46956,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Halterstandingshotarabianone.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/7ee1ca45abcf9e29650f02c11b60a8e0705c372bc7a5d0e27b31c3718a6552d5.webp
-
-    City flags · Cuba
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/7eecdd8204b0a458cd71ca6392d7eff96cbc75025c3ff82ac8dd9953b2218f2f.webp
 
@@ -44831,6 +46983,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Vespasian,_from_Naples,_c._AD_70,_Ny_Carlsberg_Glyptotek,_Copenhagen_(13646730625).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7eeef922d0ef27329e8da29277c8315b8d19d7ec60f476258ca27cfd079cc70c.png
+
+    Flag of Salt Lake City (2020).svg
+    Arianna Meinking and Elio Kennedy-Yoon
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Salt_Lake_City_(2020).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7eef3d1af4dd422d2e845f31f9b63b5b2498ec9dba944f385955612e5fa2b876.webp
 
@@ -44920,14 +47080,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:WendellPierce.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/7f23bf05d0f39d6aca3acc40d9fadebc524e5987f587191ae5051d0cfb5ad9ae.webp
-
-    City flags · Trogen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/7f2be571a324239302755a73e009b8bcec795427cdc7ea13182238f60e2f28ab.jpg
 
     Charlotte Cooper.jpg
@@ -44961,6 +47113,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/7f4b31f5847bf1852f62bff799f1c338f2f1279806a988bb3fba692e88fcb0f6.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/7f4c4d590303c069c2b0eea9c1d343f47cba8cd38313a4bce5de55dcb250e109.png
 
@@ -45040,6 +47200,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Praia.svg
     Wikimedia thumbnail as supplied.
 
+## media/7fa96e95d1f32f9327c13f1a1115e76fd28deeac65548d5a6ee5e431a7335bbe.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/7faa3d81f10d30aabeaadba42bc8f0e92e4688072cd7ed49f937c6aa514ea33b.png
 
     City locator
@@ -45049,13 +47217,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/7fb060dbc66befadaeabc29abfc0d244b9412f32f07d944265c6f3041be87ba6.webp
+## media/7fb8226e225490088a0e428b63eab7cd8b7522d6a0fb5fe390f3f3eeedb5b13e.png
 
-    Regional flags · Veracruz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Illinois.svg
+    Denelson83
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/7fb9ebe0cec77645e01ebf5b33198645f89c8363d43cbd340bc9e75b64202ab9.webp
 
@@ -45082,6 +47250,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Saarland.svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/7fc9cb4782d98af46cee2001ed98d9269b8e02844ec534230c07a7972b847f3d.jpg
+
+    Michelangelo - Creation of Adam (cropped).jpg
+    Michelangelo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/7fcd9436c00a2d9dcf78e52674db42f263bb0b5983bdde4683e1ad5df9236c74.webp
 
@@ -45117,6 +47293,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou%2C_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7fe3b88d4499c9c2b898b782ae6d0e2b4ba17372de08a696e2b9a3ece17f8b2e.png
+
+    Proposition de drapeau pour le Var.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Proposition_de_drapeau_pour_le_Var.svg
+    Wikimedia thumbnail as supplied.
+
+## media/7fea65c2fca2e08a084433fd34dcd12d105e40339a9b8228e3d7a4dfb5d6590a.png
+
+    Bandera de la provincia de Zaragoza.svg
+    David Ll L
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_la_provincia_de_Zaragoza.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/7feaa6a40b13a36aa76b8fa11058653365f1da01426f3ff139aa99629dffa0dd.webp
 
@@ -45206,6 +47400,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/8017ad93916763266bba2e306bac410e8ad5d5f6b35d127b77eff23b49a3f8be.png
+
+    Flag of Mauritania.svg
+    See File history below for details.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/8021623d4102f3a5a7724597d78a2a5ccacc069dcee8afe7bd017a4c32aec6f1.jpg
 
@@ -45314,13 +47516,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Red_Squirrel_Tracks_in_Snow.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/8069167acbadb4191ada63372336e7c1dd1b0e3e55658581943c2580d1958ed1.webp
+## media/8074be2801e672dcfb433c22b2323db8f90f3de6746eeb8afb9cf873660c10b7.png
 
-    City flags · Yokohama
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/80751abb252e284e03c3614bc17f1c76377fb75912676a51b124b06b3ee94b53.png
 
@@ -45339,6 +47541,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/807ed99eae4a678be9286b82d562c108e40d5bc7a3a768a1c397edec256a7143.jpg
+
+    06-10-06smile.jpg
+    dozenist
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:06-10-06smile.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/80823f8a9151cae0a4adeef271fcbbeea4d5093be230142ae1184a0e51b38e64.webp
 
@@ -45384,6 +47595,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Paddy_Considine_(52921672397).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/80a09be3105449b27f71b9aa68ad2ca548d88889e57db2949282b68f33a9cb29.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/80a4019c6d7c357e9bf8044716f064af3619e48f15faf68654f596deab49eda0.jpg
 
     Strips, schrijvers, kernwapens, Briggs, Raymond, Bestanddeelnr 932-5852 (cropped).jpg
@@ -45392,6 +47611,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Strips%2C_schrijvers%2C_kernwapens%2C_Briggs%2C_Raymond%2C_Bestanddeelnr_932-5852_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/80a5fd232ad698df2aa36b86a6e57bef858cdc7268cd051aaa9788a7c9e28f98.jpg
+
+    Diego Velázquez - Rokeby Venus.jpg
+    Diego Velázquez
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Rokeby_Venus.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/80a61b484f4b336fcbd713d616391ecc8e2764b1bde6afd9ca2d86c6314f2e33.jpg
 
@@ -45523,6 +47750,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/812a8bb1b87892d8caba27f75da60c4986b0842ac275cb00dca300464be7c125.png
+
+    Flag of Nagasaki, Nagasaki.svg
+    Alex Tora
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Nagasaki,_Nagasaki.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/812fed0efab7ce9556909b580665d7939c9d9c27cbd0e6f9973aa40bf7b19734.jpg
 
     Jennifer Lawrence, Cannes Film Festival 2025.jpg
@@ -45575,6 +47810,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/81632125771ff5134014715f28f46105d5d847cc4333418d7074b23f1b60e360.jpg
+
+    Holstens.jpg
+    Bbsrock
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Holstens.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/81639fbcdfbf0fed52d6e4cc23670ef73c2fcd166863a862b6394d2b8023e8c2.png
 
@@ -45667,6 +47911,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aufbau_Principle-en.svg
     Full frame resized and re-encoded by QuizReady.
 
+## media/8198a320bed1810292c5cc0af357f0eaac832baed65fa0a548fcfaf71391f7b2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/8198ea9cd7878e39152a277a560f72f6f1a04aad3f4edaf4934a875e5acf836a.webp
 
     Ethernet connector.webp
@@ -45748,6 +48000,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Olympische_dag_in_Amsterdam._Fanny_Blankers-Koen%2C_Bestanddeelnr_903-4520.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/81c5d293f0ba0bcd8c4748356b079af7a469d422126193c3f38dbdad7c9eacf3.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/81ca8bace9c5c1f3256153c2579321e9b5ea8d7422d2f2166833673561b0d42e.jpg
 
     Cóctel Negroni Campari.jpg
@@ -45817,14 +48077,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Thomas_Brodie-Sangster_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/81f76029589b962f474d6ee06e835c66a47fc3b5786f3a05f9f8a1e9b1a0b4c8.webp
-
-    City flags · Matsuyama
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/81fd592a923a5207d872be2dca239671dae2b06c45ffb45901a0d0b6d7f1b8e3.jpg
 
     Nas (52380600682) (cropped).jpg
@@ -45887,6 +48139,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Saltram_House_(7279963028).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/823545c702079380edac3f0cb7d1dc2d1873dc2235acf7641c32ed3e3315588a.jpg
+
+    Kings Cross - London Kings Cross railway station - 20240915121948.jpg
+    The wub
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Kings_Cross_-_London_Kings_Cross_railway_station_-_20240915121948.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/82389a4b8a183cd38eff73c78995578da742d13a0c809bd83ea54ccde116b880.webp
 
     Character colour palettes · Buzz Lightyear
@@ -45940,14 +48201,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Roald_Dahl_(1982).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/8262c50ff9dc642e37c51e3e4dc666c606d201e69d62482518d31a6d18d2a1f4.webp
-
-    Regional flags · Alpes-Maritimes
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8268da7cb21ceeacb507776b0fe5ab880678004ee31fe971e4eff2663e2ed3eb.jpg
 
     Spice Girls in Toronto, Ontario.jpg
@@ -45981,6 +48234,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/827be2181387d70a1cbfb58020186140a55683850380f71718fa06cc264d8c3b.png
+
+    Drapeau fr département Oise.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Oise.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/827daf73031b37579f35cacacf091e2f562dd9fbf7a18dded98b05d5f16a60ea.webp
 
@@ -46087,13 +48349,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Terrence_Malick.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/82c0516646ccb8610e5baab20a74ed5b5793112337d87bedfa84bb1ae1bd4eab.webp
+## media/82bfacc057cf67b8ff8a0b394d07453dcd1b6e0a4321b8dfc4d36cd930aa9e99.png
 
-    City flags · Kazakhstan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/82c36274893a10d7feca1305f6db01f40301ab2f5c67eed75d9c1ccb87deeff9.webp
 
@@ -46157,14 +48419,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Christmas_Vigil_Lalibela.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/831967482ac78f3939ff6a904bdbe4d575ae8d511e59c14aca6c981fdb4170a4.webp
-
-    City flags · Kōchi
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/831cfbc2ab54d30f0c27391377e464e5fdefd0db60d40f468bb66d7325f21967.webp
 
     Cities from space
@@ -46193,6 +48447,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Pink_Fairy_Armadillo_(Chlamyphorus_truncatus).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/83231c48bad3769c9c5444b3724581eb6f7ec5028ba35b98d4c4e51b4fc766a2.png
+
+    Flag of Iraq (1924–1959).svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Iraq_(1924%E2%80%931959).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/8324eff83ab848cc745402c0e939be0d72e540eb211e0fcd62e8861dc18c4526.webp
 
     Eric Stoltz-2009 cropped.jpg
@@ -46201,6 +48463,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Eric_Stoltz-2009_cropped.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/83271cab7b50dc87eb11ed3e415bbf36634e40a9d05efd069b8c182ba3910dfa.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/832b44d5b4cb586b00785ae0ec3551d2a3b8e56dde5bf58f8869780589c2817d.jpg
 
@@ -46274,6 +48544,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Teidepumice.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/83475a17490c2563072115e7752b13849a3d26fdbcc60d5a00b0eaec3fc31915.png
+
+    Drapeau Saint-Brieuc.svg
+    Morx
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_Saint-Brieuc.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/8347d50a6a754ffe03166f033a4ad8263e23822a7f4d10866004a05a36b01b5f.png
 
     Joseph Conrad-remastered to black and white.png
@@ -46307,6 +48586,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Harold_Perrineau%2C_Constantine%2C_2014_Comic_Con_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/834fdcc207a9b991261520c82ed11bcb9634e023b4930b5985e3d82450ea32b5.jpg
+
+    El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg
+    Francisco Goya
+    Public domain
+    https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg
+    Commons preview, unchanged. For identification only.
+
+## media/8351a6f7df5b4d29363ea415346608e548dc644b4dcd9e7dbe056e93be97f24c.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/835807c4a2f55a8c7880f80e99aa8ce5a84a811f4d68c3bafc9c4d3ccd18a880.png
 
     QuizReady study diagram
@@ -46332,6 +48627,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Colm_Meaney_(29865699455).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/8361ea624a1acf0d3bd5ccdf5dc0fbba61ee468495aadce38502b926b6580c76.jpg
+
+    CrownBohemia2.jpg
+    K. Pacovsky
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:CrownBohemia2.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/836bf72be71da84ff8bb1305447f03c94e51e70277becb790233c3e182c5c8aa.jpg
 
@@ -46377,14 +48681,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/hydra/
     Resized and re-encoded for study, CC BY 4.0.
 
-## media/838440512ee6892f6a5f47d5821ac9047c73befc014586b0af9ae3eca5d77b28.webp
-
-    City flags · Santander
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8384df38b95ed822b3ec8a9884711bf2c985e6a916d2a28480fef6bc0ed29967.jpg
 
     Track and field stadium.jpg
@@ -46403,6 +48699,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Jason_Flemyng_MCM_Primeval_Panel_DSC_1502_(8980775116)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/838e03f6ffcb7193bf5574eacede8850f6b19954cd43c6d1274aa13ab5b91b3e.webp
+
+    Greatexpectations vol1.jpg
+    Chapman & Hall
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Greatexpectations_vol1.jpg
+    Converted to WebP.
 
 ## media/8395709a362e3001e1907c64acf5f2545bff7600f6a1bcdcb688d0f9cb357c45.webp
 
@@ -46485,6 +48789,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/83c9bddb4811b1190a0e3a605a4f1a1932e2695abdfea5bd6bc66bcff7f2b116.png
+
+    Champagne Ardenne flag.svg
+    User:Bobarino
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Champagne_Ardenne_flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/83cc0949e71b530151fe65c039dc4837cbb264a7ffbd4e6bc1d35227ef2a233e.jpg
 
     Jean-Léon Gérôme - Diogenes - Walters 37131.jpg
@@ -46492,6 +48804,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/83e772d19bb0bd5b282ec9f7baae20638c3810f93fd14436511f2fccc2d6885c.jpg
+
+    Grünmalz.jpg
+    Peter Schill
+    CC BY-SA 2.0 de
+    https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Gr%C3%BCnmalz.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/83ea75b59dff85037d726d2e83a7568e7d992b33c494f54149de9675f8b8dd3a.jpg
 
@@ -46510,6 +48831,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Station_schilthorn_dji_0255_webalbum_print.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/83ecbb5a1a32d121c8c88e66156c4fc7cc51cd0a637a642180eeb6f85ea0465e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/83ee8e448aefcd11ea5ae25f8f9644a687ae1c6934af705c2145b908462fc08c.webp
 
     Antlia (Annotated)
@@ -46519,6 +48848,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/antlia-ann/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/83f95ebc019d529bcb608d6b1e3210f4f394123f843fa95c864f4cd47fb2f786.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/840019d53b7f9dad8d7ff3c1a5b8d323de311d6f1b24d9798957e6ff70a55672.jpg
 
@@ -46781,14 +49118,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Risalamande%2C_a_Danish_Christmas_dessert.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/84a8d20ff16a3bfffe912ac9cb0e8e18769f6b4fbe10c9bdd9d77d6d8f5aa0ba.webp
-
-    City flags · Altdorf
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/84b04882ee125da854ae2058306cc60c560f2d014206a1ca0e453242d5799b95.jpg
 
     Melbourne skyline sor.jpg
@@ -46835,6 +49164,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/84c17a2495487bb8959a3b53eec6630b19b319ffca84500c71399581005468ff.png
+
+    Flag of Frankfort, Kentucky.svg
+    City of Frankfort
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Frankfort,_Kentucky.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/84c7b1db128fb035fce80da5379719ab1f820935cfac5b392a2f2734b318f72b.webp
 
     Glasto24 2806 300624 (2 of 382) (53837926858) (cropped).jpg
@@ -46843,6 +49180,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Glasto24_2806_300624_(2_of_382)_(53837926858)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/84c93c746dfa8f7140c9f1e3297db61f5c76e1590ae9eba84cb8a20ac2f56e3b.png
+
+    Flag of Springfield, Illinois.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Springfield,_Illinois.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/84d66d23dcf208e7f76639d4010eda9464c634b5fbb47bf638b6488004edcfa2.webp
 
@@ -46915,6 +49260,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/84f809ccd11e966e54a0ba12ed991f1bbbb24bbd68217236cb7c72c50c04b8da.png
+
+    Trilobita Diversity.png
+    PaleoNeolitic (montage creator)
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Trilobita_Diversity.png
+    Commons preview, unchanged. Same licence applies.
 
 ## media/84fae4bd189dc0776a393cc93d0bc3dc1703cc38781cc88c043e1221f0d849d9.webp
 
@@ -47050,6 +49404,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/855ab200ede17f3486f3944df68fde7a715aeaf8518a2d805856f41bbb6c6d89.webp
+
+    Pinocchio.jpg
+    Enrico Mazzanti (1852-1910)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Pinocchio.jpg
+    Converted to WebP.
+
 ## media/856041114563a49b6c3f58957f5dbe78df63522dc52ac8c67985c68dc20c8e9e.webp
 
     Agüero in 2018.jpg
@@ -47085,6 +49447,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Golfball.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/856db38ed5ffae3d06736c3d949b92bc6d3fe98874b00f7198e2abfae5754f70.png
+
+    Flag of Kochi, Kochi.svg
+    Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kochi,_Kochi.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/85741288df7a8c7d50a8f1c8ad9c40f7ac183a390c05847e74017f02395365ae.webp
 
@@ -47150,6 +49520,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/85a7a0f147bfb9b694b1d57404ac299bce314183ccf969c9c2b7a0edd7087e49.webp
+
+    Iliad1660Frontis.jpg
+    Homer, Hollar
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Iliad1660Frontis.jpg
+    Converted to WebP.
 
 ## media/85afffb4888f590dc41007da21e5d20a582dd231f83182362089fff90c4a938c.webp
 
@@ -47249,14 +49627,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/85eaba620880101e7c96418ee7d19c8552cdf44be3924bc891eb607707daa7a4.webp
-
-    Regional flags · Orne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/85eac25b5fd65721e2da5b7b182cbde94e76d9d6f44bfefc8b18b8c87c30e727.jpg
 
     Altar Dom Greifswald.JPG
@@ -47265,6 +49635,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Altar_Dom_Greifswald.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/85f5c55b0b686e1e2c538d91c9f8779d9d2171a8fa9b406a2b386c9dcc589fe8.jpg
+
+    U.S. Army, British and Italian paratroopers Pordenone, Italy 191203-A-JM436-0590C.jpg
+    U.S. Army Photo by Paolo Bovo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:U.S._Army,_British_and_Italian_paratroopers_Pordenone,_Italy_191203-A-JM436-0590C.jpg
+    Commons preview, unchanged.
 
 ## media/85ffb9fcc1ff87e1560bd0c528dafa4480c2c8a9c17fd2ed7a4c06786d942cea.webp
 
@@ -47310,14 +49688,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Martin_Clunes.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/8622e95f2c6dd4b033d1d39c5cd55f9eea16838d0f536e342092ec84af8fec30.webp
-
-    Regional flags · Extremadura
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8626ff949b0a97f9bf1dfbb28ff5401fe095cf35e719403c2d58cd60583daf6f.webp
 
     Nasi Lemak dengan Chili Nasi Lemak dan Sotong Pedas, di Penang Summer Restaurant.jpg
@@ -47343,6 +49713,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/86330108102170a0d588d2b4ce0530aac1d3d04cfa2ad8827c509c2d037a9a9b.jpg
+
+    Panorama Belgrad.jpg
+    ZlatanJovanovic
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/863bcff7bec5fef7c06d2b5780f1f90718f2b316cbeb761b7e4767ea545542d0.png
 
@@ -47414,13 +49793,32 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Metro_station_entrance_(%C3%A9dicule_Guimard)_Porte_Dauphine_Paris_16e_001.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/868197121d5669d00f62672ca046130cd3192dec8b054c55c4293b7531dbb177.webp
+## media/866f2aac8a6ffcca83b141df976ded9fed8f46169b7ab59ffbea0b4819c36714.png
 
-    City flags · Mainz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Somme.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Somme.svg
+    Wikimedia thumbnail as supplied.
+
+## media/867ad6eeff4c974fbe7c7ceafb94f939f28da66bb977d2f77e7643f7dbf0e65a.png
+
+    Internet2.svg
+    Modified from: Kulandru mor Reference: Fabio Lanari Modifications: Auguel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Internet2.svg
+    Commons preview, unchanged. Same licence applies.
+
+## media/868232ba090cfcd334fbceacf2b4d4eed2abd12341f1734b3528711f1b325080.png
+
+    Bandera valladolid.svg
+    Chabacano . Castles: Drini
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_valladolid.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/868290ac902df9ac72f9257a0739fd126c69394b6d3df2f851fdea32d6af1701.png
 
@@ -47502,21 +49900,21 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies_at_night%2C_May_2017.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/869ef1deb393bd49a399c5e6dc66312973f568946645ea163615687097c9bcee.webp
+## media/86ab1db0aaf9dec38a28e1a1c6b4bf6bd758ffa6f120e69233d9d60fdc43b0dd.webp
 
-    Regional flags · Jaén
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Jekyll and Hyde Title.jpg
+    Robert Louis Stevenson
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jekyll_and_Hyde_Title.jpg
+    Converted to WebP.
 
-## media/86a7a72b64cd6bbbbb9f1286af7a7179b876ca376ad269a8665e1461e1bdff2a.webp
+## media/86ade7217e9c09655b993ec008843f3866714a19916fecc40f34b6cdcb12b4b0.jpg
 
-    Regional flags · Mayotte
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg
+    Rembrandt
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/86b9b63f9093f0ce96a495d0ab5fdd31e9bdee255838fed08b06494cccefa512.webp
 
@@ -47526,14 +49924,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:David_Strathairn_2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/86c879959f76aa60ee3355114e0d3760bbbc869c504edef9bb62f5e47b551c67.webp
-
-    Regional flags · Haute-Garonne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/86cc13ebc10735336dbddf13e540a458f426dcc4a1c190f963fe026b0f50fbd6.webp
 
@@ -47635,6 +50025,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Americium_microscope.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/8710ea76f645167b80db01e38485f958a4649f7e623938aeeb4925c8b1f6ca81.png
+
+    Bandera de la provincia de Toledo.svg
+    Asqueladd
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_la_provincia_de_Toledo.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/8717477443b86e4f87d73e785ec9516879941fddc1153693ac837fb8ca3d33d3.png
 
     Flag of Topeka, Kansas.svg
@@ -47696,6 +50095,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/87265edf3359b6ad209cd0835b3c27ed9d93b819b4631fb46726064fc0cbcec1.webp
+
+    Boccaccio - Decameron, MCCCCLXXXXII ad di XX de giugno - 3852856 Scan00015.tif
+    Boccaccio, Giovanni
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Boccaccio_-_Decameron,_MCCCCLXXXXII_ad_di_XX_de_giugno_-_3852856_Scan00015.tif
+    Converted to WebP.
+
 ## media/8726d781a2f83c5b1d8e413576a153c2ea81ef8ed83081d09a510fb50780b47b.jpg
 
     Bianco Sardo Granit mit polierter Oberfläche.jpg
@@ -47732,6 +50139,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be%2C15.365.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/874aca5f04ce977e887215597353b5b4f30b079e81bff4f139f0c52368db3f3b.jpg
+
+    Melomakarona.jpg
+    The original uploader was Kalambaki2 at English Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Melomakarona.jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/874d5100d769494cf088f42f3836782c1f5ec7345c08aa57f33e8c84dba90898.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/874d997c86de46fd444b5145654c61ef9ce7a8b98047910cacbbaa9a5f0f9a48.webp
 
@@ -47851,6 +50275,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MichaelCrichton_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/87a984978936efd5146105aa69d8a2e2edd70a160524b77b792a2f199bf41001.webp
+
+    Dracula - Front Cover 1919 Edition.jpg
+    Edgar Alfred Holloway
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Dracula_-_Front_Cover_1919_Edition.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/87abb9c9242f4d3a2aca5beeee4582392b7091b042be68ec70f63bc37d92f20a.jpg
 
     Traitement baquet.jpg
@@ -47894,13 +50326,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bjork_Orkestral_Paris_(cropped).png
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/8801524d78fca177bd4d97df1f0baed3f26ac9d396da463e535f42440fdfa0d7.webp
+## media/87fd537f7305493b7305b77a9d1997ca54068b28b9979061d3833880bac97ec5.webp
 
-    City flags · Lugo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Hester and Arthur Dimmesdale, Hugh Thomson - Scarlet Letter illustration.jpg
+    Hugh Thomson
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Hester_and_Arthur_Dimmesdale,_Hugh_Thomson_-_Scarlet_Letter_illustration.jpg
+    Converted to WebP.
 
 ## media/8801c5ef006307d7aef528510bd0ea5ef44630a79dd7f2dd3644a5b480bf6d38.jpg
 
@@ -47964,22 +50396,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Matt_Berry_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/883ac370a557a45fb7afb6431a236dc4e57c3ebffbd36907dfe82ec9ce9bed96.webp
+## media/883e742d92347243488a0ccfd409162faebff8551955e07ee4ed8e28b8113bb1.jpg
 
-    City flags · Pierre
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/883ea70b58212c1230ca93ba99e037b57862f927f1274095f752cec0927bfdd4.jpg
-
-    Fleet Foxes Coachella 2.jpg
-    Fred von Lohmann
+    Festivus Pole.jpg
+    Matthew Keefe
     CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Fleet_Foxes_Coachella_2.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Festivus_Pole.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/8842175972079fe1e21c80e97991375b30c20c2da5401b1b6cc7311cc0276d33.png
 
@@ -48078,6 +50502,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Haltern_am_See%2C_Sythen%2C_Werkzeughalle_der_Quarzwerke_--_2015_--_4452.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/88817c5510d29d232fcd7722faaae02d9c95a0007b878be26526f9205af2d3ee.jpg
+
+    William Howard Taft by Pach Brothers (3x4 ropped) (cropped).jpg
+    Pach Brothers, restored by Adam Cuerden
+    Public domain
+    https://commons.wikimedia.org/wiki/File:William_Howard_Taft_by_Pach_Brothers_(3x4_ropped)_(cropped).jpg
+    Commons preview, unchanged.
+
 ## media/88838f70f4f2d7e721169e138318885876a9958e7f9ffa4d97fc0dbeb18b9179.png
 
     Flag of Sungei Ujong.svg
@@ -48094,6 +50526,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/8887ee9e3911ba5911d52a2cad165c0be71fdbce756667077dff7e924f5af707.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/8894a9e4b5d68cd2034d087da6042279ddac10b06a3dfb418855017d2f2d3464.jpg
 
@@ -48120,6 +50560,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Jonathan_Ames_(33906702118)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/88a6bef1522bcd008df362ec517608bb496fa4c0407f06339cbf05890e1108ec.png
+
+    Dalarnas landskapsflagga.png
+    Ooland123
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Dalarnas_landskapsflagga.png
+    Wikimedia thumbnail as supplied.
 
 ## media/88ac0a97ef0d593c43cd17242cacec5679e9a1165cc70415f479c48a67308eda.webp
 
@@ -48192,6 +50641,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/88dff3386dccf3ba6c809c1a740a52cc962ad6f76c9e664bc42a7442be1bc25c.png
+
+    Flag of Rhodesia and Nyasaland (1953–1963).svg
+    Unknown Unknown , vector version by Lupin , Greentubing , Fenn-O-maniC and NikNaks
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Rhodesia_and_Nyasaland_(1953%E2%80%931963).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/88e795ae016a7db79087f6bf3af9570b04a2d2440e3876b622f6735e4c3406bb.png
 
     Massachusetts flag
@@ -48208,14 +50665,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Goyas_2024_-_Aitana_S%C3%A1nchez-Gij%C3%B3n_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/88eab8c1e1209b1d5b0ddec4f2c68a698dd52f7030fc44b0926d9a8f1cd5f8f8.webp
-
-    City flags · Okayama
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/8902fa18f9bf74de2bce17e254165c34acd1236e2a2a02983dc3e508dae014c5.webp
 
@@ -48252,6 +50701,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.5/
     https://commons.wikimedia.org/wiki/File:Apis_mellifera_carnica_worker_hive_entrance_3.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/891de1185af9a58e1dd1acfd7f3791b277fdd82e8db1999847dc0a508e281f99.jpg
+
+    Anthony Hope Hawkins by Alfred Ellis & Walery.jpg
+    Alfred Ellis & Walery, British (active mid- to late-19th century)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Anthony_Hope_Hawkins_by_Alfred_Ellis_%26_Walery.jpg
+    Commons preview, unchanged.
 
 ## media/891eda39bfc7c7d3abbbb631129231794ffae1fd13c26d741afb22521a5c01d1.webp
 
@@ -48340,6 +50797,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jerseys_of_Zamorano.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/896fc503b3dffcfe4934635ccfefc5cf68a2a02a55266d0f90fad405919ccdeb.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/89769b5634acc60d5f9b492453a9777ef264825ccb518fb73833b4ee18ca0123.png
+
+    Bandera de León.svg
+    jgaray
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Le%C3%B3n.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/897a4ffcac9a3b94378db1e58d6947785cb4ca73da03cd2dc15c9752bcd49dca.webp
 
     Birthplaces and final resting places
@@ -48366,14 +50839,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Damson_Idris_Attends_Snowfall_Screening_In_Chicago_On_Alexus_Renee%27s_Celebrity_Myxer.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/899b8b4c2d2d027a02b5d1ad7c85521c101e03e056166ad1be29f5527629b33a.webp
-
-    City flags · Rio Branco
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/899d6f28f722668e109d3c8de32f7394d740507c073ddaae51c30b741cb6e0d8.webp
 
@@ -48409,6 +50874,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/89ad2df296631e0042f289dd3adaa7a8c54c920b936eeab0ea109b7d5146c547.png
+
+    Flag of Saint Paul, Minnesota.svg
+    Dyfsunctional
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Paul,_Minnesota.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/89b7cafe6a2aeb167d3fe87889a8782fc0600908970189c8bd7add296a2df4f5.jpg
 
@@ -48499,14 +50972,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Vga-cable.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/89df8e3abae646bfef808aff598037332090a37d317eb1163e1d4c6b7d02aaf2.webp
-
-    City flags · Erfurt
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/89e4c4720f0bfb32c76262da156ad71804907a4d30313c7000f359ac55c32ebc.jpg
 
@@ -48606,14 +51071,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Iago%2C_Study_from_an_Italian%2C_by_Julia_Margaret_Cameron.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/8a26fcc8e2b2bc2baa8fb37af921e3586c9d9858e0d8e12044081fb700f228f9.webp
-
-    City flags · Bellinzona
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8a2970cfa434a3519b2cb59cd8e655666faa192b00746544aed549e282e2c16a.webp
 
     Birthplace locator
@@ -48667,6 +51124,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/8a4d9d2de08b2bbc2e41a4e912c1a0312fe45e80e458df4e65696c5247bfb92e.jpg
+
+    Piet Mondriaan.jpg
+    AnonymousUnknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Piet_Mondriaan.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/8a4ffab8c30c7b16ba2f98d69078ec46eb7115fe1bb6f8bfbcbd4e411dc826ee.jpg
 
     Yvonne Orji (cropped).jpg
@@ -48695,14 +51160,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Paul_Verhoeven_Berlinale_2017.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/8a5c2706fbb896e028be33acdf867cdeaa6bba999e9e84224ec1e433561b5e76.webp
-
-    Regional flags · St. Gallen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8a675bdb40a13e34ca40e2de59d3e4de206afa6a37ebfe04311fd1c59f4c1da3.png
 
     Xbox-Console-wDuke-L.png
@@ -48710,6 +51167,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png
     Wikimedia thumbnail as supplied.
+
+## media/8a6b122aefafce2b859ec646f84e0e9bfa6c03f23fcc3255a624aa01f15c4a45.jpg
+
+    Reliant Astrodome in January 2014.jpg
+    EricEnfermero
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Reliant_Astrodome_in_January_2014.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/8a759c4fa1d8a9a1b4d20197cab8fc3094d224e539ad3859ec81474dad8ec1de.webp
 
@@ -48771,6 +51237,23 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Whistlejacket_by_George_Stubbs_edit.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/8aa165e506520cc9a9c489080dc083e10bdea8d1b88c36df8979e1b034e52e4e.png
+
+    Proposition de drapeau fr département Bouches-du-Rhône.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Proposition_de_drapeau_fr_d%C3%A9partement_Bouches-du-Rh%C3%B4ne.svg
+    Wikimedia thumbnail as supplied.
+
+## media/8aa800aa4b45cd541f17db7587a1c0b73a3757997c19d6cdfe742052fa3913af.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/8aac06fc6f5d71924897d547036873f122317aca1f1bc0c59a68b3a590e9885d.webp
 
@@ -48840,6 +51323,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Janeane_Garofalo_2026_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/8acd4875a036e06a771a577a81cce4f7b526ab9a1d4e5471ead2ac6dd6626eb1.jpg
+
+    GT40 at Goodwood.jpg
+    edvvc from London, UK
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:GT40_at_Goodwood.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/8adf003c124cab9b8041be8e73066ea0c578b0aeb67bcf72be30f90a49f1b3de.webp
 
     QuizReady study diagram
@@ -48883,13 +51375,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Maine.svg
     Wikimedia thumbnail as supplied.
 
-## media/8afa788fe638f1c585e4f57110f42214b8ae14d5c0e4b89f38e6307eb0cb9c58.webp
+## media/8afab8a3cfa6d78003005062e0815f339b262cfaa891c9b90292ce29da0635a5.png
 
-    Regional flags · Brighton and Hove
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Chuquisaca & Sucre.svg
+    Ningyou Derivative work: Janitoalevic
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Chuquisaca_%26_Sucre.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/8b0fc67566ccded28099b1bb630f0bc1593763da50dbba6443632d2ce6737833.webp
 
@@ -48908,6 +51400,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/8b1f4f8cf04f2afce2bc39158100cb15007c08fa159a44420a5075786b319ac0.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/8b256f44db6ba6b163cad3b38bb18b4ecd58c4377f13823360739d33e69dea12.webp
 
@@ -48963,6 +51463,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/8b4bd3fe2c12166577fcbd3538d8fe889dcaf055cf7b7ee3c98053a471b58e83.png
+
+    Bandera de la ciudad de Burgos (España).svg
+    Ulaidh ( Taller de Heráldica y Vexilología in the Spanish Wikipedia )
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_la_ciudad_de_Burgos_(Espa%C3%B1a).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/8b4fe4424d7c482302170a68b18a03f2ad3eda6d45f523d0b3b9b2c2add5fd45.jpg
 
     McCaig's Tower.jpg
@@ -49006,6 +51515,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Camiseta_Blooming.JPG
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/8b65d237d28038ef58b76084b9f98c2e95cfdc859d5bb02bb2205f7ba4d77c8b.webp
+
+    Hongloumeng2.jpg
+    Xu Baozhuan (1810–1873)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Hongloumeng2.jpg
+    Converted to WebP.
+
 ## media/8b682475863e66748aba06f9b57c8db5b44e42abcf0e16fb4cc5d25c6fbcba2b.jpg
 
     Zombiecocktail.jpg
@@ -49024,6 +51541,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/8b6c698b4e073068bbc1178175c010856925b5337cf54dd020791545294fd210.webp
+
+    Lippincott doriangray.jpg
+    Unknown artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Lippincott_doriangray.jpg
+    Converted to WebP.
 
 ## media/8b6ccd7aa16eb46b760ee86fe3ce44121100ab88eb93f08dcd7e17ac2644c14d.jpg
 
@@ -49131,6 +51656,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/8ba0524837c088cc203d80388e17f39c42555d56441addea4ff8a2c84a878c1a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/8ba1d5564791473e1b0f27311d477f915bc68d3b807ce691f4c01c3c04308292.webp
 
     QuizReady study diagram
@@ -49237,14 +51770,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/8bd94877b72bbcadeb8e756072fd879db4b080fb713020d8dfe3d4927efe04e9.webp
-
-    City flags · Libya
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8bd978ee20158e0d02ee14a50ec32240fa6e80a065171868738cef1482ae364c.png
 
     Venezuela flag
@@ -49272,6 +51797,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:%D7%A7%D7%A8%D7%A0%D7%99_%D7%97%D7%99%D7%98%D7%99%D7%9F.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/8bdf067fc1d3bc0aa824ed8fd66978351fb4c0384a4a30fa5c74e2e57c8cdcd2.jpg
+
+    Uppercut4.jpg
+    Alain Delmas (France)
+    CC BY-SA 2.5
+    https://creativecommons.org/licenses/by-sa/2.5
+    https://commons.wikimedia.org/wiki/File:Uppercut4.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/8be438e4924eb583623b101b0436d590a8ba8668de63b3e89dd57ba0c850ee65.webp
 
     Rhea Perlman (1988) - cropped.jpg
@@ -49290,6 +51824,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/8bf1299df8ca428dce5fb382e755928b4e5813bd6b28d537543886bc1cdf8771.jpg
+
+    중화전의 낮.jpg
+    Eunmi Park
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/8bf922f16b4380fc654d26726bddb59f1926509cb156bc2bda8e867ded7eccc7.webp
 
@@ -49329,14 +51872,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dioniso_scopre_arianna%2C_da_casa_dei_capitelli_colorati_a_pompei%2C_9278_(cropped).JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/8c075184ee890b127a722edec90de64bc6209e44a0b10e3e95f20ec7869c06dd.webp
-
-    City flags · Kingston
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8c07666cb0941b0d63e27eb1fe20f5ecb40eb7d73690a4e1b240623ea036bc49.jpg
 
     HDMI-Connector.jpg
@@ -49353,14 +51888,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Joel_Kinnaman_(28494159712)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/8c09ec677bfef510d2e23922f4f6387ff3efb0048dfc9af7c865938f728c977d.webp
-
-    City flags · Regina
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/8c0bcdbceef80736944721cf15eaeb069bac964815fe6ba7921bb7e355aa182c.webp
 
@@ -49407,6 +51934,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/8c3bb6ed30ad19583b7323a55e8ca4380f59df50ea4316fbd4d583300a88ff97.jpg
+
+    Lambeau Field in December 2016 during a game versus the Seattle Seahawks.jpg
+    Mtyson84
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Lambeau_Field_in_December_2016_during_a_game_versus_the_Seattle_Seahawks.jpg
+    Commons preview, unchanged.
 
 ## media/8c3d1773ca847732edef212c0e6a736258c4e89a6a42bfa96cce1302eb771971.webp
 
@@ -49481,6 +52017,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Cynthia_Erivo_-_Wicked-FYC-2_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/8c88e52bcc991f529428d5e1eb8fed28806283078e5eb2eaa467c712e93e05c5.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/8c9220b76890123386d0fbd6d2ef1a3c72abfab6316549c849795a54725df82c.webp
 
     World capitals
@@ -49500,13 +52044,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/8ca8c27123454ce9d8cb44dbf5db7dc175f2af0ee300b6e98ecb74ffbb1d4b45.webp
+## media/8cb18cfb09f02647adb3eeadc88bd3ee81b3fe35a08f73fc2ea7ea0b58104fe5.png
 
-    Regional flags · Iowa
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Toyama, Toyama.svg
+    Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Toyama,_Toyama.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/8cb5e0effe1bacbb900c3400d8798a378c04b2fdcfbf626fa478c37b3390120b.jpg
 
@@ -49674,14 +52218,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
-## media/8d3845083064f9afe9ca6b6c50cab8d8f47bffe198836a14acd3e6c22d09dbd1.webp
-
-    City flags · León
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8d39a7f6c9a628da884e9dceced74dabef168cd0d29d5906bc6743ee6cc6c97a.webp
 
     QuizReady study diagram
@@ -49697,6 +52233,15 @@ Flag designs are study material for identification. They do not indicate endorse
     See source file history at Wikimedia Commons
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Montserrat.svg
+    Wikimedia thumbnail as supplied.
+
+## media/8d49f9e00969e5eda70ce2f75f0ffd3c69bd56454ef9504c32176fbf6df54cc4.png
+
+    Drapeau fr département Meuse.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Meuse.svg
     Wikimedia thumbnail as supplied.
 
 ## media/8d4f6b4bc24063e1533057f341c5453aa14480de8ec2c60d409e663675333293.webp
@@ -49777,14 +52322,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Haggis%2C_neeps_and_tatties.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/8d92d59e48c90de387fb3bbdc0f90ccf4bb44648cbdb15de1a8b14ec6f2b5dc6.webp
-
-    Regional flags · La Rioja
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8d937868f6860589263e06a706692506b0b5d3754fd4edc58989be0037a3a6d2.webp
 
     Cities from space
@@ -49793,6 +52330,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/8d943645a3166c37efb2a405588ca117838a6a094f3aa560d2f902ccbab9e312.webp
+
+    Cover (Hound of Baskervilles, 1902).jpg
+    Alfred Garth Jones
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover_(Hound_of_Baskervilles,_1902).jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/8d95168f924d81762ebbfcb650a62b6c684e7e84512612d516608414357fbd08.png
 
@@ -49952,6 +52497,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Orion%27s_Belt_Panorama.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/8e412425312c0d35e901244d24f01d619bcbca27b9f07a4923102f0c0ef8b885.png
+
+    Suva City Flag.png
+    DjLeonard14
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Suva_City_Flag.png
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/8e47ae2dbfd860ead2685917e0372b2ac50462efffba065a418258cf57caf28b.webp
 
     Uphill Sleigh Ride.jpg
@@ -50070,6 +52624,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:DodgeCatCon.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/8e8bfd62823c89b9a3d04c89d825931d2bd2d3357ffc2767129b378b818349de.jpg
+
+    London Stamford Bridge.jpg
+    Arne Müseler
+    Arne Müseler / www.arne-mueseler.com
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/8e969b03ffc6c2fe80f0e1c39cb988b9318ea22f42a099888c2277838339a1a7.webp
 
     Dickens Gurney head.jpg
@@ -50123,14 +52687,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lloyds_building_taken_2011.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/8eba5a64c18ab2f74c09900aa717dc9d6adbd782145c76f39d5e3fba075adfa3.webp
-
-    City flags · Schaffhausen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8ebcd538b4af1fee2b463375a5d6490ce504784faa3bb466ede3f855831ca01d.webp
 
     Tilda Swinton at Berlinale 2025-2.jpg
@@ -50156,6 +52712,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/8ed3be48aa639f65b84ff9f04b2a599ed0a811d6bd8becd422bc7bb6a112f958.png
+
+    Bandeira de Palmas.svg
+    Own work
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Palmas.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/8ed657021ddfec3f09cbf381829c4694aed98622a280fde2e6eb32b1c54c16f4.jpg
 
@@ -50227,6 +52791,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5/
     https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_28887_Eid_al-Adha_Homemade_Cookies.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/8f01afa89bd255a34abcbffdbe0c0fc8dec23174b8c4f556a30cd4a2c7be5127.jpg
+
+    Atlantic blue marlin.jpg
+    NOAA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Atlantic_blue_marlin.jpg
+    Commons preview, unchanged.
 
 ## media/8f043456a07971852612a021786d02918b6fd0baac84ee20a1b1a2e7e716b95d.webp
 
@@ -50477,14 +53049,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Grenoble.svg
     Full frame resized and re-encoded by QuizReady.
 
-## media/8fb31d1a8b06902060606eb77de2422ff073b4996f3d5e468d3aa6cb72dfe49a.webp
-
-    City flags · Salzburg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/8fbdf702ec1faea65a2bcb2686e1fb01a97cf3c854440ba343bcded392f0657c.png
 
     Morse exercise
@@ -50492,6 +53056,23 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
+
+## media/8fc3fe86532b9423b799a32259b1c5a153403af368c4982236a3887a13e9e903.png
+
+    Flag of Yamaguchi, Yamaguchi.svg
+    Original: Kzaral Vector: Ch1902 , Xeror
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Yamaguchi,_Yamaguchi.svg
+    Wikimedia thumbnail as supplied.
+
+## media/8fc5111ba62720066739fa7728b1f3a6626b6f5d4ef7f23b86845cde2fef47c5.png
+
+    Bandera de la provincia de Jaén.svg
+    User:Juancharlie
+    CC BY 2.5
+    https://creativecommons.org/licenses/by/2.5/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_la_provincia_de_Ja%C3%A9n.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/8fdf338582912f10217e2b68dd4f5844c3a3977be8bd93a8d148c83b285fc0c4.jpg
 
@@ -50603,6 +53184,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ACF_Fiorentina_-_logo_(Italy,_2022).svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/903cf2baac22751f7d37cba25a89d4169ec11ad7cfd13a54e2baedd9b1fe03d9.jpg
+
+    Ashes Urn.jpg
+    danielgreef/ Dan
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Ashes_Urn.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/90430cae5491580cb2384675a2d391347074a4c94228ba1f32a4320f99e6c808.jpg
 
     Field of Dreams (7017559801).jpg
@@ -50711,6 +53301,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Perak.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/9089901a15126bc6cbc06aa2165497f969edccaebc0d8081c5728c9c13e8d40d.png
+
+    The Gerry-Mander.png
+    Elkanah Tisdale (1771-1835) (often falsely attributed to Gilbert Stuart) [1]
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Gerry-Mander.png
+    Commons preview, unchanged.
+
+## media/9092caa5f5ee3433a10c8d885ea25c1fa0314d1d2780845fec580eae079e34a1.png
+
+    Flag of Sacramento, California.svg
+    User:Henry W. Schmitt , User:DevinCook , User:Svgalbertian
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Sacramento,_California.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/909cc61819704255e8551c02e5452390ca31f40e304776bdf5796ca420492eb8.webp
 
     ConclaveBFILFF101024 (16 of 44) (54062064271) (cropped).jpg
@@ -50729,6 +53335,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Chandra_Wilson_2013_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/90a4c7c78b631c2ed5df5724ba5184740f04c0f77aa037dd810a1b768353fc1a.jpg
+
+    Museo Guggenheim, Bilbao (31273245344).jpg
+    Naotake Murayama
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/90b555ba4ae4532a79712e7bc751712e2fbe731aab78fc6a40249d27a9b37147.png
 
     Unofficial Flag of Pas-De-Calais.svg
@@ -50746,14 +53361,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Brad_Dourif_2002.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/90beeb73af358cd8d175183576c7839c08dcfbf11ee277ff445ac3cf7e56ff9a.webp
-
-    Regional flags · Hauts-de-France
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/90cd081111030a7eb130c0087d09504b8dc640f6c69af5e5ccca0ab14ca41762.webp
 
@@ -50853,6 +53460,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
 
+## media/91028c96a34d9bec45e10b1434fbf40c14e13650693dac7932b8bddbb84c08e6.jpg
+
+    Figure-skates-1.jpg
+    en:User:Dr.frog
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Figure-skates-1.jpg
+    Commons thumbnail as supplied.
+
 ## media/91045d198230e14ced643df2418fbf75eec112e0fde5c305e73d9b3d4d595735.png
 
     Roger Lloyd-Pack in 2011.png
@@ -50926,6 +53541,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Pitcairn_Islands.svg
     Wikimedia thumbnail as supplied.
 
+## media/913cfc36e04bf56e4a9d9d2df20adfcd2279bfd32e68390ab0e154d4d1d69ede.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/91408779ce759547728283b61a95d605d56c5bff2cbcc4cfdd4f607bc45a4d99.jpg
 
     James Gandolfini @ Toronto International Film Festival 2011.jpg
@@ -50943,6 +53566,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Chilopoda_collage.png
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/91470de3532a2981ddb25796d7d8fd1bf19e5df09a9f5a098ad883237df6a96e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/914b8b950689f142657dae7d12a56699dc9e9ef61fd449ed77565a8752f7182a.jpg
 
@@ -50981,6 +53612,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Jan_Pinkava_2019.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/915811445be87978a576c24c02c01cad60aabba393bc960d6f3b8eb041ced299.png
+
+    Flag of Sapporo, Hokkaido.svg
+    Lexicon
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Sapporo,_Hokkaido.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/915a9638fc4deb9358fb267f4e424ff7453f1dd15ad39285b859f68461ca9b35.png
 
@@ -51035,6 +53674,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/917d340112b9c507cdb094c6befefac0a8e8675852da9bc01b772c410fd76d75.jpg
+
+    US Navy 100506-N-8241M-191 An aerial view of Bulkeley Hall at Naval Station Guantanamo Bay, Cuba. Bulkeley Hall is the naval station headquarters and administration building.jpg
+    U.S. Navy photo by Chief Mass Communication Specialist Bill Mesta
+    Public domain
+    https://commons.wikimedia.org/wiki/File:US_Navy_100506-N-8241M-191_An_aerial_view_of_Bulkeley_Hall_at_Naval_Station_Guantanamo_Bay,_Cuba._Bulkeley_Hall_is_the_naval_station_headquarters_and_administration_building.jpg
+    Commons thumbnail as supplied.
+
 ## media/918088662ac4f7478742545901546379a954c72b2793f619c70d3de59d8c27dd.jpg
 
     Canis Major - Orion.jpg
@@ -51086,6 +53733,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Douglas_adams_portrait_cropped.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9192ff96974b149699452d540324532e0165e3f5441e2fa4b2a45898d752ccd8.png
+
+    Bandeira de Cuiabá.svg
+    Franklinbaldo 21:27, 30 December 2006 (UTC)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Cuiab%C3%A1.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/91956b32c84a1feffb5e8b326984a21db8188d8da60a90d6ea1e3bc4e031132d.jpg
 
@@ -51156,6 +53811,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Michael_Thonet_14.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/91d0b59c38903adf0b4cee6b525a2ef3186c6474440af55a1e6c9c0de8626aad.jpg
+
+    Chott Djerid 003.jpg
+    Kais photographies
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Chott_Djerid_003.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/91d44da32617304bbbb3d15d57d46e6fefeebd877a02bd3cffa34a6c149a62dd.jpg
 
     Tumbler of cola with ice.jpg
@@ -51173,6 +53837,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/91de68b59da001edd0de9f7dc40c1c39e5329e2fa91fab8874dd93ab8869fa66.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/91e2e1c3d45ccc7bbd24ba0de1e79507a16481b3bfed8ccb285552373cfbf89a.webp
 
@@ -51209,14 +53881,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · character_palettes.py
     None
 
-## media/91f331548ce8df0c941f790f16ce9cd6954bcb8fd9bb8bdedd02434f4dba2446.webp
-
-    Historical flags · Cyprus
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/91f8a6f0c7fc859d652feca5ea28c7a74d38ef0e4f00ce38a9db9d85f3f0296e.jpg
 
     Maillot A.S Saint-Etienne champion de France 1976 avec liseré tricolore.jpg
@@ -51225,6 +53889,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Maillot_A.S_Saint-Etienne_champion_de_France_1976_avec_liser%C3%A9_tricolore.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/91f8ad35c2735be9bb4fd5b1154c91e35fd0c54a46c2425fd6d3361e90555b70.png
+
+    Flagge Hannover.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_Hannover.svg
+    Wikimedia thumbnail as supplied.
+
+## media/91fb1357d3abf7a9276f19a34900697a03c7a1d0828be31a8219e14c76da2267.jpg
+
+    Boston -Massachusetts State House (48718911666).jpg
+    Ajay Suresh from New York, NY, USA
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/91fed3df76d90af725d0d57d74de89cbee0463a4b8175df7804bc2b0cbdd16d3.jpg
 
@@ -51629,6 +54310,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:JohnLeguizamo-byPhilipRomano.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/931e11571704cf56c089a2dae2711db92877da40758a735705a633638b5971f3.png
+
+    Flag of Albany, New York.svg
+    Albany Common Council
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Albany,_New_York.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9324826bdbf21f2c9deb1b36891fca6f9e707773577fd3b1dd7b7d089c2dc71d.webp
 
     Richard Ayoade 20241205.jpg
@@ -51698,6 +54387,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/936592e84c6f5c2b4172bef771262ae84fd8535476a9e19d606529beda0be593.jpg
+
+    John Constable by Ramsay Richard Reinagle.jpg
+    Ramsay Richard Reinagle
+    Public domain
+    https://commons.wikimedia.org/wiki/File:John_Constable_by_Ramsay_Richard_Reinagle.jpg
+    Commons preview, unchanged.
 
 ## media/936cc59ce28c74524dd0115b2ebbe464a9d5446eaddee67574350b16607f94c1.webp
 
@@ -51816,13 +54513,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Paramore_2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/93a99570597f1d38fda8c6bf4c493e5fa12a6364b5e63073c4c01822ec069bda.webp
+## media/93a2712d4f34fe2f4135c7f4c3e9ea74092ceb4d440913070e7bc05ceeae38fa.png
 
-    City flags · Fribourg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Vienne.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Vienne.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/93ab881b555e7dbf38625633a3e4f8985a48e2ac90b42631a95ff7785f7c4a52.webp
 
@@ -51851,14 +54549,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Giorgio_Moroder_-_First_Avenue_Minneapolis_-_The_Current_(44776142702).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/93b6856cf513dc52f24c69789670317e1f6f047595819a240ca4273401c04c19.webp
-
-    Historical flags · Kingdom of Prussia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/93b7fd2d8b17eb48cccedd26777bab8f53170f6726faca5d59011a1039a13a62.jpg
 
     Stamp UK Penny Red pl148.jpg
@@ -51884,6 +54574,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Makoto_Shinkhai_in_Moscow.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/93ea6f250efe585baccfa198e2ad8b95f9fede6f7c0463e9adef1c1ecc0bb98a.jpg
+
+    Condylura.jpg
+    US National Parks Service
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Condylura.jpg
+    Commons preview, unchanged.
 
 ## media/93ee1e48d57ac9fc615d60dd7687655838b752fe4dcc9247b5b53580e0a34043.webp
 
@@ -51938,14 +54636,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus_by_Thomas_Nast.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/9414db762f3ad3264602affc20edbb1c6e806cc7f98eb93a6ad9a6d9ca2d348c.webp
-
-    City flags · Angola
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/9427c869ef70ed3f73b594b52bf1721df69156a6d76842a16d59b3026089ebd4.webp
 
     Jollof Rice with Stew.jpg
@@ -51982,6 +54672,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/943340ad6f75b2f6a75bb6fe9290aa2bb13f012fd4b0136994fb3adb81c07493.png
+
+    Flag of Otsu, Shiga.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Otsu,_Shiga.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9434078c49cd9494ed78e41ba98a7c6ccb2bb2b77f893c2bdb13d759160ed4b5.png
 
     Ascorbic-acid-from-xtal-1997-3D-balls.png
@@ -51999,6 +54697,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Fluessiger_Stickstoff.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/943fba68f82c26684800e596dfb31d411f8e46e37696f02c18f8d285cc726d0b.png
+
+    Bandeira de Fortaleza.svg
+    Municipal Prefecture of Fortaleza
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Fortaleza.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9441678063e42da345b4bc97bb2bd90f6e87f7447406f4407270d05a54be2362.webp
 
     Dickens Gurney head.jpg
@@ -52006,6 +54712,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/9446287d8aed05e3bb0c2ab9bea9ee1353aec33df9551a7bdc385b523ef4d633.jpg
+
+    Dunkerque hotel de ville vu port.jpg
+    Velvet
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Dunkerque_hotel_de_ville_vu_port.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/9454b275741b643213d5acf3d8ddc7fd704e1b3bc2c62380a3034443d697c0a5.webp
 
@@ -52016,14 +54731,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/945c187a9a720b7a08950f9cc21499a03d1ef6d7abca64e68be8ca5c713f86cb.webp
-
-    City flags · Hanover
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/945d5cf456dedc70d6288c848d923c80868b60ac45886b223c4ea22ea55ebe87.webp
 
@@ -52185,6 +54892,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mag_glass_request.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/94c68f0f62f8d1e8d0acc775ba21acc2470bb50d6381c8dc1a991c8dabbb4fae.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/94c6ecc79bccdb9f99a822036db7509a771e0672e76e667db99c70c83a886c61.webp
 
     Flag of Pembrokeshire.svg
@@ -52220,13 +54935,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/94e50c11a82f438385a1710bff5ebf4e3ade1f47e63bb36ff71e75e56e9ec64a.webp
+## media/94d3bcec0aa165f7119713da23eabdd58f4b1c7fd0cdb04da0ca166b7016c825.jpg
 
-    Regional flags · Var
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Sporran.jpg
+    Jongleur100
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Sporran.jpg
+    Commons preview, unchanged.
 
 ## media/94e832cebc5bbd0c3dc9fa009cf9dfe195dfe3685a99f1ae9bc05b99b3c32b4b.png
 
@@ -52368,6 +55083,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/9532f6eb6fe7d8c315aee480994a373bf49b0e3b0e03a55b8e4ebd7461d111a3.jpg
+
+    Iwo Jima Suribachi DN-SD-03-11845.JPEG
+    Phan Lee McCaskill, USN
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Iwo_Jima_Suribachi_DN-SD-03-11845.JPEG
+    Commons thumbnail as supplied.
 
 ## media/953da3cf9b1639f9033f02dfedda369fa97fa8f93c22724faa075841423045f9.jpg
 
@@ -52740,6 +55463,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:SK_Slavia_Praha_Club_Museum_Trikot_02.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/9636a10d79f7efc2c0793117df26089ba81bf3b7c53fe9681d88988943907d62.webp
+
+    Tales serial.jpg
+    Chapman & Hall
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tales_serial.jpg
+    Converted to WebP.
+
 ## media/9637cd8262c3958d63f6c1c6f9192fd8a298253e7296751ee2a1624301e53366.webp
 
     Birthplace locator
@@ -52750,6 +55481,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/9648b5fddb68d76f0b4a88d581f29c529ae43752e9c94f4b936b443ce4d7a204.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/964b707cc86547a4e623a716435a952073ccec42f9cc6e0771ee07aa7543ee34.webp
 
     Countries and borders
@@ -52758,14 +55497,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/965868b53a50a9adbfd19b2fd6c15849cfb0b750da385d39c0043cc627b1f738.webp
-
-    Regional flags · Graubünden
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/965a5cc340230ccedf794eb4f0cca0430638ea4342554424c522c699af48d5ca.png
 
@@ -52783,6 +55514,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Olympics_2012_Mixed_Doubles_Final.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/96611b267b03907a2ecc5116de20c8b184baca29ee258bee3209e9e22c3bf3e1.jpg
+
+    BC Place - Canada vs Qatar.jpg
+    Aeacad
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:BC_Place_-_Canada_vs_Qatar.jpg
+    Commons thumbnail as supplied.
 
 ## media/96617a9dc8c0aa26cc3be6472d804d59c9dc87cb4171689e9fa2a77bb7d027b1.jpg
 
@@ -52876,14 +55616,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/horologium/
     Resized and re-encoded for study, CC BY 4.0.
 
-## media/9697880f9524c9d14dff1305ff4df40f04b94f5b7de3f64785f1f4c4b445ef58.webp
-
-    Regional flags · Oregon
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/969c462e45b9a1d2425e337fc55142fcc04f125f0d38ed0c301ba0a8f8330c32.jpg
 
     Surströmming.jpg
@@ -52892,6 +55624,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Surstr%C3%B6mming.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/96a3784edf49bf8c995633823f6660cb6cdf1612790fa8ae50d38f1f4df03ca7.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/96a39f0c42dfe87ccbd82268ac2b10f0e591a6778279490ae253b7236d479c55.webp
 
@@ -53046,6 +55786,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/972c10cae96772b94bd23a82c85ae229e506d371f3f2d974479585215ad9f2f0.webp
+
+    The Time Machine (Heinemann text) - front cover.jpg
+    Heinemann · 1895 edition
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Time_Machine_(Heinemann_text)_-_front_cover.jpg
+    Converted to WebP.
+
 ## media/9730c576c10fa9950d2233c59db93ef93a40375880a797c8c337d9b02e38c992.webp
 
     Lea Thompson (53319047148).jpg
@@ -53054,6 +55802,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Lea_Thompson_(53319047148).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/973271aa1783b358057ea1bdd2877ce1c78a388c0cdecb19beada8c45216f084.png
+
+    Flag of Democratic Kampuchea (variant).svg
+    Ayisaaach
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Democratic_Kampuchea_(variant).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/9733812b962c20df313c3dd5417f1a3b8754c7cef2876570d10933fb5f637a0b.webp
 
@@ -53107,14 +55864,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Gibson_EDS1275.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/974c2fc8951426f152297ad3570bdc3024f86f18a45b12236dcbb1b0c35ca820.webp
-
-    City flags · Bissau
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/974cbe19010f608dbb253d9113ed05cd4ee60898a1865db71613b9e30b0d0c10.webp
 
@@ -53204,6 +55953,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Derek_Fowlds_5_Allan_Warren.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/978aac96048b27fce67431ffcb1aaa9d24607cef2304a89c10f8012da74f380f.png
+
+    Flag of Shizuoka, Shizuoka.svg
+    Xeror
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Shizuoka,_Shizuoka.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/979e3dd781feb9b5e5c793fa21d43dec6b22c1d98b73f8acf95d0c4a039b673c.png
 
     China flag
@@ -53220,6 +55977,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Nick_Frost_by_Gage_Skidmore_3.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/97a225d82e0329aac85003b7fe6c201e08a279ffeb7bd1e7cb4c4bd71e1f5250.webp
+
+    Shuihu zhuan - juan 15-19 - page 1.jpg
+    Shi Nai'an - Luo Guanzhong
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Shuihu_zhuan_-_juan_15-19_-_page_1.jpg
+    Converted to WebP.
 
 ## media/97b1851957c078ff496fd642dc080e8cc294897d776126b35753e64a27456d5e.webp
 
@@ -53275,6 +56040,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Cortona-vista01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/97d85b5aa07b0dc076580343137a6569f20e47ea8b702ac7b0dbbb8c479c41e1.jpg
+
+    Buzz Aldrin and Apollo 11 Lunar Lander, AS11-40-5927.jpg
+    Neil Armstrong
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Buzz_Aldrin_and_Apollo_11_Lunar_Lander,_AS11-40-5927.jpg
+    Commons preview, unchanged.
+
 ## media/97e1721ab1f2e50a4150f9f424aa7641172a9c0f30474730749cba2a26c557c8.jpg
 
     Malachite, Zaire.jpg
@@ -53292,6 +56065,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Anefo_932-2378_Keke_Rosberg%2C_Zandvoort%2C_03-07-1982_-_Restoration.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/97e90c012f4112eedf206936fdca3ba7fa8ad9f098e454ac6b36f56709461dc3.png
+
+    Flag of Tallahassee, Florida (2020–present).svg
+    Cityoftlh
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tallahassee,_Florida_(2020%E2%80%93present).svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/97ed229aaedb304c99acc269489904a3a7db2932403a943dfaa6bc10b141bc12.webp
 
@@ -53336,22 +56117,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/980f5251aac6432d4fc284dacde0d96cebd8023a33132b323294cb992eef0d5b.webp
-
-    City flags · Stockholm
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/981ef03f8fc99ad4fefae9a94d6d31ade164902ba3f55f6a4f07e6ee63d538b1.jpg
-
-    Regional flags · Gästrikland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9825bdf402ae095b4b93ac8fafc25256a50adb62691ef3a0304eef5deb497cbd.png
 
@@ -53442,6 +56207,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ali_Larter.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/9898a17c96bf70f014c65d4f898cf8ef0ac489aa135824db509e02100e7cfa80.jpg
+
+    Riban SIDA a.jpg
+    Sylvietr
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Riban_SIDA_a.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/98a1950b2bd78df981ec51e3b54571721f54af65180bb4f1643d8f41067fff17.webp
 
     World capitals
@@ -53479,6 +56253,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Zoe_Kravitz_at_Caught_stealing_premiere_London_2025.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/98ae39513b65c8d08a047abb11512437e42325b33aec5af9024260ee5bdd3097.png
+
+    Autódromo Hermanos Rodríguez 2015.svg
+    Pitlane02
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_2015.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/98ae84361c5d1dc733db178c0ac3ffbc62a0456db0aad554ae3d812213bf8c0a.webp
 
@@ -53533,14 +56316,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Andrew_Lincoln_(42749683025)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/98eeab6141e2cefaf8e337b6271abb97aa9f39fbed386bf3433bda0d58f5eeff.webp
-
-    City flags · Bismarck
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/98fba9927395a4ae5d466c38c5df29bf58cc54389ad45862daf3be55c1289c7c.jpg
 
     Ghent Altarpiece Google Art Project.jpg
@@ -53574,6 +56349,14 @@ Flag designs are study material for identification. They do not indicate endorse
     CC0
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Donnie_Yen_20250323.jpg
+    Wikimedia thumbnail as supplied.
+
+## media/991164b81c171c541270ba15ab4b28127fbc083c9956ce6a3df6497cf2f0cdc8.png
+
+    Flag of Richmond, Virginia.svg
+    HoosierMan1816
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Richmond,_Virginia.svg
     Wikimedia thumbnail as supplied.
 
 ## media/9911cf13340121e691efb0db61551c1942bf9fb8a349fea87aca30f910243387.webp
@@ -53612,13 +56395,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dyrham_Park_lower_park.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/993ad932a7275c33fc0148ef40e9db425a53227f62856abfbefd479ef1c56841.webp
+## media/99411d3c074a3a64935187b2ff65c9dc343fd68d819aaad8aa47acfefbb82a05.png
 
-    Regional flags · Kansas
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Hiroshima, Hiroshima.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Hiroshima,_Hiroshima.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/994683b0d3bbb11a3c8795ecd0a4e1579e101ce262ab18f7ce4c4284da7d0e99.png
 
@@ -53627,6 +56410,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/us-states/download
     None
+
+## media/994ac5db48e2f02ed1ec1147c75e66b17a1715ca3d2b4283b2d3634c65a80369.jpg
+
+    A rebuilt Terminator 2 pinball machine by Wayne Patrick Finn Melbourne Australia. 38.jpg
+    Wayne Patrick Finn
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:A_rebuilt_Terminator_2_pinball_machine_by_Wayne_Patrick_Finn_Melbourne_Australia._38.jpg
+    Commons thumbnail as supplied.
 
 ## media/9960fa0207760988fd720bdae67141c55dd963e239984a7b17c30f59199007a6.jpg
 
@@ -53670,6 +56462,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:GB-lerwick-library.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/998253f056346988d4730a1b3a07c461c58ac0b8b15d09630978354a3df3de2b.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/9986ee3dd8d9ecf69623dbbe08e71711f36abcc86efc0f4316651e02b986f3f1.png
+
+    Bandeira de Salvador.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Salvador.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/998d26ea805dc12d5d21306e0251fe9211ee085c2b00f8dc3ffca5cb526fadca.jpg
 
@@ -53835,14 +56643,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Herma_of_Aeschylus%2C_Klas08.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/99fb8974e54e1d3b996eba23da0f38bed60eefe4276b135d432a762094c9f8f5.webp
-
-    Historical flags · Holy Roman Empire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/99fc8eeee52c08618dac705e0c9cb8203d0c298ed68ad74599b85e184c93bd6f.webp
 
     Birthplace locator
@@ -53861,6 +56661,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:T_Centralen_May_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/9a197ddfde8bdd5071d73640fb89d203bdab7724a1e45408643af152589cfa2b.jpg
+
+    France-Islande Stade de France 03.jpg
+    Zakarie Faibis
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:France-Islande_Stade_de_France_03.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/9a1b2af908d4671b0064d811ab842afc1bc16d584caa7bad21d6f7df54b7e693.png
 
@@ -54109,6 +56918,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/9ad132c8766b176fffb4605a50fc93d852315f99eb7f63cda347057673196967.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/9ad488b055be9fb323a00c97300e5df366eeb7703a4ad584dc10ef4189d07b7a.webp
 
     Amblyrhynchus cristatus (3838137696).jpg
@@ -54135,6 +56952,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jason_Segel_at_Televerse_2025.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/9ae78e0a35361ad2506de7f0f128fa4ba97a571fdc8685774949aef17037fcf7.png
+
+    Flag of Toronto, Canada.svg
+    Flag designed by Renato De Santis. The original uploader was a3r0 at Wikimedia Commons . Updated image provided by MapGrid .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Toronto,_Canada.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9aec69cfa09c3979e6b0de63fa175ebc3f5a2116362eec24f916f9ac0885d7d5.jpg
 
     Retrato de Julio César (26724093101) (cropped).jpg
@@ -54151,6 +56976,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Brittany_Murphy.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/9af9044510966b4b4f33694a0e27a104c80473adeb3e65a0b42bb93c52ef5399.jpg
+
+    High Angle View Of Kigali City Street on November 29, 2018. Emmanuel Kwizera.jpg
+    Emmanuelkwizera
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:High_Angle_View_Of_Kigali_City_Street_on_November_29,_2018._Emmanuel_Kwizera.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/9afebdb4e86b1a21baa52721377e9eba5db4a56328935382710cd4d38a3a0022.png
 
@@ -54169,6 +57003,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Miletus_-_Ancient_Greek_theatre_02.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/9b008bd99e1c1715657ca4aacc8760fe604d9aa0d83e37dcef614dbc0a3ce4f1.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/9b10ede7a9b394fe8a6a3cde0bd77a5beb8e9acb45bfe0a5acbde934059a9705.webp
 
@@ -54222,6 +57064,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Ben_Kingsley_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/9b34d83dd7e06cfbc86f459830dd9ec31e788c4744f3d94d5340e151995bec87.jpg
+
+    Cachaca.JPG
+    Tom Tom at German Wikipedia
+    Benutzer:Tom Tom at de.wikipedia
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Cachaca.JPG
+    Commons preview, unchanged. Same licence applies.
 
 ## media/9b3c9559d7e919c7728a7e423d3b5d9129f39daf6653ebc885e4429a8dead190.webp
 
@@ -54575,14 +57427,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:A-haVistalegre19.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/9bfbacb8f20428e4a74527c5c1dc1a293ed9e3253207dbdff5b39eb01445ef32.webp
-
-    Regional flags · Asturias
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/9bfd15dfad39597c546293412820daf975da88d309030bca852897c6afc8e29c.jpg
 
     Weihnachtsstern - groß.jpg
@@ -54592,13 +57436,21 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Weihnachtsstern_-_gro%C3%9F.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/9c167a32472a2cb78f5d341fe887ab488480621a39e98a55f7df9db409757fe0.webp
+## media/9c02eb3ebdc2299cc58dc5cb258a89db54a203f337795d567849ee61b7586931.webp
 
-    Historical flags · Republic of Venice
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    The Wind in the Willows cover.jpg
+    W. Graham Robertson/Kenneth Grahame
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg
+    Converted to WebP.
+
+## media/9c1ca2688ffa8a4f0f5392b953068caf9fe0895b554ac0820b9236947aac601a.png
+
+    Flag of San Francisco, California.svg
+    Original Author: Vector-Images.com Converted from EPS to SVG by: Oren neu dag
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_San_Francisco,_California.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/9c1ca85b7b4d220472b78855e6ae49f308871ca47e841cc3b4ab277c80f621b0.jpg
 
@@ -54618,6 +57470,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:KateWinslet_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9c293995d2c877bb2eb98cf3d78f3a27fc36b670d110ddfc3e08c0db5f2529ff.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/9c2d067e94e5953ea4559e389f7d9b31e829e565b07342c4c431d05bd273c02e.jpg
 
     Werchter070718 p2 (5 of 37) (53977414178) (cropped).jpg
@@ -54635,6 +57495,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:CharenteMaritimeFlag.svg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9c2ed8d64a1eb2693389d6905c9db06a9f0eeea09aea56337fdc3cf668ed1637.jpg
+
+    Mentmore Towers from angle.jpg
+    The original uploader was Swanker at English Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Mentmore_Towers_from_angle.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/9c3593e5cba71f3cfa008188eeaaa9fde2743c6b21a04a2a23382ff5422c7f94.webp
 
@@ -54700,6 +57569,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jason_Statham_2018.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9c553c3dd1c04a1b9e607c06a96716d827c1a65ca932bb06dba7e478263d45cd.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/9c569a1d4744f0c9ec5d6e0e735598311bb2935bf05b139f8e981d629975e88a.webp
+
+    Gullivers Travels 1913 cover.jpg
+    Louis Rhead
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Gullivers_Travels_1913_cover.jpg
+    Converted to WebP.
+
 ## media/9c6d31155aaab4c06b46df49a0c66894f7452e2756a2871f7c4c2bbf7d1a2501.jpg
 
     Farnese Bull front.jpg
@@ -54762,14 +57647,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/9c9d2a639b7de5cffb295175d26bd82b9870760ff13283d4a9857c60be456fad.webp
-
-    Regional flags · Dorset
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/9c9e434fa797b14710ab4df73741a00cd274954868840e36d6e72a609aa86452.webp
 
     Barry Pepper.jpg
@@ -54778,14 +57655,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Barry_Pepper.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/9caaab55604dc3533cdb87ab08c5bbc8e1a55ac86511ad1b9e2d1e80d816c0d6.webp
-
-    City flags · Frankfort
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9cba0e77dd458b590cc21cb1c3132cb81698df2a8ac0883c0131f538a3f7de8b.webp
 
@@ -54812,14 +57681,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2023_-_Day_1_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/9cc7b6f17505824f65bbaf647022c30e9d0e1e07e3aeeb867a0aa3929a561545.webp
-
-    City flags · Sion
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9ccd86893bd2df6d6d6ff1eeff0ad08f933873337bf97a3d13b7ea99e560a7da.jpg
 
@@ -54955,6 +57816,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Warren_Beatty.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9d26be28cbe5d5c41b8a39fb4b45f47f52b743cf763bf3abd56533e18d0eba68.jpg
+
+    Birmingham Skyline from the West.jpg
+    Stephen JG
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Birmingham_Skyline_from_the_West.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/9d32c1327c38608f76f44189b5c3ff06395f57fe7df667907a74ef46438443a0.webp
 
     Burgh Island from mainland.jpg
@@ -54964,14 +57834,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Burgh_Island_from_mainland.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/9d35f098b5b7488516b86605402a3d03bf9b189cc92ec9178a3d3ae5663c2ae5.webp
-
-    City flags · Schwerin
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9d3649f7e781d69fae0e7b36493651a0124784580164426a62f8ff7d75386cb7.jpg
 
@@ -55026,6 +57888,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gorgona_pushkin.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9d4b56223a0cb45cf6bfdcf4c0c83bf4711ed2ebf7e807b0bbd8d0fce14944ef.jpg
+
+    NEO lake eyre big.jpg
+    Goddard Space Flight Center’s Landsat Team and the Australian ground receiving station teams.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:NEO_lake_eyre_big.jpg
+    Commons preview, unchanged.
+
 ## media/9d4deb45513e68d603bdf98a8be30a11062f939b5812a9ebe697a8fb1c5a1155.webp
 
     Lynx
@@ -55072,6 +57942,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/9d5adad2f313ea3e619ff4dcd61019f30deee0903ed4cc5bf04f20f5b52753e0.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/9d677adf8a4068340c06c553e50eb3f05d28479986ca9e45dc7608c0c42309ba.webp
 
@@ -55187,14 +58065,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:David_Lynch_(1990).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/9db0c9133f5432994b0951ccb32dca456c8472c756f8418f8ca6d0820d6adb34.webp
-
-    City flags · Damascus
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/9db5bf3e785a9917725c4fcdb524a853ab37f078d8dd6cffed6a2fc819a1829f.jpg
 
     Cristoforo Majorana - Leaf from Eclogues, Georgics and Aeneid - Walters W40055R - Open Obverse.jpg
@@ -55248,6 +58118,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Stanley_Holloway.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9df5176a7dd34420f9ed764bfb2c074894791a7b9e2f06bd895071be6fa73c55.png
+
+    Bandeira de Rio Branco.svg
+    ViniciusBR11 ; Prefeitura de Rio Branco
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Rio_Branco.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
+## media/9df78d009402d46243b35397ede785db6e233b0b02298acaf6d81d210f530b66.png
+
+    Flag of Portugal (1830–1910).svg
+    Tonyjeff , based on ancient national symbol.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(1830%E2%80%931910).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9df7e606789631ffd37bb263e819f3f4a85f175fff921ee433304880277a181c.jpg
 
     Dick Van Dyke May 2024.jpg
@@ -55293,6 +58179,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brighton_Pier%2C_Brighton%2C_East_Sussex%2C_England-2Oct2011_(1).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9e1b1589ebc0ee2fed961aa6c2063559f5bb04196aee83ede34b59660a8f81dd.png
+
+    Proposition de drapeau pour le département de l'Ariège.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Proposition_de_drapeau_pour_le_d%C3%A9partement_de_l%27Ari%C3%A8ge.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9e1b5bbe302537959029a0f84623e9770d3d411b669db2149b80ae41e5c1fca5.webp
 
     Goyas 2024 - Aitana Sánchez-Gijón (cropped).jpg
@@ -55328,6 +58223,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Camiseta_de_Colombia_para_Rusia_2018.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/9e3a84d2b716da0b9eab9644822177cacfce78741b0376f7841ee8e0fe7e2dec.jpg
+
+    Sandro Botticelli 083.jpg
+    Sandro Botticelli
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_083.jpg
+    Commons preview, unchanged. For identification only.
+
+## media/9e4025a844c96507ca57ec2dcbc540dcb8a05b859145b52da7b8fc6a1f5b3646.jpg
+
+    5628442718 b10fc2c47f o.jpg
+    USACE HQ , JIM GORDAN, CIV, USACE
+    Public domain
+    https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg
+    Commons thumbnail as supplied.
 
 ## media/9e42c81a84bc923442a0b222ea34be56fd23407205e0ade20710619f1a13d5ff.png
 
@@ -55401,6 +58312,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:OrioleParkatCamdenYardsSummer2025.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9e63c4f722f9141e6569734860d0280a70d81937f33986f6235a55d2d0c6f725.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/9e68ace83ea79e1ddd2a641e56842821b45e18407aabe09180f5538390bd80a6.webp
 
     Blue Stilton 01.jpg
@@ -55418,6 +58337,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Bandeira_do_Amazonas.svg
     Wikimedia thumbnail as supplied.
+
+## media/9e808d54ee6dc3b57017c5b36291adbbb947d398e286c9e833762a80fca6d9e9.webp
+
+    Huckleberry Finn book.JPG
+    E. W. Kemble
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Huckleberry_Finn_book.JPG
+    Converted to WebP.
 
 ## media/9e8985b0466ddebac72f4c5313e87e25644ad2fdfbc8315f74aa18f769cb1620.webp
 
@@ -55446,14 +58373,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/9eacff69f5edb75785df773b37faa4491797448150e5bef9ea64622123a6e3ae.webp
-
-    Regional flags · Deux-Sèvres
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9eaef5c82cf6965a2c118272d6ead8427d80bcc302e6f4829ff92d0d30b28f4f.png
 
@@ -55507,22 +58426,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Drosera_spatulata_KansaiHabit.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/9ebb943dca7eb636bb5c5e2759d30b4a39fcfde58c1ec5d17d0ece110ac3246f.webp
-
-    City flags · Otsu
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/9ebf987db88ac3ee47d6b009ace5e4633083bb0e923a9415112526fcc9fdd3a4.webp
-
-    Regional flags · Dalsland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9ecee1a5755159d68249dcfc59af14ff189725f670fe1a1893dbab75417fe39b.webp
 
@@ -55586,14 +58489,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:20130103_Mitch_McGary_shot_clock-game_clock_(1).JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/9eead47409154aab1c6208a389ff958527450ab8dcff22840d66d95bd3dd21a1.webp
-
-    City flags · Wakayama
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/9ef37f6c6eeaa94495fb0a07667c7b52e133a4d9826c19a0c4a32015dc4bdd22.jpg
 
     JohnHumphrys.jpg
@@ -55631,6 +58526,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jonny_Wilkinson_David_Coldrey_Quins_15_Newcastle_9_Guinness_Premiership_2932008.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/9f0f0175ebace2ba8cc738620e1fc121cc5496482cd7eea925b17817b191c731.png
+
+    Drapeau culturel fr département Hérault.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_culturel_fr_d%C3%A9partement_H%C3%A9rault.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/9f13755459c3a5395de13e5b3487d921e9e35403605bb45f01c5f716f7233be6.png
 
     City locator
@@ -55663,6 +58567,22 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · language_samples.txt
     None
+
+## media/9f3d2ff51d840fcfaec7d2638cc6c6dbe8e1385e04e47cf9e126621fc1cc2101.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/9f40fe806e68e9ef924d92ed7563818351062746799e8335022d5b5696797aed.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/9f5ad2e52057529dcbfe7a9900110891c4a10cdacd55a18a5b149b43cb8534b3.webp
 
@@ -55751,6 +58671,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/9fb3723dc2f0222cedf905f82cdc617d8d4802f6d55b01aa915ddbbe3fd071b2.jpg
+
+    Chernobyl NPP Site Panorama with NSC Construction - June 2013.jpg
+    Ingmar Runge
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Chernobyl_NPP_Site_Panorama_with_NSC_Construction_-_June_2013.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/9fbe60ad8ad8685769d6fc6b16eb1656b971463d9f6b4ef1d50e6dbbccd2f257.webp
 
     QuizReady study diagram
@@ -55807,14 +58736,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/9fd36cdaeb1492f7472e358e66f8ef71adef4ba8b72bf7af1a77434abf6067ed.webp
-
-    Regional flags · Colima
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/9fdef40cc1f009fe20b0c19e4053a38e00f0d2b06d3fdaacbd538f191cb2adc1.png
 
     North Dakota flag
@@ -55822,14 +58743,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/us-states/download
     None
-
-## media/9fe2a5e6fe39d575a2c27a579ccea4e34454337d4f8622a36de115d462be833f.webp
-
-    City flags · Guadalajara
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/9fe4c861add9347f57cdccb2d0778eeb1aea532a84fe7dfda6c13c4273d6a7a3.jpg
 
@@ -55980,6 +58893,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Boccaccio_by_Morghen.jpg
     Wikimedia thumbnail as supplied.
 
+## media/a03ed89c87930721bfa922fd9d0d575322b52cb275dc76d0872be15a77a80bbd.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/a04570e9c08d0711b1d712834deb5e9881d408797d306c9cb6a147d0f8ffd98b.webp
 
     QuizReady study diagram
@@ -56054,14 +58975,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nyckelharpa_0930_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/a0836980f399e0e80a5ca61ec5a86ceb2d1c53e691a8385ae6dbca6e12caed10.webp
-
-    City flags · Stans
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a085dae64fc0ef49211f2ed926198823e61b2013af3412ad1b7bcec737975be8.webp
 
     Cities from space
@@ -56106,14 +59019,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Wigilia_potrawy_554.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/a0942ecd2a1705ea17c74db3deffff709cde9c0cc387d6ff967928e865bbd0d8.webp
-
-    City flags · Tarragona
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a0a42511816c75e4d4a57609c0ee6490f31dc7c89040c0ac81f754855b283a9e.webp
 
@@ -56177,14 +59082,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Emperor_Meiji_by_Takahashi_Yuichi.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/a0c879724c6639b74d6b7f77c2f159298e2bb5ab3680d8f0495a1f295404a0d5.webp
-
-    Regional flags · Hälsingland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a0d2475172b67ee91ae8eaf50479278866fc19e7fb91d3580d3efdf8ec931092.webp
 
@@ -56258,6 +59155,25 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Aryan_Simhadri_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a1216e19120ae0d42beaf6cbc000687acb786dce7b89e80b5a03f044fbc7727f.png
+
+    Flag of Abuja.svg
+    Strenatos
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Abuja.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
+## media/a128b149f979bd1576eb018f6057f8ff823a04f950dc0d65b279576069aeeb36.jpg
+
+    Friedenspalast Den Haag (100MP).jpg
+    Thomas Wolf , www.foto-tw.de
+    Thomas Wolf, www.foto-tw.de
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/a12bbabea530df10408fc098eef5473d21fa2986552d24f812c729d8714f9149.webp
 
@@ -56391,6 +59307,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a1b3f561fb25448d5d9a7cff740aac305af887fdde78d46ba136853ff9b72e77.png
+
+    Flag of California.svg
+    Original: Donald Graeme Kelley Vectorization: Devin Cook
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_California.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/a1b5f633bc8f221c27b3cb70d047d3e49cdff0e50936ed7ccc99247d272c0465.jpg
 
@@ -56606,6 +59530,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Villtakjas_2008.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/a2442bbc4d9503044a80c4b8df31771992f0d88b1ca208ce66cf9ccb7dea9c13.jpg
+
+    Mince Pie.jpg
+    en:User:Jmb
+    CC BY 2.5
+    https://creativecommons.org/licenses/by/2.5
+    https://commons.wikimedia.org/wiki/File:Mince_Pie.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/a24b69fda37f95530c4a7a23aec2c3d9df39bc9d459aa7f28287daf786e3041b.jpg
 
     Sir Henry Raeburn - James Hutton, 1726 - 1797. Geologist - PG 2686 - National Galleries of Scotland.jpg
@@ -56656,14 +59589,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Freitag_der_13._im_Kalender.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/a269534e2abdaa0e0466ce796138970f3d8980e817ce08fb5985822356726795.jpg
-
-    Andrea del Castagno Giovanni Boccaccio c 1450.jpg
-    Andrea del Castagno
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Andrea_del_Castagno_Giovanni_Boccaccio_c_1450.jpg
-    Wikimedia thumbnail as supplied.
 
 ## media/a269c291055f5a5f0645ee74f3c21cac7aafdfc607a8a55fb5a360e1bb62a596.jpg
 
@@ -56745,14 +59670,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_the_City_of_Huelva_(official).PNG
     Wikimedia thumbnail as supplied.
 
-## media/a2965ccfed15d2d89632513beba7d40a93fdae5de9f497da19e7fea9ec9bb2fe.webp
-
-    Regional flags · Georgia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a296e97406cdf15c584d9eb686ecc42a0731c8e2f0db26423e1b8930a15b2e91.jpg
 
     Carduus Nutans in the Carpathian Mountains.jpg
@@ -56770,14 +59687,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Ambigram_palindrome_%CE%9D%CE%99%CE%A8%CE%9F%CE%9D%CE%91%CE%9D%CE%9F%CE%9C%CE%97%CE%9C%CE%91%CE%A4%CE%91%CE%9C%CE%97%CE%9C%CE%9F%CE%9D%CE%91%CE%9D%CE%9F%CE%A8%CE%99%CE%9D_(Wash_your_sins%2C_not_only_your_face%2C_in_Greek).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/a2a66a9a78c855f06351c155b7dc33a2f93c2479026032a0c46641ec03d3ea7e.webp
-
-    City flags · Hiroshima
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a2b6f2c3bdfd3ccf0d2b58d7531ad70294d8c25ab0cea0da779832efe179899e.jpg
 
@@ -56822,14 +59731,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/a2d8e097725bc5fe831169520b2052828553b3e66af9ba392c65fb864c62d07d.webp
-
-    Historical flags · Kingdom of Iraq
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a2de323131c6ae332a32b368c7bb5076b8d927d7791709b0f0c303075219d3b7.jpg
 
@@ -56893,6 +59794,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Harbour_at_Dunoon_-_geograph.org.uk_-_49147.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a31a4c64fd1ea9fa9adc87973dc476d9f8df633de6d9b3a41e92939a46e035f8.jpg
+
+    City of Manchester Stadium 2023 cropped.jpg
+    Arne Müseler , cropped by Blackcat
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:City_of_Manchester_Stadium_2023_cropped.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/a31b4138b2187cc8d986f58e806c245f91ff7db7b47351df514d5b912e7fe06f.jpg
 
@@ -57008,6 +59918,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/a37faa4031b387dad7c8159263f79cfd89b24e3198ed37d710a3c04edbe56d4b.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/a382b846432e987bc7f49af55d2142a6432b8be117369cc4cef2ff1a544695ee.webp
 
     QuizReady study diagram
@@ -57116,6 +60034,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a4009bfeff0d5942da5566c1186485203ebfb9a26930b660d4cca99bfe0fee9f.png
+
+    Bandeira de Aracaju.svg
+    Bruno Coutinho Araújo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Aracaju.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/a40e83f34fd586e58788c39f01110eda6b48c9e70936e1a9ea769fbcd4b00ab6.webp
 
@@ -57229,6 +60155,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/a44515fe0c54e86a7375333f52672ef52b835e6ea43beaa23f10d655fd953feb.png
+
+    Flag of Columbia, South Carolina.svg
+    Nate Puza
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Columbia,_South_Carolina.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/a44c183f3679bc09065b4e3c1d18aa16cc6255fa03c87279f6c9510b56051d8a.webp
 
@@ -57387,6 +60321,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_South_Australia.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/a498059057062e35c7c05e55689d07c5efde372037877a05a0cdc1d4fbef9836.jpg
+
+    Sex On The Beach.jpg
+    Stuart Webster from Southampton, England
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Sex_On_The_Beach.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/a4a89eb0e88d38ebf875c157ed1fdec0b284448d08d1d98bdd3bc8ab70782a63.webp
 
     Pachinko machine 5.JPG
@@ -57457,14 +60400,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Nova_Scotia.svg
     Wikimedia thumbnail as supplied.
-
-## media/a4d6540e1b4b80a49a7637b1a5004b8d3e26cda9c83f8969e362f93795f857b8.webp
-
-    Regional flags · Yucatán
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a4db0d183cc00477cbc09cb87a5fd2ade309bf41244732a7e923720858cdb64e.webp
 
@@ -57545,14 +60480,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Shawn_Hatosy.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/a50955252802194eb221221d7b43619af2450c9aaf644a1991137fde0323e5c9.webp
-
-    City flags · Innsbruck
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a51709ddfdba80fecc4cd583858441f6c17227af1a469a55046c6cfed1a7bc1d.jpg
 
     TomHanksPrincEdw031223 (11 of 41) (cropped).jpg
@@ -57613,14 +60540,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Canterbury_Tales_characters_around_table_%E2%80%94_traced.svg
     Wikimedia thumbnail as supplied.
-
-## media/a52f00d1c51e5cbeff5088da194a54b8fc5a8dff0435c731b0bf9d5c0c2c6f12.webp
-
-    Regional flags · Obwalden
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a538bd8eb510806f89413e44ba807ed23c0db5de91a91777f466812510711bb9.png
 
@@ -57829,6 +60748,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Fukui_Prefecture.svg
     Wikimedia thumbnail as supplied.
 
+## media/a5cabe8568cead1ad903d4d3386e206895e77f478427540aa1844817e7f086cc.jpg
+
+    Canon1014XL-S.jpg
+    The original uploader was Super8Guy at English Wikipedia .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Canon1014XL-S.jpg
+    Commons thumbnail as supplied.
+
 ## media/a5cc9eae40b01569dd2913621b6213de3153cc0e3c831815aba5a7f9ee14dec8.webp
 
     Regional flags · British Virgin Islands
@@ -57864,6 +60791,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brachinus_spPCCA20060328-2821B.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/a5dd827ca6c8d7a760331c0890f2994a46e857f58770a5f04089d48ea07af7a5.jpg
+
+    Rockefeller Christmas Tree.jpg
+    Praneeth Thalla
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Rockefeller_Christmas_Tree.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/a5dda11d73f335f342080400b620319d7f53843ffedd602df9eb36ab3d41f4b4.webp
 
     Birthplaces and final resting places
@@ -57874,21 +60810,21 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/a5e0c8699d7e0382ddb2e3abcd14c31b8c5cc6cba2b4da7a1305f464371beeee.webp
+## media/a5ee12da7d5ebe71f7b646472938dfbba31a1f0be1ff9f911969cac07fa8337f.png
 
-    City flags · New Mexico
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
-## media/a5e6bd751c71246dfb115c869163bdba2fff51ff3e977f64d6711d4270373df7.webp
+## media/a5f2f93841397ad2e703cd4397a22cdc6e4e528c3abaf0bcd939248b3dd7cbb0.jpg
 
-    Historical flags · Canada
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Rub' al Khali (Arabian Empty Quarter) sand dunes imaged by Terra (EOS AM-1).jpg
+    NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Rub%27_al_Khali_(Arabian_Empty_Quarter)_sand_dunes_imaged_by_Terra_(EOS_AM-1).jpg
+    Commons preview, unchanged.
 
 ## media/a5fa9c1104e30b8b3f2d35e9300e0d1ecb5cc7185ca9e966dbe689fe7f994252.webp
 
@@ -57917,14 +60853,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.5/
     https://commons.wikimedia.org/wiki/File:Prok_ribs.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/a60c108a53e1b8df3712ced8041bfb204cb63961ca58a25b88b1d0bcfba6a567.webp
-
-    Regional flags · Dordogne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a61cc401dcc3969e046c5c32b803617dc0218ad9f5479b6f8a6516e54d995dc4.webp
 
@@ -58013,6 +60941,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Boris_Becker.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a656546ea01ddb4927ba65111f088829c86528e1ed3125a14acf919856e2a33f.webp
+
+    A Journey to the Centre of the Earth-1874.jpg
+    1874 edition · unknown cover artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:A_Journey_to_the_Centre_of_the_Earth-1874.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/a656b154c005cfa6db24f205a38f5c900ea53f5fc65a98c59aa7c3d3dcfe9302.jpg
 
@@ -58195,6 +61131,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Aachener_Dom_Oktogon.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a6e19189a8674d34cd6313cc67960ee06b276e6c9892f6983ef9b821eaa85914.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/a6e1bc22c240a32d24cf4016f8882b212730ea72cf3932e96517566e7cbabf25.png
 
     Uganda flag
@@ -58211,6 +61155,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Anthony_Doerr_(2015).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a6e9e6973f5644deec0d86ccb31bd814b9e7c1469fb390417a62fe79d7d451c3.jpg
+
+    Statue-Augustus-2 (cropped)(b).jpg
+    Statue-Augustus.jpg : Original by Andreas Wahra , new version by Till Niermann derivative work: Lando91 ( talk )
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Statue-Augustus-2_(cropped)(b).jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/a6f08827910dafeb2db52c5c7bfcd7229d520723fa6822b592ddbc49ab37271d.jpg
+
+    Canary Wharf Tube Station - July 2009.jpg
+    Diliff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Canary_Wharf_Tube_Station_-_July_2009.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/a6f15427b79ff9f5475ce9a8c4090ab6ac31fd1174547b0532225a589710dd7d.webp
 
@@ -58327,6 +61289,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Klippfisk.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a7346e28ccd5bc20c54dcdbbe4e75e9728f6d740e53140a8dc4a56f14accc982.jpg
+
+    Top of Atmosphere.jpg
+    NASA Earth Observatory
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg
+    Commons preview, unchanged.
+
 ## media/a73622f78d0c9e8c1124865d5a06e720b9ad4911554720c8d588f17a354b1e00.png
 
     Fiji flag
@@ -58380,6 +61350,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/a756a11bd70fe85bd8c566e812968b957a4f4bbe8f4a12aa632674cf1e7a0f2a.jpg
+
+    Paul Gauguin 056.jpg
+    Paul Gauguin
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Paul_Gauguin_056.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/a7621f08745a187d76a8c2298be78bc58f39d8db1035774e06d38278c923c73a.webp
 
     Birthplace locator
@@ -58389,14 +61367,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/a76fd3b5112921af9d5304096c03d62d4679a52c781250b252d1bacc19338405.webp
-
-    Regional flags · Sergipe
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/a77203c76549b907d2421f048279b03541ae78b9c65882cd2a42da797be0f7eb.jpg
 
@@ -58444,14 +61414,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Milo_Ventimiglia_2019_by_Glenn_Francis.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/a793068469c771e99ec1d0fc2916cf57cf4ae4b6a61d8fc4dcdbdbf98cdc2d13.webp
-
-    Regional flags · Sinaloa
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a7aa41e2705f75c877b938f01678731f0bee40f76cb7ecee63b744cb726b7109.webp
 
     Craig T. Nelson at PaleyFest 2013.jpg
@@ -58460,6 +61422,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Craig_T._Nelson_at_PaleyFest_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a7b298121d9ef40cbbec66d31039442e9862e5409cdb96ddc91cd29359ff0f9a.png
+
+    Shakuhachi-2.png
+    Shakuhachi.jpg : Lombroso derivative work: PawełMM ( talk )
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Shakuhachi-2.png
+    Commons preview, unchanged.
 
 ## media/a7c2b40eb385b48c48d10693339beae86526a14815771e67402f0ebf03aceb3e.jpg
 
@@ -58520,6 +61490,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Gauze_bandage.png
     Wikimedia thumbnail as supplied.
+
+## media/a7f37f6fcc763e46722ef46018eefe71e79c8d1536c100b1d70182c12b0dc3ab.jpg
+
+    Spritz01.jpg
+    Daniel 13:47, 21. Jul. 2008 (CEST)
+    CC BY-SA 2.0 de
+    https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Spritz01.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/a7f6ed1e06906269abc3a28bad80f407b01936626c7ae6d97c6552f5df1e4b33.png
 
@@ -58659,6 +61638,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:George_Stubbs_-_self_portrait.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/a85a91ee82556edd566d5d82a83b44ac60f3ce4f55aa4cdc17a866b17e4bbc9d.jpg
+
+    Joule James sitting.jpg
+    Henry Roscoe
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Joule_James_sitting.jpg
+    Commons preview, unchanged.
 
 ## media/a85e74bb89e7aa76659439a809f268ea9e9e21a97d5972633b49e8f88ad71174.jpg
 
@@ -58838,6 +61825,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/a8b7546000960127fb9e7c5aec41b041924bfb522b149ee96b13a18218a7a466.jpg
+
+    Frederick C. Robie House.JPG
+    Teemu08
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Frederick_C._Robie_House.JPG
+    Commons preview, unchanged. Same licence applies.
+
 ## media/a8bf118ecbc1190f02e5617b44b7f777cab742cc66e50defe522184050f64296.webp
 
     Cities from space
@@ -58882,6 +61878,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/a8e4f1854c566322766ad2e8360dfb35a082ac12ba4fe37054bda5fd4d8af2ea.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/a8e55a482801174bb29a32466e23378dc56963aceaed0d1022d461ee554f09e5.jpg
 
@@ -58982,6 +61986,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:TheKillerBFILFF051023_(8_of_22)_(53255176376)_(cropped2).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/a940a73c3be138e2c78e6c946169bbe05d92f550b80837d8f40ccba89d1151af.webp
+
+    The Jungle Book (1910) cover.jpg
+    Rudyard Kipling
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Jungle_Book_(1910)_cover.jpg
+    Converted to WebP.
+
 ## media/a9416462d037a5ce7daa35febbb445e5171eea2e62aabaaf0530700e0106b4fe.jpg
 
     AnneHathaway-byPhilipRomano-Crop.jpg
@@ -58990,6 +62002,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a955653c2b3a958547aa164a277954d60d78c6a7dd274c6e547d8eff5b8416c4.jpg
+
+    Acherontia atropos MHNT dos.jpg
+    Didier Descouens
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Acherontia_atropos_MHNT_dos.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/a95766eb1490081189390ffa1a15598360950bd025b467c39beccaa8b2bae420.jpg
 
@@ -59009,14 +62030,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/a96b5e87505a38079c55d90a2aaca93cc4dd6b359da946efd98d4d9f8b48cdc8.webp
-
-    Historical flags · Afghanistan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a96ead37eddd93860a5d73187c898cb1b5b455edccd96e2e1cad5b4aaf77bcac.png
 
     Flag of Canton of Nidwalden.svg
@@ -59035,6 +62048,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/a97b0ddf456204ee368ce931b46b09325435cddbf700099554be8452fa740c83.png
+
+    Flag of Akita, Akita.svg
+    Kzaral (original raster), Ch1902 , Mike Rohsopht
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Akita,_Akita.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/a981ef1aa5e98809142dabd3c187deca198e4f581ce736b1e103e67160f3f759.webp
 
     Ingmar Bergman (1966).jpg
@@ -59043,6 +62064,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Ingmar_Bergman_(1966).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a98372885fe3509dd6559d2ff82d48eee58fed79e1acba9e00049229582cd887.png
+
+    Flag of Kansas.svg
+    Xrmap
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/a988c98570982236a793e645d4c4474455003e1e6fc9d089cb10efe91b22a386.webp
 
@@ -59108,14 +62137,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/a9a5f0bae0192033d5c01a3e0c508de8e9508a4eff68606eb1c553fbeb171a97.webp
-
-    City flags · Helsinki
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a9a851745bdbe6585fc329b961fe069a0024e11811fe4cd3c612687b2e5a24d4.webp
 
     Rihanna Fenty 2018.png
@@ -59168,14 +62189,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/a9d80657f67f85b93428589a251baae9a175e0eb95c5ab911b462466d90f4713.webp
-
-    City flags · Toulon
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/a9d90126ed7158bc604728c72c049b1cbf21adb6db36156a0279fff024e0c5ec.webp
 
     Fomin samovar.jpg
@@ -59212,6 +62225,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MKr361484_St._Peter_und_Paul_(G%C3%B6rlitz).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a9f0a9506c30a61c46685038a1715e0cfc4171977cc762f091038475d51eb0ce.png
+
+    Brussel vlag.svg
+    Original: Eenjurg Vector: Rode raaf
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Brussel_vlag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/a9f6f5ac68da7716c79f46988a21518c8456d239417835276a01bb6cdcb07ce0.jpg
 
     Mike Oldfield NOTP 2006.jpg
@@ -59220,6 +62242,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Mike_Oldfield_NOTP_2006.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/aa0201e917bf9ed0f70f75bfbe27ba394517fbadbb2b6051235260768a92ae10.png
+
+    Flag of Clermont-Ferrand.svg
+    cth103
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Clermont-Ferrand.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/aa0993ac1828f840e91b610d37e41239f9498b527931edd9d48e9d9b7ed1ea36.webp
 
@@ -59310,6 +62340,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · character_palettes.py
     None
 
+## media/aa3d4642dedf554d23e0198994eb42acfc1b9a15e624dad905f873bb6b1d0e47.webp
+
+    Louis Français-Dantès sur son rocher.jpg
+    François-Louis Français
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Louis_Fran%C3%A7ais-Dant%C3%A8s_sur_son_rocher.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/aa4451e550bdadf9eb4d20ecc2128564869e3fdd528de4efdd01d7f4a26bb4bc.jpg
 
     BoarderX.JPG
@@ -59327,14 +62365,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/aa4773f72f1b62230f5c1dd49df228774202c27ee85d8c332debcf1e473dc2f3.webp
-
-    Historical flags · Spain
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/aa47bb08230ef259d1b0bfa0f1a7eef05ad94e0e5579dcefff49bdc00ed20c7e.jpg
 
@@ -59371,14 +62401,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
-
-## media/aa5716628f6089c9977783484969d62434dc1722b5b316f2f7a43cb60197f1d5.webp
-
-    City flags · Salvador
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/aa57a2b4c7de9b0c116b0273b01af84ae25dd69c9885e34a9f701ed01ca8fa28.jpg
 
@@ -59522,6 +62544,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_China_(1889%E2%80%931912).svg
     Wikimedia thumbnail as supplied.
 
+## media/aaab34a8e1a432ee0e654ed618f7a134f5896196159b56b92cc67180e454bb54.jpg
+
+    Highclere Castle (2019).jpg
+    Launus
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Highclere_Castle_(2019).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/aaae9d896b89903a9890a98c8915212a134e108db8708a85d62f9d468b0e3626.webp
 
     Merry Old Santa Claus, by Thomas Nast, 1881.jpg
@@ -59582,6 +62613,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Gaia_Girace_D%C3%A9luge.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/aad8bce1fa48ed8c680902a68a0ced7ce74e6ebf660cdf92426b4f7f7269c2d7.png
+
+    Dallas Texas skyline from Reunion Tower September 2025 (cropped).png
+    IcedCowboyCoffee
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Dallas_Texas_skyline_from_Reunion_Tower_September_2025_(cropped).png
+    Commons thumbnail as supplied.
 
 ## media/aadb07a491fdc77f43f33d6a9d315d11e601ee69bf351b48dd37cba377b146be.png
 
@@ -59670,14 +62710,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Feast_of_the_Seven_Fishes_6.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/ab0d494860d3776c155e9af73384ac30897c85a23da975aafa5616787b326631.webp
-
-    Regional flags · Huelva
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/ab12fca0108c1b5c743c440872d373010bbfb2530a24a4d5fec5fd4db7c55a24.jpg
 
     Longevity Hill of the Summer Palace.jpg
@@ -59714,6 +62746,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Marjane_Satrapi_Cannes_2008(Cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ab288867f1c5206bed041c16cfe5f012fac4958b3b7a3a399d338fb9f743e84e.jpg
+
+    Cà phê trứng.jpg
+    travel oriented
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/ab3e363594663ce4384eac6727ed92a093ba062c187ddceabadf479aa7ca6f87.webp
 
     Gulyas080.jpg
@@ -59747,6 +62788,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · language_samples.txt
     None
+
+## media/ab47bc99a18cee66fce2d147fd546ad366db1f4543d4d725998471b816fb192b.jpg
+
+    Pieter Bruegel the Elder - Peasant Wedding - Google Art Project 2.jpg
+    Pieter Bruegel the Elder
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/ab4eea6e19df26b30299cff1575d582f4ae1711e76e8b89c22689eafd8fe9193.webp
 
@@ -59961,14 +63010,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/abc506c3d253f90395a249b5611236b21881fde12a9d87c8b82317b849b91c25.webp
-
-    Historical flags · German New Guinea Company
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/abce2e365fa1cb64fd48775effe5d4659149ce12b47acc637ec705aa2180eb4d.png
 
     Regional flags · Northwest Territories
@@ -59984,6 +63025,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:The_Kiss_of_Peace%2C_by_Julia_Margaret_Cameron%2C_M197101590002.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/abd5a1b1c3d51d6c07ed55a92e8616c18f1d3b012643f287b28ca6202702319e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/abdb6c8b02acfa0507b2f021c3b0121e8c706f38866a4b1264db56e13c45b50a.png
 
@@ -60038,14 +63087,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/ac0d61fb876fd6d46ecf1ba58779eec29081665f29172c0ec6660f4a7f3c501e.webp
-
-    City flags · Natal
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ac1412e53922d0508201124d6c01a963cc60ca41c912ce30c1da8228e5f8bf65.webp
 
@@ -60117,6 +63158,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Richard_Osman_2022.png
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ac533799454c2388e34128e972f0df137b846e579d74648385b9b3e8399e1d27.png
+
+    Flag of Springfield, Illinois.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Springfield,_Illinois.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/ac54638ae3c5a669094861a0f63be3fddc332cec16d21438328652237a00395d.jpg
 
     Elgin-marbles-jan-2024.jpg
@@ -60136,6 +63185,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/ac600155d312fb459b7a8470ec17e2d8b94777950f868dc57acc7218e26175b9.jpg
+
+    Domaine du champ de bataille de Waterloo 13 02.jpg
+    FrDr
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Domaine_du_champ_de_bataille_de_Waterloo_13_02.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/ac616a562dc46c485e753d1b19c2d32cb9454daa62ae49f0983a40ac73a493c7.jpg
 
     David Livingstone by Thomas Annan.jpg
@@ -60143,6 +63201,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/ac642907cea8ea5c65952fa3bcc4f164efd2510711d445cc3a7bc3448ee57e9c.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/ac685566ceab57a9cf308e2b052f660a67504f2005e0991f0876f33c4f1f4238.webp
 
@@ -60231,6 +63297,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rob_Morrow_2019_by_Glenn_Francis.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/acba77b5a5d30f3e4e3e954ce65ef07d5c3670c9a4c193d0e98508c3b1f3eee2.png
+
+    Flag of Oregon.svg
+    User:Denelson83
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/acbbbcfa08eefbebf59acc43e087d29795d2fc75c6317810228266b23e0dffe3.webp
 
     ChristopherLloyd2022.jpg
@@ -60239,6 +63313,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:ChristopherLloyd2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/acbd4630becadda2f16a8176d9ea1215a14c5527bb855b80cf03f431893733aa.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/acc265ff6bd984ed2e20239ffde6ce1f2eb4911c2af759c0905aada51de8abc6.webp
 
@@ -60443,13 +63525,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:10.2.10NicholasBrendonByLuigiNovi_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/ad18e2eeb3f875bb165933fc12fc1c82e4d181d4844808fa371630c82a0ca5f4.webp
+## media/ad12b12a20e7dc4d4ad024589b5d88376dec13b22324506e18d4df1b5d051b9a.png
 
-    Regional flags · Occitanie
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Montana.svg
+    N.a
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/ad1967d0cd14c80681d5ee684c44dbe8cbb1b8fa686c45bf0449082bec71c9f8.png
 
@@ -60661,6 +63743,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Celtic_jersey_with_European_Cup.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/adc8d4e3172fb0e21115c2f924ff8a86267bff1e34b67989fb1f5e4c144d26da.jpg
+
+    Mt. Everest from Gokyo Ri November 5, 2012.jpg
+    Rdevany
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/adcee0a13c6de2ea92ea8bd2bda6af63979203fb512c1c30df2207339ca4bf55.png
 
     Italy flag
@@ -60768,6 +63859,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/ae101ad59c58d8530c15bbd7abc03ce70469769f69351b59d344531da60bfe61.webp
+
+    Black Mask Cover (September 1929) Maltese Falcon.jpg
+    Cover Artwork: H. C. Murphy (1886-1931) Publication: Pro-Distributors Publishing Company
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Black_Mask_Cover_(September_1929)_Maltese_Falcon.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/ae23dd530e365c398a97b0d77d8683c7e951603de0247a3a82fad1384193b27f.png
 
     City locator
@@ -60808,14 +63907,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
-
-## media/ae54b2cbb928833ceb556ac14e2a76e51ad864277bda2371e11aaa3712b38dd9.webp
-
-    City flags · Ethiopia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ae5b4fb41fdab0f00e350e50baa75ba2a2da0a7ccb8be4f1a8b684534423b1a2.jpg
 
@@ -60893,6 +63984,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Wild_Turkey_tracks_(8322318922)_(2).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/aea4ef2a73bbf53602a7c13436add6a6a10200c0ce7d73e5c140f0433395386e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/aea9a033ed55c8acfebad335613326a61a64176a4d17a8e3891dd1a252b4a7cc.webp
 
@@ -60998,14 +64097,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Minimoog.JPG
     Wikimedia thumbnail as supplied.
 
-## media/af16fcc1326fe7f13aafe39a2719ad679cbe334c21db4faf73dd1e7825ae1a97.webp
-
-    Regional flags · Lot
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/af1ab0e3bdadd9e261c69a0b53c87a19320e7454d5e903cd736bb3f57afce836.jpg
 
     Steelpan Instruments at Trinidad and Tobago Carnival.jpg
@@ -61031,6 +64122,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/af3b22ad806ee0796e482932ca655af2f351b68c5bb6d8e673b358a46c133d3b.jpg
+
+    Caravaggio - The Taking of Christ restored.jpg
+    Caravaggio
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Taking_of_Christ_restored.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/af3b3bb9c7660f61e8a8fbbc34496d8ce4157d15f6ac1647045cb26ea4a2788c.webp
 
@@ -61115,6 +64214,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Shaun_White_in_2018_181222-D-PB383-014_(46423162561)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/af860575d880768001d4c9b067af9632181e110b83b0083de89b39d78a0f1899.png
+
+    Flag of Amman.svg
+    Strenatos
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Amman.svg
+    Wikimedia thumbnail as supplied.
+
+## media/af957f005d421636590e808c400ecdab849906c83919b8c98da0eba7b14526df.jpg
+
+    El Greco - The Burial of the Count of Orgaz.JPG
+    El Greco
+    Public domain
+    https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG
+    Commons preview, unchanged. For identification only.
+
 ## media/af9c10ab8fe91f889eb1a4469a34e8682fe8800491550540a02cf43663cb0a5d.jpg
 
     Paris2024 - Triathlon - 02 - Pont Alexandre III.jpg
@@ -61142,6 +64258,14 @@ Flag designs are study material for identification. They do not indicate endorse
     http://creativecommons.org/publicdomain/zero/1.0/deed.en
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Balearic_Islands.svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/afa2ed356891be34be8d7ecb9a042e15b262f1c5e600ea7caab30d5f8bc35ca8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/afa4a5f517b8f49e13fb6282c552354fa1c4ba3a9dbc30321a53a53d8315a758.webp
 
@@ -61215,6 +64339,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/aff016b5720591d2a666bb9cfde2a42ea04fb3b8f0d0681413c08b78a66818fe.png
+
+    Ångermanlands landskapsflagga.gnp.png
+    Ooland123
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:%C3%85ngermanlands_landskapsflagga.gnp.png
+    Wikimedia thumbnail as supplied.
+
 ## media/b0022abd6339c1f3657b297566130e29eac4ed336ed7136847509a2d1a26ceb3.jpg
 
     Flight into Egypt - Capella dei Scrovegni - Padua 2016.jpg
@@ -61232,14 +64365,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/b00a2c001c99a36c275f91748fd4b0e2c41823ecb04827b9f97c500617e2f6e7.webp
-
-    City flags · São Luís
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b00bc0555f9a62f3d082a63a14c020d7a82b1c635f69b8a2ae5dab8504db7cf9.jpg
 
@@ -61346,14 +64471,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Railway_-_Google_Art_Project.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
-## media/b039cc3065b679a4a22ac3f0cba9ef9ed32611e94c0a570251fa819af648ece1.webp
-
-    Regional flags · Landes
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/b03a3a8a8765f518cdd41384f2792cc21efbbd9e4da10e153d625cd94ee43912.webp
 
     Derbyshire flag.svg
@@ -61370,6 +64487,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/b03deabd9ed209a8c53619bdd8c3d0a4446f403c0b85046a338e4cc69bf11723.jpg
+
+    Fabritius-vink.jpg
+    Carel Fabritius
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Fabritius-vink.jpg
+    Commons preview, unchanged.
 
 ## media/b03f6e05f3152b50a94478052d81739fbd68c32dea7331285adfe369cdf2531c.jpg
 
@@ -61422,14 +64547,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:CamisetaAL1997pecho.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
-
-## media/b05cbdc83236700bb5c58f72db09f2376f3e5484ce316cc4860f8d74d7f00c64.webp
-
-    City flags · Magdeburg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b05e2702ed9e532e3e801b912498fad693e15963de239dd93bb25834285a6f73.jpg
 
@@ -61510,6 +64627,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Galli-Mari%C3%A9_in_Bizet%27s_Carmen.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/b0894ab9fb87bf50f505704e661cd632e88d03fa77c7b714eb2f26a52425acec.jpg
+
+    London Centre Court Wimbledon (53284151591).jpg
+    Arne Müseler from Salzburg, AT
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:London_Centre_Court_Wimbledon_(53284151591).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/b08a29eec4051d4e7a1a15a064ba8ea739078378249867f644333030b353dbec.png
 
     City locator
@@ -61526,14 +64652,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Helena.svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/b097fd5afb19a54404bb23f6351bdfd2f543ee56e906a8fa88824e0ee4ab5033.webp
-
-    City flags · Miyazaki
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b09d9373eee6130cd04fb73b6acdc4f24b2ef4d445d733200ef131c384b525bf.webp
 
@@ -61647,14 +64765,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/b0e7d9373aa30f0b93c4a629dcc5fbd6ecff8b05482cea00cb0d46ab0a8bbca4.webp
-
-    Regional flags · Lappland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b0f8cc023e5c016611ccc4467b72407c641266f89e7aec7fafcbb6a9c255ab21.webp
 
@@ -61814,13 +64924,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
 
-## media/b150f2bb9418c3dd98d731a6aa4559b828d08671f36704f66a9d10b636cc00dd.webp
+## media/b14e6a21799807c82a48d83157cf93e02d611e03025a89970bff5532b421e795.webp
 
-    Regional flags · Morelos
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Treasure Island (title page, 1883).webp
+    Robert Louis Stevenson
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Treasure_Island_(title_page,_1883).webp
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
 
 ## media/b15f6d771498dc815010aab6cbd5110ca3e8c0514412e7837731718d49d4818e.webp
 
@@ -61875,14 +64985,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/b17ce54388bf46fca947a36e21bcf7b53215497868e21e268d995c85cc585a87.webp
-
-    Historical flags · Belgian Congo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b181aa27b50ade45b54317b785964f7f190a0de3e5bed76dd89b91b2d4dfb10f.jpg
 
@@ -62137,6 +65239,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_3.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/b216f3fa8f11af32df0a7ceac07e470bc495acba870ed6bf50efc5fcf44433d3.png
+
+    Cultural flag of Île-de-France.svg
+    Patricia.fidi
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cultural_flag_of_%C3%8Ele-de-France.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/b218be3966322cdffe66ec6a74e9e3f7a4e32b15b3dfa2a48a3d1edec93881f3.jpg
 
     Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg
@@ -62206,6 +65316,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Semifinal_Squash_SM_2021.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/b2462896ae2dd80416029c3844a4c519dab7792255cc7fcfd1393a9a86adfd42.jpg
+
+    Lab glassware.jpg
+    Tweenk
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/b2487227319fd41b187baedc6769c7ce1f0306670004810553d95fa0d02f9b53.webp
 
@@ -62411,6 +65530,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/b2ec1a1b5590d7fa1d57112d7adf56eada1cb7af345f6d6ba62a90b7f5f28f45.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/b2ec86334912488c07816659c05a9d55ddb567bffbbd5d72fc50759850a1428e.webp
 
     Birthplace locator
@@ -62439,6 +65566,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
+
+## media/b3017e66db7212b737716f38328a41c23bab9bf4d80da52d9dd21fca133dd1fc.png
+
+    Bandeira de Porto Velho.svg
+    Franklinbaldo 06:05, 28 December 2006 (UTC)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Porto_Velho.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/b3019e8faaeacea39206d5ac68a6f34c462ee19e3f97384e9ab113ffd1b940f4.webp
 
@@ -62475,6 +65610,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Yule_goat_Gefle_Sweden_2009_crop.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/b315bfffe878413cdab83b5b6382a81d1bb95978c7aec80de481b3c5bb8c6dd8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/b319a240e562000581c33f983cc6ee5c7a3b5b84ae88368889be511173480723.png
 
@@ -62572,14 +65715,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/b349d81d3cec6dff1433869a56fed789513031aa33c2776b7fcf2b1db60ae939.webp
-
-    City flags · João Pessoa
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/b34aaea063e6097870592972abfa537ae62b4512d597cc7351d09d638c0c4f63.webp
 
     Charlie Hunnam (53619946303).jpg
@@ -62634,14 +65769,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dominic_Purcell_by_Gage_Skidmore_2_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/b37b916770dff720bbb5b64f54932b1bcd98211e027f3fc2705358a5fd90fad4.webp
-
-    City flags · Jakarta
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/b38f54e8e1c684a46f0f520d04d5fc6c8c45e8f92eed7ed835c6603f41dce4fe.webp
 
     Ricki Lake May 2015 (cropped).jpg
@@ -62650,14 +65777,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Ricki_Lake_May_2015_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/b399825f8ea049c66e7acde46a5a967422afb543d8286a00b1d3d05c34e40769.webp
-
-    City flags · Rennes
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b39afd7dda42f8ffd39daafb5841f07ce4e1f1437b2b40d490daa56f48f99362.jpg
 
@@ -62719,6 +65838,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MoYan_Hamburg_2008.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b3b5097ed920dac76ab0df47a9065a3c3f36849c408dee3c7bd1346df62806ec.jpg
+
+    Sjb whiskey still.jpg
+    see Source
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Sjb_whiskey_still.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/b3bb96a1e0bed622ef3375207b73ff5f4183edc197e856d3c99854e302a42c89.jpg
 
     A painting by Max Friedrich Koch - Donar-Thor.jpg
@@ -62753,6 +65881,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Stockholms_stadion_fr%C3%A5n_luften.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b3d90f5814e0e7c3f8f67434064a27fab3396e86b47e0d4dad8164a81cf6e388.webp
+
+    The Wind in the Willows cover.jpg
+    W. Graham Robertson/Kenneth Grahame
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/b3de6762338a3eff6453f23ac410b4ce0dd440926988d05e2449640dc304113d.jpg
 
@@ -62896,6 +66032,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/b4834c9fbe47e49f72f9efa121df231758a12d7e07668e2882320a7059c35de0.webp
+
+    Christmascarol1843 -- Cover.jpg
+    John Leech
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Christmascarol1843_--_Cover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/b489f711af2aaf0aae4689e769b2cd9ff3a30b31dc63600d3ef187ddc4bcc5e7.webp
 
     World capitals
@@ -62905,14 +66049,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/b48f43a7cc2cbc38fe21fcaed6c4e5d6cbd44524d1eb17966ccfbc89d59cd8be.webp
-
-    Regional flags · Burgenland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b49be9c88ae0bac73519cc7a20a0e72181c380da790fa85b12994a0818d48a9b.webp
 
@@ -63148,6 +66284,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/b52328cf8a9d3dba78a7c61aedee1dcf35349116566e3842ef43b25d12205cbd.jpg
+
+    La vision après le sermon (Paul Gauguin).jpg
+    Paul Gauguin
+    Public domain
+    https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/b525c0fd50f544ed527f06db9fb77a93d1a48e299275bbbcb6875ee6266c8734.webp
 
     Birthplaces and final resting places
@@ -63158,13 +66302,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/b538787531647a7f4131063d2233dad279546d8c0313daeab4b81926e8c05e46.webp
+## media/b53f512019720cf87422e1972240653476cba09de65444ddd492792d2459d805.png
 
-    City flags · Tsu
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Aube.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Aube.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/b541f80c08d575ce961b3fc4887dcb46d5ddba24a27efc2f4c2bbf28998bcad8.png
 
@@ -63183,14 +66328,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Donald_Faison_by_Gage_Skidmore_2_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/b544e09463ca95d7c39161923a21b1507411cc473e3ae0ed463357b4685ce115.webp
-
-    City flags · Nagasaki
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b547e168afd24389dc3e73fa7b988bd0941a4929b3e5e83c9a07d5dda0b8c0eb.webp
 
@@ -63245,6 +66382,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/b55662c075f27be6cacd9a859d4cc1b1ad1d78c52ed463829efa4ed458e92002.png
+
+    Flag of Reykjavik, Iceland.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Reykjavik,_Iceland.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/b55c11b18061988c741a675855034cb11b74e961e310fce0bb6212579c15b171.webp
 
@@ -63314,6 +66459,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jona_Lewie.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/b5becaf2bcd278ea84e84252666b5beaebc272fcad316eacb49ece299a4c80b3.png
+
+    Bandera de León (ciudad).svg
+    jgaray
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Le%C3%B3n_(ciudad).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/b5c8b5fc8dfd2eed4a1ced149c3d151506a3c19d964c9c143db71282e5207aa1.png
 
     Jennifer Connelly 2019 2.png
@@ -63342,6 +66495,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Eure-et-Loir.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b5d6c17aaf434b1d2115b3b97e167a766b3ca8e97b09acf61cd508354f6895b6.png
+
+    Bandeira de Goiânia.svg
+    ViniciusBR11 ; Prefeitura de Goiânia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Goi%C3%A2nia.svg
+    Wikimedia thumbnail as supplied.
+
+## media/b5df5f6f7e40b837092ef74a20ee5392e29180c61236385af196f8e7c672151d.png
+
+    Flag of Stockholm.svg
+    Alex Great
+    © Koyos
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Stockholm.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/b5e1536678ed3e91e84e9062b850599af867c697e542d7a517d248101382618e.webp
 
     Birthplace locator
@@ -63351,6 +66522,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/b5e3b66f4ac386a3e80b6a32de33b72875e8e990ab054a185d6a99b727ef6746.jpg
+
+    Rome skyline panorama.jpg
+    Nicholas Hartmann
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Rome_skyline_panorama.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/b5e9643e48f1682926321650c0e79510e30aab048b7045c64964688970ef8043.jpg
 
@@ -63423,6 +66603,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/b61486839d7111577a0d40cdd2504d091b65710dc2a8473e7d85d39cbd7a5c6e.jpg
+
+    PointeShoes.jpg
+    Lambtron ( talk ) The original uploader was Lambtron at English Wikipedia .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:PointeShoes.jpg
+    Commons preview, unchanged.
 
 ## media/b61a27a6103f564e893700f1a2a118d5b7b55c41b251a35e2ca7af701bdb6f71.jpg
 
@@ -63641,22 +66829,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
-## media/b6ab7c6050c63a37ae6643f287a52ffe3bba436e9e6ebbd52bee23bd7d06cbe7.webp
-
-    City flags · Aarau
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/b6acf1333d82270f903136e1dcfa3a1fea9bb463dc9836930a1c80cbdad5a18a.webp
-
-    City flags · Geneva
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/b6ad83a8af41348c69ae61d6ffb5fd9a353bd9e8f6427759347b36e06b5e24f8.jpg
 
     Hippocrates.jpg
@@ -63791,6 +66963,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Robert_Carlyle_in_2017.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b6f4b11655c3149f8e84da59b7420007b7db7dccbafb176a060d7e1d970f4de1.png
+
+    Flag of Morioka, Iwate.svg
+    Kzaral (original raster), Ch1902 , Mike Rohsopht
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Morioka,_Iwate.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/b6f62ab35217e9cfffb99f8c0a5f8d1d36a0097e5926b1cbbffbfbaf07bddff5.webp
 
     Dolsot-bibimbap.jpg
@@ -63891,6 +67071,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/b739a3320d6d0477430acdb1b69e397dbd016390ae82bfa05e0f633776942ce8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/b73d650c5a6ef6312f3d8fe5d7b3812c3a040875c1ee30f346cd8009a752df90.webp
 
     Khao Soi Northern Thai food ข้าวซอย ผักดอง.jpg
@@ -63899,14 +67087,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/b74251b1a63edb75290579cf6090da9b8d1e9444295c61063d47b345dbb1cc93.jpg
-
-    Regional flags · Västmanland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b74b73e1dcaaac1c80c27f38ae6b7256f06b0a278102af9d016597eb5f8873d1.webp
 
@@ -64089,6 +67269,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Birgit_Prinz_20180519_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b79b47a01fb3411d12ea1af50dd11e908e53dea2079a358a536a79b49b9d6829.png
+
+    Flag of the Australian Capital Territory.svg
+    Ivo Ostyn (Original Designer)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_the_Australian_Capital_Territory.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/b79eca3e980988d1b043bb32cad0c2023da3e8293f1181ac4ecba6dd67fb332e.webp
 
     Ron Perlman 2022 (cropped).jpg
@@ -64116,14 +67304,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Snoqualmie_Falls%2C_Snoqualmie%2C_WA.jpeg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/b7b24f69d4f901a803df67ab194647202e5f2538a7c91f2f00d4bb02b53cfebb.webp
-
-    City flags · Campo Grande
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b7b53474ec7f9c91361f04a0fdb4f986318e61c4ec561c3870c6e3fa9d0c9b7c.jpg
 
@@ -64249,14 +67429,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/b7f113959d9a53786e91a4d9ec0fb9473ec6607fa628bf4042f34b3136248a30.webp
-
-    Regional flags · Seine-et-Marne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/b7f18830c96ecae739e2940aae713da4800084ae46e2be2a2b5a0e3d21ae0df7.webp
 
     2023-11-16 Gala de los Latin Grammy, 03 (cropped)02.jpg
@@ -64293,14 +67465,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Simple_Minds.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/b814a4aac043615dd34ce2c774af84074d8468b32e9c4a8fb63be4180540ce4c.webp
-
-    City flags · Sucre
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b81abc64b5410bfbe6f1937ccecb4c8458eb5840c7ed45045ee048522cf53b34.webp
 
@@ -64396,22 +67560,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Tasmania.svg
     Wikimedia thumbnail as supplied.
-
-## media/b862058e69e2d7f1da6b375798816e4cafb86caa3ba6a04def4887537b41745c.webp
-
-    City flags · Ourense
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/b86b5be2661b10b8b65c2231827602e350101b47bb4a213ba1860be1e7e8ff91.webp
-
-    Regional flags · Paraná
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b86c9ddba19200e1270992b100820d0cf9f34f748cce8adeed34893bc4f3552b.jpg
 
@@ -64636,6 +67784,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:A_scene_of_Coriander_leaves.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b8c8ce690f5594d06f326507f055b99eeba56a3e866a7d65e044c06a05fd3796.png
+
+    Närke landskapsflagga.png
+    Ooland123
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:N%C3%A4rke_landskapsflagga.png
+    Wikimedia thumbnail as supplied.
 
 ## media/b8cc114a87da6d9f069a45cbe4e66eff0a340b219b84cfc1cb46564f77fafc87.webp
 
@@ -64866,14 +68023,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Golf_clubs.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/b97150fbffd70e2e76af78f408e70eb9a0bb5f71e6041f804d2a8b0220f186ef.webp
-
-    Regional flags · Hérault
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/b97af63c13ccc57ce29e751523e5587d8bbff7022fb46af327d6ee71ba04509b.jpg
 
     Glenmorangie Distillery - panoramio.jpg
@@ -64918,14 +68067,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/b99d0b1f6c74b7deededf723cb9e954b1f72764fb8a99c958095fbe9fe3170f9.webp
-
-    City flags · Shinjuku
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/b9b0e1ec9d9c2b73b6eb9f8a3ac6b7510a445f8497bf25555c9fd8c1da21c2f1.jpg
 
@@ -65041,6 +68182,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/b9e61122573347940a6352c39e70324087b9303fe02f9fa94310283e9fedc942.webp
+
+    Houghton Lowell 1238.5 (A) - Wuthering Heights, 1847.jpg
+    Emily Brontë (under the pseudonym Ellis Bell)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Houghton_Lowell_1238.5_(A)_-_Wuthering_Heights,_1847.jpg
+    Converted to WebP.
+
 ## media/b9e8ee8d14b0402ed402b516cb599bcdb6d880d6099ca22b02eb95e0a12985a2.jpg
 
     Aleksandr Solzhenitsyn 1974crop.jpg
@@ -65093,6 +68242,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/ba07f871bdf08312dfd1d070a9acb7a6a530f96a2274ba1d73bc57f39a8a9997.jpg
+
+    Composition VII - Wassily Kandinsky, GAC.jpg
+    Wassily Kandinsky
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/ba09c93a8eb498877b73b3c5105e61b6761ab9e36b0d1716ca9b09d5e368aa7e.jpg
 
@@ -65178,6 +68335,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/ba5f66c4c85eb6969c455c132d206355dc97e92ce5ec9e570e6faf725e1b770f.png
+
+    Flag of Tanganyika (1923–1961).svg
+    Mysid
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tanganyika_(1923%E2%80%931961).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/ba6076a0616d12f8cce7a4aceb1b9262502aa79c215c66db26478b830211322a.webp
 
     Нарвал в российской Арктике.jpg
@@ -65186,6 +68351,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ba61e0f868dc73f26bf58b854e345071844943c34e254e71d50ec2f23dd20578.jpg
+
+    Winter Palace Panorama 2.jpg
+    Florstein ( Telegram: WikiPhoto.Space )
+    Alex 'Florstein' Fedorov
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Winter_Palace_Panorama_2.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/ba62ea0cf94e5e49bdaf74f7a6c42e5d1f6f71a36fa789516aa42498666be505.jpg
 
@@ -65223,6 +68398,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Leah_Remini_in_2018.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ba8098fc805b80ead2e9d20148b9a54c6d0aa038c5a643073f555588b75ff920.png
+
+    CHE Schwyz SZ Flag.svg
+    Original: Unknown author Vector: SpinnerLaserzthe2nd
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Schwyz_SZ_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/ba8d50c1915b426a93647bebee75c9f65114be91921d4194b79ccc6f7e28a924.webp
 
     Kareby IS-AIK, 13 mars 2015 32.jpg
@@ -65231,6 +68414,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Kareby_IS-AIK%2C_13_mars_2015_32.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/baaa35def74a825d70640524de3cd38aefa9854f47a878f9c53d675648f66af1.png
+
+    Flag of Oklahoma.svg
+    xrmap
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/bab205a1fd45b0917ebff3ebcd4d2d254207b341294be58d673771f018498d9f.png
 
@@ -65258,6 +68449,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/bab82534bcbe54eb9641baa12978722d51d2bf98774dfbb61b1205fa2fd559a5.jpg
+
+    Katherine Johnson 1983.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983.jpg
+    Commons preview, unchanged.
+
 ## media/bac4be3433144a1668e3dbc2bae632785c1505961e2a92ca22ecae2bb2e4377f.webp
 
     2009-Coyote-Yosemite.jpg
@@ -65266,6 +68465,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:2009-Coyote-Yosemite.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/bacc0b38b85e84c30d868ba7b29989b92ab6f6b2364e526846720bf8b973e68b.jpg
+
+    Santa Barbara Downtown (may 2012) (2) (cropped).jpg
+    Pierre André
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Santa_Barbara_Downtown_(may_2012)_(2)_(cropped).jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/bada34c38c8a72420b6cfbe62bb912207d8efbf04bd4aa4af77d2ffd189d326b.jpg
 
@@ -65430,13 +68638,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/bb62d50a53295992acd78856375ec1a6311dc339e367ce0ebbd537a21d0c20d2.webp
+## media/bb637fae24d7c6e532e7a44cfe13f97a55b93e3d96b2f32bb615d089b6e41ac0.png
 
-    Regional flags · Dalarna
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/bb64d73110ab2b1f6a74bb924c37fc6683d4572fe32c818607e8e1f4b6d4e415.webp
 
@@ -65474,6 +68682,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/bb85484fc2cedb0d4b8cb3c5b2bc489903c218a09531317feff67dbd8bd2ad19.png
+
+    Flag of Asturias (gala).svg
+    HansenBCN
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Asturias_(gala).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/bb85adcf01566d33dc25ac093d2772de163e200072cf2ddc7c6e1abbf7b2b808.jpg
 
     Gilbert Stuart, John Adams, c. 1800-1815, NGA 42933.jpg
@@ -65500,6 +68717,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Alice_Walker.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/bb8f592cc6619313ec3a4ff6d5ac3f7313ec6c87f7dc4c432d85f20d6318349b.jpg
+
+    Griffith observatory 2006.jpg
+    Matthew Field
+    CC BY 2.5
+    https://creativecommons.org/licenses/by/2.5
+    https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/bb91eb0187c37e798dfff2fb0a81b22b8db0ff85298df8a5b8847255a3be1f5d.webp
 
@@ -65740,6 +68966,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bridget-Riley.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/bbfe3b5cf4691b2302a8952b5f1c13747c2482f81fae5ca7ed85d2b9404eab78.jpg
+
+    Mountain in Wadi Rum, Jordan.jpg
+    Daniel Case
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Mountain_in_Wadi_Rum,_Jordan.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/bbfea493850e23a16a8edaadbb9e795c820e22e5e0ef859c7132451afc4de135.png
 
     Equatorial Guinea flag
@@ -65873,14 +69108,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Emmentaler1.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/bc4cc46d7b0a294df39ede75fe733bef8e4927aa68f2ab6043816d0b0cd1085b.webp
-
-    Historical flags · Kenya
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/bc4d82999471613630cb44128fe6545e87843240314ca6192af6d97e71d20b87.webp
 
     Birthplace locator
@@ -65909,13 +69136,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Arctic_(orthographic_projection_with_highlights).svg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/bc5e1471b9b4c0540630c64a0d1fe69add6032c5b08c05416474ef0e4aaf1a41.webp
+## media/bc61d9508287b1c6482dfae0ce64efa05053a865c18b5f4c79bc8908e89da7be.png
 
-    City flags · Liberia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Bandera de La Rioja.svg
+    jynus
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandera_de_La_Rioja.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/bc71a06e75d5c97b6976b0a343da3487d86df6ab69b1864fa9f520779c3feefb.webp
 
@@ -66050,6 +69277,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/bcb5aaed3d612a0596c1d7482bf7e7f8430076dd4cac6602e9995476349258b4.jpg
+
+    Tribeca, New York (51521771723).jpg
+    ajay_suresh
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Tribeca,_New_York_(51521771723).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/bcc0a44034450d3f253601a8048ff5086e281ebd86af1be858dd0faf2dc6040d.webp
 
     Colin Hanks in 2015.jpg
@@ -66066,14 +69302,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
-
-## media/bcd132806fccf848a215e59441cc2d8ad31119441134e1ae9e9eb2d0a8743d3c.webp
-
-    Regional flags · California
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/bcd2742edbb977fcf11658882d9be4c363047daa8d3cc94d3c41c0e18322a60c.png
 
@@ -66145,14 +69373,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/bcf28b9e12f8d5f0827efb62740bd08c01d19c955bec82cffc009845620f8349.webp
-
-    City flags · San Francisco
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/bcf7542b031f6a8427894865dcfedb5c326748f4b383e9325474abe63deeb6a7.jpg
 
@@ -66308,13 +69528,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LeMisanthrope.jpg
     Wikimedia thumbnail as supplied.
 
-## media/bd57076e4c350ea7f68d28ec322d288fa4f0b9fc907147422e86382111420f37.webp
+## media/bd4dab26164e0235faf820ca34e4cb855fa9a371c893a6cdc8fb6a9b5c596574.png
 
-    City flags · Brussels
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Medelpads landskapsflagga.png
+    Ooland123
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Medelpads_landskapsflagga.png
+    Wikimedia thumbnail as supplied.
 
 ## media/bd69ee89152c777e9c307519b23cb5899921316a221c81f66186d22332313d95.jpg
 
@@ -66343,6 +69564,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Stovies_containing_beef.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/bd6cd201fbcb46454688dd1b0da9b3209fd08e1ae6e9844bc23dd37a231377ac.png
+
+    Bandera de Badajoz.svg
+    SamuelInzunza
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Badajoz.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/bd733e05262433b7053e035d7df3e477e8f97b8353eae61fed667f533bf77185.jpg
 
     Michael Stipe by David Shankbone.jpg
@@ -66359,6 +69589,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Jean_L%C3%A9on_G%C3%A9r%C3%B4me_-_Chariot_Race_-_1983.380_-_Art_Institute_of_Chicago.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/bd93f4b635a16e62c9ad190abc0b5b978d90cc421ce2c6e8815a22143ae25e3b.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/bd9bfd22bd25d54e7801a139109055c9dc72be09df34f50c26ecd3c8ca6a6987.jpg
 
@@ -66482,6 +69720,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Peter_Capaldi_(48636861851).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/be0a0920175448a5cf19443441981cecfd70cbeb31f5fde62ccffe1f9dd7fbcc.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/be1616a6e1f460fe7f1ba45f2c6eb3e8e9b41ff0664d3c3e733cdab68a98a74f.webp
 
     QuizReady study diagram
@@ -66490,6 +69736,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/be170a11dafd23fed0f02474cf70bd61e7bfb67af4dc9a54f9605cf9d24995e8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/be1ba5561996cb4b456efbfba28c3874d71485459b862cc5cc3cbd9b94b1a989.webp
 
@@ -66510,6 +69764,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/be25a8f345f5e43033f68c3cef425251785a8964bbf4f2efda6ff28a3d09471a.jpg
+
+    Bixby Creek Bridge, California, USA - May 2013.jpg
+    Diliff
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Bixby_Creek_Bridge,_California,_USA_-_May_2013.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/be25e35aa4cf1325b2aa4ce36308e9089aca1acc819aec95b9b17057b014ac85.webp
 
     Dawn French 1.jpg
@@ -66518,6 +69781,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Dawn_French_1.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/be2736241b8da9dce368cc8e310cf2c8d0f58fe1eac2238d20e333f86a68e57b.jpg
+
+    Serial Podcast.jpg
+    Casey Fiesler from Atlanta
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Serial_Podcast.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/be296ce090903b04e5b5780b86d5abaf5ef72aff59133512c7fffb808f7bdfd5.jpg
 
@@ -66622,14 +69894,6 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · language_samples.txt
     None
-
-## media/be8f5f3470d6c922f9752b9f0a73b8b20631c70753bca4dd4460e53397f152be.jpg
-
-    Regional flags · Jämtland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/be91d5cd59df8a52e267ac36501457e30aa0e4915d4595c9a2883387ed2f187d.jpg
 
@@ -66792,14 +70056,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/bf150422d58b6250c04b88695503210340b3da9d8543bb6d08c05cada9566c6e.webp
-
-    Historical flags · Jamaica
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/bf175da6c4c2f0f16ef4fa01984de934b8c7fd53c5099a83f1c5eba7e1cb0e74.jpg
 
     P.t.altaica Tomak Male.jpg
@@ -66835,6 +70091,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Stephen_Fry_at_Berlinale_2024_Ausschnitt.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/bf3f229202ecca0e8faf307fb241c09c37853d5fae0cec2530b219a82347614f.png
+
+    Flag of Iowa.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Iowa.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/bf3f429d6185cb114cb029c7535a318e9da4476f2c1d5583c59fbb3edc61fd46.webp
 
@@ -66909,14 +70173,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Balthasar_Denner.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/bf62ae9d83fa230b73c460f37afeb024e0fb003aa00a50d8b41bce3f47a6c6a5.webp
-
-    City flags · Cape Town
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/bf63fa52ea9db2864c38aa1121162ca640ffe32a681a2c78611653fe9dc79dc5.jpg
 
     Jackson Square, New Orleans; September 2019.jpg
@@ -66942,6 +70198,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Wendy_Richard%2C_2007.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/bf715459ff63df38ed545505a997c94c279b1f8aeb88d510e6df7e12a791a0aa.jpg
+
+    Green and Black's dark chocolate bar 2.jpg
+    Mx. Granger
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg
+    Commons thumbnail as supplied.
 
 ## media/bf76dad53761e646540cac877b9807f56809a010d69b57e73c1657094ea6519e.webp
 
@@ -66981,14 +70246,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/bf86db21beeaa5f44ce6619a26df272e6c7e453f31e8adbf9af8766c56b25fd4.webp
-
-    City flags · Tennessee
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/bf87d7efd3023db151dfe85c0d8980dd9ead082a0a7ae2be8d35414823af405e.webp
 
     Pyrrhus MAN Napoli Inv6150 n03.jpg
@@ -66997,6 +70254,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Pyrrhus_MAN_Napoli_Inv6150_n03.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/bf8df13d3859016aa402997a4da3f9c88f54d724839f4f251c0a9667889c0833.jpg
+
+    Femmes d'Alger dans leur appartement, Eugène Delacroix - Musée du Louvre Peintures INV 3824.jpg
+    Eugène Delacroix
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Femmes_d%27Alger_dans_leur_appartement,_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3824.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/bf8e7c6684f301f9ecbf3e271d4613458f82aa207e465a6d19bd98326c6f4c89.jpg
 
@@ -67050,6 +70315,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:A_Gongonzola_from_Baci.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/bfa3dad3b6f7494dc15f39c234a219686661e68ef4435d101a5c2d25936c7541.jpg
+
+    Portuguese Man-O-War (Physalia physalis).jpg
+    Image courtesy of Islands in the Sea 2002, NOAA/OER.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg
+    Commons preview, unchanged.
+
+## media/bfa8e1486bb6dc9b979f1fb9aabbb077e7b2eda937c207c4bea99763129cb47e.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/bfaa343476ffe4c5f70d5b03185ab8d30f338110cd47a591b38510c7fdcba94a.jpg
 
@@ -67129,6 +70410,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Viscum_album_2026_G1.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/bfcec77b16f5632a50af3da12067724021df62eabceeb0a9fa5201500e207e67.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/bfdb09c74d762a738f8d354bc8f07b93f791905aaac776a7be1026559812a8a5.jpg
 
     Jenna Fischer 2021 (cropped).jpg
@@ -67147,13 +70436,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/bfe9be663c923ea1dc1e010e32b450d1095c9c6cfadab622085f78e130f8b44e.webp
+## media/bfe8c153612379a08c5199229bb8770d5001447110fa25a689d4321af561f394.webp
 
-    Regional flags · Vaucluse
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Christmascarol1843 -- Cover.jpg
+    John Leech
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Christmascarol1843_--_Cover.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/bfe9d06fa69cdc8c09bc7685e698d1a08dbc792e718fffff3613f415d2f8a568.png
 
@@ -67235,6 +70524,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Galactic_Cntr_full_cropped.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/c0264de58a3f82556cb066a5a4c533d6f418f6db5c186f50ec88b6732cdf40fd.jpg
+
+    Long Island Iced Teas.jpg
+    Eduardo Quagliato from Curitiba, Paraná, Brasil
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Long_Island_Iced_Teas.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/c02779915f1db078483bf0723a1e1ecccc0c382ec398e7fe2e7fcfe28d4760ac.jpg
 
     Image Credit- Wirasathya Darmaja. Hanya Yanagihara- A Little Life. Neka Museum. - 30675717626 (cropped).jpg
@@ -67315,14 +70613,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Magi_(1).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/c080acf6227ecaf4672b9df8a420d931942871d70d480b17779419138a8b5edc.webp
-
-    City flags · Salamanca
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c0825347b44ce1c221e22ccd473b87f448c58406cc8643d00d674899e3ddc66f.webp
 
     Character colour palettes · Patrick Star
@@ -67357,6 +70647,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:John_Lennon_en_zijn_echtgenote_Yoko_Ono_op_huwelijksreis_in_Amsterdam._John_Lenn%2C_Bestanddeelnr_922-2302.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/c09eb21ac85e492e83862622a7261135b8971d33b0a0466436e09cd3814b1ba3.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/c09f759038a42d33bc6d6695cad0c8ea1fcf670f245c2b4ee6f70facd1a08a62.webp
 
@@ -67540,6 +70838,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:U995_2004_1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c0de4e1ba7c2914fbcaa1ea7c54d17253fdb538f7c13e0bd0d1f8c67fbfe685e.jpg
+
+    Westminster Abbey, Westminster.jpg
+    Antiquary
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/c0dfad9cbe2c87f612e18d87820238fcbd2ccf43b095836dcfda84887c39fb74.png
 
     Flag of Aomori, Aomori.svg
@@ -67565,6 +70872,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/c0eb0dc93f1948f517c00164c580024c1d50180a1aa0b7388357307ec1c8c6f9.png
+
+    Flag of Libya.svg
+    Various The SVG code is valid . This vector image was created with a text editor .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/c0f18959850ebf3d682956342e646af2cb90bce6357a4c04459c16bbfcd0a5b1.webp
 
@@ -67601,6 +70916,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Shane_Warne_February_2015.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/c10e6b2b953fac7c04f9d9cdccaafd7372b1c4cee14db31c387488d585e3c30c.png
+
+    Flag of Rabat.svg
+    Mrmw
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Rabat.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/c10ecb62272c85f98cbcf4d89f4f43e51b7e953628b44616facf962fa747af81.jpg
 
@@ -67645,6 +70969,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_from_behind_the_glass_panorama_tower.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/c134d64ef0b6b4c5a78d6436e47b4d59c888eef309fa8dbdacfc1601698ef3b5.jpg
+
+    Silver crystal.jpg
+    Alchemist-hp ( talk ) ( www.pse-mendelejew.de )
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/c13ce572390163203eec08079579ca2775e6e738bc2328f6ed3549c9c0fe62d1.png
 
@@ -67865,14 +71198,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Zach_Galifianakis_2012_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/c1a4039c4317242aeca69695d7dfa493bd8bb3eb62d2109e8263d5e320447cbe.jpg
-
-    Rudyard Kipling (portrait).jpg
-    Elliott & Fry
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg
-    Wikimedia thumbnail as supplied.
-
 ## media/c1a633081e4954753c1d869aab159f5d37b80991f3d9b2f89340b7fa5178eadc.webp
 
     Birthplace locator
@@ -67882,22 +71207,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
-
-## media/c1ba75299c4768b8522af21e466e4915f6feef7ddb99d1df1039e7cad546408e.webp
-
-    Regional flags · Essonne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/c1bd54a56caa288b6c06012bba26f595882a6019343f35b69807a4677b12c16b.webp
-
-    Regional flags · Tabasco
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/c1c15a3037aa0b771cf9e0faf231f8044c9f180bd5d89000f44fb1c164d40ff5.webp
 
@@ -67927,6 +71236,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ColdplayWembley120925_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c1cd8dbecf66ef2cd45590956ac302abdf658194c944e0d7c2a978d5f341748d.jpg
+
+    L'Embarquement pour Cythère, by Antoine Watteau, from C2RMF retouched.jpg
+    Jean-Antoine Watteau
+    Public domain
+    https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/c1cdc16cf29a7a5d6742fdaaf4b4a6a76d8713c0dd6bd9a129f9da678ba9652a.jpg
 
     De dood van een handelsreiziger John Gobau, Bestanddeelnr 903-9183.jpg
@@ -67935,6 +71252,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:De_dood_van_een_handelsreiziger_John_Gobau%2C_Bestanddeelnr_903-9183.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/c1d3022078604bd7f84c610f39c8aebbc3496e06c942e4da6fcc46ca93622af8.jpg
+
+    Backyardpool.jpg
+    Vic Brincat from Keswick, Ontario, Canada
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Backyardpool.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/c1d575d308bcc0826942c850c96a1df295b49cbb521b35b9cf9ed59bda11a4a3.jpg
 
@@ -68033,6 +71359,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:BridgetEverett2023.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/c237246d8e387994b6e9fdbb1adaa68bb154fc5ab03b8e72a6ed2821f656accd.jpg
+
+    B-52 Stratofortress assigned to the 307th Bomb Wing (cropped).jpg
+    Airman 1st Class Victor J. Caputo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_(cropped).jpg
+    Commons preview, unchanged.
+
 ## media/c23d18ce968b190803f85b4a30e2333156901345f146cfb1b1a11b64f56c1abc.webp
 
     Erhu in the Mets.jpg
@@ -68122,6 +71456,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/c264966debd884a1849def0a8116c630e0f426d8b65861b82a8ffd4cdaaded17.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/c26869ae5c9dbddde9ffbd1118ff33bc58748639e350076271d94624d81e1ce5.jpg
 
@@ -68241,6 +71583,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/c2bd65b6ef989982a3068e1b28f222e1b89f83a0b127b8e68a7f392fcb3ba492.jpg
+
+    Pan de jamon, Venezuelan food.jpg
+    Wilfredo Rodríguez (Wilfredor)
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Pan_de_jamon,_Venezuelan_food.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/c2c76b1960b8a48bb230d17e941a6da99d9549e496c78b4bdf1a22cf1b501fc7.webp
 
     Steinway Vienna 002.JPG
@@ -68285,6 +71636,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bill_Camp_(51526)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/c2ee614a8c2d4aca81cf1525b69268aef0e3bb53530d5ee8569d7fdcaab3d4e3.jpg
+
+    Afternoon cribbage on the patio. (50002851016).jpg
+    J Wynia from Minneapolis, United States
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Afternoon_cribbage_on_the_patio._(50002851016).jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/c2f7632d19c53f840be58f391d38cd3a8e72ac18e32e37a0457a15b46c962056.jpg
 
@@ -68474,13 +71834,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Titian_-_Self-portrait_(Museo_del_Prado).jpg
     Wikimedia thumbnail as supplied.
 
-## media/c37e29b3559db4f7484047ecca6130819f6ab03f515f0d6a44d9e591ce9a95dd.webp
+## media/c3834ed861b83dc329f2e49379c097f94cca3d2d1d30c227d251372f83546d2e.png
 
-    Regional flags · Mexicali
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Lusail International Circuit 2023.svg
+    Losail.svg : Will Pittenger derivative work: Gpmat
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Lusail_International_Circuit_2023.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/c3847ba24a05d36273411e93dec3c59840c33ff8121ae1d2d960d9019eb9c9bd.jpg
 
@@ -68499,6 +71860,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Grolar.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/c390d69d9ded3d268abfd2d8ef77f08b761ea31edee6e0d55e88037013c58f80.png
+
+    Flag of the United Arab Republic (1958–1971), Flag of Syria (1980–2024).svg
+    See File history below for details. For further informations, see also: en:Syrian Arab Republic and the en:United Arab Republic .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Republic_(1958%E2%80%931971),_Flag_of_Syria_(1980%E2%80%932024).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/c3919dd38d692a6e420706d868505b69ad706c92d1b3b75ddd7b146d308cd0b6.webp
 
@@ -68527,14 +71896,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lionel_Messi_26_June_2018_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/c395fba8be905a95f0d80ac01a00085517ebe5c82c2423cd0edf65303621febd.webp
-
-    Regional flags · Ciudad Real
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c39bf3161d3c93fd59b1b004b0b33bfca09fbebbafb02b528b2860c3d0d9f9b3.jpg
 
     Bust of Lucius Verus portrayed as a arval brother.jpg
@@ -68562,6 +71923,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Incheon_AsianGames_Sepaktakraw_09_(15291705581).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c3a71779d7a2760ea4ecc1453f7d9f8b401d0610caa079d2bd920a0d1b817318.png
+
+    Bandeira de Roraima.svg
+    E2m
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Roraima.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/c3ada8ecc09c3ff2f862893a347a6360b374dda149c6a048607344e25c141949.png
 
@@ -68615,6 +71984,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Fanny_Hensel_1842.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/c3bf3b2e005025cf0b984843d9117a8f8b44bde1e0070614938b4ac07f99bdc4.jpg
+
+    HMS-Surprise-overall.jpg
+    Logawi at English Wikipedia
+    Logawi at the English-language Wikipedia
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:HMS-Surprise-overall.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/c3c4b6db7aba14f4a28c6a83a0c38729bab7490f127bbddc5ca52734ab5af3f5.jpg
 
     Nigel Planer (cropped).jpg
@@ -68624,6 +72003,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nigel_Planer_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c3c4ccc0ac627d8ca26f85cefbe8969dae1a59738b542eccc5c81505325181f5.png
+
+    Flag of Tehran.svg
+    Government of Tehran
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Tehran.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/c3c83bb954b2c0438060709d44607a1ca65d9f03ff9bc57e3b15ee233edf80c6.jpg
 
     Aj Wej-wej I (2017).jpg
@@ -68632,6 +72019,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Aj_Wej-wej_I_(2017).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c3d948ea83d68900246d4a2321e81cbfb0fe46c65194f7f4926b58df52bb6e1d.png
+
+    Drapeau fr département Vaucluse.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Vaucluse.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/c3dd41d9a7cf4b444cd192c8d64dc61d426dc7f269e2844da34f4ccd57f11aee.jpg
 
@@ -68659,14 +72055,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/c3e837df0559f76abb983e7277390952435e4fd4a4f2f3f8b7789e401dd1fea2.webp
-
-    City flags · The Gambia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/c3e8f40affa379995d824852614d2501a58c695e4ad3ab6ee5dd7ddb72fa83be.webp
 
@@ -68792,6 +72180,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Hkstarferry.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/c421c8c480a9668ad802878074b989684c0f75484098d4bc7d4b0769ebc5a5e3.png
+
+    Bandera Pamplona.svg
+    Miguillen
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandera_Pamplona.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/c4251e68048413dd80f1e95eebfe7a80004fad81be72b45a4723803b60f4d899.webp
 
     Yankee Stadium overhead 2010.jpg
@@ -68901,6 +72297,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nick_Nolte_2008_(2544500287).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c47deb1918119707d901dcb5a3abf17970bb776728ee5629f1d84ddc0948ef65.webp
+
+    Tales serial.jpg
+    Chapman & Hall
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tales_serial.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/c4835ba94518b9f9ef516bbac450ca95af35041d322f159045cc549bc3ee420e.webp
 
     Henry Thomas at Rose City Comic Con 02 (cropped).jpg
@@ -68972,14 +72376,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Edwin_Moses_2008_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/c4bf77bbcc5ca908955e53e3b4cc07684fdceed17acab0403a07aeb76eb54af2.webp
-
-    Regional flags · Hidalgo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/c4bf8d7152248d97a2e3e14b746b9abd6258caf7632555cad63d49dfd0889661.png
 
@@ -69320,6 +72716,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Drapeau_des_armes_de_la_ville_de_Paris.svg
     Wikimedia thumbnail as supplied.
 
+## media/c5712bc8d379e9784eaeaed028f321a22106693474f8c03812faaaa2cdbb62f3.png
+
+    Flag of Lincoln, Nebraska (2022).svg
+    Ed Mejia, American Marketing Association Lincoln, Lincoln Young Professionals Group, City of Lincoln
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Lincoln,_Nebraska_(2022).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/c57697de3ae1d58c1bfed13683ef420e492dbe81067418f872567455f4501db2.png
 
     Flag of Fukuoka, Fukuoka.svg
@@ -69337,14 +72742,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ryan_Giggs_2015_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/c58643bf64ad673eb4571bbccae2c2cce5d560d15999a4fbe3c01855d8392e92.webp
-
-    Regional flags · Côte-d'Or
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c58bb22b97f366f7fdadb1a4439a2e95fc4e139c4a1f7dccf733c4e0835db9a6.png
 
     City locator
@@ -69353,6 +72750,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/c58f2971cb1e85861fd741f3bd7c327e28a71db9fcbf99375cd2055d957ceb1c.webp
+
+    AUSTEN(1894) Pride and prejudice (15811958311).jpg
+    National Library NZ on The Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:AUSTEN(1894)_Pride_and_prejudice_(15811958311).jpg
+    Converted to WebP.
 
 ## media/c58ffb3943e2dd17285ef2e8893969c25a0f750a9f03679fe555bf149a75981f.jpg
 
@@ -69415,14 +72820,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Operation_Barbarossa_collage.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/c5b09883d9254476b0df11e5a8229fa848ae0301bc980b55804b921742d353a9.webp
-
-    Regional flags · Sonora
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c5bec4654483fbfb9313200b160e8e686eb76689d5146ba64c4462531e9671ca.webp
 
     Tim Daly 2025 Colleen Sturtevant-1 (cropped).jpg
@@ -69468,20 +72865,21 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/c5cc8aca8565ab6b6cc7537557f87aeece93f2f95b0d00dc9991db04328b2686.webp
-
-    City flags · Mérida
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c5cd0c805fb33eee4cf9928026261264c77546ce1a9fecce2f7e8938d7694b41.jpg
 
     The ferns of Great Britain, and their allies the club-mosses, pepperworts, and horsetails (Pl. 2) (8515393495).jpg
     Pratt, Anne; Pratt, Anne; Society for Promoting Christian Knowledge (Great Britain)
     Public domain
     https://commons.wikimedia.org/wiki/File:The_ferns_of_Great_Britain,_and_their_allies_the_club-mosses,_pepperworts,_and_horsetails_(Pl._2)_(8515393495).jpg
+    Wikimedia thumbnail as supplied.
+
+## media/c5d10bf6ffea25afad92a035845ecc04f2b83d43b0e94b1868f0c763caafa677.png
+
+    Drapeau de Vannes.svg
+    This image has been made by GwenofGwened and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture.
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_de_Vannes.svg
     Wikimedia thumbnail as supplied.
 
 ## media/c5d75f2dc68a2c8fafb8dd2456d1d5119fa7cb5fa5c0f72f49294fb5fb19bd4e.webp
@@ -69492,14 +72890,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:02017_0119_Kardamom,_Winter_in_den_Beskiden.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/c5d8d5703d1d6fa801f35f99aaae836a05ff0bb569433ef985ebc363d3e9f10e.webp
-
-    City flags · Saitama
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/c5e4d303c22043ddef245a83fdb0fb01a45c881fc929b19e04cd9f2b2d3b59ef.webp
 
@@ -69527,6 +72917,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Making_stock_for_pho_bo.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/c5f42d4867b26aa8bb0ae13757286f79ce95809effc9f21392d71fd715ab0fdd.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/c5f799970e8f64368b41a23509a8ea6c537e0bc6876d17a439e8cffa9090bfbd.webp
 
     Cities from space
@@ -69553,6 +72951,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Male_northern_cardinal_in_Central_Park_(52612).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/c5fea7377ebd8a61e45bba15526f42dd2c23cc650cf2ec9369c68a10fde46131.jpg
+
+    CropCircleW.jpg
+    Jabberocky
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CropCircleW.jpg
+    Commons thumbnail as supplied.
 
 ## media/c603054adf2ce3e45e455acbbc69f5af35acf82b245c6ef30aaa5c631d9cf7eb.png
 
@@ -69608,14 +73014,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/c63377c1b76a76099f3367517ef61e117361a59122779216023f7c7b83601eb6.webp
-
-    City flags · Yerevan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c640fe079523b1205c7f5beb60e7f72c3175a2fa25d9f394a4ef9d665bfd1c7c.jpg
 
     Soup with meatballs-01.jpg
@@ -69624,6 +73022,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0
     https://commons.wikimedia.org/wiki/File:Soup_with_meatballs-01.jpg
     Wikimedia thumbnail as supplied. This copy is provided under the same licence.
+
+## media/c6424dbed24d927c4a02ae4f1e5df392e9213fcbfc3456c068d629057108324c.webp
+
+    Montgomery Anne of Green Gables.jpg
+    George Fort Gibbs (1870–1942) (Note: M. A. & W. A. J. Claus did not illustrate the cover)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Montgomery_Anne_of_Green_Gables.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/c64b628cde77bf6a72553320e6f1c0ba7af59a12888a43a1b8d921c0c9539c33.jpg
 
@@ -69894,6 +73300,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Amatista_Laye_2.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/c6eec4f5907bf3627abd30914271168683376b0a3f7e09c88c4855613070e843.png
+
+    Drapeau traditionnel fr département Aude.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_traditionnel_fr_d%C3%A9partement_Aude.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/c6fb9012dd9d206cc250ee41badb422601628d1a12b021db8e290342bc9702e5.webp
 
     Mariano Rivera allison 7 29 07.jpg
@@ -70074,14 +73489,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Knossos_silver_coin_400bc.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/c7567af10f5ab27f4880483b50f3c15b0edd0f925d70a6bb1d8d38e3aafa7d4c.webp
-
-    City flags · Preston
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c7579b0bb93389f61b3b3d4e924f96d1e02701660941198d8bd8d9d58d9df7ae.jpg
 
     Emile Bayard - Cosette.jpg
@@ -70251,6 +73658,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rocket_silver_metal_espresso_machine_on_table.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c7d7b8050e66bd3c04410aabffda5eba2a97b78eba8e907bbb9e3befc136527a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/c7d8892f0aa88aa3ce1d8a7e5a532d99f50ec64305abd634e1138ca81dddb82c.jpg
 
     Boxing Day Test 2015.jpg
@@ -70305,6 +73720,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/c7e892ec451b5787bcff2e7371ac17401bb0d6b7a1fec791806b3d95e4885d29.webp
+
+    The Wind in the Willows cover.jpg
+    W. Graham Robertson/Kenneth Grahame
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/c7e91706b02f8ed9bba80b7528877dcac64f3d29aa474ecc62b2237db64b3e1a.webp
 
     Gala de închidere TIFF.22 2023 (52983461438)~2.jpg
@@ -70348,13 +73771,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/c817a12dae5139202c953d3b2b186cb2ff5546c5d63748b8bb0b73ca9a7f5a4a.webp
+## media/c81cfbfe24793cab29a3fcaaf44f5004ad9976364768c100706e68bc0c66d293.png
 
-    City flags · Niigata
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/c8240c4cd5f32e7769675ac68dc982d83b729dc89945c4542c7d0380f7ea6863.png
 
@@ -70364,14 +73787,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
-## media/c82a9e74312237a88f6105cc8a30266e4c301cebcb306e1cd6ebd50954ed6c4f.webp
-
-    City flags · Naha
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c82c126d49cae8765749ad57aa0198805e2e57ea76affbe24b17d33ee90afa47.jpg
 
     HandKnittedWhiteLaceSock.jpg
@@ -70379,6 +73794,22 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/c82cff507939154270c32564f1122543116baaf7e3a239ce8d318c729eeb70e4.jpg
+
+    Astute2cropped.jpg
+    PoorTom at English Wikipedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Astute2cropped.jpg
+    Commons thumbnail as supplied.
+
+## media/c831508e2e8c0ce9c2a456e17dcca1ccaaacaf1c1bce68961fbfc97cc8ee27df.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/c8322dfb693b5a43e374e28de4cf0b7a74dcaf3ebd4bf3358dd7fbc8b8bd4404.png
 
@@ -70451,14 +73882,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Barbara_Hershey_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/c855b98c4ea4977104e8290d90ac7dc64fbf417b1c7e9600bf5c3e7ac48d7c4b.webp
-
-    Regional flags · Buckinghamshire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/c855beca9a61de0a76c1dc749faf60a785c57299f3ffb6c9f9dbf74fea131be9.webp
 
@@ -70571,14 +73994,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/c8a9541dc280ef8978c14a526ead88828b19ca30017e7c4107420eac834c5fd9.webp
-
-    City flags · San Marino
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c8ae5916eae046d83c2ec3574eb7643aab57ad92ad3fa0b59b57404a2a231538.webp
 
     QuizReady study diagram
@@ -70595,14 +74010,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
-
-## media/c8b6c1265ff80c517ad760000f586b5cf55e563318ad4f259d1ee0af997f2bdf.webp
-
-    City flags · Majuro
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/c8b9e3210eca460343e58611d8d2cea202b70b2859b5f8648f981e56891f5e9a.webp
 
@@ -70740,14 +74147,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/c9275a8b08b46f81cca5edfa0cd64baa84f153581e6cb154598d99d88e7de6a3.webp
-
-    Regional flags · Saltillo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/c927f646c4454ef963e22c3d5ab674d8f515603b027c20323836fb6505262ec5.png
 
     Lesotho flag
@@ -70874,6 +74273,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:U2_in_Melbourne_(49094944907)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/c96e8e73f4989a47f92aa9835706c7499fa2ae27b087d3fe178c93dee3c3a2ff.png
+
+    Drapeau fr département Marne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Marne.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/c97138ad8635bac97cf924268f0caabab1e9ccaf63fb4ada03a2fe6b7a451e2c.webp
 
     Brian J. Smith - November 2010 (cropped).jpg
@@ -70916,6 +74324,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Natalie_Wood_Allan_Warren.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/c990aec2978af50a90b75355f20e2b68f156b6a8b68dfe24964cf295425a4a6e.png
+
+    Flag of Burgenland.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Burgenland.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/c9a760c750c73cfde4ea5dab8fb389e8c90c3a285cbdc7132201a22b6bcb7a11.webp
 
@@ -71076,6 +74492,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/ca344904b383049d9cb338381f998532d7d223b100639c0bdea6805328f89930.jpg
+
+    Goura victoria LC0384.jpg
+    Jörg Hempel
+    CC BY-SA 3.0 de
+    https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Goura_victoria_LC0384.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/ca3f872d97afd013611abcb9756b6f05fe3f2ce86e909918f66234f6668fc0e2.jpg
 
     Troy Baker SDCC 2019 (48378614692) (cropped).jpg
@@ -71102,14 +74527,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:The_Wallace_Monument%2C_Stirling.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/ca4e46679be46ec059baa39c97db86c49b7acc9c1fb13e9e8844466d55a76bed.webp
-
-    City flags · Istanbul
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ca4f47147dacb9c84470148b5cda07a8aefabab521ca6df49640c7346e18d54a.png
 
@@ -71166,6 +74583,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/ca7949cf3e504e6d5dd6853687c9b7b70ae26dcb56807bf63510f8f2a885fcac.png
+
+    CHE Delémont Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Del%C3%A9mont_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/ca89121c8a15110368286386c1800f9d72af7b98a4b4acc57f56461e2d0cea9e.jpg
 
     Callanish at sunset - geograph.org.uk - 820680.jpg
@@ -71174,6 +74599,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Callanish_at_sunset_-_geograph.org.uk_-_820680.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ca8d5d626a3016cd7e0f70b4d407f0670a04f3042b7c8f874af8fb9fe0b640f9.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/ca8de588787cbf398e4966f39456d94ed414bfdcf8312d7c91f8f86701f3be08.png
 
@@ -71249,13 +74682,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ginnifer_Goodwin_by_Gage_Skidmore_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/caae32e653e111804a1ce56e7db06cdd7bc68dfe73194deb28e1944727df9720.webp
+## media/caab4621e61df623b52b126a1b95abe5c71638e2314bbbb4e3784dd05f47f0ca.jpg
 
-    Regional flags · Haute-Saône
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg
+    Antonio da Correggio
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Correggio_-_The_Holy_Night_-_Google_Art_Project.jpg
+    Commons preview, unchanged.
 
 ## media/caaf17f7de96cc834c8ffa9ecff9d535d1b740134a51c72d5185781fa071ceb2.webp
 
@@ -71327,6 +74760,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:2018_-_Christiansborg_from_the_Marble_Bridge.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/cadb57247696c0e12e95b006fd2f75554d91741f145aada6ed9a08f099129f2e.webp
+
+    Around the World in Eighty Days (1873) front cover.png
+    Jules Verne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Around_the_World_in_Eighty_Days_(1873)_front_cover.png
+    Converted to WebP.
+
 ## media/cae4690cd727eef67a5594d356e04effa0bd9255d2eaf895516aee2425442135.png
 
     QuizReady study diagram
@@ -71370,6 +74811,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/cb13f5f2b62a58fbd30cce8df0c67487314850a876fef2d73c6bd240648e4de5.png
+
+    Flag of Wisconsin.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Wisconsin.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/cb1fafac61f5bf72c67397ce1b222f52925da93d84b50590046629b4d10a25f6.png
 
     City locator
@@ -71378,6 +74827,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/cb28f1e6c82f9403f80d096ae232a04066ad4c260ad1f0e48b1ae2006ca7ef2c.png
+
+    Flag of Chiba, Chiba.svg
+    Kzaral (original raster), Ch1902 , Mike Rohsopht
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Chiba,_Chiba.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/cb2e9a4343e58becb2a56b5529196ba513599b7a7d4ca35dc91b88065f391c64.webp
 
@@ -71450,14 +74907,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Brian_Tyree_Henry_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/cb47c418723a1496ea18d748b02875553ed8aed9da9c2c7d069b20b80fd71b83.webp
-
-    City flags · Montpelier
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/cb47cbfb6d8df3486853c8fd033f13ea0e59d7676920e4381a86c7195fd5832b.png
 
     Morse exercise
@@ -71527,14 +74976,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:2022_NRLGF_stadium.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/cb80cb349e9c8d7992ed6051c05aa522fc2bfcd6ef6bb5df1bdc73b296a03755.webp
-
-    City flags · Salt Lake City
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/cb89ad69c44e3e324c6ae9be8d226c18932f16763737034e04669901f604e843.webp
 
@@ -71647,14 +75088,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/cbc5a88cecd188f39021ad182cf8cf2b7c076cedab087015c7e5698524362cb0.jpg
-
-    Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg
-    Vasily Perov
-    Public domain
-    https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg
-    Wikimedia thumbnail as supplied.
-
 ## media/cbd17389246a7652187aecd1f0d358512cb05c562d5c5bb1c20ff3a0f6f42851.png
 
     Braille exercise
@@ -71682,14 +75115,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/cbdb3f87c60c3560dd63befea0d1cbc0bbddd67e0391d360b8646cd200630363.webp
-
-    Regional flags · Västergötland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/cbdc43e0ad9c926a5ae2960e4a5841f013d36f37381e8a54ad76ed1b3ed55783.jpg
 
     Eddy Mercks first victoy in 1969.jpg
@@ -71698,6 +75123,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Eddy_Mercks_first_victoy_in_1969.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cbdcc23ad8a3b05d760f8ca363c56329d2cc91b14602cf2fa53ef1474b34576c.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/cbdd716bbda8f871dab53d93db5d4acdaa3318f78931fbdaced1a3863ee87c00.webp
 
@@ -71733,6 +75166,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Pahang.svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/cbe36853cfecfc8b0d1c0445ac0f11b61568834e31ef9538472c2c1a681f610d.jpg
+
+    Kronenkorken 01 KMJ.jpg
+    KMJ Original uploader was KMJ at de.wikipedia
+    KMJ
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Kronenkorken_01_KMJ.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/cbe4065fd9b89be366aa5c740bf4f928529d18d525e52157f8b6c9f0224b9e87.webp
 
@@ -71969,6 +75412,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Boxty_triangle.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
+## media/cc5e41cb984abaa2c3767c4451966ea8573880db3a8456dc76ce46c5c3355758.webp
+
+    Twist serialcover.jpg
+    Bradbury & Evans
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Twist_serialcover.jpg
+    Converted to WebP.
+
 ## media/cc638dcd45610f92011e6bc168bcf7f14002ecbfb022f2d53b5e969eb83fa143.webp
 
     World capitals
@@ -71987,14 +75438,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
-
-## media/cc6c0e8eb7caa6ab187f5c5d161c13914729754d520880cab55dbc6faf9bdf5f.webp
-
-    City flags · Richmond
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/cc6cde18e73a53fd1260ded4ff03d47e3701d8618ced93d8c92ef07684e75263.webp
 
@@ -72086,6 +75529,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jackie_Stewart_at_the_2014_WEC_Silverstone_round.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ccd52641f4a82ea713aad90f73bc8c1e512ea0d814229bebbdcbca9516aee1cb.webp
+
+    Vanity Fair 01 cover.jpg
+    William Makepeace Thackery
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vanity_Fair_01_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/ccd7262f9bb65a062a51c9e4ad6ee7a654cdde1274dc0f3ae75ad1a88acaead3.webp
 
     Flag of Gironde.svg
@@ -72094,6 +75545,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_Gironde.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ccdd9fbd7edc27709f4d0f3b6cb6819cce86ba58320883daa25b36b9fa959415.jpg
+
+    Caravaggio - David with the Head of Goliath - Vienna.jpg
+    Caravaggio
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Caravaggio_-_David_with_the_Head_of_Goliath_-_Vienna.jpg
+    Commons preview, unchanged.
 
 ## media/ccdf7d8573763432a670ef23adf0aa4706e60e9490ed384557d196502322e944.jpg
 
@@ -72110,14 +75569,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Western_Australia.svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/ccef1a1aced7aad002daeb7754bc8f2d0ecb02c066a02accd4c8ee34a5f51790.webp
-
-    Historical flags · United Arab Republic
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ccefe179c7f8ca8501e600d24c3fa3432b736f3037e08654ff8eee306befa3dc.png
 
@@ -72182,6 +75633,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Stirling_Castle_Aerial_Photo.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/cd1aa3d4f2171d29b3559ca6b1c9c596bc8534c5e00b8854d39a084cd196de8b.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/cd20586fba99592a828f7a016bcb2343291a7d31ec7b400d02e8f5b29f4f261f.webp
 
     Birthplaces and final resting places
@@ -72245,6 +75704,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Royal_Albert_Hall%2C_London_-_Nov_2012.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cd47ae706c2cabf59325a9804fa2195d06a52486ebde7b8314837d927597b847.jpg
+
+    F5 tornado Elie Manitoba 2007.jpg
+    Justin Hobson ( Justin1569 at English Wikipedia )
+    Justin1569 at English Wikipedia
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/cd4a2c3592ae96e3c4bf074b53ca1e1eb23f835a69c5aac74ef03679ea2b027e.jpg
 
@@ -72390,6 +75859,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sous_Vide_Cooking.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/cddb854717f5e0f461939369e2a8d215f3778442883c3d4836258f1c6a4a148f.png
+
+    Bandera de Lugo.svg
+    Daarbos86
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Lugo.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/cdde2070baef1333c93c337a9d9804d3a5032b172adbdcf0415a1ceaca9066cc.webp
 
     Greta Gerwig at Barbie Movie Reception (headshot).jpg
@@ -72443,6 +75921,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival%2C_Michael_Douglas_09(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/cdfc8e6883b5fbb8aa92bccc735feaca7418ee0201a0f0ea2944a80efd60a91b.png
+
+    CHE Glarus Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Glarus_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/ce0146bb2bbf6f3f1c615db07af5ad4e3f47213067580ac8818b464f8e13559c.jpg
 
     The Weeknd Portrait by Brian Ziff.jpg
@@ -72460,6 +75946,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:16-hole_chrom_10-hole_diatonic.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ce0efaee587f21b823f99cc581b34e103236d561766a9311d93e8154e68ecbb2.jpg
+
+    Aldrin Looks Back at Tranquility Base - GPN-2000-001102.jpg
+    NASA Neil A. Armstrong
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg
+    Commons preview, unchanged.
 
 ## media/ce1e3491b917a3e856c28af7e37fcad08b2cf394f2591b73d1a0511f76fd85b3.jpg
 
@@ -72658,14 +76152,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/ce96897662f97c0913e66463c29749e42187de36f4927bd445d89ff83ab1b42a.webp
-
-    Regional flags · Allier
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/ce9dbc81f0f3874c484d54dc97c75f77a3c71b0d0ec44a7825f175a5e4485c29.png
 
     Flag of Gifu, Gifu.svg
@@ -72673,6 +76159,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Gifu,_Gifu.svg
     Wikimedia thumbnail as supplied.
+
+## media/ce9e540d9696091c81a4e6f98b9836b9786e65ac7af65ef91af9f67431b3d6a0.jpg
+
+    8th Ave, Manhattan.jpg
+    708718
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:8th_Ave,_Manhattan.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/cea339c7522b4ff912e8ce4f1d70874e29854481fe37d1bb54acdc6ba780d6c5.webp
 
@@ -72764,14 +76259,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Arthur_Ashe_Stadium_with_the_roof_closed_(32938595438).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/ceb9b3b30ecea4c62cdb2880627f5b6dbe4e11a9df5da7074d0edd0237cd1b08.webp
-
-    City flags · Rio de Janeiro
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/cebb17d213b2c42ac863fb164364b20f42cd15ac143d42e25659e8bb1242a665.webp
 
@@ -72935,6 +76422,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/cf3d901fcf838b2395f3e5bd9753bb806f61b46d8e153bff61f0cec9af644cbb.png
+
+    Flag of Damascus (until 2024).svg
+    Siirski
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Damascus_(until_2024).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/cf42a34f11a2e2efd033a6b3867b273bbda45a5fd5b51223b7b21b04b425058d.webp
 
     Lhotse-fromChukhungRi.jpg
@@ -72967,6 +76463,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/cf76702a94d55f49f97cd5c0cafd3b484bb102966c4fe5cf9db9ee5201143ace.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/cf7684213e4e893945d4a30ac3abb98304f63da803cadd00d76c461fdef622d8.webp
 
@@ -73032,14 +76536,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:John_Malkovich%2C_Berlinale_2023_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/cf9784a040a0172e9b501fafc5bcedcb3bbfb7e1464fd640be270a96c96fe405.webp
-
-    Historical flags · Federation of Rhodesia and Nyasaland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/cf9b475d1ae575db487aa818aad2e492568485c27066b45e3e65d3cd9f92af2f.jpg
 
     Carpaccio with cheese in Warsaw.jpg
@@ -73064,6 +76560,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/cfaef7f4742586470a4ba3ed0a8277f03a52a1e0278a751f1187f97def659a87.jpg
+
+    Paramount Theatre Asbury Park Convention Hall NJ2.jpg
+    Acroterion
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Paramount_Theatre_Asbury_Park_Convention_Hall_NJ2.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/cfb6d752fe37910387406e76a279ec98b6e20f7924fc7b5620be8b3e56cb54e9.jpg
 
@@ -73116,6 +76621,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:TearsFearsRAH271017-28_(37982003406).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cfc9edd858be6354d704b295c7960e3d2efffb7db0d21e2d87153059bd5df8c9.png
+
+    Drapeau fr département Mayenne.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Mayenne.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/cfcb51822295a234fa5e856456e1b0d0ae44a755b149bd89ca95ae7567afa00d.webp
 
@@ -73170,6 +76684,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Franz_Anton_Mesmer%2C_MRF_-_Vizille.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/cfeeccc44bab4cc5a309468266f5dfdaa53a99aba59e6939ed367c0da86b73a0.png
+
+    Flag of Queretaro.svg
+    Heraldry
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Queretaro.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/cff29b9cb4e4ca7e223da9943c2d31b1344168cbae02d3c32a507b1a96ba0aae.jpg
 
@@ -73305,6 +76827,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:BelishaBeacon2750Canthusus.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d04cccc331c6cd462adc3733abef19ebd306272d0706c0cee179cd3e9421703f.png
+
+    Flag of Fukushima, Fukushima.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Fukushima,_Fukushima.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/d051429ac19df2c460b6870d2b7a14baa02f9618e4f3aa3378e284fe8f110137.webp
 
     QuizReady study diagram
@@ -73429,6 +76959,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d0a506f0850e1709393dd1155cdc0711b8aa878d378a56ff2e552a2d548ece74.jpg
+
+    Los Angeles Skyline 08-2024.jpg
+    Redspork02
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Los_Angeles_Skyline_08-2024.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/d0a8f36ead639fa7fc44866d44edf1e5ffe7ad43e5240f06b37290f6c86c2454.webp
 
     Ian Ziering at CCR Ontario 2026.jpg
@@ -73463,14 +77002,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Bodach_an_Stoir_(The_Old_Man_of_Storr)_-_geograph.org.uk_-_747492.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d0bbcebde60121c340153ce1e467241600793b7961740a3957bb6178ad23680a.webp
-
-    Regional flags · Vienne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d0ca960d99c48ced70b1c3fa5a7e044ba39d6dc1e952dde5a8ed765f8512a6e9.jpg
 
@@ -73567,6 +77098,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton%2C_1689_(brightened).jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/d12038c5a7fec61a9805ae3992f46183cc448e41fd45684136c34d57eae0ec53.jpg
+
+    Edificio Fuller (Flatiron) en 2010 desde el Empire State crop boxin.jpg
+    Imelenchon (original work)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg
+    Commons thumbnail as supplied.
+
 ## media/d124b2dc390f4aa977f43e59ee5441a3ebdbaf6b25aa01a840a1205f7ed5620a.jpg
 
     Tachypleus gigas.JPG
@@ -73602,6 +77141,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:South_facade_of_Lyme_Park_house%2C_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/d12c8e32f4b1086c5ee6fd874281a883109aca02572b93fa2703545a2e10368b.webp
+
+    Tolstoy - War and Peace - first edition, 1869.jpg
+    Leo Tolstoy
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tolstoy_-_War_and_Peace_-_first_edition,_1869.jpg
+    Converted to WebP.
 
 ## media/d12ebf6c088cf8a3457852361e1bc6a8d875713efa12e505315d5c6dfb38e6bd.webp
 
@@ -73675,6 +77222,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Charles_Martinet_Photo_Op_GalaxyCon_Raleigh_2023_(cropped_2).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/d148ccbdfc48ebc68cdf7308128ab5b2bc1a15c3da1e89f8f52e0ca7eab84cdc.jpg
+
+    Nowitna river.jpg
+    Oliver Kurmis
+    CC BY-SA 2.0 de
+    https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Nowitna_river.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/d14b77b64ac5df6bb5f0a7f69cfe5fe2321b4adc420da03894f07ab79689934f.webp
 
     The Blacklist - Diego Klattenhoff (cropped).jpg
@@ -73747,6 +77303,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Alia_Shawkat_SXSW_2016.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d1736018d2febf35411184cd4dbcbc0302dc804cdcd0731a0d9c479e7085ac5b.png
+
+    Drapeau proposé pour le département Puy-de-Dôme.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_propos%C3%A9_pour_le_d%C3%A9partement_Puy-de-D%C3%B4me.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/d175d813924722e9d2a5f9fd01da6afbdbfd46c1ddb88292371b70626cfdb1f1.webp
 
     Viola Davis 2026 (cropped).jpg
@@ -73765,6 +77330,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Malaria_Parasite_Connecting_to_Human_Red_Blood_Cell_(34034143483).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d17900fa696668e4b8f54fe016378308355e82d012d9e6c7d5124a4d7da1562f.jpg
+
+    2023 07 31 arne mueseler 00060-Verbessert-RR (53106651455).jpg
+    Arne Müseler from Salzburg, AT
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/d1817ba311dab9834ca3f3b611fc2c171bf920dcc23c5f95b279d2580755f077.jpg
 
     Paisley Abbey from the west - crop.jpg
@@ -73775,14 +77349,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Paisley_Abbey_from_the_west_-_crop.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/d184cbd5208886e007353ab8b7b94f19c59d3c79dac3b2da739d161893237b30.webp
-
-    Historical flags · Straits Settlements
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/d18aff0fad254d4cfcb01fe6acc20ffc4bedf6e2df383cbe37c56f95c07e6448.jpg
 
     Pork sirloin chop with cider pan sauce.jpg
@@ -73791,6 +77357,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0
     https://commons.wikimedia.org/wiki/File:Pork_sirloin_chop_with_cider_pan_sauce.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/d1a850e79380e3bba3df6f9fdaa98bb4ead9b01afcb0c867fcf73b4be30bb35a.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/d1aacbac31e45de1bd5e468653b6d45820b36ca273e64adb6ace95b389c24f5b.webp
 
@@ -73817,6 +77391,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:BernNadette_Stanis-photo-by-raymond-boyd.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/d1b99e27c31a8e6de18adc8990fe21b5566b055836aea3b3e9d1ee07571cbfcb.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/d1beb3acd28f9d9e55f9b4645c258a962e109e655458632c2ca65efd2738ecdb.webp
 
@@ -73872,14 +77454,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jonathan_Pryce_2016_(28577280662)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/d1df4683fcf628eb25abb8440a4ef6087c642fe02be320afa8a4cfc4e9b6bd8c.webp
-
-    Regional flags · Rhône
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/d1e0ba50a8d1d4939c92b905e03e025dc491c12bb54a2cd1c4079d6a602e9ea1.webp
 
     Domenico-Fetti Archimedes 1620.jpg
@@ -73921,14 +77495,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Matt_Berry_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d202621b12b1477d43c3efc92d8c2e512be4b2c24fcda2701597b2461212d689.webp
-
-    City flags · Denmark
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d2043db0d1ce38896ba764ab8a12de1bd957b643b8e4d248357939372304c2a1.jpg
 
@@ -74012,14 +77578,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/d23103ce87b6d50d3797fcc8e56167bf39d9198e0c0895375c024861546ef04c.webp
-
-    Historical flags · Tanganyika
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/d2338260dec50f4737a5b8d22dcc499a4877d7464cb656b07e19713726763f3d.webp
 
     QuizReady study diagram
@@ -74029,13 +77587,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
-## media/d241201d8024985087feff52f532852684bec4a02964c6d94fde5ac3bf479b38.webp
+## media/d235915cf61ff0c66bc23a9ae5a9d14099902b50020acf3fa7853286e74f8fda.png
 
-    Regional flags · Haute-Vienne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flagge Magdeburg.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_Magdeburg.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/d24b452e6e44ab73f3f3d0bf93d6a8cfa4fafbb0fb02bc33f02c0713d28e114a.jpg
 
@@ -74198,6 +77756,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:White_lighter_with_flame.JPG
     Full frame resized and re-encoded by QuizReady.
 
+## media/d2bb721d82deb6e8546114965e779d030e578067cfa67dffd2f1b8f5c5be02db.png
+
+    CHE Graubünden Flag.svg
+    Kanton Graubünden, Anton Nigg
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Graub%C3%BCnden_Flag.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/d2c2562aa29c56de5ead5af88a0119fb99ad4d9ed584ac8240acc966023f0784.webp
 
     QuizReady study diagram
@@ -74258,6 +77824,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/d2f4b51ab3c0fe1904985f295964260227425171623499c13c032c67f3630ee1.png
+
+    EC06-1957-58 European Community map.svg
+    ImStevan
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:EC06-1957-58_European_Community_map.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/d302912d635157bcf36f50eb33943d3c7082794d757dfef9a6bc20c7c77dcbd2.webp
 
@@ -74567,6 +78142,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sunisa_Lee_2024.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d3ea5903a8c84d7b2d93f11a7ad785cc9b18f67bf7194831403de49b11ccb105.webp
+
+    Wells - The Invisible Man - Pearson cover 1897.jpg
+    1897 edition · unknown artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Wells_-_The_Invisible_Man_-_Pearson_cover_1897.jpg
+    Converted to WebP.
+
 ## media/d3ed40e615e1f0e495dd59aa25a5f27e5d5b2d45e1a7b54378f19029df456ccf.jpg
 
     Léa DruCker 1518605 reims polar.jpg
@@ -74593,6 +78176,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched%2C_cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/d3fabe91f513c8cf64839ab6f21868072e78231d5b044a61fc43e4270be4c695.webp
+
+    The Jungle Book (1910) cover.jpg
+    Rudyard Kipling
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Jungle_Book_(1910)_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
+## media/d40508a39e7f487c5cffe2516b3515641aaaf04d28ec3871c0aff8fac63b5dd4.jpg
+
+    Henry Fuseli - Titania and Bottom - Google Art Project.jpg
+    Henry Fuseli
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Henry_Fuseli_-_Titania_and_Bottom_-_Google_Art_Project.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/d4125353986198c6d8d503ec99e6bb0925247ccd9fc06b21a69c1b03cc49cd8c.webp
 
@@ -74628,14 +78227,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Angers.gif
     Rendered for study. Where applicable, the same licence applies.
-
-## media/d4309b55dc45832a3cbfbd0f1d218e319e49771b7d55122fd97aab700ab75a24.webp
-
-    City flags · Florianópolis
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d4311e88540688bff6b979974f03f778cd60497d3fc58dfe297341db3113999f.jpg
 
@@ -74716,6 +78307,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Rome_(with_Lesser_Arms).svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d44f01aea58494183edeeb7896b471795023b58df2cee9fe15a639d9a263d175.jpg
+
+    Badminton horse trials open ditch jump.jpg
+    Henry Bucklow/Lazy Photography ( Sffubs )
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Badminton_horse_trials_open_ditch_jump.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/d4532a8fd6118fd9929ea3c6eb7eebe855d8d78b38e1a986eb7ae1c32588c917.jpg
 
     Hairy dragonfly (Brachytron pratense) male close up.jpg
@@ -74735,6 +78335,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/hydrus-ann/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/d46cf4b8c667963ee43184f83e459a1c563a22a9891a0a50e3a794796c3c721b.png
+
+    Flag of Winnipeg (Correct Colors and Ratio).svg
+    Goonaba
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Winnipeg_(Correct_Colors_and_Ratio).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/d46f798f79649f27eeb0d625b880f64e29674503d096695fac5579cc04e44589.webp
 
     Character colour palettes · Mike Wazowski
@@ -74751,6 +78360,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/d472559303bbe3db6757621bb50f972b954b1b7496f811ff1e7f50c5e2043d56.png
+
+    Drapeau non-officiel fr département Manche.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_Manche.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/d472b0e8a4148e5552f3ba94883df7dd76f18495835ef55fcdd6b8eb54c96729.webp
 
@@ -74849,14 +78467,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Jabari_Banks_Seventeen.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d4c69e21ee20599c38a0aa5c04ce9656c13ba37c45a8ad9f9354649e9153c3ea.webp
-
-    City flags · Montgomery
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d4cf34cf8609f687751ac9dd14ccdf5fc4979e0c62d77889a9adbb6b6e805415.webp
 
@@ -74996,14 +78606,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Yas_Marina_circuit_by_night.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d543ab09eb6f93b98deb04f74cb1e6e8bea93fd3149017b2c46631cb284eab0d.webp
-
-    Regional flags · Ardèche
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d544c23853de0e10aa14e6465263fe0a2daef012b7b0d661472156e0f53b80ee.webp
 
@@ -75163,6 +78765,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/d592956795fb0cb7dd999a56b0801fb0a48a31f3d904a0b6c2f6ea95dfd90d30.png
+
+    Drapeau culturel pour le département de Seine-et-Marne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_culturel_pour_le_d%C3%A9partement_de_Seine-et-Marne.svg
+    Wikimedia thumbnail as supplied.
+
+## media/d5932410a520af99f28d8247e9ab6919ef7eca8c6c650a8e7789bc9e1ac167cc.png
+
+    Flag of Yokohama, Kanagawa.svg
+    The original uploader was Zscout370 at English Wikipedia .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Yokohama,_Kanagawa.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/d593a8ced49bb7f7dc6736eb09ae5b2238d86daad0e9cdcdb7861ecf4322bdba.webp
 
     San Juan Bautista Mission and Saint John the Baptist statue 02 2022.jpg
@@ -75172,13 +78791,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:San_Juan_Bautista_Mission_and_Saint_John_the_Baptist_statue_02_2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/d59a7107351d7762a5b487bc463042956ab40bf56a648a9e87f596fb19191a3c.webp
+## media/d5a0c6ed66d7a305f8c97876b8294abfb2c39695eb2cf614353339bb86417244.jpg
 
-    City flags · Luzon
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Green River Overlook Ekker Butte.jpg
+    au_ears
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Green_River_Overlook_Ekker_Butte.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/d5ae49bd8c1a0a9b044168f391021d6a0ccd1d465a64146a8e2562aeb51cbaee.png
+
+    Flag of Naha, Okinawa.svg
+    Kzaral
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Naha,_Okinawa.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/d5b89f533801897cbc63403623e788dedaab61ec89a0f6a3d0eb5f3e02260146.webp
 
@@ -75306,14 +78934,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Glasto24_28_300624_(184_of_545)_(53838002779)_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/d60dec2e0054ad082064c7e4f340780a9842537c5183bc936b86d6818dc62986.webp
-
-    Regional flags · Hautes-Pyrénées
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/d6218c4414ed8d6625ac0e579ffccccc9878ba9ef8ba5c771e9ae656c32d1309.webp
 
     Birthplace locator
@@ -75359,13 +78979,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/d6395ad868b2b3499992eb7a2b374a1eed37909f4762e97ec02ef04262ef85cc.webp
+## media/d638c74f930cb410f23e65458c49c9d175d9d36655db0d1b01f7f4365c16abf5.jpg
 
-    City flags · Zacatecas
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Richat Structure ISS030-E-12516.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg
+    Commons preview, unchanged.
 
 ## media/d64073ee555329a3cca3ece48b4811fcc9e8c2f116e159803f517cd933dd046a.webp
 
@@ -75420,6 +79040,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Stephen_Mangan_20231207.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d6643fead3a57edb1e915c752957abc1727ec66666d8f7e5e6ba84a781c0f5d6.jpg
+
+    Zeppelin-ride-020100925-195 (5029394846).jpg
+    Craig Howell from San Carlos, CA, USA
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Zeppelin-ride-020100925-195_(5029394846).jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/d66b2ff5657b6e3655492b0ba1d776e61a165d0d9b27ef53dac23c2891f55d46.png
 
     Chromosome DNA Gene unannotated.svg
@@ -75462,6 +79091,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Kofu,_Yamanashi.svg
     Wikimedia thumbnail as supplied.
+
+## media/d69bfc70bd709bb8ff657bdc81d74750e44ddd771fcdd4b641c55cf16b76a393.webp
+
+    Black Mask Cover (September 1929) Maltese Falcon.jpg
+    Cover Artwork: H. C. Murphy (1886-1931) Publication: Pro-Distributors Publishing Company
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Black_Mask_Cover_(September_1929)_Maltese_Falcon.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/d6a3d02e138adc3fc941351042fc3693332ddcc08d15b424f18fe12e409e63b9.webp
 
@@ -75655,6 +79292,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
 
+## media/d7472a1bcf9bc5aff5bff89110eda1f84246ce78666338ad3cec4a9fcbe49092.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/d748791fa593b5f8104a6d8c58230acfc7844946ddeb39a5e930e85e11cc02f9.webp
 
     Birthplace locator
@@ -75835,14 +79480,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
-## media/d7b39febaa05b6f292cefcef6d965aaa05abbd296c0093b1c6d3fffacdabd505.webp
-
-    Regional flags · Solothurn
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/d7bf74f1c62ddf2eac55c49d87d27fa191894c5788129317657acac2ad6d5060.jpg
 
     Rafflesia arnoldii Bengkulu 01.jpg
@@ -75851,22 +79488,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Rafflesia_arnoldii_Bengkulu_01.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/d7bf7a2789074a8194eaeb55883042f8d568c604209201f3aba596eb234bfcc5.webp
-
-    City flags · Chiba
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/d7c352d1be7eafefe154700767231c6312d371b95cc6b72ba636418779685be5.webp
-
-    City flags · Austin
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d7c68cead10c5832b5e1734d42e19f0da71e436c73192e06803a5eb5a8f3162e.webp
 
@@ -75884,14 +79505,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
-
-## media/d7cac0d3df1ff027fed19c992afe85702f907c2b0691d4ba4c426ba27560c905.webp
-
-    City flags · Baton Rouge
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/d7cfb9a97313013ddfbf8bbb6e1f083e586633e129d241a831e50c3f4d6fc603.webp
 
@@ -75912,13 +79525,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:SazeracCocktail.jpg
     Wikimedia thumbnail as supplied. This copy is provided under the same licence.
 
-## media/d7d96444d626b1336b005f89d5fae6c55095ca7ced2b270ac71471be901c4a89.webp
+## media/d7dcdf5aa1c6a08c4c28c6d7073bf44da5435bd44fcf38bb4a1cc17d49be3078.png
 
-    Regional flags · Campeche
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    England in the UK and Europe.svg
+    Blank map of Europe (with disputed regions).svg : maix derivative work Alphathon /'æɫfə.θɒn/
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:England_in_the_UK_and_Europe.svg
+    Commons preview, unchanged. Same licence applies.
+
+## media/d7e5981087746570f12afa64dca410e02ebed3393cdaece50b6f8c9ca076c9d5.jpg
+
+    United States Declaration of Independence.jpg
+    original: w:Second Continental Congress ; reproduction: William Stone
+    Public domain
+    https://commons.wikimedia.org/wiki/File:United_States_Declaration_of_Independence.jpg
+    Commons thumbnail as supplied.
 
 ## media/d7edd81bffa6c087673c9ab2e1cf5b2c346c3ddbbafce83b4f99329b827096f3.png
 
@@ -75993,13 +79615,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/d8130c0cbffa97dc2ac07e45d200fbfc1e2afe06e8ec36ec1d056c3ca55ff103.webp
+## media/d8127146bd082e37c82aa943a8fcb00fed20faa925e8bacf5a920a166bae766a.png
 
-    Historical flags · British Guiana
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Classical Guitar two views2.png
+    User:Martin Möller
+    CC BY-SA 2.0 de
+    https://creativecommons.org/licenses/by-sa/2.0/de/deed.en
+    https://commons.wikimedia.org/wiki/File:Classical_Guitar_two_views2.png
+    Commons preview, unchanged. Same licence applies.
 
 ## media/d81bdb9afe0bd9bddd8ea36fa8b57a08305d73888258f0ed4a8c256819cfaa82.png
 
@@ -76197,13 +79820,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Arab_Leage_HQ_977.PNG
     Full frame resized and re-encoded by QuizReady.
 
-## media/d8a1580a7c1205f3f59557f4eb052da430d563c113471ce3f037713f82188c9b.webp
+## media/d89e00e33d14f46a9b4432402c77ced9930bbd415bba0a2524900d2ba91d809c.png
 
-    Historical flags · Second Spanish Republic
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Flag of Okayama, Okayama.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Okayama,_Okayama.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/d8a32f551e2717a5fbd4b7043cb38344f6f478b85e84808b16d62bfe4007c039.webp
 
@@ -76286,6 +79909,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/d8d5267f91531f485ec51c7f38064ef5013820044877379587e6643856a0405c.png
+
+    CHE Stans Flag.svg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Stans_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/d8dc9c7a1cd8440afa75e0594a0745ff30ed606b599bbced8a191154a5b76123.webp
 
@@ -76490,6 +80121,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:House_of_Lords_debates_situation_in_Ukraine_(51902242817).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d96c842af0098c9f1d67bde80011788e47b9d509f7ab427fce8847a03fca4522.png
+
+    Dalslands landskapsflagga-jpg.png
+    Ooland123
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Dalslands_landskapsflagga-jpg.png
+    Wikimedia thumbnail as supplied.
+
+## media/d96cdca6b755ea4629818e75bcd68ad9c9a498ca2815e211ee980c36b66fdbcf.webp
+
+    Huckleberry Finn book.JPG
+    E. W. Kemble
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Huckleberry_Finn_book.JPG
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/d973c96bb1590eba8f1bbb91b21ac2365598a3e1bc5eda84cd9d0e0b909c5c15.jpg
 
@@ -76780,6 +80428,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/da31bf5e4011c1290eaee51f0f9e2b30ea9ea22ff0520be1681bfc7aadf54f8c.jpg
+
+    Katana - Motoshige.JPG
+    Kakidai
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Katana_-_Motoshige.JPG
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/da32f74314ddda2b2af71a339e8ec67b0407feb5855070555260068252477404.webp
 
     Flag of Baden-Württemberg.svg
@@ -76815,6 +80472,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Whitby_-_Abbey_-_13.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/da61e41548ede904fb1f99bd8fc7733d29b7ca1a3092de2709116959630f30bb.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/da640e79c972c38bb1cb621e150284c8098fbfebc8a5fb70997521e9f3b9d3d1.jpg
 
@@ -76871,14 +80536,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Touchdown_--_Texas_High_School_vs_Highland_Park_High_School_first-round_playoffs.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/da8308f3ffa0851604bfa8382ca961c7d92ecda98c59bdf66819191af035746b.webp
-
-    Regional flags · Alpes-de-Haute-Provence
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/da86656a0af56240517985afd42d59fd4eb5d7968d9e5b721d2b0f9bb3e74a91.png
 
     City locator
@@ -76931,6 +80588,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/us-states/download
     None
+
+## media/da9e3f64e2aefb954845df9e9643b2c4ea7c6d1d00231556e2b7cbadf5cff496.png
+
+    Flag of California.svg
+    Original: Donald Graeme Kelley Vectorization: Devin Cook
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_California.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/daa7e78b0ce2a45478dd7b7a2d6268bcbf701784d461eab76e499b050082e983.webp
 
@@ -77112,6 +80777,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Richard_Briers_Memorabilia_March_2009_crop.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/daf4d319d2063bb9033d19bcea424dba3f5971ac0fce19de24acf641e66ff2cd.jpg
+
+    Peking Duck, 2014 (02).jpg
+    City Foodsters
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/daf59d1151e8d6ebfe5390beea530a15b0f540f603c468f11f67fef6a4e41f36.jpg
 
     Monte Cristo Cottage.jpg
@@ -77120,6 +80794,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Monte_Cristo_Cottage.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/daf7f35415a80e70e759d35181f0d9d4bdfa90662c66cac1d0f3f73e69626c0c.webp
+
+    Tolstoy - War and Peace - first edition, 1869.jpg
+    Leo Tolstoy
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tolstoy_-_War_and_Peace_-_first_edition,_1869.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
 
 ## media/dafca5f7c6eff2b1c048c87d4a9ac6f1275cbabdf9f1e5e7196961cb14160fe4.webp
 
@@ -77137,14 +80819,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Lance_Henriksen_(54467154226).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/db12b287fcbcc9c96b4359bcf9acc7dacc444c69672161b41aed638919642520.webp
-
-    Regional flags · Meurthe-et-Moselle
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/db1fc1858839dbaedd8f4a61c531794dad2717436bb0c8fc69b4bd37c1b39c8d.webp
 
@@ -77214,6 +80888,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jenna_Coleman_at_Gallifrey_One_2025.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/db7199043f6ae46c0c2a87d872f58d12eab0270d93ded97f1ef68b8f898aed0f.webp
+
+    The War of the Worlds by H. G. Wells (US book cover, 1898).jpg
+    author of text: H. G. Wells author of book cover: UnknownUnknown
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_H._G._Wells_(US_book_cover,_1898).jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/db71c1b6a9a634b359570474ab4c8b4d5ca9ec89226f5e43dcf26f54cc63724a.webp
 
     Regional flags · Falkland Islands
@@ -77221,6 +80903,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_the_Falkland_Islands.svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/db760d9dc3dda625efeabb368aa44507577a9fca94e84e7c01132e210e348da9.png
+
+    Majuro Atoll Flag.svg
+    Flagvisioner , CRW Flags (raster)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Majuro_Atoll_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/db763f13d43b8ad20295226af609ce0ba841495e99020b328d171c3d6220263c.jpg
 
@@ -77258,14 +80948,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Amy_Winehouse_in_2007.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/db8055ff1288a873d1b0c81fb36c8664b8cc4b582758c768b13a336815584a2e.webp
-
-    Historical flags · Kingdom of Libya
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/db826bcf695695a0e4ed34c1b09b6cf6ff1011ac786f95c560c98ab91b5a08ef.webp
 
@@ -77374,6 +81056,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/dbd7b543375f74f2f9120cce2ae2afa2046c0a2a3fe6f8667812c75df135d835.jpg
+
+    Gustav Klimt, 1907, Adele Bloch-Bauer I, Neue Galerie New York.jpg
+    Gustav Klimt
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg
+    Commons preview, unchanged. For identification only.
+
 ## media/dbd7dabd03206847fcced6899f1538b7268161bbbd1f7f054c55ac6d7f1bc2a9.jpg
 
     Oliver Platt (2010).jpg
@@ -77410,14 +81100,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/dbe5b13972561b058c3d280da14782d9dbd18c5bf03cae33b9c7844a047e6cd1.webp
-
-    Regional flags · Yvelines
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/dbea5466ad4c9418a23cc8e3167b540f22c0996c3138d6fd66884ffc3d363230.webp
 
     Le Ngauruhoe et le Ruapehu vus du sommet du Tongariro.jpg
@@ -77444,14 +81126,6 @@ Flag designs are study material for identification. They do not indicate endorse
     http://creativecommons.org/publicdomain/zero/1.0/deed.en
     https://commons.wikimedia.org/wiki/File:Flag_of_Rh%C3%B4ne-Alpes.svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/dc0540753ddafd96fa6708f3bac25bdad618239888b57ab52ea5affe107cff2f.webp
-
-    City flags · Palma
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/dc110398d2d945f1a239ad4ead9641458bc449ac2173fff6c56a808a8cdebf69.png
 
@@ -77496,6 +81170,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/dc542f43db4abf5a0fc9d60058228c98238444232eb648c581aa2ca81d9b8bc1.jpg
+
+    Photolautrec.jpg
+    Paul Sescau
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Photolautrec.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/dc55980c5eae168cc5836e2a5fde94f35671642d15cb50ce2ec6ff2d27b0f07a.webp
 
@@ -77542,14 +81224,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Union_icicle.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/dc7407bcbdde3487e9b2791c3498fb6d01942eb454f220cd42469a64da327f0e.webp
-
-    Regional flags · Finistère
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/dc7c578d6fd2d9e706994ee4023c370beb19d500808ea154f6ff30242bf5f8e2.jpg
 
     Croesus portrait.jpg
@@ -77577,6 +81251,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/dc9ed939714a641c6ed91538c4f33cefa33f487a8fbcb9e2161bffc25538b150.png
+
+    Drapeau non-officiel fr département Côte-d'Or.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_non-officiel_fr_d%C3%A9partement_C%C3%B4te-d%27Or.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/dca05bc7e070f3e969c93b6012a2073e2f9ac36041cf16820a22acd2dd879685.webp
 
@@ -77667,14 +81350,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Frances_Conroy_at_PaleyFest_2014_-_13491478183.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/dce523a4442d2aaf5b124463b73e5873054717c84f3ab7ae33fa7353ea404b9d.webp
-
-    Regional flags · Territoire de Belfort
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/dce76e46c5f0eb940c5017afc159d220a12cc0d9fe1b456933325caf28049420.webp
 
     59th Karlovy Vary International Film Festival, Michael Douglas 09(cropped).jpg
@@ -77684,14 +81359,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:59th_Karlovy_Vary_International_Film_Festival%2C_Michael_Douglas_09(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/dce7c63f9a6408a86ad80e7cf7805d18d8930e67a1e7f35be861e5de10e2d7ae.webp
-
-    City flags · Sofia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/dcea3f8aea3a4df5fec915161c904d487ad68b7dd356c491458c41ae34d65a03.png
 
     Flag of Kumamoto Prefecture.svg
@@ -77699,6 +81366,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Kumamoto_Prefecture.svg
     Wikimedia thumbnail as supplied.
+
+## media/dcf2b917517bc774b1072bb3a52c385d21b5d9cca3d577d98a1b4a8176e50dcf.webp
+
+    Houghton Lowell 1238.5 (A) - Wuthering Heights, 1847.jpg
+    Emily Brontë (under the pseudonym Ellis Bell)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Houghton_Lowell_1238.5_(A)_-_Wuthering_Heights,_1847.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
 
 ## media/dcf5ecd086ae524a1fa0b86e7af5a3a9936fec9bf875188ff34d578008579555.webp
 
@@ -77709,6 +81384,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bakay_headshot.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/dcfdf25680ba94ec526f4d58d688c4d6e8cb6f6895baa529d16b912f3641a849.jpg
+
+    Barns grand tetons.jpg
+    Jon Sullivan, PD Photo.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Barns_grand_tetons.jpg
+    Commons thumbnail as supplied.
+
 ## media/dcfe24daed44d527c79e2737ab2f74672a84aa82d5be42373d7ee44e697bebc4.png
 
     City locator
@@ -77717,6 +81400,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/dd01cfd61d0eae22c229d2d12e97d98ecf52ba6264828178b9b6f7cbd1a7e18e.jpg
+
+    L'Atelier rouge, par Henri Matisse.jpg
+    Henri Matisse
+    Public domain
+    https://commons.wikimedia.org/wiki/File:L%27Atelier_rouge,_par_Henri_Matisse.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/dd09d56d8b16ff5d10d4d428b308c384efb283618df05027e766d2800d636982.jpg
 
@@ -77742,14 +81433,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
-
-## media/dd1ddad0df45fe64dae6a61c8936f6a7b5fc478b32a1459ed84fa12031af4cd0.webp
-
-    Regional flags · Ávila
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/dd1dde038f54d48d3e973571ca95daa697edcb7704ced899e26ec06f70513c51.png
 
@@ -77881,6 +81564,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/dd8f6eb3b338b53f104ffee76b659d6b8e64a66e63355762967630ac61b8d804.jpg
+
+    Charles Wesley.jpg
+    User Magnus Manske on en.wikipedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Charles_Wesley.jpg
+    Commons preview, unchanged.
 
 ## media/dd90d2cd608bec78138be06e4ab8b299aee411d1045ea622d468222af4256b77.webp
 
@@ -78014,6 +81705,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Glasgow_-_aerial_-_2025-04-17_14.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ddcdb80ee408a9a7d84a0a38fa4a75c19d1c3763b8d236121caf0c6b19f00dfa.jpg
+
+    Seoul (175734251) (cropped).jpg
+    Joon Kyu Park
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Seoul_(175734251)_(cropped).jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/ddcdc8d38915538f25e0701e8e8ea963b070e07d45d17feed0e063124ecfa736.jpg
 
     Isha Upanishad Verses 1 to 3, Shukla Yajurveda, Sanskrit, Devanagari.jpg
@@ -78030,14 +81730,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Portrait_of_Richard_Brinsley_Sheridan.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/dddb422e1575bfbdaa2c4518a44b7f58af6cec9a5443b86126dda83cc315ff6d.webp
-
-    City flags · Goiânia
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/dddd8f98a6682383c5d336c8e325dcf7cfe578dfb30250ea73d60f9cb026c457.png
 
@@ -78084,6 +81776,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/de0feef70159904134645daac263f801d6948448fff3aeda1a382bbdf6e5b5ec.png
+
+    Flag of Kansas.svg
+    Xrmap
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/de150c4b1be77cbc477316fb9af272f5056e9d8966aa33fd79416e6c1024847f.webp
 
     David Thewlis at Avatar fire and ash premiere London 2025.jpg
@@ -78092,6 +81792,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:David_Thewlis_at_Avatar_fire_and_ash_premiere_London_2025.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/de18ab1671acc9500808c45dc211ffd69a4ef55338a0a4abfe2195b2fa4ce4f1.png
+
+    Flag of Regina.svg
+    Svgalbertian
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Regina.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/de1a9070e5576f6a28cb29febc1e82104011487ff20dec07afa6046d1fb400d1.webp
 
@@ -78191,6 +81899,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:William_Ewart_Gladstone%2C_1892_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/de4e9c1f0bcb507cc2b6e41a357dcd6068b7c1ab9dedff45945ae516fdcbae54.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/de50831523e3d9abb4ac1b9bfe68b788a1124b583a217891e6c960714e4f1154.jpg
 
     Csinensis.jpg
@@ -78198,6 +81914,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Csinensis.jpg
     Wikimedia thumbnail as supplied.
+
+## media/de532d954fb8c9442ddd1cd2af71504250894fa5a7754dcd7fc84a11fa0b89db.jpg
+
+    Munkbroleden with Kornhamstorg at Gamla Stan, Stockholm, Sweden 01.jpg
+    OleNeitzel
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/de5704e47a4e2c8eb987e721660550f8bd4fbbfdf1b0be14c3a683b3a116fad0.webp
 
@@ -78328,13 +82053,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/deb3d7608fb2eba880773ee1c4198467a290a172887f55e0e2ecb3a9993b482d.webp
+## media/deaa6fd7f9ea67161badd0aab73e48b100eddcf4e523a7057aa83588dbd49492.png
 
-    City flags · Nantes
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Haute-Vienne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Haute-Vienne.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/debcac8c0735b6eb361c846ea89cdcef3b824fd99d348d533e90c821f61397b0.jpg
 
@@ -78353,6 +82079,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:SDCC_2015_-_Jennifer_Jason_Leigh_(19542235649)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/dec0db715215f67226e8061fb309dbcca107e3af44bce0970e022aeaa4aafa70.png
+
+    Flagge der kreisfreien Stadt Kiel.svg
+    Stadt Kiel
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flagge_der_kreisfreien_Stadt_Kiel.svg
+    Wikimedia thumbnail as supplied.
+
+## media/deca690612d5337c40dbe39925b55b677894b1e259b5b696750d66a5c594bef6.webp
+
+    Montgomery Anne of Green Gables.jpg
+    George Fort Gibbs (1870–1942) (Note: M. A. & W. A. J. Claus did not illustrate the cover)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Montgomery_Anne_of_Green_Gables.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/decdd914c10c371bbce4051b4c97e1366043577dec0a902d6161d03d666e1f22.webp
 
@@ -78388,6 +82130,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:VfL_Wolfsburg_logo.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/deda6ba04b996a6b2990ce245dc9e657e06909ef3506d92411ea0d506576bde5.png
+
+    Flag of New York City.svg
+    Zscout370
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_New_York_City.svg
+    Wikimedia thumbnail as supplied.
+
+## media/dee7ae23167cbb84c46e8c838e5aa8fbc17a22fe7f29f5d91fcf54139b5b0a85.png
+
+    Drapeau fr département Nièvre.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Ni%C3%A8vre.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/dee9d40d9516176268dac8d76656062c2204d35c034c61482465babd4e0eada1.jpg
 
     Mozzarella di bufala3.jpg
@@ -78404,14 +82164,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Turner_selfportrait_(cropped).jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
-
-## media/def3828db79f717f4ef12e49bcbe5ac1e52e999388dc739e189a73833232b66a.webp
-
-    Regional flags · Cádiz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/def39beb1ab4f6f5588194f4f21b0eaca15759b40d90d1bfaa43056b64a5342f.jpg
 
@@ -78439,6 +82191,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:South_Face_of_Annapurna_I_(Main).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/df0aba0992310f930476aad38a9186509df671c9fd28dfafafa673375fcdb00f.png
+
+    Flag of San Francisco, California.svg
+    Original Author: Vector-Images.com Converted from EPS to SVG by: Oren neu dag
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_San_Francisco,_California.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/df0d1b43258b93542d8445f2ca85316d796e59f210bee2df62f3e9bafa3bd7f4.webp
 
@@ -78492,6 +82252,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Glasto2025-546_(cropped)_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/df3021925a7e672163ab8d19de0b5f6ada16968e77c394fc65365b75c82e7c7e.png
+
+    Flag of Honiara.svg
+    Raster image: Juergen Krause Vector image: SiBr4
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Honiara.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/df39eefe14a3830e2c7d3082820e266f490dd200fc753f50e3121fd5f0e076d2.jpg
 
     Junot Díaz (cropped).jpg
@@ -78528,6 +82296,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/df4c69ec0b889326d5b604b776c5e9518f3f4f420153e37be58cf77375a9435e.png
+
+    Flag of Bismarck, North Dakota.svg
+    original by Mark Kenneweg; vectorization by Flagvisioner
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Bismarck,_North_Dakota.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/df4fe005821072d73d703274a3b5df32265f3cfb0253751c6ee97a4b8c22a65d.webp
 
@@ -78673,6 +82449,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Suzanne_Valadon_-_Dance_at_Bougival_-_02.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
+## media/df97bf136c59d10605838a6212a326601a9ba4518240bd6598a7ff5bfcb7cdec.jpg
+
+    Ice hockey puck - 2.jpg
+    Matt Boulton derivative work: MrPanyGoff
+    Matt Boulton
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_-_2.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/df9e09fc7b8929a4f45aa80473dc75301c61c793897baf86ad2d5196d827f00f.jpg
 
     Carrie Fisher 2013-a straightened.jpg
@@ -78718,6 +82504,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/dfc1683d4c56d92cd17cd9416e909abb11b7e6dad761b06bf8d6cfbff99375b2.jpg
+
+    Malaspina Glacier, Alaska (22800052331).jpg
+    NASA Goddard Space Flight Center from Greenbelt, MD, USA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Malaspina_Glacier,_Alaska_(22800052331).jpg
+    Commons preview, unchanged.
 
 ## media/dfc2473ce23847bdf9ef9ea27638b36e656505f93ee55c0ed7ca695fa1af012c.jpg
 
@@ -78781,6 +82575,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Sam_Raimi_Photo_Op_GalaxyCon_Raleigh_2024_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/dfd62eafc0944aaed678339d2dfa8e2d72bc6dfe81af57c3d3877aee5bdf95e9.png
+
+    Drapeau fr département Yvelines.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Yvelines.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/dfe0cdc930b57751e667fd2f5336b1995bccaff3ef8c9a450cf943f7a303e44b.jpg
 
@@ -78873,14 +82676,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/dffc18d9803b33bab9b28e5d57232ef69eb2653996686f72244c0f82ce580867.webp
-
-    Regional flags · Lucerne
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e0008e835ca5cc2e77281b5fe7629210ef6133294afe2b1b9ef7ff658dc4a996.webp
 
     Cillian Murphy at the London premier of Steve in September 2025 (cropped).jpg
@@ -78916,6 +82711,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up provincial map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/e01c5e385e80d93a5a99c56211a78282f509420311e21dc660fe70830589c49f.jpg
+
+    Na (Sodium).jpg
+    The original uploader was Dnn87 at English Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Na_(Sodium).jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/e02bdab73e42a2e16a3a915c009be4683dc0cb06d8a8595cf329b3fcf2c75bb6.jpg
 
@@ -78960,6 +82764,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e0424e3ef6ce2c60d50f0e006e563fd72d6e7c21f61f1da39f99358a4aea40a4.png
+
+    Flag of the Congo Free State.svg
+    See file history below for details.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_the_Congo_Free_State.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/e04c08bb7e3b0c9486621017be4d1dfa4bf9e157bd52de5d79460f753fbb6c9b.webp
 
     Regional flags · Guerrero
@@ -78968,13 +82780,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Guerrero.svg
     Rendered for study. Where applicable, the same licence applies.
 
-## media/e05e2f37e3b6b513bf5b8ef9ddcf235a7374dd437d2b7c30f684113b7e358198.webp
+## media/e064c59d1b60b7b12e61789bdaeae9ffdf1270dd44a36761c132d4b567078455.webp
 
-    Regional flags · Indre-et-Loire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    The War of the Worlds by H. G. Wells (US book cover, 1898).jpg
+    author of text: H. G. Wells author of book cover: UnknownUnknown
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_H._G._Wells_(US_book_cover,_1898).jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/e064f74e962c85f2e30c724633f0ccd82efcbfedf65f5b3a7f0143dadccfca96.webp
 
@@ -79011,22 +82823,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Anjelica_Huston_at_Los_Angeles_Comic_Con_2024.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/e07d9427aa97e6300f684fa4510804a7c53a7cce6b024d8db1117c7e320b1fca.webp
-
-    Regional flags · Calvados
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/e0838849396da1b0a0ac87ae7c53272ac7c6275314e27a43bf5af401b3f02018.webp
-
-    Regional flags · Saskatchewan
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e0a42ab37c115459212bdd2e1933c54e520be3f14b060bdd2f30575a3b79c8af.webp
 
     Chow Yun Fat for wiki.jpg
@@ -79043,14 +82839,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Nagoya,_Aichi.svg
     Rendered for study. Where applicable, the same licence applies.
-
-## media/e0b8dca7220afae51e198f2d9f5bd586ddd8147454d8f7e4c9ddce761d964be8.webp
-
-    Regional flags · Puebla
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e0c61e1d7699e2cd94ba996929bbe2e72f56c4e49794cf77ce9a155a5bbd2fb6.png
 
@@ -79114,14 +82902,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Cuttlefish-Cuttlebone2.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
-
-## media/e0f6d19ac8d44ba9d5fd6aa8103ad9a81b2892f2204f9851a76e420dee00dc59.webp
-
-    City flags · Toulouse
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e0fb31f60db4df01f36cd9d1dba279cf329614e9d6246ade8632830ef26404b4.webp
 
@@ -79231,14 +83011,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Provence-Alpes-C%C3%B4te_d%27Azur.svg
     Rendered for study. Where applicable, the same licence applies.
 
-## media/e121996feb169aa0c2c9c561f09fbd4dc8d75c958303c69fb3bfb3cdb384a86a.webp
-
-    Regional flags · Östergötland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e12299bea300e1392f7a2695f50c943ec1528136d4cb58101425e0aeb8acdf87.jpg
 
     USH Studio Tour Ride- Grinch.JPG
@@ -79338,6 +83110,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/e171835b8797da9f3f7887351ecfc1a9129399f3dfa99a11ac09808e040688a9.jpg
+
+    Botticelli-primavera.jpg
+    Sandro Botticelli
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/e172023cbb4f0c04625f0b26490b9867c5518625899647566015d6574428c5f5.jpg
 
@@ -79553,12 +83333,29 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Anthony_Burgess_appearing_on_%22After_Dark%22,_21_May_1988.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/e1e49e915c183da0bdaeaae472ec0cc087686faab137d1be3414e97b2aea368a.png
+
+    Flag of Shinjuku, Tokyo.svg
+    Kzaral (original raster), Ch1902
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Shinjuku,_Tokyo.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/e1e5e2d51f10a3194e8627819f58b49b4759cc58885ecfae9e0aa5dad5ac44ad.png
 
     Flag of Jalisco.svg
     Gobierno de Jalisco
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Jalisco.svg
+    Wikimedia thumbnail as supplied.
+
+## media/e1e7cf12d3aa90b580cc259935479a2aaed7341f0eae4180ea0258fe4318cfde.png
+
+    Drapeau fr département Haute-Saône.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Haute-Sa%C3%B4ne.svg
     Wikimedia thumbnail as supplied.
 
 ## media/e1eac267af999fcd2f64d0551b880aa44859c9f1830190fd6758e2c8977b6ad1.webp
@@ -79588,6 +83385,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5/
     https://commons.wikimedia.org/wiki/File:Potala.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/e1fbd23d2a49365e46702bb6d4bb1357e1b03817893f2c0722a83e4b4afd3686.jpg
+
+    2007 Lincoln Town Car Signature Limited, front right, 09-12-2026.jpg
+    MercurySable99
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:2007_Lincoln_Town_Car_Signature_Limited,_front_right,_09-12-2026.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/e2168f83552dc6f19b754ead5b07ae7f7eabad71f405eb74188c3bfc87e251d8.webp
 
@@ -79623,6 +83429,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Egypt_(1922-1958).svg
     Full frame resized and re-encoded by QuizReady.
+
+## media/e243e73b084b611ad11813c736f5d576bcf30ec0b39d915820e194466653c957.jpg
+
+    Bonheur Matisse.jpg
+    Henri Matisse
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bonheur_Matisse.jpg
+    Commons preview, unchanged.
 
 ## media/e2490f3a876aac30f6fec481099670ef6784f0a22d28f900efe2d4cb6dc01da9.webp
 
@@ -79832,6 +83646,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Exterior-view-of-Riksdag-02.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e2dbc79a72b6957d26deffd07a5aae8192e42d2ce720c4b5bab7619351b75d1c.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/e2df2377b4f47fccceaf476ab3cea94c37e4a6ee2db2ba3b597d90ebfdfa41c1.jpg
 
     Thomashardy restored.jpg
@@ -79874,6 +83696,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/e30029bfe1dff95adb420d7cab1d14587752d7d85138eb9403059793884bbeb5.webp
+
+    Vanity Fair 01 cover.jpg
+    William Makepeace Thackery
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vanity_Fair_01_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/e3019d91509c89884195e89ae9b01415b0bda82be68e95944681df194138d3ac.jpg
 
@@ -79920,6 +83750,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/e34f919c66805a9325565ec4c66d9e87409600b02fdabd0d5a69fed090f96b09.png
+
+    Flag of Oklahoma.svg
+    xrmap
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/e365759e710c81cd2b2031fd76ace4c8e3eac6da2b502433d51cc387a9c6162c.jpg
 
@@ -79982,6 +83820,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:North_London_Cricket_Club_wicket_and_stumps_Crouch_End_London_England_1.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/e38eae31c103ba95509afa9784b314b710d8e8640665160e90b08b759dd7369f.webp
+
+    Twist serialcover.jpg
+    Bradbury & Evans
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Twist_serialcover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/e3935aa7fada98324ca48c7b8b6fcd86ba677622ba55c2740d6f2cf770688e93.png
 
     Cyprus flag
@@ -80016,6 +83862,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Neunkirchen_am_Brand_Kirche_Orgel-20210411-RM-155230.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e3b1e44f23924e0c1182d9aa7253f087433849ffd9084d914a0f9ccc9401a0e0.png
+
+    Flag of Spain (1931–1939).svg
+    SanchoPanzaXXI
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1931%E2%80%931939).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/e3b57127143b86c7290b306498464a3957b9142796950a2f363936efafc73a2a.jpg
 
@@ -80059,14 +83914,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(125_of_125)_(52194125170)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/e3c294176789887db9e5e99d4e2ed09275c9514da729ad9921d329561bf0099a.webp
-
-    Regional flags · Gotland
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e3c3cb4f803edc0de4220b220316d6d7a3a05df3197331b4b344af7ac5b59977.webp
 
     Sagitta (Annotated)
@@ -80085,6 +83932,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/e3c892193a144732ed8a88c21ad3d1719e4dbad5cfa27c8b829d6c858484c57d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/e3d984d5d7920fee4424ae17134e58418154731ed0d3818a497670e678993717.jpg
 
@@ -80149,14 +84004,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:16._Mai_1897_An_diesem_Tag_wurde_die_Oper_von_Palermo_er%C3%B6ffnet._02.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/e3fafbb78d9c234f522d4b35118b198ede09e72f8b887d189e083ff273ee37f2.webp
-
-    Regional flags · Querétaro
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e3ff62065b1ca7f38e7237e0707136b44df40121d14210329f7dadee888c94c8.webp
 
@@ -80312,6 +84159,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Christmascarol1843_--_184.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/e44bbdab22dd2c0b2c1c75dd50b47c4247c73e41b3079d19225993a814b6f5e0.png
+
+    Flag of New York.svg
+    State of New York
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_New_York.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/e44c6cb4a09004fea54c552fab480b42107cf5d5a536047e5235ef7b4c7e3785.webp
 
     QuizReady study diagram
@@ -80320,6 +84175,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/e44f985b8e6e1ca637b7023cb31656a358a53bfd958b5e2bc1cbece2b4993257.webp
+
+    Cover (Hound of Baskervilles, 1902).jpg
+    Alfred Garth Jones
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover_(Hound_of_Baskervilles,_1902).jpg
+    Converted to WebP. Answer text obscured for identification.
+
+## media/e44fad381399411ca06ac6bd9d2ffa76274a5311d9162f85f241a29b478a0f12.jpg
+
+    LuzhnikiStadium.jpg
+    Government of Moscow Press centre
+    Mos.ru
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:LuzhnikiStadium.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/e451b5c8b5edaca870a19d8ed1cf90b787f1ba814dd30ead391bb0122e8051ab.png
 
@@ -80383,14 +84256,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/e486989a37e55161996a065ee072f0ef327690fd7c34af1d0fa7433a0d6b2b7f.webp
-
-    City flags · Glarus
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e48c034707659ca1ba4c18bf6e34d5c18973b6ef5b907386ecd17880b7e348a2.jpg
 
     Southern Cassowary near Etty Bay.jpg
@@ -80434,14 +84299,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
-
-## media/e4a0cf3d43682ea45d4b284b04c29b4d041685139349a02e061863cedcafb684.webp
-
-    City flags · Charleston
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e4abb4fd45620d955ebaa8bce086013fc996647dc9f41dbf5c39ec60a5877cd8.jpg
 
@@ -80506,14 +84363,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Kris_Marshall_at_MCM_Comic_Con_London_23_May_2026_04.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/e4d9ef1b5db53335b49380da667baac24808a1a246327365094991f52565fdc8.webp
-
-    City flags · New Jersey
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e4e0414e2572b2801ce7c5afaec50f466564885da6cf7f4cb9793e5749c406db.jpg
 
@@ -80613,13 +84462,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Head_of_a_Cyclops_Colosseum.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/e510c9fde2cf408d4ef27b0c4fd0a70acf32c0b19dc2d2b3fa0a2437ace00a24.webp
+## media/e512d2d875e8975b7c29bc5481a12ee2fb0fbd7068903f417a8229c552cca846.webp
 
-    City flags · Fortaleza
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    A Journey to the Centre of the Earth-1874.jpg
+    1874 edition · unknown cover artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:A_Journey_to_the_Centre_of_the_Earth-1874.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/e51669bb23286929bac073422d66bcef5f432e0792eba44cbd25e274df1c65ac.webp
 
@@ -80699,14 +84548,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:T1t2PD.jpg
     Wikimedia thumbnail as supplied.
-
-## media/e564bc3b302a904fb94f3c86ed77c9352fcfb47ff099c45f5420b5d44ea246f5.webp
-
-    City flags · Palmas
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e564de16640e6bb1739d3a64c451425d63ec5e77c2b3ceb9a719ed9aa87f8238.webp
 
@@ -80804,14 +84645,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ethernet_connector.webp
     Full frame resized and re-encoded by QuizReady.
 
-## media/e5b2b4b05b96b16f163f7799b16fa63b844a4f51bd5aef9f3d9305de1466ca70.webp
-
-    City flags · Vitória
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e5b33eebeef0cc382f512cc833fb57c40df00e1d65442c14449a3da2e5e7dda8.webp
 
     World capitals
@@ -80838,6 +84671,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%87%E0%B8%B2%E0%B8%AA%E0%B8%B0%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e5bb9fe8195f20d13f9d8661c862668bdb11fd16c0c1bcaab1fa9ed73bf2d035.png
+
+    Västergötlands landskapsflagga.gnp.png
+    Ooland123
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:V%C3%A4sterg%C3%B6tlands_landskapsflagga.gnp.png
+    Wikimedia thumbnail as supplied.
 
 ## media/e5bca641db1a205998d5d6d4037c47f8fb547c9e1e84cb3f08efe2a653a0304b.webp
 
@@ -80976,6 +84818,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bobby_Orr_2010_WinterCl_(3x4a).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e6188f80d09310ebe18f17249d24ce0d90afbcfaad928125f7a65e65bb601d85.webp
+
+    JoyceUlysses2.jpg
+    James Joyce
+    Public domain
+    https://commons.wikimedia.org/wiki/File:JoyceUlysses2.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
+
 ## media/e61c3d9ef559bcbf9105dc908fa71b5bc1cc15cec7203d39212e01f4c8cb509a.webp
 
     Gallium bar cracked open to show crystal structure with scale 1.png
@@ -81064,6 +84914,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:CM_Diplodocus.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e66669ac31fc30f1c83a66cf624f011e806694b155ded5d3a66913e49f71d8b5.jpg
+
+    GPS Block IIIA.jpg
+    U.S. Air Force
+    Public domain
+    https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg
+    Commons preview, unchanged.
 
 ## media/e6694a2bb4cf4f95d91b629d9d72ad38ff47532f73adc7bc71c654bd66f4890a.webp
 
@@ -81331,6 +85189,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Micrometers.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/e734e1ef71600bcaa1837664e69cbc35cb41b6732e41a1077009b57f1f595fa2.jpg
+
+    A Jacquard loom showing information punchcards, National Museum of Scotland.jpg
+    Stephencdickson
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:A_Jacquard_loom_showing_information_punchcards,_National_Museum_of_Scotland.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/e73879950685e949e56c971936068390590a21d5b8ca7de43c115fc138c061fb.webp
 
@@ -81690,6 +85557,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Fern%C3%A3o_de_Magalh%C3%A3es_-_Padr%C3%A3o_dos_Descobrimentos.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e81f192b91943497e84450a411a7c4064b809f0fd6e4df1fbefbd3243e3fdbd4.png
+
+    Drapeau fr département Aisne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Aisne.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/e8270900492bc861035e18e79d571970ff6025275da1140b52359ad0414e9726.webp
 
     Castle Howard - Exterior - 08.jpg
@@ -81717,6 +85593,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Justin_Timberlake_by_Gage_Skidmore.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/e83ba5edaeb3bd48934e01a6e4c4091d5b10ed43d3cdfba703b01afe68376401.jpg
+
+    Page 674 (A Dictionary of Music and Musicians-Volume 1).jpg
+    George Grove (editor)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Page_674_(A_Dictionary_of_Music_and_Musicians-Volume_1).jpg
+    Commons preview, unchanged.
+
 ## media/e83c090776db04cde703326c16f2066b7fe3310f6667dfa2ec1fa84019bdbd92.jpg
 
     Donna Tartt.jpg
@@ -81734,14 +85618,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:C%C3%A9line_Dion._La_Plenitude_Arena,_Par%C3%ADs._2026._06_(cropped).jpg
     Wikimedia thumbnail as supplied.
-
-## media/e84a8714cb06a2927558a1067ae52226ce528ee17a7b3fc7a6ecde78cbdc3c15.webp
-
-    Regional flags · Île-de-France
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/e84af45cb5f5a6a0c375580aea328a04394ce15b08f5ce9902212823832bde23.jpg
 
@@ -81797,6 +85673,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/e88d8933f91caef5b460cce7b33096d63b110a551194ad73635a9ff7c1e94fe8.png
+
+    Drapeau fr département Essonne.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Essonne.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/e88e1d92393ad27c0515afcda7fafc527c85b26ae8cd7d00be61cfabc39171ad.jpg
 
@@ -81940,6 +85825,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/e913b85ca6ca404404992e36694f6ee877fba65e2d71fc383d51596135bd7457.jpg
+
+    Cranachan (4332953688).jpg
+    Saskia van de Nieuwenhof from Edinburgh, United Kingdom
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Cranachan_(4332953688).jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/e91c239b916777a3d8193997d15b62e0c078b8f42fc8728afb29bbe65efdad35.jpg
 
     Warren Beatty.jpg
@@ -82049,14 +85943,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/e98673dc26e9944ccf7fdcd2f0905cb794b5f57479a2910a0b99207bbf2eb311.webp
-
-    City flags · Yamagata
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/e98c43c0f87fa7e2653c6740330bf8abb7434ca566451cf9c8e46edfa2c39580.webp
 
     Dee Bradley Baker by Gage Skidmore 2.jpg
@@ -82065,6 +85951,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Dee_Bradley_Baker_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/e99c436205d26d3773d138f5fc899b9defc0acfed947f54a0ffb671115c29775.png
+
+    Flag of Charleston, West Virginia.svg
+    City of Charleston, West Virginia (Original) Vectorized Flag by TheVexillologistofKingwood
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Charleston,_West_Virginia.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/e9a173752a8cade12ebaf6b00af115bbe026ae63dd6fd725626d9d40c1c9a7f6.webp
 
@@ -82293,13 +86188,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/ea15aa5d15c0724952482a87cef05c177e3efb9f49a1cd69aeca5cb5a4ce99d0.webp
+## media/ea1eddf95dada024654856bfe60dc9adac84fb207b1b98d5041c073de8e0f3af.png
 
-    Regional flags · Badajoz
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/ea21858109556a14e87a5f2160b79ae163e8f55299ca36c1ac40ff7250997aa5.jpg
 
@@ -82373,6 +86268,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/ea6c15b25f0e0c382388de2c14a0b7f95666be85f04116dbe8098561803aeac0.jpg
+
+    Efmo View from Fire Point.jpg
+    NPS photo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Efmo_View_from_Fire_Point.jpg
+    Commons preview, unchanged.
 
 ## media/ea6d033b98927bb51bd9902d4c08cf2406ecc2145fb0811d2bcbd5fb1e1fc133.jpg
 
@@ -82454,6 +86357,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Dead_Horse_Point2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/eaa24596e8ea957eeca5da3107a50876cfafa756fa61cc0d5a99d706fe184378.png
+
+    Bandeira de Rio Branco.svg
+    ViniciusBR11 ; Prefeitura de Rio Branco
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Rio_Branco.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/eaac1bfdb4872f56b029787789247fe38545758ef996310d86db59160acf1c49.webp
 
@@ -82561,6 +86472,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Stieler%2C_Joseph_Karl_-_Alexander_von_Humboldt_-_1843.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/eb103d65c651e758af4979f2defe2667c71693dbaa2adbc82df6fd195ea24d15.webp
+
+    Dracula - Front Cover 1919 Edition.jpg
+    Edgar Alfred Holloway
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Dracula_-_Front_Cover_1919_Edition.jpg
+    Converted to WebP.
+
 ## media/eb119ce839e1c2696af34322898bbe3077c1584c86bdd4b48b0fa9a8214aa63f.webp
 
     Panorámica Guadalajara desde edificio Bansi hacia norte (cropped).jpg
@@ -82644,6 +86563,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Rhineland-Palatinate.svg
     Wikimedia thumbnail as supplied.
 
+## media/eb4da5b26273fe2f0b819924c632d3217b9f133a8bd59639259ba4c24d1fefd3.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/eb577d1f2444c73f5d78173cedeb22625f9546df898c35255473db96d24ba360.png
 
     Montana flag
@@ -82706,14 +86633,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:M%C3%A9lisse_Feuilles_FR_2013b.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/eb7061fb3a9521648e8c901619ce4e709dc3987dc031d715ed6d2cbc1192a48a.webp
-
-    City flags · Madison
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/eb809bce72fb2ff8c9b171c6690c07ec66dc03a562009bdb6b675a3738a1edad.jpg
 
     Hukou Waterfall.jpg
@@ -82739,6 +86658,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/eb84b8a2758f8303ee566c0e5fb3e90b495b5c66c5154f5c3417434ee83a2598.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/eb8cbad226a757f6c868b131f0f39a03d51244dd6a01a7715b950079b477cca5.jpg
 
@@ -82835,6 +86762,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Fiona_Shaw_at_Berlinale_2025-1.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ebc8d75f55f88e3d4bbc3778dff9826f96bc37215708e325e170434eece8228c.png
+
+    Iron Curtain map.svg
+    Sémhur
+    © Sémhur / Wikimedia Commons
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Iron_Curtain_map.svg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/ebdad770a05ef8eb5e153cfc0637218b4d97fe67a7aff28a89692d9558f11109.webp
 
@@ -82961,14 +86898,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
-## media/ec176d2e7e659e690c219fa38f650b5f99a310cb508b3d39355c6d54290aafb7.webp
-
-    City flags · Nara
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/ec2cc1caab8ed10947dccce8beaab7577a3caf754ac4248dfea8a0a9858870f3.jpg
 
     SCInternacinal T-Shirt 1997.jpg
@@ -83022,6 +86951,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Datove_centrum_TCP.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ec4d36abc0a05cc3eaed2056849cc38394506de068f77596aa38b6dc95f1bdef.png
+
+    Flag of Podgorica, Montenegro.svg
+    Lewis R
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Podgorica,_Montenegro.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/ec4f844c2c4accdfcbb9b4905dc39f4d2aa9d7e61ec80145b4b7c7203c4b4177.png
 
@@ -83122,6 +87059,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Curlingrock.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ec83cf8f8bedcd463385026e1f5b5f5c2259bc4b9a910336d547222c1c16da2d.webp
+
+    AUSTEN(1894) Pride and prejudice (15811958311).jpg
+    National Library NZ on The Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:AUSTEN(1894)_Pride_and_prejudice_(15811958311).jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/ec87888595fa9f5b616c38bfbf3434fbb8aaa086f63eb09ca5d43650990bde64.png
 
     Argentina flag
@@ -83166,6 +87111,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/ec9b5facfd385e1887e602cc02d6cf2eb5bf3a04c1582614eac17630222355e6.webp
+
+    Houghton AC85.Aℓ194L.1869 pt.2aa - Little Women, 1878 cover.jpg
+    Louisa May Alcott (author), May Alcott (illustrator)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Houghton_AC85.A%E2%84%93194L.1869_pt.2aa_-_Little_Women,_1878_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/eca2e647226dda04b0ed8f204bd008243c03a9ea95bd4b0b1a71572be7ef3f57.webp
 
     Geirangerfjord (6-2007).jpg
@@ -83194,14 +87147,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/ecbbed7bd0ab55fb6677ed2ba07e159b8427a7a04cedb2f287cdc95a056af05e.webp
-
-    City flags · Strasbourg
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/ecbeff5a9813e9f2cfbc879e79ae8194cb668908b3e5d3e932bf7df36ebee347.webp
 
     Georges bizet.jpg
@@ -83209,6 +87154,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/ecc043c2908fc2ab6a84c86b8266f0e16dbb6c782ee5f9dc25249a0eae509d90.png
+
+    Flag of Hong Kong (1959–1997).svg
+    Original: College of Arms Vector: Zscout370
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong_(1959%E2%80%931997).svg
+    Wikimedia thumbnail as supplied.
 
 ## media/eccb94adb9730d66b88dd2924500f48261d1ba0101be1418c6399c6ad92e9a6c.png
 
@@ -83227,6 +87180,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Daisy_Ridley_Our_Movie_Guide_2024.png
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ecd9e07d6d1595e219e6eb232eac137c7d9520c375f1618e7c96f395ae2a33fb.webp
+
+    Vanity Fair 01 cover.jpg
+    William Makepeace Thackery
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vanity_Fair_01_cover.jpg
+    Converted to WebP.
+
 ## media/ecddf5a8e7d77205094e12154c1caca94950eb7e5cda457369b6bae0ad1043b1.jpg
 
     Dubai skyscrapers at night 2011.jpg
@@ -83235,6 +87196,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Dubai_skyscrapers_at_night_2011.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/eced7027a157b11b365ffede1ee7fe9cd1cd0b8c15501da83888c36dc5769150.png
+
+    Bandeira de João Pessoa.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Jo%C3%A3o_Pessoa.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/ecf12b42a60dd843f5e292808bc855d22bccb93b2bc92ce42c1b96b9a92c22d4.webp
 
@@ -83254,6 +87223,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bregenzer_Festspiele_Luftaufnahme.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ecf934f17262386b4cfc51137cd8a2fc40ed815481c69954b3053572e69335e9.webp
+
+    Moby Dick p510 illustration.jpg
+    Augustus Burnham Shute
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Moby_Dick_p510_illustration.jpg
+    Converted to WebP.
+
 ## media/ecfef152effcade81f39fa97ba25ef577ae6df84d82b504c528eea76d0f63780.jpg
 
     Halit (NaCl) - Kopalnia soli Wieliczka, Polska.jpg
@@ -83263,21 +87240,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Halit_(NaCl)_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/ed093822d4ed2599ebd820d2be499022230577a23880c2f9dac384c7f190e7df.webp
+## media/ed13ef61133c0615a82e685678d607b79bd2b4ed283e1dc558d50a0d658d7915.png
 
-    Historical flags · Hong Kong
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
-## media/ed0e358b67335ea27b0d9e386748293d8fd67a71867a02f786a8828652f98cfa.webp
-
-    City flags · Cape Town
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/ed1c3c193e275897c0338bdde0732f0b4829fe6c7d57eb95755a1b355bf8c3aa.jpg
 
@@ -83463,14 +87432,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Karim_Benzema_vs._FC_Schalke_04_(16647992937).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/ed83fce33b8e18339e340d4768f7407b25780ed01a659420e7ec85e76d29168a.webp
-
-    City flags · Toronto
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/ed8cac04d5e46a9a2bff482a8756b29f273b560b3042e450a266a42fda195b56.jpg
 
     Caledonian canal.jpg
@@ -83507,6 +87468,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kevin_Alejandro_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/eda832003f530f199a30dd2be513e9101d556a9c5749450f171197380eb001c1.png
+
+    Flag of the State of Georgia.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_Georgia.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/edb56783f15a712051214d61afc746064b982820be9b6655afc09857bc5ccbb8.png
 
     Hannover 96 Logo.svg
@@ -83514,14 +87483,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Hannover_96_Logo.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
-
-## media/edb7f486a418cfb564e995035f5494a95dba05cbc53b343aba4562d2c9ae1934.webp
-
-    Regional flags · Drôme
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/edbcef5522e37da98e99ebb565ae6874eacadc46a93471441172e52624eba9b2.jpg
 
@@ -83627,14 +87588,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Arnhem%2C_de_John_Frostbrug_RM529907_vanaf_Arnhem_Zuid_IMG_8947_2019-03-31_20.13.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/ee1d5b28d6748e5d1e8f4e00080ad3c4800ce45ebbb9acddc12a342b06287dca.webp
-
-    Regional flags · Seine-Saint-Denis
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/ee1e64035a7d85617644a289cb29482f6449d67f574f5b76541372df2219d338.jpg
 
     Steve Agee by Gage Skidmore 3.jpg
@@ -83643,14 +87596,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Steve_Agee_by_Gage_Skidmore_3.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/ee2a0433d3518246cce09d9b27313ee59eb19d17db21b751a3552fa2bdc5a082.webp
-
-    City flags · Ōita
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ee2d718301d9bbe96b480777a230e31617fbd834c87abe8032b44ba97cf32a48.webp
 
@@ -83677,14 +87622,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Alaska.svg
     Wikimedia thumbnail as supplied.
-
-## media/ee3f3aeb74202f8b765d380aa0ee67722a9e7a137ca23431c64278e4f2db727f.webp
-
-    Regional flags · Ille-et-Vilaine
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ee4bce61002960e4a89617e8be15a95da3d5f2cbafe617e3f0f8745ab928fbd5.jpg
 
@@ -83837,6 +87774,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Vognstyreren-fra_Delfi2.jpg
     Wikimedia thumbnail as supplied.
 
+## media/ee90c6fd7096fce3cbfc2366683a2026269ecfd1ff18989c44cc2209a90c8a19.png
+
+    North isles topographic map.png
+    Clydiee
+    Contains Ordnance Survey data © Crown copyright and database right
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:North_isles_topographic_map.png
+    Commons preview, unchanged. Same licence applies.
+
 ## media/ee9171ca6ac201e00ea6c4ed5440ed9e19a3529ecee8250537b3435ed4175f85.webp
 
     Neil Patrick Harris-3023 (cropped).jpg
@@ -83915,14 +87862,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:CodexGigas_119_MinorProphets.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/eeceda8ea261905928ff36db7b04eeceae2263aee243f6a6b23ed885c4671b67.webp
-
-    Regional flags · Toledo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/eed5ab173e441e59d2ac10c8cfaf70a1610c5bc52dfc16780be32c19b9fe5433.webp
 
@@ -84020,6 +87959,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Wellington.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ef1ed716c746782336f52f992b4ab0c3b1cac88eedec9ef41fa5d7ac3427440d.png
+
+    Flag of Jackson, Mississippi.svg
+    The original uploader was Nameneko at English Wikipedia . ( Original text: Nameneko )
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Jackson,_Mississippi.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/ef22ee1f54aaf2fb93d10e40dfe7e1dd03ca24c26cbf066a046226df95c06b6f.png
 
     Piano exercise
@@ -84037,6 +87984,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/ef3003d8bbffe38ad68cc197a3544970bc089a1d51b6dbe37290227e936833a3.png
+
+    Flag of Arkansas.svg
+    See source file history at Wikimedia Commons
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Arkansas.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/ef328a53660c098d5580fb1efda6ee3d9650fbe90e45644339d17550f2a9272b.webp
 
@@ -84056,6 +88011,32 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Sean_Astin_1_crop.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ef3bc4c63c7e195cdd5e1995ce91f426910a7d0c2d8910f9362c643cb66c4e66.png
+
+    Bandeira do Paraná.svg
+    FXXX
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_do_Paran%C3%A1.svg
+    Wikimedia thumbnail as supplied.
+
+## media/ef4d2d4210a28da0f14bd6bb29970801d21074b90f36b8b377b26f56d6e58d8a.jpg
+
+    Laxrätter.jpg
+    Esquilo
+    Johan Fredriksson
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Laxr%C3%A4tter.jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/ef53a5210397d476b653009dcc4da5997d1d66cff2653829f5fec4890184e287.png
+
+    Flag of Guam.svg
+    Xrmap
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Guam.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/ef59d3e15c5455d06196138f4cce4cfff188dc02a38906624bef7f8bc295786e.jpg
 
@@ -84250,6 +88231,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · language_samples.txt
     None
 
+## media/efe11977782e2b2b0614977411046ef27ef25608879feb0e4c4dc9b73823a793.jpg
+
+    Paul_Cézanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg
+    Paul Cézanne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Montagne_Saint-victoire_-_Google_Art_Project.jpg
+    Commons preview, unchanged.
+
 ## media/efe2ab4c094beaebab2b53816756d91f5343d2fecaeaf593a56a43da90951965.jpg
 
     Tyne Cot Commonwealth War Graves Cemetery.jpg
@@ -84287,6 +88276,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_map_units.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/effbea663e9c1f4e00dbd215b468dc48dc240da5da9f6feb499b65ee4c077f40.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/f00084d470f98f6f5ed70e5ba6f697804353febd4fb5a8655f0de84d6493b93f.jpg
+
+    Dscn2823-Wurlitzer-3500-Zodiac-On.jpg
+    Frederic Pasteleurs
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Dscn2823-Wurlitzer-3500-Zodiac-On.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/f00185709c2a1bc51948fdd12dd352eb5698fbaca63a293f03753091e4e94cb1.jpg
 
     Pont de Bir-Hakeim Paris15e 004.JPG
@@ -84295,14 +88301,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Pont_de_Bir-Hakeim_Paris15e_004.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/f0046f69c884c522854cebb939e4c4ea260d6454b6945cee4d5600587b584b72.webp
-
-    Regional flags · Haute-Loire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/f0066a1a14bef7a931f951cc986a0cb262b23c60c9266616549f3e59c3d78fcb.webp
 
@@ -84363,13 +88361,13 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Bavaria_(lozengy).svg
     Wikimedia thumbnail as supplied.
 
-## media/f025cc19071cf23bb11d2f1bf69965e3b2373e8cf7a9b065a4e6956c8162f989.webp
+## media/f021877298cd455a0af01d81207355e8087a85fd02e7b21abcab4e63283a1d62.webp
 
-    City flags · Osaka
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Houghton FC8 V5946 869ve - Verne, frontispiece.jpg
+    Edouard Riou (1833-1900), Alphonse Marie de Neuville (1835-1885), Jules Verne (author)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Houghton_FC8_V5946_869ve_-_Verne,_frontispiece.jpg
+    Converted to WebP.
 
 ## media/f029d100ce460a61f6e8e7e786590813fec0841b0ec751c5c8c1188e76f7c55f.webp
 
@@ -84418,6 +88416,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Legendary_Hollywood_actor_Omar_Sharif.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f04a26016c9345fa35562252fed3d6959ace1f09bd67201c968a12d2f6cf78af.png
+
+    County Flag of Wiltshire.svg
+    Wiltshire_flag.svg : Tango22 derivative work: Nik Naks talk - gallery - wikipedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:County_Flag_of_Wiltshire.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/f04a8e01eefaf3ffc1ced8fc8b25ebb036afd86705d0d35dad46b2ef31be48a7.png
 
     Croatia flag
@@ -84450,6 +88456,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Vivaldi.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/f050871edd3651fa8c0f11c3e80d654e8bc4e82c0b32b30a7d3a76142383a695.jpg
+
+    Bathynomus kensleyi and Bathynomus doederleinii NMMBA.jpg
+    Tiouraren (Y.-C. Tsai)
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Bathynomus_kensleyi_and_Bathynomus_doederleinii_NMMBA.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/f05600f1d1ee73421dd170dd558ee1db0b9b01d2503f1c2cf16f5c0a8ad96e81.png
 
@@ -84551,6 +88566,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/f0b3cd9084b0551763b0fe774c43260202a4f65b5dec943271497eb69fc5f27e.jpg
+
+    Sir Maurice Bowra; Sylvester Govett Gates; L.P. Hartley, by Lady Ottoline Morrell (cropped).jpg
+    Lady Ottoline Morrell
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Sir_Maurice_Bowra;_Sylvester_Govett_Gates;_L.P._Hartley,_by_Lady_Ottoline_Morrell_(cropped).jpg
+    Commons preview, unchanged.
+
 ## media/f0b5f12dc0377fae3b10c52bec6b817859bba5ed34652cc7f5aaf2ae11dcfb52.jpg
 
     Camisa retrô do Botafogo (cropped).jpg
@@ -84576,14 +88599,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Omega_Centauri_by_ESO.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/f0c4ccd426aa08458acc49df3f18b4b0b0537239908e6823755155b241f64e2b.webp
-
-    Regional flags · Puy-de-Dôme
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/f0c6b8018c255ed18cc3cd5a81e09a980280db1aab581c9b607e0a005786a3cc.png
 
@@ -84747,6 +88762,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Champagne_flute_and_bottle.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f14048ef89be8bd2e333cf3309ecd7b39d02ae3af1ca843fabaabf6f620effbb.png
+
+    Ornithoptera alexandrae.png
+    MP_-_Ornithoptera_alexandrae_3.jpg : Mark Pellegrini (Raul654) Ornithoptera_alexandrae_nash.jpg : Robert Nash <robert.nash at magni.org.uk> derivative work: Bruno P. Ramos ( talk )
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Ornithoptera_alexandrae.png
+    Commons preview, unchanged. Same licence applies.
+
 ## media/f152edf6df035d078a959c868c7634c542dd8b6ada3cecfe747af2f8cc1169fa.webp
 
     Actias luna-male.jpg
@@ -84783,6 +88807,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kwon_Nara_%E2%80%93_240311_(%ED%8B%B0%EB%B9%84%ED%85%90).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f1651333c0ec0d1b6b65e762119817caf26f2e5ac53ac6b4b259fdb1a55ac530.png
+
+    Flag of German New Guinea.svg
+    User:Kimdime69
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_German_New_Guinea.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/f1672d9baeb40d9f08ae1d7428e2229fe5b3d1c79ee5dd6dddd0e9411a52f351.webp
 
     EltonDocBFILFF101024 (4 of 17) (cropped).jpg
@@ -84800,6 +88832,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Digestive_system_without_labels.svg
     Full frame resized and re-encoded by QuizReady.
 
+## media/f17d7a456a3627c028b299ae6533cbe629e8167864d85ed70d2e97bacdc2045e.png
+
+    Flag of Madison, Wisconsin (2018–present).svg
+    Original: Alan De Smet at English Wikipedia Updated edit: User:HarJIT
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Madison,_Wisconsin_(2018%E2%80%93present).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/f18d71983a4980b2f754275b92c4da22333999c0597f844a77cc2731fec0b986.webp
 
     Flag of Fiji (1924–1970).svg
@@ -84808,6 +88848,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_Fiji_(1924%E2%80%931970).svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/f18fe517264e4985ff949c037b469be1fbf8e67f979b3ed92385c6e65d4bdcd6.png
+
+    Bandera de Jaén.svg
+    User:Juancharlie
+    CC BY 2.5
+    https://creativecommons.org/licenses/by/2.5/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_Ja%C3%A9n.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/f192c9234d3d24296480d29087901b8ee267612fc496ca30c759c1b59faf508a.webp
 
@@ -84954,6 +89003,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f1d0dbbeb22b3af2e90e1c5b95662b9936777fd1096ffbccf1c0a495ff9660ed.jpg
+
+    Somniosus microcephalus okeanos.jpg
+    NOAA Okeanos Explorer Program
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg
+    Commons preview, unchanged.
+
 ## media/f1dd3b376226224d517a42f4b87ce4b59f5a62f3aee73b811b18935c7e03c31a.webp
 
     Birthplace locator
@@ -84982,6 +89039,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/f1f54300356f815a9306332689012059e01836bde27665031ea022e90d11d853.png
+
+    Bandeira de Maceió.svg
+    ViniciusBR11 ; Prefeitura de Maceió
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Macei%C3%B3.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/f1f843ac55de837914e9202016cc694ffe63ea3ab5e7986ccca4b5a28888d54c.webp
 
     Holland Taylor.jpg
@@ -85007,6 +89072,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/f2021d5c64c5319f9879c2ba57a94c42a2092c6e530a59c254b5fdb9d06c77c0.webp
+
+    Houghton AC85.Aℓ194L.1869 pt.2aa - Little Women, 1878 cover.jpg
+    Louisa May Alcott (author), May Alcott (illustrator)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Houghton_AC85.A%E2%84%93194L.1869_pt.2aa_-_Little_Women,_1878_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
 
 ## media/f20dae8c9192642cba4b46387347a09132304dd03a96fda559ad409d3c0e6d02.jpg
 
@@ -85124,14 +89197,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Scotch_pie.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/f29470a4898e6af57c07491c4ed3f6e31d535a95b027f00b290a32d86c189b84.webp
-
-    City flags · Albacete
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/f29976f91595a45098d23d714b9e154897f56a3612fb717a0e950df3ba3d6606.jpg
 
     Caesar salad (2).jpg
@@ -85195,6 +89260,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/f2cd1057e11adb49dc0466c5c98a4b3bba96e494ee70bb686ccc2537d76efa1d.jpg
+
+    Arecibo radio telescope SJU 06 2019 6144.jpg
+    Mariordo (Mario Roberto Durán Ortiz)
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Arecibo_radio_telescope_SJU_06_2019_6144.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
+## media/f2d617a900387aea6e0ead1329e83a87ba555a7a7a80fc637eeaf9b65f2a9b80.png
+
+    Bandeira de Florianópolis.svg
+    SVG file by Luís Flávio : Please note that it is not 100% accurate as I couldn't find enough information about the flag. I did it because I couldn't find any SVG of it. This is the first SVG file I built. If you can, please update it to make it better!
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_de_Florian%C3%B3polis.svg
+    Wikimedia thumbnail as supplied.
+
 ## media/f2d7e9ca78db0a1a7c8cc4eafd71b85c1cccc221eeb18cdb518715c6926b9d2b.webp
 
     Diana, Princess of Wales 1997 (2).jpg
@@ -85257,6 +89339,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/f2f9c5a44faad92260f26e50cc09130e64b96ea331e8907733dd3c6caff560b4.jpg
+
+    English-Springer-Spaniel show.jpg
+    The original uploader was Jurriaan Schulman at English Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:English-Springer-Spaniel_show.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/f2fccc5e0ef0b8edd1611d80e1125e1308f8bf3bc8aa9e482ec22f1ed27d0177.jpg
 
     Three Bars (1).jpg
@@ -85284,6 +89375,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/f326dadcce4a0fa6d62eb296b84fef379c8b539a576effb5e4ae9641d632a4e2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/f32dbaa97a4a05aa27b9a45f176a278bc68bd78629861bc36cd93afeb68edda3.jpg
 
@@ -85376,6 +89475,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · language_samples.txt
     None
 
+## media/f368b35c7efb246ce5e06786ab59393c69411e92230a16e3d27940bb248e1463.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/f369924a5a17dfd5bcac08ec14602570a68e4f6874958ba5789a70af3951d5ff.webp
 
     City flags · Singapore
@@ -85383,6 +89490,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg
     Rendered for study. Where applicable, the same licence applies.
+
+## media/f379778d3d75800a4ca070b76d6a99718871d5ae9d838955d396e4638b38e5f9.png
+
+    Flag of Bismarck, North Dakota.svg
+    original by Mark Kenneweg; vectorization by Flagvisioner
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Bismarck,_North_Dakota.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/f37a68064b3c4b05cafac85d909bca21f372ea742f9779061f32e887167282bf.jpg
 
@@ -85447,6 +89562,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Tori_Spelling%2C_3_April_2025_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/f3988fa60b5b6b5b18686ca87be3a74f4660b6a2f6447a99e73f5a2e5eb29feb.jpg
+
+    Compactcassette.jpg
+    Thegreenj
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Compactcassette.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/f3a07046f79dff3b9328691d3e7d083b1969145c84bd1d9517cc6caaee8812c2.jpg
 
@@ -85522,6 +89646,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sri_Lanka_vs_Pakistan_test_match.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f3d5be81c0730de20171c636ae0dbfb8b8a33f49d68b5ee45c6988e740b63bb1.png
+
+    Tondo Doni 2015.png
+    Michelangelo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Tondo_Doni_2015.png
+    Commons preview, unchanged. For identification only.
+
 ## media/f3d6fdb2958240ba72ea2c3fc12f8cb5bd5c06408a31d1f41e278c8f6115ef79.jpg
 
     Untitled (point de vue), Niépce 1827 — HRC 2020 (cropped).jpg
@@ -85574,14 +89706,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
-## media/f3fa439be7d2fb99a30e88a055ebc9ba205b4d0c56992d97ca373e561ca110d2.webp
-
-    City flags · Phoenix
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/f3fd85612fa86bcfb8c9bc1d2a7209ec0f81871eb5cb67e952cb281e06329ecf.jpg
 
     ZachSnyderMar2011.jpg
@@ -85619,6 +89743,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f41a0d1f7321ef59fa977f4dd363759454d0b9ef3b11b2e437d613a791957d93.jpg
+
+    Chicago Board Of Trade Building.jpg
+    Joe Ravi ( Shutterstock iStock Dreamstime )
+    Joe Ravi
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Chicago_Board_Of_Trade_Building.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/f41a6300305a90e2cef241cc7578dd4207b7c661c41f68697f7c57ab08b5f9d7.jpg
 
@@ -85673,6 +89807,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/f44c4e86b09b1d9c8a5913b805ef16db88fff117ad36437c27b4b2bfb6412b64.webp
+
+    Cover of the first edition of Crime and Punishment.jpg
+    Издатели А. Базунов, Э. Прац и Я. Вейденштраух, 1867, С-Петербург; автор романа Ф. М. Достоевский
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover_of_the_first_edition_of_Crime_and_Punishment.jpg
+    Author line obscured on the question. Original on reveal. Adaptation under the same licence.
+
 ## media/f455ee0a3aca9eafdfc5d977dae40c68364b78da0dd52f9f687347e9d75d2487.png
 
     Tokelau flag
@@ -85680,14 +89822,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
-
-## media/f4626f513653ef3337e8a865ea0fa89ecc984ac7755356864c26eb5942649027.webp
-
-    City flags · Democratic Republic of the Congo
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/f466499a961a3254c08a7005b5a2e5b6ad386e377195d2cd8aea22d94917a4ed.png
 
@@ -85732,6 +89866,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/f496508296b7882ef17ece38c54a8b49abb51884acaa1a1f4aff425af7daa9fe.jpg
+
+    Allianz Arena 2008-02-09.jpg
+    2015 Michael 2015
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Allianz_Arena_2008-02-09.jpg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/f4a5b3f1f18fe8f9e4ceceb95f6d129103cd3636f348c5c1842ab1b9076f0c06.jpg
 
@@ -85901,14 +90044,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
 
-## media/f52b163374cd2a42b425adb8f617d46d22ccf6cfb15e805e738bcf699aef234d.webp
-
-    City flags · Kanazawa
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/f52e94332654d55a100fe7f6bafb6ac9d2af34acda5debc6c23ce2a081970613.jpg
 
     Queensgate Campus.jpg
@@ -85960,6 +90095,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/us-states/download
     None
+
+## media/f55ffb41b3e915199a20443984770352e5bdaf58de9c349f80c62e6fe199a9c3.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/f565f3738827d40048e89fff4219d1e61cf8ef0120a2389fee48cdaa523f325b.webp
 
@@ -86106,6 +90249,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Homare_Sawa_2015_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f5ec11568ff7ea81adf82237965c22c107a41be3fa5f24fb0eb500c8627f717d.jpg
+
+    James Lovell.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:James_Lovell.jpg
+    Commons preview, unchanged.
+
 ## media/f5f06877c03524f7ab4efb038d6b2da7ade5a61c7c3756a65d674d13519f67a6.jpg
 
     FrenchToast.JPG
@@ -86150,14 +90301,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/f6035bbe29357be08843df1217611d67ddd782eba85dd7aaaefcc66476be86cc.webp
-
-    Historical flags · Russian Empire
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/f603b1341b07816c70081d39c1d5e321a308f837702900589d8c05b038645952.jpg
 
     Grosser Panda.JPG
@@ -86184,6 +90327,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_Melbourne.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/f619c8a69e4e64fab535406a6d0cf4da6f31bffa6f1ebd4c07d1163b4204c645.png
+
+    Flag of Dakar, Senegal.svg
+    Flagvisioner
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Flag_of_Dakar,_Senegal.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
 
 ## media/f61c1c25fcf41833c962445cd3abcb8e9960e05a66579c4905b636ce68e11eef.webp
 
@@ -86296,6 +90448,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Chartres_RosetteNord_121_DSC08241.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f66c6909ee6697cbc2b1f7318e0771f01165bfa8236484f0027774974207c5f0.jpg
+
+    Edouard Manet - Olympia - Google Art ProjectFXD.jpg
+    Édouard Manet
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/f66ec87db4b8b5c0a082d31ca4c5400cd838a930ccca000ff766cf3ff8d3e77d.jpg
 
@@ -86440,14 +90600,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:KellsFol032vChristEnthroned.jpg
     Full frame resized and re-encoded by QuizReady.
 
-## media/f6c605448001d7f5f10cafcc5c6ec81c95ca597a9cca58a5bfe92ca593a91bf1.jpg
-
-    Regional flags · Västerbotten
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/f6c7be2f54daab78a0919a66790b46949f4fe7aabca78caa286c65492e0228fd.jpg
 
     Luscinia megarhynchos - Common nightingale - Nachtegaal (cropped).jpg
@@ -86580,14 +90732,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Zellweger_Berlinale_2010_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/f70427ce251faeb10a9e1b13099047a14da87e3c2e9604aaa0c180fe6db44aa1.webp
-
-    City flags · Moscow
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/f70ffef6dd2be3e13fd4e1f3ddd717ef41466840d744ff627d4de7b6e5f293f0.webp
 
     QuizReady study diagram
@@ -86596,14 +90740,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
-
-## media/f7129821a524bb31d4b86eb67b3d0579299b34b36ecdbd07d25807f0f05d6ca5.webp
-
-    City flags · Mito
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/f712a37237aa395ed46b2f366efbf29a03c39ca7c087feb340da285f68552d79.webp
 
@@ -86641,6 +90777,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Ackee_and_Saltfish.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/f7210ccb784078c793bb6fce5c049c3956a1ec5210ddc1453a7ff637e2d352d1.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/f722915a403e95cc05fcb734ef78fbb5b0e4a5face244363b1da7dfec4187276.jpg
 
@@ -86740,6 +90884,31 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/f7621b174b1b9936585f5fd2f0c8943fee2a112a8ffe324f09e9fa13ffaf615e.jpg
+
+    Pyramids of the Giza Necropolis.jpg
+    KennyOMG
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/f76e9ef526d2d27f0a107478e36ddf753903704afea31b0a1083a7961a3126df.jpg
+
+    Claude Monet 1899 Nadar crop.jpg
+    Nadar
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg
+    Commons preview, unchanged.
+
+## media/f77786bfbb449f7d07c57550363997778b24a346b688c7e31a9a27796419b219.webp
+
+    Cover, Bleak House (1852-3).png
+    Hablot Knight Browne ("Phiz")
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Cover,_Bleak_House_(1852-3).png
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/f77883d5a7d78a964a54c0769c8c9512c774a9beebdb4280a10b651589dcf29a.jpg
 
     Slide rule.jpg
@@ -86828,6 +90997,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mario_Lemieux_2012-03-07_cropped.JPG
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/f7bb574d808cbdecb1a5555f42d1a9ee5f3d9e535809ade91cd2c451a0bb7f4c.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/f7cb6283640c32f13d223ec963c3bf20fee4801a1b945c9d92f6285885155b9e.webp
 
     David Livingstone by Thomas Annan.jpg
@@ -86861,6 +91038,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/f7d179bebc94c9934914bd8550466f7cb17b28293245547cf4fa2d9848cc928b.webp
+
+    Don Quijote Illustration by Gustave Dore VII.jpg
+    Gustave Doré / Héliodore Pisan
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Don_Quijote_Illustration_by_Gustave_Dore_VII.jpg
+    Converted to WebP.
+
 ## media/f7d4387492da9f9b3772b49eb630d1c49209832dd93f5afd66fb4deb25e19ad3.png
 
     City locator
@@ -86869,6 +91054,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/f7d8455dbe3429a7be5e2c8362fa1d45289b76db0db6bdee75aa2dc4e301b636.png
+
+    Bandeira da cidade do Rio de Janeiro.svg
+    Cidade do Rio de Janeiro
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bandeira_da_cidade_do_Rio_de_Janeiro.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/f7daa868f5726fac258525b02ac27b79d6226f67aa8835c053ebea3309799b6f.webp
 
@@ -86895,6 +91088,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:PhiladelphiaMuseumOfArt2017.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f7ea4fd33fffa26b80a1174a975d8a165dd3c4fd31ff2f7d16e0b7ec2fa5c3a7.jpg
+
+    Matisse Souvenir de Biskra.jpg
+    Henri Matisse
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Matisse_Souvenir_de_Biskra.jpg
+    Commons preview, unchanged. For identification only.
 
 ## media/f7eb358b7149e8f11910ff72bb0e2dd55ca655f90ee0ee964a3dc3b2769e39d4.webp
 
@@ -87161,6 +91362,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Micky_Ward.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f872014010137c54a498b290dc618c08aebeced3546aeccb6fd4c409f82c0802.png
+
+    Flag of Austin, Texas.svg
+    Alex Microbe
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Austin,_Texas.svg
+    Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
 ## media/f885a5dcfe5173d5bc0c8449588c2c9ec7abc20d720f4718d5033851401c308b.webp
 
     Morrissey Hop Farm Music Festival (cropped).jpg
@@ -87298,6 +91507,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Eurostar_at_St_Pancras_railway_station.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/f8fe8d9ba4fbef2b2cc2a3ae27176a8469378dfda00f28f9928bce5c42ee537f.jpg
+
+    ChristmasCrackers 2.jpg
+    en:User:Cgros841
+    Public domain
+    https://commons.wikimedia.org/wiki/File:ChristmasCrackers_2.jpg
+    Commons preview, unchanged.
+
+## media/f900b4b5b5ce52b490f447ff87641ad78b324275a28c158634c7701b50c76803.webp
+
+    Wells - The Invisible Man - Pearson cover 1897.jpg
+    1897 edition · unknown artist
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Wells_-_The_Invisible_Man_-_Pearson_cover_1897.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/f904767c4b66d9a799feb8a903facce5edeb6981792e2832ee2c5747d6219dc1.jpg
 
     Jordan Vogt-Roberts in Rabbit Coat, Jesus.jpg
@@ -87323,6 +91548,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Flowers_in_a_vase_-_NG_6425.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/f919fb19aac141c1d27c5bc81b9028451c1ab08809f21f0dc3b44fe43c5ce272.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/f91c8f4d9d73e907a75bde24c3a6959c9afbed0046d8116d9c790a9ad2368d57.jpg
 
@@ -87387,6 +91620,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Evan_Peters_by_Gage_Skidmore_4.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f945786f818f1bc4919383936b4702590c7b89fdda7d6f1b1db523d537a4e70a.jpg
+
+    Turrón de Alicante (Casa Mira).jpg
+    Tamorlan
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Turr%C3%B3n_de_Alicante_(Casa_Mira).jpg
+    Commons preview, unchanged. Same licence applies.
+
+## media/f947f558b781cb55a44cafc0e1ed88f0fe6c1df2a571afb30cd1a1a40a5f7cb5.png
+
+    Flag of Budapest (2011-).svg
+    Coa Hungary Town Budapest big.svg and Flag Hungary Town Budapest.svg : Madboy74 derivative work: Fry1989
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Flag_of_Budapest_(2011-).svg
+    Wikimedia thumbnail as supplied.
+
 ## media/f9576162d5406123254c5a0ce1764261d08ca592c7f6ecb715711225d6438101.jpg
 
     Gareth Pierce 2023.jpg
@@ -87395,6 +91645,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Gareth_Pierce_2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f95b05f0b7bd6d1891c3d55fd6a086cc4a26206253116780b561b9772fc41317.png
+
+    Drapeau fr département Deux-Sèvres.svg
+    Chabe01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Deux-S%C3%A8vres.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/f95d976121e2db19882d950df1ce4a9fa4463c2e8faa49ab7a42a3fbbca954b9.webp
 
@@ -87730,6 +91989,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Museum_of_Oxford_(5652685943).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/fa42de18a6728209d712969841884f143be5db8ad90ef104511b680bad2ae336.webp
+
+    The Time Machine (Heinemann text) - front cover.jpg
+    Heinemann · 1895 edition
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Time_Machine_(Heinemann_text)_-_front_cover.jpg
+    Converted to WebP. Answer text obscured for identification.
+
 ## media/fa46acc3d3120785db9538fd4e7df14360a4484f60969d02cba447a6e86a64d2.jpg
 
     Hatley Castle.jpg
@@ -87755,6 +92022,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
+## media/fa4ddf6eb45eb771b358bc54c7f4b83fb29e4aa5d4011168669231684f92266c.jpg
+
+    Surrender of Lord Cornwallis.jpg
+    John Trumbull
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg
+    Commons preview, unchanged.
+
 ## media/fa5334d702f7bc67106e40421a7868bb6c41dc7ce4439be28413a9dd1d0e5ebb.jpg
 
     HKCEC.jpg
@@ -87779,6 +92054,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Attila_portrait_(imaginary)%2C_by_Giovio_Paolo%2C_1483-1552%2C_published_1575.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/fa66e2c21a0ca54da1678b448584f6359c296bf01e150a47dd11c7ba9ad6f92e.jpg
+
+    Mark Twain by AF Bradley (cropped 2).jpg
+    A.F. Bradley, New York
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg
+    Commons preview, unchanged.
 
 ## media/fa6778c6b0f41ab9bf7458dace20d03b428b465333d5454d2df42456be97d4c1.webp
 
@@ -87962,6 +92245,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Kikuchi_Rinko_as_the_Festival_Navigator_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2024_(54578186898).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fac72ffe14823e9d5580198f9b01f48ae9ebe1d17068d3121253d47bf15306b2.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fae66312c7aa291f5dcee08c3bc495a7108f52b3ca233fa08baa976ce24518c6.webp
 
     Feyenoord Rotterdam's De Kuip stadium in 2022 before a match against FC Emmen.jpg
@@ -87997,6 +92288,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Ming-Na_Wen_Photo_Op_GalaxyCon_Richmond_2026_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/fb176b9c2e313b28549523d6b375119d5b594403440fc4ff92e673171d36c2b0.png
+
+    Bandera de la provincia de Salamanca.svg
+    HansenBCN
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Bandera_de_la_provincia_de_Salamanca.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/fb1fa6d37d2fc1083bc12c2e524d8c1c966c7c654f0e04565b7b122971a1279c.jpg
 
@@ -88081,6 +92381,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ato_Essandoh.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fb4b85d2998c31f9eed09c850e6926b43a7da44409ae851407232a3d4f6c3618.jpg
+
+    Surrender of Japan - USS Missouri (restored).jpg
+    Army Signal Corps
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri_(restored).jpg
+    Commons preview, unchanged.
+
+## media/fb4bc9f5721cc93b2dc4bba57dde9abf519031bffa9c16f43cce9e980586a5c8.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fb4cdee389e25c7b2cc466b6b5c42de988a33df636d13e81612841b7ded57c24.jpg
 
     ShwedagonPagoda.jpg
@@ -88127,14 +92443,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_(24509044622).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
-## media/fb80a4e47a7c7c828ac935e79b82324f694282851c26161de6ba767761ededfa.webp
-
-    City flags · Pamplona
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
-
 ## media/fb844a77b0c31c476e6d03ed3eb5f51e83fedf253c66df1e510acf24ed3b3dae.webp
 
     African Union Conference Centre building.jpg
@@ -88153,6 +92461,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/fb908121249415017caa7c97f4233834905f71383f4eee7986776ca2136de5cc.jpg
+
+    Vassily Kandinsky, 1926 - Several Circles, Gugg 0910 25.jpg
+    Wassily Kandinsky
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1926_-_Several_Circles,_Gugg_0910_25.jpg
+    Commons preview, unchanged.
 
 ## media/fb917a589c2bb537458aeec7ece131777eb6b3d312f5017a7136415d631f8aa0.webp
 
@@ -88235,6 +92551,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Z%C3%BCrich_Flag.svg
     Wikimedia thumbnail as supplied.
 
+## media/fbe27615d9b45a917849c0378d067c26ab4da80028836fcf2d0151bae6c32f65.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fbe680275f31939079e766b3a4fe751717d6bd7ed4724c1577ab5a7c38eadf8d.png
 
     Hong Kong flag
@@ -88252,6 +92576,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Moose_Print_in_Snow_with_Boot.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/fbefb6ae2120aca175220b7e2536008ea977539b886fc35cf1dd02273f64b488.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fc068da84c12ba59b4123cb066002cbaf6b09484dd573d3c952140f3207bd1a0.jpg
 
     Nureyev 9 Allan Warren.jpg
@@ -88260,14 +92592,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Nureyev_9_Allan_Warren.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
-
-## media/fc087fe4f2492c368d30f93befa12f647d0ea3c0d5fc71cbf1d06dedcda7a706.webp
-
-    City flags · Iraq
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/fc1148be26c8a17759607c73077f70fad48d9f2438fa22d6389273727d019973.webp
 
@@ -88307,6 +92631,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/fc24a2c26a55a26af83e8a47eb4a61cc2745c4e64fcf1e9a2c00ed95328babf8.png
+
+    AmFBfield.svg
+    The original uploader was Xyzzy n at English Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:AmFBfield.svg
+    Commons thumbnail as supplied. Same licence applies.
 
 ## media/fc2879c4e9bdf28ae72d2721ee47ad92cee3a3a0b866339d5206cbac751ffef5.webp
 
@@ -88386,13 +92719,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg
     Wikimedia thumbnail as supplied.
 
-## media/fc65b43c29019d09b003bd12ffec56a21103d26f1849538044d47a9951c4fbb8.webp
+## media/fc71e6d8737fe6ef878fdfd9795334b2508d1d2c29446df404d273d13643c71c.jpg
 
-    Regional flags · Albacete
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    LaserDisc.jpg
+    Windell Oskay
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:LaserDisc.jpg
+    Commons preview, unchanged. Same licence applies.
 
 ## media/fc7e01378ca49a1dfcf7f19af4fdcf219ff130e04c8f3cb47ec6e98404fbf94e.webp
 
@@ -88402,14 +92736,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/fc8cd4a574e0f195a3db5e5f83f990f9c2f5e948611c2add820a708a22dbbd0c.webp
-
-    Regional flags · Schaffhausen
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/fc8d4ebe8ef2b0e3ff521d75c8324378d1d76cba2dff658b68002571d131b575.jpg
 
@@ -88519,6 +92845,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/fce3aa304f48c8b032d947ec8c5ecfc097aba5e8b79e947d0093812e5b34c7de.jpg
+
+    Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg
+    Christian David
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/fceacf9c8b8f6197d453d26a76695f133cd3a1794a4888e8b8275b1f54228653.webp
 
     Paul Adelstein 2008.jpg
@@ -88589,13 +92924,22 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
-## media/fd2a367c4bf13418e249329f00943bb5f7c7f98d69c34b2c9b4587ec111ef6a5.webp
+## media/fd209a20b9831a28fca70a99bda315dc69f04711bc709a58068cd9f37edd4902.png
 
-    City flags · Reykjavík
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
+    Drapeau fr département Creuse.svg
+    Spedona
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Creuse.svg
+    Wikimedia thumbnail as supplied.
+
+## media/fd26043be1db2d1512cfffae22000ecad1fbc789af3462b6e7f9798d8d9b94e8.png
+
+    CHE Uri Flag.svg
+    Original: Unknown author Vector: SpinnerLaserzthe2nd
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CHE_Uri_Flag.svg
+    Wikimedia thumbnail as supplied.
 
 ## media/fd2b4a8c9dc651782eff133ffc7272b9b273b8778aefe08f9deadeb0126548d8.jpg
 
@@ -88693,6 +93037,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Philip_Glenister_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/fd80940d32a4a444398ac321d8a6a77f1de49e1d4d6eeefda419979118a8684d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fd8c8f87f32a4ccebd87cc052301b30122f4a7a93eb397b190ab86aaef9ae139.webp
 
     John Noble by Gage Skidmore 2.jpg
@@ -88728,6 +93080,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/fdb0050643c9d3e9c190e1b6ede2438afe979b98b9830a5764618a75501c57c5.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fdbc10bda35fb7b748d7577a56d56394c6c74515f52f4e822f3578c6b80a3507.jpg
 
     Edward Steichen.jpg
@@ -88744,6 +93104,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:JohnMayerin2019.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/fde0098a71d923ddaeccbecf8cc23594a0d4e14c754e706f7171a8b28e46fca9.jpg
+
+    Los Alamos Aerial.jpg
+    Los Alamos National Laboratory
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Los_Alamos_Aerial.jpg
+    Commons thumbnail as supplied.
 
 ## media/fde5808773b7c622ccbf4b541310d87f29b9ec86a46c25da390f3c8187e2504a.jpg
 
@@ -88869,6 +93237,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lili_Taylor_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fe22722f9956ce10cca4aab7fc4b6f806b5e2692ba4565645c581c7dd2247a40.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fe2d8fd2c06efce06e8f4344e296102492d6f5754de95af5d2b0de030945be41.webp
 
     Friedrich Schiller by Ludovike Simanowiz.jpg
@@ -88926,6 +93302,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · language_samples.txt
     None
 
+## media/fe4825e890bdceb2e0588a223c262a615526837c19e2b96ac3e03537f2b5e21d.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/fe4a5303b790ebbc3b762b6105288651cb01d02e04f0d13c5438ca71678eab27.jpg
 
     Mont-Saint-Michel vu du ciel.jpg
@@ -88980,6 +93364,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fe6ed7ad0b0ff8807d3e16042c2b349f598c04ad7959e19c90a58264c6c4cc6f.jpg
+
+    Elberadweg-pano-DSC06346 Dresden Altstadt bei Nacht.jpg
+    User:Kolossos
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Elberadweg-pano-DSC06346_Dresden_Altstadt_bei_Nacht.jpg
+    Commons preview, unchanged. Same licence applies.
+
 ## media/fe78131f601f8268c1e488942d4c046b913ee7588c126ab3f187e4f1a06f062e.webp
 
     John Noble by Gage Skidmore 2.jpg
@@ -88988,6 +93381,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:John_Noble_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/fe783989e2619fb4d55574fa0ef3228568ba5e01ca9a4d2896b8786ddc848665.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/fe7b393e4dbacf9d4e76c1ddfab0a88681f8acbfc196d9669b5ae41a52c03ca7.webp
 
@@ -89044,6 +93445,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Morten_Harket_FFM13_001.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fe9cf22da637e98442797a6d96ee749928415937716c9f3a28d996b2cd65430b.jpg
+
+    Vasily Kandinsky Improvisation 28 (second version).jpg
+    Wassily Kandinsky
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vasily_Kandinsky_Improvisation_28_(second_version).jpg
+    Commons preview, unchanged.
+
 ## media/fea5515a9eb70b8d3ed328bcba1760899851ecc39e7aa508b0fd541bf5d69c6f.jpg
 
     Cricket Umpire dismissal.jpg
@@ -89062,6 +93471,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/fea8c7847aaa68ffdb1320af7cd791f1fdea184b40fed8889c90d5aa787fc107.jpg
+
+    Paul Cézanne, French - The Large Bathers - Google Art Project.jpg
+    Paul Cézanne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_French_-_The_Large_Bathers_-_Google_Art_Project.jpg
+    Commons preview, unchanged.
 
 ## media/feacd6e63387fd1a5d22782102d98f9928a5ba8fde5ee83af502e5310549df42.jpg
 
@@ -89286,14 +93703,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Paul_G._Allen_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/ff30d7752a5d43cc1c75a6afe0466d9377790ddd1ffebbcfa46767b738f6718f.webp
-
-    Historical flags · Ceylon
-    Creator not recorded
-    Rendering rights unverified. Study only.
-    Flag reference collection
-    QuizReady study copy. Original processing details unavailable.
 
 ## media/ff35b76ca08b5dfafee0fcf3ba84c040a0f7ac4d9fb4fe092b4b6f1a57a2a071.webp
 
@@ -89526,6 +93935,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:John_Cusack_Photo_Op_GalaxyCon_Raleigh_2019.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ffc6da3f5adcccc084a0f172341502b05ce4483b1cdb2416debff1e6070668f6.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
 ## media/ffd446cb2704d3a24839fbd5ee82060985a56221b4fe7d9aaa4dda3cf508904a.webp
 
     Joan Chen Sundance 2025 Cropped (cropped).jpg
@@ -89579,6 +93996,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ffe8a484ff461b429be5945bcb5bd47833e469ba27350b61444adda7355c6125.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
+
+## media/ffe97d81d0bcdf3324dfc45fd40b82e5b56919d780743fe8a51ef6f95e301fa8.jpg
+
+    Golfball.jpg
+    Lotus Head from Johannesburg, Gauteng, South Africa
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Golfball.jpg
+    Commons thumbnail as supplied. Same licence applies.
+
 ## media/ffe9eb98a44ae30b650393dfe39611a555fe758acff4207a9641744e2b9923cb.png
 
     Colombia flag
@@ -89596,6 +94030,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/fff1b9e9c13d00b933d83abef596a71ea51c992f2120049aa4faea53e7035c5f.png
+
+    Periodic table · position clue
+    QuizReady
+    Original QuizReady illustration
+    https://iupac.org/what-we-do/periodic-table-of-elements/
+    Original layout using standard element order.
 
 ## media/fff8cfa9fce44a641519231b9fc5950c0a1efdede840f0e9ebd7aed727073179.jpg
 
