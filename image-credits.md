@@ -337,6 +337,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/00f8352b3db1e899e2ff95cdfdfcf52ae09cba96ad31b4ff65b84ce693b65fd2.webp
+
+    Natasha Liu Bordizzo at Los Angeles Comic Con 2026-2 (3x4 cropped).jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Natasha_Liu_Bordizzo_at_Los_Angeles_Comic_Con_2026-2_(3x4_cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/01006db1fc7f5b069de46fe2c09ec3de9676bcdfd6da73dd784dc1c71d7d64f3.webp
 
     Rue de Ménilmontant.jpg
@@ -423,6 +432,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Black_Mask_Cover_(September_1929)_Maltese_Falcon.jpg
     Converted to WebP.
+
+## media/013aa6d7fcabe0f172442555daba58b0298fb3aec6c665ef9d18289090b406ed.webp
+
+    Arthur Ashe in the 1966 (cropped).jpg
+    Unknown -- Photos in the Los Angeles Daily News collection at the UCLA library are from the newspaper of that name that existed from 1923 to 1954. This is more likely to be from the Los Angeles Times.
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Arthur_Ashe_in_the_1966_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/013b36fe821a3b533e0fc50d50800271830ed8ac35fdf1ff4c48d4338ff27fa7.webp
 
@@ -680,6 +698,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Proposed_Flag_of_Islamabad_Capital_Territory.svg
     Wikimedia thumbnail as supplied.
 
+## media/01de326381354f8bd0c6f31beae7c4169252e466fa7e245890ede919047f6f45.webp
+
+    C.B. Sullenberger, U.S. Representative (cropped).jpg
+    United States Department of State
+    Public domain
+    https://commons.wikimedia.org/wiki/File:C.B._Sullenberger,_U.S._Representative_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/01e96f49b0faf011de53976690d30ddcde28740959fec3c9402dbc7a5f00daa4.webp
 
     MadonnaO2171023 (97 of 133) (53269593787) (cropped).jpg
@@ -752,6 +778,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Juliette_Binoche_at_Berlinale_2026-2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/02166fdb3c4f58f01c03bbd82a7a8ed26bf3cc5082358df415344b927f25ed7d.webp
+
+    Image-Grand central Station Outside Night 2.jpg
+    Fcb981 ; Eric Baetscher (attribution required)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/021bcc073bced1d2d473373421f842e9e915535a7bc786f72e7cbcce34bb486f.webp
 
     Three Surveillance cameras.jpg
@@ -769,6 +804,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Bruno_Ganz_2011.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/022481a6e68203cc5a130b82d6879a48740429f0d0d08ebc9485bce05603ede5.webp
+
+    QuizReady study illustration · Spotify
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original generated illustration reviewed for wording and answer clues.
 
 ## media/022b60e1a71379df3edd769de9b1de127150f4318afc2764aa0abc8ab9ee4598.png
 
@@ -875,6 +918,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:LinManuelMiranda-byPhilipRomano.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/028410211038a78c1938710fd0b0f821bfcee78c8333a6b40df5596bfa5d040d.webp
+
+    Russell Crowe Venice 2026.jpg
+    Colleen Sturtevant
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Russell_Crowe_Venice_2026.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/0285a6ff3452a0fc8336e23c17139d3d87cf2495c378e74722f933e07fa1f694.jpg
 
@@ -1384,6 +1436,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/040bdf411ce2f6cc3613a20fe5ab072331f7921095f30579e0ef5189a389965f.webp
+
+    JinHa-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:JinHa-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/041ca6c375fbbb3e31219a4aeab853c764dae48fe57f93b67a99b5a6ab58cd61.jpg
 
     Georgia O'Keeffe MET DP230868.jpg
@@ -1411,6 +1472,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:David_Morse_(2015).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/04237dbadc8f0e9d9deeecead78cee292972e8b21aece49e62e061db2681dd55.webp
+
+    Blackcat-Lilith.jpg
+    The original uploader was DrL at English Wikipedia .
+    CC BY-SA 2.5
+    https://creativecommons.org/licenses/by-sa/2.5
+    https://commons.wikimedia.org/wiki/File:Blackcat-Lilith.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/0424a8d5a262a14a7fbcbc27a22cfe9f41c81ed8754be9a42b211d3bc82cc87a.jpg
 
@@ -1757,6 +1827,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/04bbd2e88a3bc85c0904c6572ed5d03e418150533d652a3ec1e98df1e593ee24.webp
+
+    8225th MASH personnel with H-13 helo in Korea 1951.JPEG
+    U.S. Signal Corps Photographs of American Military Activity, photo 111-SC-382662
+    Public domain
+    https://commons.wikimedia.org/wiki/File:8225th_MASH_personnel_with_H-13_helo_in_Korea_1951.JPEG
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/04c13a86a647a365728e30a5f752af1409c799d5e546ee12f2cc861076793441.webp
 
     Panther National Jack and Justin-8452 (3x4 cropped).jpg
@@ -1808,6 +1886,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Eagle_Nebula_from_ESO.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/04d9f43307a5f5d7b1785cb858d695fdf8159d3d1fe67171c16ec57f57b7c43e.webp
+
+    Humerus - anterior view.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Humerus_-_anterior_view.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/04db96d85b83fb08391599640506f98fb93f3275ab35936e94c96f04315a8601.webp
 
@@ -2042,6 +2129,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.5/
     https://commons.wikimedia.org/wiki/File:Independence_Hall.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/0575dffea1197ac4efab77700c4e10cbd5736f3adf6dfc97fde35421db5b8a9a.webp
+
+    Chloe Kim PCSFN Headshot 2023.jpg
+    President's Council on Sports, Fitness, and Nutrition
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Chloe_Kim_PCSFN_Headshot_2023.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/057e49f71ba5f5866c9c2b63d86435cc669747ca3751300bf78f7cd28e2e8c4e.webp
 
@@ -2301,6 +2396,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Part_of_Tabula_Peutingeriana.jpg
     Wikimedia thumbnail as supplied.
 
+## media/05fb10adcc7c7246f9c52d1fea943d0e61957a55df98800e589efe604e6861f3.webp
+
+    Stephen King at the 2024 Toronto International Film Festival 2 (cropped).jpg
+    Kevin Payravi
+    Kevin Payravi / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/0606ecbb72c283caffd882be5e23b8afee534ce635baa399caf68bc727aa7981.png
 
     Bandera de Ourense.svg
@@ -2415,6 +2520,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Copper_and_Brass_Engine_of_Benz_Vis-%C3%A0-Vis_(1893).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0645798829718a61b5747d1fb1def04a5dbb22ebb62135f0b934ab43732a4be1.webp
+
+    Bella Ramsey in 2026 02 (cropped).jpg
+    Mateusz Malta
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Bella_Ramsey_in_2026_02_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/0645e94e5fc4f7d4fe40f4fbb32e2b86233d5f9aa3270e0bb3e59dc5ce58e8a7.jpg
 
     William Whiteley & Sons Pinking Shears.jpg
@@ -2440,6 +2554,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/065716d5489402d93577eb871245933b4c2a3bcfa0de1c08213ff6b7c9900028.webp
+
+    Will Sharpe at TAFFF 2026-5.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Will_Sharpe_at_TAFFF_2026-5.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/065a5b582c64a205ec9e500d024de0a6ba8908d2b68fc411e8b557a49e521999.jpg
 
@@ -2679,6 +2802,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:West_of_Scotland_Cricket_Ground_-_geograph.org.uk_-_47582.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/070117d23c31b62b192c537014a473d7960f5f168663b77fb8aa3317d3f8fd2d.webp
+
+    George Clooney Jay Kelly-19 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:George_Clooney_Jay_Kelly-19_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/07017bd1864d5113ba12d123a01564c2572c49a24842faeec3c7f2fec2c2eabb.png
 
     Yaren locator
@@ -2714,6 +2846,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/071ea09083a56f969b10568361b2380e0119aac16a21c0b9bc7b3aef516b749e.webp
+
+    John Rhys-Davies NASA 2025.jpg
+    NASA Headquarters / NASA/Aubrey Gemignani
+    Public domain
+    https://commons.wikimedia.org/wiki/File:John_Rhys-Davies_NASA_2025.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/072ddf3fb88fa023ad5222ceac8ee3f512e4f411f345eb1d9e82de40377b07bd.webp
 
@@ -3062,6 +3202,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Eso1021d.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/083b9e44f6c72bb91e49d087ee8927c33ae0293a4117523b13ce8e7692282e1a.webp
+
+    QuizReady study illustration · FedEx
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/0840961ca5d52fc9d62fd206a40afb4989161d972f3610cb295e48690269e966.jpg
 
     RichardWagner.jpg
@@ -3138,6 +3286,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/0862f26464888d03b0191a8cb1d422640e0f5f11e7c4497c2d097c57f683ff8f.webp
+
+    Josh Brolin TIFF 2025 (cropped).jpg
+    Max Surprenant
+    Max Surprenant / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Josh_Brolin_TIFF_2025_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/08634ae51d46a2dbe1761c18153c61c2e5c60b11f942faeb1a8f8a523ad57382.webp
 
@@ -3349,6 +3507,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:FolsomStatePrison_(cropped).jpg
     Commons thumbnail as supplied.
 
+## media/08f3f5c1d47d185d88e6a1d2178413115aded451b4ca9bfe8e0160bd7314ff00.webp
+
+    Aldrin Apollo 11 cropped.jpg
+    Aldrin_Apollo_11_original.jpg : NASA derivative work: Scott MacDonald ( talk )
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_cropped.jpg
+    Resized and recompressed. Resized to 499 × 800 pixels and encoded as WebP.
+
 ## media/090151c79921588576b2b1980f4d0a56cd80b12ed4bb31b9376c20cc97a563c4.png
 
     Myanmar flag
@@ -3445,6 +3611,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Colman_Domingo_at_Ralph_Lauren_dinner_2026_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/09370e75da16acbff7c1ab9e58a180f853af80d5fa07b7f32f26fa28209dc6bf.webp
+
+    Benicio del Toro-7624.jpg
+    Harald Krichel
+    Harald Krichel / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Benicio_del_Toro-7624.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/093a9c0cc5c161e71ca55504c10c1147b39a5e707f24cf6fe16cab62fd061df3.jpg
 
@@ -3692,6 +3868,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/09ff5b19e2182c5181cd80f36d64467f4bc413ad891c579f73f3c2a2d5815601.webp
+
+    Brussels NATO Headquarters 02.jpg
+    Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as "From Wikimedia Commons" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters_02.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/0a01c6e9170f906391a0a9c01f8331ec966c95772263437107c6ac44ea002833.webp
 
     QuizReady study diagram
@@ -3727,6 +3912,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg
     Commons preview, unchanged. Same licence applies.
+
+## media/0a3aef357a49e542022ad2c2bb1f50177b49529c794d80e7fdf7a0891fde5ca8.webp
+
+    QuizReady study illustration · Gone in 60 Seconds
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/0a3f61b20c2b8de7fe90323e17a0456fa4e971132c354acfa0ddcd7e32b6b9b6.jpg
 
@@ -3995,6 +4188,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
+
+## media/0af42aba8021184c4c6a75f918f797d726afd9b3c67756d2f3438947221e9927.webp
+
+    Queens of the Stone Age – Rated R
+    Interscope Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Queens_of_the_Stone_Age_-_Rated_R.png
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
 
 ## media/0af744d0f912d60d896e2b3e064cc3ede527a4efa0c16929b3adfc820bcfb1cb.webp
 
@@ -4316,6 +4518,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Banding_Marbled_Godwit_on_Bowdoin_NWR_(12820314955).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0bfcc31683d358f43f568d05a309a3f15e6fb8c2c0284d2202899ef38b340fa0.webp
+
+    Han Hyo-joo in July 2024.jpg
+    티비텐
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Han_Hyo-joo_in_July_2024.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/0c00f51aa0cc2e15e9c18e48119c01e9574b0fb810f0d422bd5385590fb7ee87.png
 
     Flag of Yamagata, Yamagata.svg
@@ -4543,6 +4754,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/0c916bdabf1b3261e5b391bef73a6acc788907b16346be6d006bf0b3f8e461a9.webp
+
+    QuizReady study illustration · Goldfinger
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/0c9dc7f2efeacd4260ee9ccda035d0806629ee84869e758c9f7de2240ac1d1b7.jpg
 
@@ -5128,6 +5347,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jaz_Sinclair_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0e22e33aa6613c3d7c90844c729827009b02c9faa6223bbe59a8bed38e0cc6d0.jpg
+
+    Katharine Graham 927-9432 (cropped retouched).jpg
+    File:Katharine Graham 927-9432 (cropped).jpg : Unknown / Anefo derivative work: Der Angemeldete
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Katharine_Graham_927-9432_(cropped_retouched).jpg
+    Resized and recompressed as a front image.
+
 ## media/0e240b86382bbe8c9b809f2b82fabebc16eab6817cb410fbaea4367bcd1565e3.jpg
 
     Joel Kinnaman (28494159712) (cropped).jpg
@@ -5214,6 +5442,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:TGV_original_livery_1987.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/0e6b2b1fbd3716f7aa94485353f117f6f66e9f428d84e845fdc5e5f5b8a85e1d.jpg
+
+    Mark Wahlberg 2021.jpg
+    U.S. Marine Corps photo by Sgt. Jorge A. Rosales
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Mark_Wahlberg_2021.jpg
+    Resized and recompressed as a front image.
 
 ## media/0e70d8048c90d76c83f2fc4f59b195dd148ffde55b3b71b9e6be290a3425145a.webp
 
@@ -5645,6 +5881,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Matterhorn_Riffelsee_2005-06-11.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/0f79ce06c2bd6daa9e1c032fd9c6323b06de82afbda29e0c4b077d654071384f.webp
+
+    Arnold Schwarzenegger - Austrian World Summit 2026 BHO-2906.jpg
+    Bernhard Holub
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/0f827f9125f7081e36553d9ee21da00ff8d56c4f7c4b384e28d104f331c176cb.jpg
 
     Dry Ice 1 (cropped).jpg
@@ -5799,6 +6044,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Georgia_King_at_PaleyFest_2013.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/0fee569111d84480a3d6d71afb0ec60ce9edc1cc02449f3872d369f382485b9e.webp
+
+    Seve Ballesteros 2006-07-19 (cropped).jpg
+    Peter from Liverpool, UK
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Seve_Ballesteros_2006-07-19_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/0fef389b4b14c160fc4781345e1c472ae106a3cac62c2f2019e7db72e4248c2b.webp
 
@@ -6276,6 +6530,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · character_palettes.py
     None
 
+## media/10c443534488ce10f3657d679e9c0ced3e90bc17e365da1c119868766a2af731.webp
+
+    Mireille Enos at the 2026 Toronto International Film Festival.jpg
+    Danielle G. Campbell
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Mireille_Enos_at_the_2026_Toronto_International_Film_Festival.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/10c6c8187ee4899575ed716dbe1b419a343797c6cf47766383f4c3b0d849ce0d.jpg
 
     The Last Dinner Party, Circuit, Kingston.jpg
@@ -6429,6 +6692,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0
     https://commons.wikimedia.org/wiki/File:Uluru_(Satellite_picture).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/10fd749a93f017aee1a7c272a667303b4f839367ee0dcb56744a429886e39dee.webp
+
+    Morgan Freeman at The Pentagon on 2 August 2023 - 230802-D-PM193-3363 (cropped).jpg
+    U.S. Secretary of Defense
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/10ff6d0c9f12169d148c0ad9b7a7c83c30908ba5ef6adf17c4d1ee09e825b84d.webp
 
@@ -6850,6 +7121,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Joe_Spano_in_2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1241618e65f78b1ec09eb875260f608199b2e8124b50c7a83790324ccec40f12.webp
+
+    QuizReady study illustration · Tide
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/12448433cecb10f3d34a1156c0a8152bf8e1b8a81bd1763c0072f8b2a5e57a95.jpg
 
     BeltaneFireFest.JPG
@@ -6916,6 +7195,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0
     https://commons.wikimedia.org/wiki/File:Carey_Mulligan_at_the_2025_Sundance_Film_Festival_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
+
+## media/127d1de1cf352a90356bfb1fe43477d21c6ce614a4bc27835f8cb348a5e3bedd.webp
+
+    Charlie Sheen March 2009.JPG
+    Angela George at https://www.flickr.com/photos/sharongraphics/
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Charlie_Sheen_March_2009.JPG
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/127ed33cb763a19169db722764ac05dc8982b7543ebb109451f172a0a1ae8a89.jpg
 
@@ -7057,6 +7345,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Samuel_Beckett%2C_Pic%2C_1_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/12d246eba65dc43731105fd075b31165f7594e0a1e0b957e7084f6b4b97df765.webp
+
+    Donnie Wahlberg 2010.jpg
+    Blue_Bloods_cast_TCA_2010.jpg : Thomas Atilla Lewis at https://www.flickr.com/people/51761894@N00 derivative work: Electroguv ( talk )
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Donnie_Wahlberg_2010.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/12d301daa9153040207b48ae130b0783973f52b1fe1fa437d2bb99f1981a0964.webp
 
@@ -7323,6 +7620,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Saga_Prefecture.svg
     Wikimedia thumbnail as supplied.
 
+## media/1379c4ebca9de9a4a55b4730ca4f81e2d7462d425c0de5ed322c16af737e205b.webp
+
+    The xx – xx
+    Young Turks (record label)
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Xx_album_cover.svg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+## media/137a6db142d84f3df58b2853409b881ac8e3fd41c0af9ca2f920c78998ba44ce.webp
+
+    CharltonHestonCivilRightsMarch1963Retouched.jpg
+    Rowland Scherman
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CharltonHestonCivilRightsMarch1963Retouched.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/137d977acb5f2b90bfbd6cfef1e199ef7f88fd0e82eb985de98373ad45025c36.jpg
 
     Tour Eiffel 3b40739.jpg
@@ -7407,6 +7721,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Portrait.jpg
     Commons preview, unchanged.
+
+## media/13a69c71dddcc5c841a5036a8132132f7414aaa6f1e5ac9536fb4b02e8c9d364.jpg
+
+    BarrageDeContra.JPG
+    Audrix
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:BarrageDeContra.JPG
+    Commons thumbnail as supplied.
 
 ## media/13ab2adb5b35b1401d870566dd2feeaab14b84173e93fb9278e293973c523f0b.webp
 
@@ -7531,6 +7854,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Sauce_de_poisson.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1408c93dad094278b328846fcf3f2e73b8b9fcd6b6c589b8cfcfca14da3dcd31.webp
+
+    John Everett Millais - Ophelia - Google Art Project.jpg
+    John Everett Millais
+    Public domain
+    https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
 
 ## media/140a3b245ea2c4d5707456400da7a59db1db955895fcb9941e3c062b2b05a8e3.webp
 
@@ -7821,6 +8152,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Deepest%2C_widest_view_of_the_Large_Magellanic_Cloud_from_SMASH.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/14e68ade571f6855f7073ba7a33cb140536173e7aee4aafe67a270f441bcfbd9.webp
+
+    Matthew Modine Welcome to the Barracks (5) (cropped).jpg
+    Lance Cpl. Pranav Ramakrishna
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Matthew_Modine_Welcome_to_the_Barracks_(5)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/14e6a6fd2df851136b885718fc91cdfa3c2dda07eab4cf2bf6760fe5999c03f3.webp
 
@@ -8424,6 +8763,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Penny_Magazine_1835_033_Game_of_Shinty.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/166685eac22f4b79abd66306b80919d608b8a00b810aa9b5e1238bc549e7ebce.webp
+
+    Denise Richards Dragon Con September 5 2026 0639.JPG
+    John Manard
+    John Manard / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Denise_Richards_Dragon_Con_September_5_2026_0639.JPG
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/16672fa20a28aa174037b72452588b096d522a059349e7fd91b2f9016f0540c2.jpg
 
     Marmo z17.JPG
@@ -8449,6 +8798,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Albuquerque%2C_New_Mexico_skyline.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/166f358b6226fe6bbe2f15f3e3267c3745cb9a9a7f828878a33742f0c777d81c.webp
+
+    Emilia Fox at BAFTAs 2026 04.jpg
+    JaceMerlyn
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Emilia_Fox_at_BAFTAs_2026_04.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/168b6f9da9adb56799e6d3931af89cb98f0f99076a3a83cd274c1fbe7e5c82e8.webp
 
@@ -8581,6 +8939,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0
     https://commons.wikimedia.org/wiki/File:Danny_Elfman_cropped.jpg
     Commons preview, unchanged. Same licence applies.
+
+## media/16d88daa80838befecb23d6f635595396b1b012c31d4820f2c7b7ce19385f092.webp
+
+    Clavicle - anterior view.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Clavicle_-_anterior_view.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/16e4a2defe272766a5d98fd003d4002ad4d20cec5cee68d16c08f6c23d81d401.jpg
 
@@ -8807,6 +9174,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Camiseta_Selecci%C3%B3n_de_Panam%C3%A1_2014.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/17846b68f610a79da9ee41f5a962e546581919e0015477292c6e7c734c9d6b1a.webp
+
+    Daley Center Chicago.jpg
+    The original uploader was TonyTheTiger at English Wikipedia . ( Original text: en:User:TonyTheTiger )
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Daley_Center_Chicago.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/1786ec7e4a28b09cce0185929636afa7982d362b64cffbe89ed24bdfc5079601.webp
 
     Birthplace locator
@@ -8834,6 +9209,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/17a393c4a27af5cf99406712cb7b621ce3c3032aa57f62b0104a8a898bfbb950.webp
+
+    Clive Owen (Children of men) cropped.jpg
+    Alfonso_Cuarón_y_Clive_Owen_(Children_of_men).jpg : Mario Antonio Pena Zapatería derivative work: Jan Arkesteijn ( talk )
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Clive_Owen_(Children_of_men)_cropped.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/17aa541834d04cd57c707e43c5fe65c6abdfa7ea5a9d97be5b67ad3bf2cd6711.webp
 
@@ -9190,6 +9574,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://iupac.org/what-we-do/periodic-table-of-elements/
     Original layout using standard element order.
 
+## media/186ee157da4a2ad78c039cf840bbf72b17802e3f19a466e933c7644da77f1415.webp
+
+    Nana Visitor GalaxyCon Oklahoma City 052026-4.jpg
+    John Manard
+    John Manard / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Nana_Visitor_GalaxyCon_Oklahoma_City_052026-4.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/186fe95932d33ffdc52c4da9a7108f31a65bf698d48781aae00de9fc18213155.webp
 
     QuizReady study diagram
@@ -9216,6 +9610,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Bill_Paxton_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/18840fb421b9320b769af81abdfc9489148e1021d0bde0b39f6b31465bd041f3.webp
+
+    Tony danza 2012.jpg
+    Larry D. Moore
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Tony_danza_2012.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/1895543fd33b9fade0f12b148312939da726951a4a18b284e150f3fc644574d5.png
 
@@ -9680,6 +10083,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/1a0a3acfb2f2f9bc633643a554098e5ed32d706ebbeb0b89437e91b8cc37d7b9.webp
+
+    AdrienBrody-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:AdrienBrody-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/1a0a8cd14cb3b95f7dac5f33f72441d66a8c3a7a3f43bade2d755f059b5c5c36.webp
 
     Birthplaces and final resting places
@@ -9824,6 +10236,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/1a4e5ad07201f904e3e0c917cc05fa78b1436b63c3b8534bd63aac02921c1750.webp
+
+    Paul Simon – Graceland
+    Warner Records
+    Langmuir Collection, Peabody Museum of Salem
+    Historical illustration and plain type
+    https://commons.wikimedia.org/wiki/File:Graceland_cover_-_Paul_Simon.jpg
+    Archived question version with identifying text concealed.
+
 ## media/1a532ac4f2355f7e32f44d0ad7ef4603bdf3d67db875a869c2e15c29bfcfbd42.webp
 
     Pound layer cake.jpg
@@ -9875,6 +10296,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up provincial map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/1a8684e117cf3f37ce02827d394429c3538ba561d98413b88aa7e94a58916e51.webp
+
+    Ethan Peck at 53rd Saturn Awards 2026-01.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Ethan_Peck_at_53rd_Saturn_Awards_2026-01.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/1a8e210631c99176b993577aa76e4a19c69888b4eb1a70e4b28fcc373eff0595.webp
 
@@ -10076,6 +10506,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bain-marie.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/1afc48f3fe32e3d51a780f04ad3c8c7234c79d55440ecb5293a712b7ad8fa63d.webp
+
+    Jenna Ortega-63799 (cropped).jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/1b1b08bdae160e4044c4568d764943a7dbedc52b4cbc8e29777a9145f5bf02d2.webp
+
+    QuizReady study illustration · Johnnie Walker
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/1b1bbd482f953947115fe75498f3e3bc0ae85338cf75c12db0461f7497b55f72.png
 
     Shiga regional detail
@@ -10136,6 +10583,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/1b410d764ad561af237113e9e4e5606fbf3dd5a42a028dbb3db0ddf38a2e3a9a.webp
+
+    Christmas Wreath - geograph.org.uk - 639554.jpg
+    Richard Croft
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Christmas_Wreath_-_geograph.org.uk_-_639554.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
+
 ## media/1b41ed176af27dcef48c51ed5bd8cfe22b8ef5a8fef99b15725643699fbbeff5.png
 
     Flag of Kenya (1921–1963).svg
@@ -10188,6 +10644,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Francis_Alexander_-_Charles_Dickens_1842.jpeg
     Full frame resized and re-encoded by QuizReady.
+
+## media/1b61a936c52b81359d70fe24869141bb20fde7c8e9aaec3cc06007be668adfb6.webp
+
+    Donnie Wahlberg 2010.jpg
+    Blue_Bloods_cast_TCA_2010.jpg : Thomas Atilla Lewis at https://www.flickr.com/people/51761894@N00 derivative work: Electroguv ( talk )
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Donnie_Wahlberg_2010.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/1b658c1be9d582564b12877ef0f86e6575655b7cc6b643675fed4db027fabeca.webp
 
@@ -11047,15 +11512,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/fornax/
     Resized and re-encoded for study, CC BY 4.0.
 
-## media/1d8efd6b657578db0c4a3ab6e2d876094ea6874ff0551c343b0a6866bc2f05b0.jpg
-
-    The xx - Ilosaarirock 2012.jpg
-    Tuomas Vitikainen
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:The_xx_-_Ilosaarirock_2012.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/1d91667497c10e6363a9d1f00ac442212a4229462578f27f7246da1eb87d379e.jpg
 
     Robert Zemeckis "The Walk" at Opening Ceremony of the 28th Tokyo International Film Festival (21835891403) (cropped).jpg
@@ -11064,6 +11520,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Robert_Zemeckis_%22The_Walk%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(21835891403)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/1d93ba36285fecc3d00e508a645cf38cd2cb6bc106d827ca271a1b4de327732b.webp
+
+    QuizReady study illustration · Smokey and the Bandit
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/1d95880d4d7ea098c506e302c860c34588a844b14357a8419be489e36379fe1f.png
 
@@ -11367,6 +11831,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:AugustaNationalMastersLogoFlowers.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/1e3b33afb48a220fdaa215c0e069a499b3b7d855e6291dced051af58949f9228.webp
+
+    Sharon Horgan at SXSW London 2026 1 (cropped).jpg
+    Mateusz Malta
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sharon_Horgan_at_SXSW_London_2026_1_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/1e4977fe51ea824a03178462f261ec50f55e7c0cef6b1549d7fa24f3294472e5.webp
 
@@ -12125,6 +12598,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Scottish_Parliament_Debating_Chamber_3.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/1fb1cf3cbae94012b283f37d9c873943ba48790a1ad4746e597e1ed545e3f90d.webp
+
+    Queens of the Stone Age – Rated R
+    Interscope Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Queens_of_the_Stone_Age_-_Rated_R.png
+    Archived question version with identifying text concealed.
+
 ## media/1fb978a84d633ba315f9d9cbb8802d3eb542aedad40f2278631fa21ef9ee8a04.jpg
 
     New River Gorge Bridge.jpg
@@ -12222,6 +12704,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Alfred_Sisley_-_Snow_at_Louveciennes_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/1ff6dee4e642af34e7e1832fe93f3a7ca48823e1c82253552aa652f5d265c765.webp
+
+    Anya Taylor-Joy at the 2025 Toronto International Film Festival. 07 (cropped).jpg
+    Sara Komatsu
+    Sara Komatsu / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/1fffe985f625b02ce50d91cc3e1c41aeb55a762365cc02e0f2c77ac97060091c.webp
 
@@ -12474,6 +12966,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Dunnottar_Castle_-_geograph.org.uk_-_8057610.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/207e727fe07ab3b047f9b47ad016a0330f4d8775e5566899a5029438f1ad8ef6.webp
+
+    "Hidden Figures" Screening at the White House (NHQ201612150008) (cropped).jpg
+    Aubrey Gemignani
+    Public domain
+    https://commons.wikimedia.org/wiki/File:%22Hidden_Figures%22_Screening_at_the_White_House_(NHQ201612150008)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/207eb7b29596255a9df508d3b50d5bea9b3ce00a506522d7a267b2623ed5cc7e.jpg
 
@@ -13188,6 +13688,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Dieter_Brummer_2011_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/225e04e12c986de9787478c47f80494c27b56e290f979df5b017e42e0358e1eb.webp
+
+    Janssons frestelse.jpg
+    No machine-readable author provided. Andejons assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Janssons_frestelse.jpg
+    Resized for drill use and encoded as JPEG. Resized to 800 × 504 pixels and encoded as WebP.
 
 ## media/2260dbde3770c3947ce1b75f4fab2b92eb4357196a42edd54f150eb3d965312d.webp
 
@@ -14315,6 +14824,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Zagreb.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/2551fa3475e454a7b0b0b18949b4335785b6fd689520ef84e6dfc905d6a9686a.webp
+
+    QuizReady study illustration · Duolingo
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/255dfa59351427598d32474fe3de88fbd0c673fb48bb7829e434e00504e03d44.jpg
 
     Sgùrr nan Gillean from Sligachan, Isle of Skye, Scotland - Diliff.jpg
@@ -14458,6 +14975,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Chuck_Palahniuk_(21962)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/25cd5cbd41d09f975b8ba84f727f51262737a08abbe020c67023329e6691bd6d.webp
+
+    Florence Griffith Joyner2.jpg
+    All the photographs are in the public domain and may be credited "Courtesy Ronald Reagan Library.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/25d5486b0cd59a38f7e8b92fc5c23f1b0fb493619e3e642e52c6441d7c0916cf.png
 
@@ -14758,6 +15283,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_(1888).jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/269e93898b5bd097b700236feeb852fb18cf5764190a9688316829c23485ffbf.webp
+
+    Ed Norton and Shauna Robertson TIFF 2025 (cropped).jpg
+    Max Surprenant
+    Max Surprenant / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Ed_Norton_and_Shauna_Robertson_TIFF_2025_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/269f84b69edb7dcf2cb75f2847277d013dac9e38b77b84b54e9950ac31de993d.jpg
 
@@ -15141,6 +15676,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Silverstone_Circuit%2C_July_2%2C_2018_SkySat_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/276e6d9170bb221407134b7a5d475c179be678b407a72cbbf6d4db6bb6c5f3f6.webp
+
+    Nicolas Cage at Los Angeles Comic Con 2026-2.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/2773619bcc738d6d9c7f279e5ffbc7765275a042464b0f7d0b9ca710e063284b.webp
 
     Birthplace locator
@@ -15150,6 +15694,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/277b8b146d7a4dc6784fc32e906bccf21462e25544894c588c8b6a378f251a5e.webp
+
+    Mark Wahlberg 2021.jpg
+    U.S. Marine Corps photo by Sgt. Jorge A. Rosales
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Mark_Wahlberg_2021.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/2784f1315603b3814532125e174cec3ad3c16a18cbed43c5d1fe536e0caa8149.png
 
@@ -15264,6 +15816,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:2009-11-19_Flammulina_velutipes_agg_biolib.cz_crop.jpg
     Commons preview, unchanged. Same licence applies.
+
+## media/27ca7ae18846618b28b2b606a0160f062ddc7abd02217844ac1aa714c92dd40f.webp
+
+    HayaoMiyazakiCCJuly09.jpg
+    Natasha Baucas at https://www.flickr.com/photos/sdnatasha/
+    Natasha Baucas
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/27cf6cfd0413db43f6dbe239b5a8ddf92d9b3d3d211482effd5a38b5b8c5b5d8.jpg
 
@@ -15533,6 +16095,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/287e90867056de744cd04f89a2b6922cee92bb3631b40dded9fcf00327d7d10a.jpg
+
+    General George C. Marshall, official military photo, 1946 (cropped)(c).JPEG
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:General_George_C._Marshall,_official_military_photo,_1946_(cropped)(c).JPEG
+    Resized for drill use and encoded as JPEG.
+
 ## media/2886d554b16e03379b365eba7df970b4ed95700ca9abb27bc752555a87824b91.jpg
 
     DF-SD-06-11222.jpg
@@ -15593,6 +16163,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Vaud_Flag.svg
     Wikimedia thumbnail as supplied.
 
+## media/28aa02f166edcc68a726ee70aea30344fed960a8e147b405f4aa555b8cfd0584.webp
+
+    Operation Crossroads · Baker, 1946
+    United States Army Air Forces
+    National Archives RG 342, 342-USAF-34282ar-58-62 · footage reference
+    US government work · public domain in the US
+    https://nsarchive2.gwu.edu/nukevault/ebb555-Bikini-A-Bomb-Test-1946-Turned-Ships-into-Radioactive-Stoves/photos.html
+    Single monochrome archival shot as seen in the film. No soundtrack.
+
 ## media/28b0b9c2875835cef13c55df834e25234d8aaa605053a9ea7bc711280fcbb2d5.jpg
 
     Domestic Pigeon Flock.jpg
@@ -15601,6 +16180,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Domestic_Pigeon_Flock.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/28b33f6e2235fdc4722d89c88ec3bcf4c484c8c2eb050e5cb535b153ebabe93b.webp
+
+    Jimmy Cliff - Festival du Bout du Monde 2012 - 022 (cropped).jpg
+    Thesupermat
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Jimmy_Cliff_-_Festival_du_Bout_du_Monde_2012_-_022_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/28bd45995dc0e3a0fed0cb20e7a06b65cc724af028b931243f2cea0154fd7359.jpg
 
@@ -15889,6 +16477,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mumford_%26_Sons,_performing_at_Aviemore,_Scotland_2015.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/296ae2fe3835dde517efa755cf6bc0b7e84c1d850204fe0adbddfd869136f999.webp
+
+    Chris Pine (Cropped).jpg
+    Colleen Sturtevant
+    Colleen Sturtevant / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Chris_Pine_(Cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/296c74c875dc682c3685cbfed89153d915241d1b7e6cc8072ea36371227d7f35.jpg
 
     Chaucer manuscrit portrait (détail).jpeg
@@ -15966,6 +16564,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Earth-DSCOVR-20150706-IFV.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/2993409ad6ef2118a6597cca9ff8376040829f3ef10f6b96a2c41f8ef838d289.webp
+
+    Rupert Friend-8712.jpg
+    Harald Krichel
+    Harald Krichel / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Rupert_Friend-8712.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/29934179e1768e4f65a159655161db11464754c455fb66b4154061c595d6ccdd.webp
 
@@ -16099,6 +16707,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/2a0d9630910fcc6fd26c2480a89a1f2f560d427a2ea13ab55217398c179061fe.webp
+
+    Kris Holden-Ried Cinequest 2026 01.jpg
+    Jesse Kornblum
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Kris_Holden-Ried_Cinequest_2026_01.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/2a0f2b7aa6633f9c0dff212e9d2574ce5b8889bd83fdeeac8e1af7f43419eeb1.jpg
 
@@ -16769,6 +17386,25 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Christina_Rossetti_4.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/2b8ef13cdc82c3f0b447b01381a3b4cf68997456f347facf2681fd7f19a7fc00.webp
+
+    Sonequa Martin-Green She Dances-28 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sonequa_Martin-Green_She_Dances-28_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/2b915252b75528408dca52e8fb74a0aac0d3357dc08567d1486d42e3658461a3.webp
+
+    TimothyHutton08TIFF.jpg
+    gdcgraphics at https://www.flickr.com/photos/gdcgraphics/
+    gdcgraphics
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:TimothyHutton08TIFF.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/2b95129a98cdee097d7c601dc18b5852354312b29077156b68f1760aa5a9e94f.png
 
     City locator
@@ -16804,6 +17440,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Ron_Clements_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2baa9add657952a1a2c085d2236b04c698e67742c65d91bbd9d528303f3be880.webp
+
+    Anthony Hopkins Red Sea Festival 2025 Portrait (cropped).jpg
+    Omar David Sandoval Sida
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/2bbb6b523b1e0fa55876c18e3ab70aa959a66a7b4ee13a870891078cf252657d.jpg
 
@@ -16866,6 +17511,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:QTXP_20121019_Destination_Star_Trek_London_MG_2144.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2bf9e17a249ff3efbce7baa52f273d731225d9f5f23300741bb40c4c59c9ce37.webp
+
+    Fibula - anterior view.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Fibula_-_anterior_view.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/2bf9f081fc3599a7fda40548f585f02de14ca56e9f06dbd827d1be37f8f78979.png
 
@@ -16975,6 +17629,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Melanie_Griffith_2016_crop.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/2c5b9b36006bf7162045465d0a2f2c5562cd1a7ac58ef66d234ca60c9f927792.webp
+
+    D'Pharaoh Woon-A-Tai at the 2026 New York Film Festival (1).jpg
+    Amy Hecht
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:D%27Pharaoh_Woon-A-Tai_at_the_2026_New_York_Film_Festival_(1).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/2c620c8df96dffadf04054897df2451038ab07e494faf1b4d07dd1a180821bb7.jpg
 
@@ -17217,6 +17880,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/2d14416173412bc5bc2a8653c6192f72c43844d5d4b9e37846626c13ce32265a.jpg
+
+    Drayton House, south-east front-geograph.org.uk-2484619.jpg
+    John Sutton
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Drayton_House,_south-east_front-geograph.org.uk-2484619.jpg
+    Commons thumbnail as supplied.
+
 ## media/2d17bb1db5b9a489c8ae60db81f13a9c56d93280a423c82ec6d87443e2d38fd8.jpg
 
     Bryan Cranston by Gage Skidmore.jpg
@@ -17452,6 +18124,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Cesareborgia.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/2d93dac9026f634476e192d06f36c99b945af2a1342e6a865adbc641b4f32659.webp
+
+    IanMcEwan EIBF2025 i481.jpg
+    TimDuncan
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:IanMcEwan_EIBF2025_i481.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/2d9f1809c4252834607e084116d5e9f370523aac7edcec505af4d81348886af2.jpg
 
@@ -17895,6 +18576,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot%2C_The_Haystack%2C_1844.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/2ea6c5fd6553318be87869d52775207049c62c39e3322708e80791a830664a2f.webp
+
+    Sean Connery as James Bond at Switzerland 1964 (two thirds crop).jpg
+    Unknown author Unknown author – Comet Photo AG (Zürich)
+    ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_C13-035-006 / CC BY-SA 4.0
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/2eab4e7c6653099ea539965c256e101aa7dde63ed00b43f29ab34172eb3a3a3b.webp
 
     Boötes
@@ -18198,6 +18889,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Krysten_Ritter_-_LA_Times_Festival_of_Books_2025.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/2f52b4c64c52c06a73aa8c7b5597f18f37943a85e4444a1ea576b8c1776959c0.webp
+
+    Christopher Judge at Fan Expo Anaheim 2026.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Christopher_Judge_at_Fan_Expo_Anaheim_2026.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/2f59da2ed6ae718c797043328b1e5acdc3834e46c3d8c5c3689a1815978bcf17.jpg
 
@@ -18690,6 +19390,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris.jpg
     Wikimedia thumbnail as supplied.
 
+## media/30836cec1352f5b12eb9411d0babf9140a7ee7575dfe800140d3366fa36fc36d.webp
+
+    QuizReady study illustration · IKEA
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/30886c95e98503f19554678291fa4c8fcebb4b0402d85e90f0b23d9c3fa0fc1a.webp
 
     Bánh mì thịt nướng.png
@@ -18921,6 +19629,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/314c8033ecf31db5982b146b7bb34c6160564d02dc8ece0f1ebf499e2b1de105.webp
+
+    Indian actor Amitabh Bachchan.jpg
+    File:Amitabh Bacchan and Shrinivas Kulkarni.jpg : Shrinivaskulkarni1388 derivative work: Junior Jumper
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Indian_actor_Amitabh_Bachchan.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/3155eec685e62dd96ec28b6b42f9b80d13a5f7bd56a934462e4ffacbafd1f93c.webp
 
     City flags · Muscat
@@ -19032,6 +19749,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0
     https://commons.wikimedia.org/wiki/File:UmaThurman-byPhilipRomano.jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
+
+## media/31896c91852fa682f05d621403e577914aff95edb9ddf8567000bf1880fb20c5.webp
+
+    Nathan Fillion at San Diego Comic Con 2026-5.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Nathan_Fillion_at_San_Diego_Comic_Con_2026-5.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/318a7387846c4ed9e484f2b9b529c6e315aad2b33ab569680dbb22a5e21bd468.jpg
 
@@ -19397,6 +20123,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ken_Loach_Cannes_2014.jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/326118fd499c51e1628ddb296e93fec60fcca8c32bbf39ce6a624f1d4568c6fc.webp
+
+    Jean-Pierre Cassel 2006.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Jean-Pierre_Cassel_2006.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/3265271f674c0bec22422f541e4b4ee48972aab8e9311c5ea06b7a0d0f1d6bb4.webp
 
     Ratatouille home cooked.jpg
@@ -19668,6 +20403,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Tirana.svg
     Wikimedia thumbnail as supplied.
+
+## media/33492dab6356ef5e62504d7c17da76a05bb7a7123930c1ab2470de6d344e253e.webp
+
+    Nicola Walker at the 2026 Tribeca Festival -12 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Nicola_Walker_at_the_2026_Tribeca_Festival_-12_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/33582b716ed5653fc29cc738930de7c837207753b371a4f478d601b91ced5258.jpg
 
@@ -20133,6 +20877,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:SXSW_2019_2_-_Jordan_Peele_(47282560202)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/344484611ed1cbf02adc1d7abaacaee14edd8f08aa7b407788020fe2a23bc55c.webp
+
+    MareWinningham-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:MareWinningham-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/344a2456ac22a44bd271afcb6b9d0e4c3c9e7b4fd1a6c85cc1b8937f5c2cc902.jpg
 
     Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg
@@ -20187,6 +20940,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Constellation_Eridanus.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/34606bcd293421587f8dd28cb907293cbfed20e5ec9dd40f63adbda39ba0fe91.webp
+
+    Al Pacino - Killing Castro - Q&A - Tribeca 2026 - by @JJxFile-23 (cropped).jpg
+    Jorge Jaramillo
+    Jorge Jaramillo | @JJxFile
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/346279b4b0ff97f964af3e82f0f297943e891d9d9e46d4b7e4d0b47331d184e5.webp
 
@@ -20661,6 +21424,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/357b5c9874d6a00ea033a25b70a078319afabc78fa4330f03bc8d51edbb207a8.webp
+
+    Lauren Graham August 2014.jpg
+    SAMHSA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Lauren_Graham_August_2014.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/35887e81c937d67841eb72df3b6b5136f5e6a087e62cc33a6ef9e45dbd73af67.jpg
 
     Clifftops4-7-07.jpg
@@ -20820,6 +21591,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Lima.svg
     Wikimedia thumbnail as supplied.
 
+## media/35f4029316dbc2e173edda2a1c61e56a25f3c98b257b3f13a33401b0e985f295.webp
+
+    QuizReady study illustration · McDonald’s
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original generated illustration reviewed for wording and answer clues.
+
 ## media/35f93667a8ea81366f7ea2b8c5259cd553319d01e11a131c436b41e08b56a6d8.png
 
     Sweden flag
@@ -20910,6 +21689,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision and regional locator map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/362614e4fadb4bca693bb6a3ceba09fe5694a61873a94aeea789f423be142b44.webp
+
+    Gene Hackman in the White House, 1987.jpg
+    Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989 Collection: White House Photographic Collection, 1/20/1981 - 1/20/1989
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Gene_Hackman_in_the_White_House,_1987.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/362901d262a911966001d06c4be710187cebf6df19664cd06b6ac61d7fe26ed8.webp
 
@@ -21070,6 +21857,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/369edfe2fe931c0a527bf8747b5329700466ea7a276dddbd43747de1c1d64e2f.webp
+
+    Ulna - anterior view.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Ulna_-_anterior_view.png
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/36a61c06a64dece221faa92b70b96b79eb772c9e36209443dd9ee0f0c178f251.webp
 
     小料理バルさくら 特製おにぎり.jpg
@@ -21174,6 +21970,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:American_Barn_Owl_(Tyto_furcata_guatemalae)%2C_Orange_Walk.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/36db76579a404af1bc0e37724801406c706c53cf8b40971590aef43cc49a104d.webp
+
+    Andrew Garfield at the 2026 New York Film Festival-18.jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/36e0e8f4fe402aab3ebf3ef1a6341acd9ee33986362154e4895d7f9bf5eef3cd.jpg
 
@@ -21495,6 +22300,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Butch_Cassidy_with_bowler_hat.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/3791df7f4260dd002559da312359b06c7a787fc6d26df21a90b9ef7739d294f5.webp
+
+    Kit Connor at the 2026 New York Film Festival (1).jpg
+    Amy Hecht
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Kit_Connor_at_the_2026_New_York_Film_Festival_(1).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
+## media/37976d130a245912f39993fc5ddac37d03e708fafd10b718d3b38169caf9c186.webp
+
+    Dire Straits – Making Movies
+    Vertigo Records (UK) / Warner Bros. Records (US) / Mercury Records (Canada)
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Sleeve_of_Making_Movies.svg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/379ab7b8dd9a94de6f44d30bb0a424e7a816fb62a544af1a914c2a246d9e8c13.png
 
     Refraction photo.png
@@ -21519,6 +22342,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
+
+## media/37a691702bcc2dad8ad4ef7da3759e9a6389b25a843706f2a2a53091c84b9e3f.webp
+
+    QuizReady study illustration · Heinz
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/37a7070a8be8b8a956cc7d9f765e6c2b9f87fa789b91edb6243161746ac922e2.jpg
 
@@ -21794,6 +22625,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/383afc66dabc6bfd0e9ccf13314b29bcfd07d38ec3825cf294700c0eb8553c8f.webp
+
+    Barbra Streisand with Francis Collins and Anthony Fauci (27806589237) (cropped).jpg
+    NIH Image Gallery from Bethesda, Maryland, USA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/38408c2d8e35bc6678043a3ade127af3914ca152fe0a5f94fff4c579be097ae1.jpg
 
@@ -22443,6 +23282,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Ceredigion.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/39e889ccaeb505f199140e17bf08dc379d5ab90478d87c9dc1e5f001dec65529.webp
+
+    Teddy Riner Cannes 2016.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
+
 ## media/39f3800d1572ba72d896bc6e03d0202b9fb69add683595803e846f6697767148.webp
 
     Cities from space
@@ -22827,6 +23675,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Shagal_Choumoff.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/3ada34433d6d68698843e09383b5ccbb4140659d9d25fdb6109fbf04cdfae669.webp
+
+    Bruce Willis by Gage Skidmore 3.jpg
+    Gage Skidmore
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/3ae6809c0698c2d80845830d5834f36e5996fa5b20e525638b9a2ef17f858662.webp
 
     Dahl, Michael - Queen Anne - NPG 6187.jpg
@@ -23054,6 +23911,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Ulaanbaatar,_Mongolia.svg
     Wikimedia thumbnail as supplied.
 
+## media/3b5eb0b4c9b9f1ff54e92b0bdd7afa5d8fac38762aea0fdbd2fd2cd39b8b71fd.webp
+
+    David Tennant - Los Angeles Comic Con 2025.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:David_Tennant_-_Los_Angeles_Comic_Con_2025.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/3b60cfd7deeb99fda5634bbd70a631a0f5239821506d21630fa1644d84368cca.jpg
 
     The Queen at the Scottish Parliament - crop.jpg
@@ -23071,6 +23937,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Kim_Bodnia_-_2012_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/3b64ddc5431d9d41d0d92c8bcafda821ab36c6ab8158ccb02fd01178c454a02d.webp
+
+    QuizReady study illustration · Ben & Jerry’s
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/3b6ac55fbd16c46b75290739f5dc4ffaa8df05954cadbc83f443bb66ca6885a9.jpg
 
@@ -23426,6 +24300,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:A_fedora_hat%2C_made_by_Borsalino.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/3c7985c52418ce23cdc50d1bc26dba1c3311c1e03c6bd7a499939c0c115aa212.webp
+
+    C-54 landing at Tempelhof.jpg
+    Henry Ries / USAF
+    Public domain
+    https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/3c8475102be16a5e05ce99f87d0d6eb8e1099fbd6839e4e14610e737e19c2bf4.jpg
 
     Richard Kind Jay Kelly-67 (cropped).jpg
@@ -23488,6 +24370,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Sidecar-cocktail.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3cbef977aa9384338c48dfd4454fba236aa80b486ec1f259ea4a0c6b673c767a.webp
+
+    Arnas Fedaravicius 2025.jpg
+    Unknown author Unknown author
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Arnas_Fedaravicius_2025.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/3cc0d877bbd2479a98929addb6eb05a8f7dcaa41f2c6b9a0aca456fc9e1ddcda.jpg
 
@@ -23806,6 +24697,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/3d7533880eef7b2611022a035d3020b7b7063860d0634a130e164be87ad3e1e7.webp
+
+    QuizReady study illustration · YouTube
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/3d7593234078a747869a164717350fc2cc239869251a9e8952068f74250d2c3b.jpg
 
     Paul Wesley by Gage Skidmore 5.jpg
@@ -23980,6 +24879,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/3df9f7630ea1ff66de0927dc2c90aac630c3b81cd3e63dda30433572034be32f.webp
+
+    Woody Allen Cannes 2016.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2016.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/3dfa9b1e20010c1c8514c7dcd4848cd4023bbce440595c0aeebb25437906e472.jpg
 
@@ -24831,6 +25739,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Yugoslavia_(1946-1992).svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/402ffe1c14dcab6af174249946284b4069f2d32969e4beecbe011875cf9f1485.webp
+
+    QuizReady study illustration · Bullitt
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/40320ff508024ca19106144f892d3b9c906d5fbf1d7127822c5688ebe76adb72.jpg
 
     Leda and the Swan 1505-1510.jpg
@@ -24934,6 +25850,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:GeminiCC.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/4063040a8d0a5ac7c8687ba9a40727ddac3386ec825a7848bab221536b382ce6.webp
+
+    QuizReady study illustration · Nintendo
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/407528f74d2503ca9e14fe71471fab60d7bfac853c1987d1ff39d1c42077e461.webp
 
     20292-water spout (33100811810).jpg
@@ -24960,6 +25884,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Anna_Konkle,_2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/408accf479b8372ab473d407de2bb220fd6a812964b58be4c0a690f9e796a01c.webp
+
+    Simon Pegg Taxi Driver Tribeca Festival 2026-16 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Simon_Pegg_Taxi_Driver_Tribeca_Festival_2026-16_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/40950fb0793b83939e7a6b749334032fdfcb4211f33aca5fe11a14a361ffba86.jpg
 
@@ -25098,6 +26031,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Alfred%2C_Lord_Tennyson_by_Elliott_%26_Fry_-_Original.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/4105028fd1ed55cca6888597abf89cd4fdd37157334cb20b11709fb1bd9bc0be.jpg
+
+    Jon Voight 2024 (2).jpg
+    Mass Communication Specialist 2nd Class Jonathan Estrada-Eguizabal
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jon_Voight_2024_(2).jpg
+    Resized and recompressed.
 
 ## media/4106477d7645ae32d67ca2764339fd8076209d0dee8f155d8a4dac4f5b3a4928.webp
 
@@ -25397,6 +26338,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/41ab28abc4161704c9b2d69ca518336effd54b77251db619307455aff62192a4.webp
+
+    RobertDowneyJr-byPhilipRomano7 (cropped).jpg
+    PhilipRomano
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/41ae850b8c9941a3a2972d446e3aa2f3695f5eb4496497247776e367c33dcf6d.jpg
 
@@ -26370,6 +27320,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/44953d6bfd0697cd9e6db226d5defadae73f6ac576314a92d83a43e9a8427062.webp
+
+    Joe Lo Truglio The State-16 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Joe_Lo_Truglio_The_State-16_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/449d261fd41687467a2497bfa48f976f29219c20c3a717668f6306eaa44cc29f.webp
 
     Roger Federer 2015 (cropped).jpg
@@ -26420,6 +27379,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg
     Commons preview, unchanged. For identification only.
+
+## media/44bb01b1da98ca9e033cf4be93eadbf6d381aa774f6b4d04ee9097f7bfdc166a.jpg
+
+    Ha Long Bay in 2019.jpg
+    Taewangkorea
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg
+    Commons thumbnail as supplied.
 
 ## media/44c21c61f4d5bb1e26ee38cf1f23ef7ea39190864448790342cb5d37162cf5cc.jpg
 
@@ -27076,6 +28044,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/46918f6b5a918ad74a530b3d58e4472e1337141c42d1dc2445bb5d671d1ff9df.webp
+
+    QuizReady study illustration · Only Fools and Horses
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/469236a92efdda4cdc5304e8cdacc367c05f561ede55f061934986c866969523.webp
 
     QuizReady study diagram
@@ -27228,6 +28204,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Iggy_Pop_door_Dirk_Annemans_2025_03_(cropped).png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/46e604262c1fa8b573e54ff78879b06635f3c14ffa433fd080dbf8917de868ed.webp
+
+    Jack Alcott at 53rd Saturn Awards 2026.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Jack_Alcott_at_53rd_Saturn_Awards_2026.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/46ec34d606e0fb2ae7a9884f2f35202eeffde6374a7a9ecd68c0891cfbd6de74.jpg
 
@@ -27652,6 +28637,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/48054a59ca53dd3dedebdafc98de9e8769f55447cc6d9f0fa24dd7a310d16c8d.webp
+
+    Earls Court Police Box.jpg
+    User:Canley
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Earls_Court_Police_Box.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/480d08216700de8dd87956e5528d81cd9239980b1e37d1c22d7242662d9bbed5.webp
 
@@ -28082,6 +29075,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Thailand_Away_shirt_2014.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
 
+## media/48e2bdcd089840465efd759aa456885e1541755e45fbbcef60a08a21add8a731.jpg
+
+    2121 Avenue of the Stars (Fox Plaza), Sept. 2024.jpg
+    Alexis Doine
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:2121_Avenue_of_the_Stars_(Fox_Plaza),_Sept._2024.jpg
+    Commons thumbnail as supplied.
+
 ## media/48e9c85c431bdd99170a0341f3e55b2c6ba2301d2ef4c9f2d20e40e2e4d6b41d.png
 
     RP1357 p64 Salyut 1.svg
@@ -28239,6 +29241,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Will_Friedle_(54794209654).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/49415c7f7ff995368530a84ba8ed3a01a71e4ed03b5113af2efcef4a9afbc6f6.webp
+
+    HoltMcCallany-byPhilipRomano.jpg
+    PhilipRomano
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:HoltMcCallany-byPhilipRomano.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/49434f7606ad30d53ac663dc5d3f5357ba54e08645ef8a8c27aee8c5910be759.jpg
 
@@ -28514,6 +29525,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/4a204a0de185e34f70c78e257805b61b5570a3a51a06185cc206e371fec85781.webp
+
+    Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg
+    U.S. Department of State from United States
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/4a33b18056c31d2baf66a0b1d2ff765d98753e680a02485d06760e786c5f3fc0.webp
 
@@ -28806,6 +29825,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Shailene_Woodley_at_82nd_Venice_International_Film_Festival-2_(cropped2).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/4ac076d4d5a5c1bae6174ae1401ca92da86bc87da86fe1c932a19830db85269b.webp
+
+    The Kiss - Gustav Klimt - Google Cultural Institute.jpg
+    Gustav Klimt
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
+
 ## media/4ac57e598065afcf2a8ea40f72f3b7dc32d696a81f9e72469a3c69de4e335848.jpg
 
     James Tupper - DSC 0091 (cropped).jpg
@@ -28823,6 +29850,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Nas_(52380600682)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/4aca3fee5f2b5e0b6f1552b750921019e46f0c90cb7f4438a310b570639edb73.webp
+
+    Charli XCX – Brat
+    Atlantic Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Charli_XCX_-_Brat_(album_cover).png
+    Archived question version with identifying text concealed.
 
 ## media/4ad2dfb21f98d3a26801be982d485e43c723aede71cabedbaee4fb9dc0e40ec3.png
 
@@ -29138,6 +30174,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Cover,_Bleak_House_(1852-3).png
     Converted to WebP.
+
+## media/4bd5373c8bae191c899213e5d2be138e01ed2d8298782901643f5bd663d3d32d.webp
+
+    Damon Albarn at the 2026 New York Film Festival-67 (portrait crop).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Damon_Albarn_at_the_2026_New_York_Film_Festival-67_(portrait_crop).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/4bd9e7395d4483a1bba30167f6ccfbe14ef99944778f66345391e031e7376dc6.webp
 
@@ -30451,6 +31496,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ian_Holm.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/4f4841c7976988dd673e19602e640f44f6894ae106548d1df515e207c606eb72.webp
+
+    Ray Romano 2014.jpg
+    SAMHSA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Ray_Romano_2014.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/4f4a1d9078667ad3762110fb8a5a785e3ac32d4ce18362148510a5d7a4e7b21a.jpg
 
     Kidney anatomy model.jpg
@@ -30469,6 +31522,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:CirrusField-color.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/4f4e55c70bf652e8cbabf644d87a38cf976d1ae4331271ffae9595e65709c1a6.webp
+
+    Paul Cézanne, French - The Large Bathers - Google Art Project.jpg
+    Paul Cézanne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_French_-_The_Large_Bathers_-_Google_Art_Project.jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
 
 ## media/4f510e7361fab78f56a3d31911e8f383ad7c07b3573d3e05a40eded882e1d0c7.jpg
 
@@ -30532,6 +31593,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
+
+## media/4f75256db19c59f41ee046cf1c5e27f9e2e61e7ca91ad85ac595cfc9c3c7403a.webp
+
+    QuizReady study illustration · Compound interest
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
 
 ## media/4f7d962577e06ebe99f82843d29ba58e82d04621fd79d76e5abeb9a6100e001b.jpg
 
@@ -30735,6 +31804,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/5040b6f06ac480f73b022dc88b319a095613078cb730f016dfa84fc2a5df3f17.webp
+
+    QuizReady study illustration · Shell
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/504e84e391c588850c2c995d3ff2429c5eb44b6f62feddbed3d0a41a511bb49b.webp
 
     FelicityHuffmanHWoFMar2012.jpg
@@ -30760,6 +31837,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/5056e5a863ea385bdff1a7ed0236f3e773e4ee2708d9e355cf41bb61e9614663.webp
+
+    Sean Connery as James Bond at Switzerland 1964 (two thirds crop).jpg
+    Unknown author Unknown author – Comet Photo AG (Zürich)
+    ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_C13-035-006 / CC BY-SA 4.0
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/5057ee1aaae4bda7230c5773d0289e86a21e23a5ae735cf56efec6f6b49a36f6.jpg
 
@@ -30857,6 +31944,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:BridgetEverett2023.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5096b7445397bbefeaf49d5151ff22d917025e466e94d562a0dd429738674d7e.webp
+
+    QuizReady study illustration · Subway
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/509a7c48d78f7ed8f3fbb7af850ed276eb9c6964e6aafb612a0cd51564a0d804.png
 
@@ -31334,6 +32429,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/521013bc7d8bda62f898e44cde5bf4e41b81981dc27b23786d4a3bef4aab7bce.webp
+
+    Daniel Day-Lewis Anemone-15 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Daniel_Day-Lewis_Anemone-15_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/521488fe7a73b4e3295f1b2a27426c1b2ad4e259d1bf8e758283991e9b60de8e.png
 
     Sri Lanka flag
@@ -31538,6 +32642,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5285fce6ddc00a90e6574a816acaaaad75ffe8649eb3575e1af2a1ed47f4ec33.webp
+
+    QuizReady study illustration · Milka
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/528a39c413ca70eca6744a770a1f1f5b781064ee3573ad33c91950988f7916eb.jpg
 
     Anton Chekhov 1889.jpg
@@ -31572,6 +32684,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/52afefeadca1cebe7e2ce568df6bc77a6c358bf2aa85cee0011d582f4a03349e.jpg
+
+    Delorean DMC-12 side.jpg
+    Kevin Abato , www.grenexmedia.com
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg
+    Commons thumbnail as supplied.
 
 ## media/52b15c3c9cb5d6ded1d4d1d671fa9b6d78cfd446a3d3250e9b6ab3b5432ea55e.png
 
@@ -31633,6 +32754,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Beth_Riesgraf.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/52ceef8eba7778b871edba9115140e48125550b8d7ffbe92599b1b76875fe55a.webp
+
+    Attlee, Truman and Stalin at Potsdam.jpg
+    Unknown official photographer
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Attlee,_Truman_and_Stalin_at_Potsdam.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/52d561a0172c43ff98fb6ea654876fd7dd930eb1165666fdac504361799a9534.png
 
@@ -31861,6 +32990,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gabriel_Byrne_2010.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/534d9e689dae80017fed362e593e68d9d6d0b96e032439f10a6b898bc2e930b8.webp
+
+    Charlie Vickers at San Diego Comic Con 2026-1.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Charlie_Vickers_at_San_Diego_Comic_Con_2026-1.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/534f5e1c42d4f9f1ccdf7d6f558d75a7eb420cc9d8fb065f479a113757318f2b.jpg
 
     Julia Margaret Cameron MET DP114480 - Restoration.jpg
@@ -31921,6 +33059,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/5374e964a6c61e5a87cbc815fa37208df75832d4168e76f8c3ba5511e22b0768.webp
+
+    Andrew Garfield at the 2026 New York Film Festival-18.jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/53797c97528c3b7f83c0ae3a162885c298227102a8b62d565893d430a3ddf614.webp
 
@@ -32167,6 +33314,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
 
+## media/5407a5468028867666f7729335fa54555c59db83df9e53233d17427915e19365.jpg
+
+    Marin Civic Center.jpg
+    Fizbin at en.wikipedia
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Marin_Civic_Center.jpg
+    Commons thumbnail as supplied.
+
 ## media/54087d0fe648d3c8223d7dd0616bc9163524bb37f3a6c96cd500b3b50272f954.webp
 
     Richard Dreyfuss (53303254573).jpg
@@ -32342,6 +33497,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg
     Wikimedia thumbnail as supplied.
+
+## media/5487ebe044c6b14b24e83bd71b7ab74f13503e01e20b442529b0413df05e0c8c.webp
+
+    Michaela Coel at the 2025 Toronto International Film Festival (cropped).jpg
+    Desmond Herzfelder
+    Desmond Herzfelder / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Michaela_Coel_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/548bee71eb95b2d09311dd977257a9318f8a4552c5fc1140fb733431bb803dae.png
 
@@ -32622,6 +33787,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Historic_Handshake_-_GPN-2000-001052.jpg
     Commons preview, unchanged.
+
+## media/553195e3e7d000e67f580eea71effab447e2c9af7d736990f27a241c0f59eee2.webp
+
+    View of Oval Office in 2017.jpg
+    White House
+    Public domain
+    https://commons.wikimedia.org/wiki/File:View_of_Oval_Office_in_2017.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/5537018cdb04cf2204c194fbbd9b639a817088e4d10d5cd9f26ef6c80c6c23a1.png
 
@@ -33161,6 +34334,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/56a100c9a29dff3bd588b3715734ff5c3f6a1aa69e216856c797a91086539473.webp
+
+    Beyoncé – Beyoncé
+    Parkwood Entertainment / Columbia Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Beyonc%C3%A9.svg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/56aa3919a24afcc2d46763e0e849bd94dbbbaafc3123801c96c78fde746bd01f.jpg
 
     Vineyards in Burgundy France.jpg
@@ -33571,6 +34753,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Janelle_James_at_Televerse_2026.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/57d6decbed250be84cc244b4bf4f616d0017423bb3cad8394ec26267df62c803.webp
+
+    Alexis Denisof at San Diego Comic Con 2026.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Alexis_Denisof_at_San_Diego_Comic_Con_2026.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/57de595c41ff4a487c48dbc7b597dc6ca63d3ce00321e01c74d36ecf55c69f1e.jpg
 
     North British Dundee cake.JPG
@@ -33631,6 +34822,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Candace_Cameron_Bure_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/57fb0f4c04e04689e4d3423c0d59b03cb08e2e9be409791422dd48143412219b.webp
+
+    Mikey Madison at the 2024 New York Film Festival 2 (cropped 4).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Mikey_Madison_at_the_2024_New_York_Film_Festival_2_(cropped_4).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/58061b1b4e2dca865dfd83ef951b0bc3306895dab5d3884d2845fe730528fbe1.webp
 
@@ -33728,6 +34928,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/584119873faf4f6c9cee37831a277ee8472974ab54fc8f41452f00fa399ba39f.webp
+
+    Tombolo Paximadhi Eboea.jpg
+    No machine-readable author provided. Tbc assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Tombolo_Paximadhi_Eboea.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/58445aa505acecf80c75fe41ccff81f0341476903ece90fe0f8a14ee2f81c03c.webp
 
@@ -34660,6 +35869,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_(IMF)_(53844898894).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5aa9057ba49bc4c3de07e7eb207a7ee9ef40048957b4090f81671d17d7997c28.webp
+
+    Lorde – Pure Heroine
+    Universal Music Group / Lava Records / Republic Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Lorde_Pure_Heroine.png
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/5aaa066e1c780635f9a6ddac1acc89d78dd656fa79f1ba8bf34cf58f269b71d1.jpg
 
     Dunrobin Castle -Sutherland -Scotland-26May2008 (2).jpg
@@ -34744,6 +35962,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://iupac.org/what-we-do/periodic-table-of-elements/
     Original layout using standard element order.
 
+## media/5b04bfbebbd4463598792a459bd75a098deaecc881345701d37e3e8b2e019d7a.webp
+
+    Franz Ferdinand – Franz Ferdinand
+    Domino Recording Company
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Franz_Ferdinand_(2004)_cover.svg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/5b0a5199ae1c9e47119e07818ed0fefeacbcb016626af178702d759e16d23756.webp
 
     Kirkjufell in Iceland.jpg
@@ -34770,6 +35997,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Idolomantis_diabolica_-_0063.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/5b1400fdf5da0faa0e4cdc12f01d07fab1d025e6d9023372f8160cfc22490cd4.webp
+
+    Seamus Dever Dragon Con September 6 2026 0839.JPG
+    John Manard
+    John Manard / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Seamus_Dever_Dragon_Con_September_6_2026_0839.JPG
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/5b179a00920cd3e7bbc36e71430ae9ffe718116f79bdbc985b3e81a86e012b69.jpg
 
@@ -34917,6 +36154,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5/
     https://commons.wikimedia.org/wiki/File:WWI_-_Battle_of_Caporetto_-_Italian_102-35_anti-air_cannons_mounted_on_SPA_9000C_trucks.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5b81b6dac78cba0966b46365d538f138e933425f4d8a02fed4f030e2859314f2.webp
+
+    Bruce Willis by Gage Skidmore 3.jpg
+    Gage Skidmore
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/5b87839c7596b33d0170308b2ce8fc477c5bb1f743c936646240bc8d70e919a3.webp
 
@@ -35245,6 +36491,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Croft_and_Perry.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5c229b4186b0a657e8868df606a7ac1d33d1573c1d22b56d84f8c56b65ba68e0.webp
+
+    Cole Sprouse Tribeca 2026 4.jpg
+    Casey "Poppins" Nedelka
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Cole_Sprouse_Tribeca_2026_4.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/5c2ec5d08eb87607372a5b3ff1b026f6c5d3e4b7edc17c15bd5890241f45ec39.webp
 
     Birthplace locator
@@ -35496,6 +36751,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ridley_Scott_At_BFI_-_BFI_Southbank_-_Saturday_4th_October_2025_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5ce4893d76c2c6e20b293f13937683628cc5c287bb0d8e87a4bff65a2ecc7d91.webp
+
+    Jannik Sinner 2025 US Open.jpg
+    The White House
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
+
 ## media/5ce556eef0b06029c14773270f94c974739a34c8cd0f12c979c4bad12358d8f4.webp
 
     Birthplaces and final resting places
@@ -35722,6 +36985,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ben_Feldman_July_13%2C_2014_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/5d57d6220ae05fdf8d4224e135f8a7d819cdf3c2df68870e4dcf303256687b7a.webp
+
+    Kon-Tiki raft, side view.jpg
+    Wikipek
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Kon-Tiki_raft,_side_view.jpg
+    Resized for drill use and encoded as JPEG. Resized to 800 × 600 pixels and encoded as WebP.
+
 ## media/5d599893de8ae1cf4e0a20805712e984dfda18ce62cb924653f1d8504c58f788.webp
 
     Regional flags · Bermuda
@@ -35847,6 +37119,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/5db976e4404254b1f1c385d9e9be47a26675b74d3db46ed4c321339ba0b79881.webp
+
+    QuizReady study illustration · The Spy Who Loved Me
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/5dba682886daae8ebeae9e240061cf8b9c0d31ffe57c9abafe66575a47459776.webp
 
@@ -36044,6 +37324,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Drapeau_Rennes.svg
     Wikimedia thumbnail as supplied.
+
+## media/5e2d3e2013712749e97174291d99431d9e6c09d0155c4ea8cf59ee4c6f6e2fd0.webp
+
+    Lilian Thuram - Février 2013.jpg
+    English : This photo has been taken by Matthieu Riegler ( User:Kyro ) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture. Example : © Matthieu Riegler , CC-BY Français : Cette photo a été prise par Matthieu Riegler ( User:Kyro ) et placée sous les licences ci-dessous. Vous êtes libre de la réutiliser, pour n'importe quelle utilisation, tant que vous me citez en tant qu'auteur, Wikimedia Commons en tant que site et suivez les instructions des licences. Pourriez-vous avoir l'amabilité de me laisser un message sur cette page pour m'informer de votre utilisation de cette image. Exemple : © Matthieu Riegler , CC-BY This file is licensed under the Creative Commons Attribution 3.0 Unported license. Attribution: Matthieu Riegler, CC-by You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. https://creativecommons.org/licenses/by/3.0 CC BY 3.0 Creative Commons Attribution 3.0 true true Vous souhaitez faire apparaitre cette photo sans crédit ? Contactez moi ! If you want to use the photo without credit, please contact me .
+    Matthieu Riegler, CC-by
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Lilian_Thuram_-_F%C3%A9vrier_2013.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/5e404f6efb61219a65d1836c40add4e81accbd896ef0a1a3bfd959ba7817674a.webp
 
@@ -36579,6 +37869,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:The_Stone_Roses_Fuji_Rock_Festival_2012_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies.
+
+## media/5f8290c262b7d4e8b5a51aa918e73c602f14b94c96cc46631baa07bd653a2240.webp
+
+    Paul Simon – Graceland
+    Warner Records
+    Langmuir Collection, Peabody Museum of Salem
+    Historical illustration and plain type
+    https://commons.wikimedia.org/wiki/File:Graceland_cover_-_Paul_Simon.jpg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
 
 ## media/5f86593dcc94ec093a5cbd19bbe44e25e7014272c2b03851ad7d650fdf186148.webp
 
@@ -37565,6 +38864,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/62064cb15c9fb8d5f9af581c19721eb7dc6cd85003a1b0bf5371f9f713581dff.webp
+
+    Oksana Chusovitina Portrait.jpg
+    Unknown author Unknown author
+    Olympic.uz
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Oksana_Chusovitina_Portrait.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
+
 ## media/6207421799e3c7eb4515d573a136b6cd72914fc3ac1d0b9b9b9da9c74fe66821.webp
 
     MS Dhoni (Prabhav '23 - RiGI 2023).jpg
@@ -37969,6 +39278,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Gough_Kaart_(hoge_resolutie).jpg
     Wikimedia thumbnail as supplied.
 
+## media/631a2b39e270b42cece225cd35ec32d048504cc50fb56432853f43b4a2ec829e.webp
+
+    QuizReady study illustration · Cadbury Dairy Milk
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/631bd863697a7225738aab4cdce5348449f932db34c5039703003449cb53c23b.jpg
 
     Chris Cooper 2019.jpg
@@ -38049,6 +39366,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Loire-Atlantique.svg
     Wikimedia thumbnail as supplied.
+
+## media/63736bb3c9d4ded70c86a050a0c64eb3c5339aadc4027a5e72d3b7b849ec91ac.webp
+
+    Jean Reno Cannes 2016.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Jean_Reno_Cannes_2016.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/6373d3d2d4e0ff15b5a404eaab14548c3532aecb2529d0d3c5e14100a67c6231.jpg
 
@@ -38373,6 +39699,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Amandla_Stenberg_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/64282954d194a79726b524bfa5a58196b4af872fe24354bf38b80303e0eb676f.webp
+
+    Norman Reedus at 53rd Saturn Awards 2026-02.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Norman_Reedus_at_53rd_Saturn_Awards_2026-02.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/64332c6beae2d237bceaab5965e30314b9cd2321be0f56662ccdb931276fafee.jpg
 
     JohnSlattery-byPhilipRomano.jpg
@@ -38643,6 +39978,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/64e3e32b76618afa972834b3d2d3a5bc4ed66ca432efac727764b5cd96df0d82.webp
+
+    QuizReady study illustration · John Deere
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/64ea6834dcbf29e3d00c0e07c6850c03623e505e736c1a32f4cb999be03a602c.webp
 
     Adam Gilchrist of Australia (cropped).jpg
@@ -38869,6 +40212,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Melissa_McBride_40th_Saturn_Awards_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/65a4b9d16639581063f1402b769febdc8d9ca690e2ca31259611d152b2109c2e.jpg
+
+    Wind vane 05643.jpg
+    Nevit Dilmen
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Wind_vane_05643.jpg
+    Commons thumbnail as supplied.
 
 ## media/65b37d8a6009610144d6363bda7a4535150924fa2c5c9057864313846422fbd0.webp
 
@@ -39101,6 +40453,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Tracy_Chapman_3.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/666b905eaa9687fa9707118f91b8e7e5c00047d98ce8d7a61c4ebec1988ae31a.webp
+
+    NATOTreatyCopyAuthenticationPage.jpg
+    Photo by Daniel Bright
+    Public domain
+    https://commons.wikimedia.org/wiki/File:NATOTreatyCopyAuthenticationPage.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/666e2adefed41e204b2e1c2ed1feb1924bef969ef6b9b9e78865b07639780745.png
 
@@ -39621,6 +40981,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/67c065bea584e0fc1d4b063a64838fd8d00080d7ac8d58659cfedaa0a96c4751.webp
+
+    Gene Hackman in the White House, 1987.jpg
+    Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989 Collection: White House Photographic Collection, 1/20/1981 - 1/20/1989
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Gene_Hackman_in_the_White_House,_1987.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/67c2621f0a0db5fa6f8c77586907cf642fdc973812e5464fbe2911181f75adee.jpg
 
     Parvati Shallow.jpg
@@ -39860,6 +41228,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Twickenham_Stadium_aerial_view_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/683ca98c236c694eb67b1595c3f405de9db8c6f0f1383c72792b23ae16b6185d.webp
+
+    QuizReady study illustration · Australia
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.rba.gov.au/publications/bulletin/2016/sep/1.html
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
+
 ## media/6847390b688356d339af7092ce05665e6e47a0bc5570087642907aedb8f9bd66.jpg
 
     MJK31286 Ewen Bremner (T2 Trainspotting, Berlinale 2017).jpg
@@ -39974,6 +41350,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
 
+## media/68783685f68dde0d804f687f44708390ec0a8ccac4fca7ead89bb040033158d3.webp
+
+    2022-08-21 Olympiapark München by Sandro Halank–025.jpg
+    Sandro Halank, Wikimedia Commons
+    Sandro Halank, Wikimedia Commons, CC BY-SA 4.0
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:2022-08-21_Olympiapark_M%C3%BCnchen_by_Sandro_Halank%E2%80%93025.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
+
 ## media/6879e01ba0aed37562b7e41ccd165a23d0e430a97fe300b48faf429ec3991be0.webp
 
     QuizReady study diagram
@@ -40011,6 +41397,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/dorado-ann/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/68859445b6fbd6ff847022cbc60f8fd32f53b9df318734300056b26e7a853eba.webp
+
+    SarahSnook-byPhilipRomano3 (cropped).jpg
+    PhilipRomanoPhoto
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:SarahSnook-byPhilipRomano3_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
+## media/68865fc646c4bbcc88fc7fc16f4c151c894b77a3c62d8c221aadae8423c06c81.webp
+
+    La Montagne Sainte-Victoire vue de la carrière Bibémus, par Paul Cézanne.jpg
+    Paul Cézanne
+    Public domain
+    https://commons.wikimedia.org/wiki/File:La_Montagne_Sainte-Victoire_vue_de_la_carri%C3%A8re_Bib%C3%A9mus,_par_Paul_C%C3%A9zanne.jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
+
 ## media/688a655d410d2303a3bb180c952d35eb971435b29e5b8a67bda439bb99f8520f.webp
 
     Cities from space
@@ -40029,6 +41432,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://noirlab.edu/public/images/volans/
     Resized and re-encoded for study, CC BY 4.0.
+
+## media/6893a43d6b932f10772ee2aef1cc0a96450a0d7f4e3f31b7be35d3c8af9e51ef.webp
+
+    Rebecca Ferguson A House of Dynamite-67 (cropped2).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Rebecca_Ferguson_A_House_of_Dynamite-67_(cropped2).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/689e8cc6ec01eadf6bfb0acd18265141db96304adb1bd7b030d26aa0a8b34942.jpg
 
@@ -40111,6 +41523,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/68b19d21d3fcb3de98b7aba813577a99b828083286bb712139acfd8d36c9cafa.webp
+
+    QuizReady study illustration · UPS
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/68b37608e19c1abd5e424add5ed533394b6b5e61073cedb3e0e9f0702be1aac6.png
 
@@ -40286,6 +41706,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bandera_de_San_Jos%C3%A9_(Costa_Rica).svg
     Wikimedia thumbnail as supplied.
 
+## media/692144a39ff11ebc7f00e104d1b1dbbb1bf742edafa8edc2a9e3955528ae267b.webp
+
+    Tom Cruise at 53rd Saturn Awards 2026-01.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/694db1d9aeac1b992f030e8283b750971d5139c621aec4d63419e49b013b4fdd.webp
+
+    Brad Pitt-69858.jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/694ea4ab3022db09bb6562e75e71434581005a831f04931ff114a39551d579e5.jpg
 
     Colosse de Rhodes (Barclay).jpg
@@ -40302,6 +41740,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Margaret_Atwood_(3x4_cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/695206c92a5ae96207db0f254fb8a6a1a2e3b9c6dd4997a78cc74d01ff3c1bed.webp
+
+    Sahara real color.jpg
+    Project Apollo Archive
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Sahara_real_color.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/6955c794d745ea340a6df7237ba01b6c24f11b08b4e1ad22dfd41a6fee2c6dbf.jpg
 
@@ -40337,6 +41783,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Mayotte_(unofficial).svg
     Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
+## media/697382d93d4799183524c23346b69404dee6bc54deb819c2c995288754e6e9ad.webp
+
+    QuizReady study illustration · Kodak
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/697f274c7d4a7361113e7212639b1e10dfd3e8581bb1075aa843a6b01f5cca1f.webp
 
@@ -40515,6 +41969,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg
     Commons preview, unchanged.
+
+## media/6a21dd563380536d567860ce007f21cc51823b7f276e435271a13785fd0ace19.webp
+
+    Donald Glover TIFF 2015.jpg
+    Bill Ingalls
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Donald_Glover_TIFF_2015.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/6a249ed8c39313e015a895f0363bc8d9420853e6dd07db05c830599d498a5aee.webp
 
@@ -41145,6 +42607,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:SWonderBSTHyde060719-72_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/6c03389eab118f5328a3c182abd9cb4720091e28c2226a0ce251eff13372e519.jpg
+
+    CN Tower - Toronto.jpg
+    Ryan Hodnett
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:CN_Tower_-_Toronto.jpg
+    Commons thumbnail as supplied.
+
 ## media/6c0d72fb85c77e0d95d57a57ac43560249956f8e2e01a92ccfadb763bc80da7f.jpg
 
     Bill Haley (1974).jpg
@@ -41222,6 +42693,24 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     None
+
+## media/6c5ca3b03cd5f7520d54752fb302a9060d7e994f07a4622a64c938e1bc335595.jpg
+
+    Aurelia aurita (Cnidaria) Luc Viatour.jpg
+    Luc Viatour
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg
+    Commons thumbnail as supplied.
+
+## media/6c5d7a4dede938e8d9ef85b93a279a77048855469421d9813cd29c516772d711.webp
+
+    Griffin Dunne Jay Kelly-69 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Griffin_Dunne_Jay_Kelly-69_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/6c5f9164b1920ea11eebe94010dcd7e2e5679b8a1fef5009bd632f2cc5dc3dec.webp
 
@@ -41376,6 +42865,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:River_Shannon_from_Drumsna_bridge.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/6cbded1aaa89077c08d1efb57ee12c34372ddc6de3563d875ad5b8266323892d.webp
+
+    SXSW-2024-alih-OB7A0752-Office Space Ron Livingston crop.jpg
+    Fuzheado
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:SXSW-2024-alih-OB7A0752-Office_Space_Ron_Livingston_crop.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/6ccb6c29f0013e7c4e57a09530e6d9fda8d08b9738606523c964c72200dd1bcf.jpg
 
     Skylab and Earth Limb - GPN-2000-001055.jpg
@@ -41487,6 +42985,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain data
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_1_states_provinces.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/6d14faeca9e39d6b8f2d3c79548f8b563d8d53508195f0463c441b9ce417d1bd.webp
+
+    Richard Gere-69101.jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Richard_Gere-69101.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/6d16d43cc1273ec5074166823b314423e105044a3f7f5078aacc928044c578c6.webp
 
@@ -41919,6 +43426,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Ben_Mendelsohn_by_Gage_Skidmore.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6e146e28a4dcc0f12abae5d181f707c43fa528b22034da4bab4ee6b57741845a.webp
+
+    TinaFey-byPhilipRomano2.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:TinaFey-byPhilipRomano2.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/6e1a9660950eb73746ddea4f24118676f1e5e05f278fe23eed807836ed934deb.jpg
 
@@ -42724,6 +44240,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ray_Liotta_Deauville_2014_3.jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/70a46eac3b1b6febe9549146e95297a79d808a1ce5b9c752010bb7ebe5514874.webp
+
+    MarkStrong-byPhilipRomano.jpg
+    PhilipRomano
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:MarkStrong-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/70a6adc1aedeec1a738d345555abbb3e88aaffe39d3ec944315f712b3e29165a.png
 
     City locator
@@ -43026,6 +44551,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Johor_Bahru.svg
     Wikimedia thumbnail as supplied.
+
+## media/7138984c8464bcaa10948bc2e75e87bee0bc426986d6e7846d2f534cd3580c65.webp
+
+    KevinPollakMar08.jpg
+    Amy Puzia at https://www.flickr.com/photos/39736502@N04/
+    Amy Puzia
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:KevinPollakMar08.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/7139de14e3175f8c1ec5ec3bfecd5f0de469595eaa3dded6fa1df0443d73a263.jpg
 
@@ -43396,6 +44931,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:MKr386809_Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu_(Amores_Perros,_Cannes_2025).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/72163e070d84e92a667546b1209c22a85d3fe3deb3e75234d5eb037d4c1491bd.webp
+
+    Jack Nicholson 2002.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/7217636525f2928e4da3c6db9936bea4ac6e731436ffad5df757b5f681a7da79.jpg
 
     Iran men's national kabaddi team 13970602000432636707284535394012 98208.jpg
@@ -43631,6 +45175,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
 
+## media/72d78ab37ad809d5e31ba4dc44299ff4b2cef52bac8d2491c94fbae5c3e30163.webp
+
+    Danny Aiello.jpg
+    Danny_Aiello_&_Teddy_Atlas.jpg : Mike L Photo's derivative work: Materialscientist ( talk )
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Danny_Aiello.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/72d8ba3d5d97320aaa40267d0b15e218df1e0bfad2e87b9566cf7e98d38e43f1.webp
 
     QuizReady study diagram
@@ -43814,6 +45367,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/737ba323e7e7971acda156117a2fa868c23cb896bcf062c1bd94af2ebb7c6005.webp
+
+    ChuckYeager.jpg
+    United States Air Force
+    Public domain
+    https://commons.wikimedia.org/wiki/File:ChuckYeager.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/737e8f3925385722f943663a9767a615066601de95878344b9317e4a98012ca9.webp
 
@@ -44670,6 +46231,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/76022ea1976281ff21def04f2afbe615b9f686d03e1c8ad4801f6cee431dfd42.webp
+
+    Tamsin Greig 2010.jpg
+    Episodes_cast_TCA_2010.jpg : Thomas Atilla Lewis at https://www.flickr.com/people/51761894@N00 derivative work: Electroguv ( talk )
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Tamsin_Greig_2010.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/76049dbfeb2b59b2e80e4969d86807b5a080e23943c0571e9c83566ddf6323d5.jpg
 
     Leo Tolstoy 1908 Portrait (3x4 cropped).jpg
@@ -44878,6 +46448,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/767f850f1e733af7b3507da006845dda1626194562a25e0abb052b80bba89b6f.webp
+
+    NileRodgers-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:NileRodgers-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/7685298307dda2874852c951d54d9031996d40a5fb099574a572b3ba5b166413.png
 
     QuizReady study diagram
@@ -44914,6 +46493,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/768cb1d3ec93627c2b8e8c1aafee035b709f92b31457c41ace2cf3c836d5e7ed.webp
+
+    Transosonde.png
+    United States Navy
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Transosonde.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/7699484ae3598e8ad2f40e0f441dfd3c0bfbc2ed3d54f3ae628b312159913dc0.webp
 
@@ -45158,6 +46745,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Filmmaker_Barry_Jenkins_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7702f63493cc283babdf40490548d99c03f4184fac33eb7b0c0059800189dca3.jpg
+
+    Flug mit Bede5.jpg
+    Andi Siebenhofer
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Flug_mit_Bede5.jpg
+    Commons thumbnail as supplied.
+
 ## media/770db30fdf3a63d2931b83a179e644457ab83b663cb2ba0fa841c47a80eaea28.png
 
     City locator
@@ -45199,6 +46795,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Hohenstein_Madama_Butterfly.jpg
     Wikimedia thumbnail as supplied.
+
+## media/772eddc2d500559006e856e7068f5aa28fba6169dede7de379094938239425f0.webp
+
+    Zo In-sung at the 2026 Cannes Film Festival 02 (cropped).jpg
+    Gabriel Hutchinson
+    Gabriel Hutchinson / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Zo_In-sung_at_the_2026_Cannes_Film_Festival_02_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/7738f07ff974851d08d8f4c47a8cf87cf02ad9f7973e38a543467250a09c64ff.webp
 
@@ -45427,6 +47033,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Urquhart_Castle_Tower_House_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/77bf9ac4bcee2e9571c9391cd82aae63069d0a606f9f64b005ff32337ec9ebc1.webp
+
+    Jack Nicholson 2002.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/77c2786dffbbdc09fe3d46ef4ed0478a89f787afda341c9696ed0760aeb86f5c.jpg
 
@@ -45745,6 +47360,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Macropinna_microstoma_illustration.png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/788a379570d26d47caed04388afd35f9d792db2e830edbeff2a51f03f54421a8.webp
+
+    QuizReady study illustration · $50
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
 
 ## media/788ac2ea68c5690b6f9d234e3b6834b21161c911fb250454ea143930473aac42.png
 
@@ -46211,6 +47834,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Trevor_Howard_Allan_Warren.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/79deaf823b8ef13a46f5a4ee9fdc7e39c14a880f659fbfcf775e6338f7d71cf8.webp
+
+    Sacrum - anterior view04.png
+    BodyParts3D is made by DBCLS
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Sacrum_-_anterior_view04.png
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/79e6375b3b97b5c19b46ae96f92c72d836710374133cde6c3c7ec27e20309417.png
 
     Periodic table · position clue
@@ -46227,6 +47859,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/3.0/
     https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7a12407f7d7c8ac4e3c18c16986ba28f5e8b3f7a134c74c612dc3237ef2297f1.webp
+
+    Dodgers at Nationals (53677192000) (cropped).jpg
+    All-Pro Reels from District of Columbia, USA
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/7a14afe267cdf9d39842f0cc61d4db6cf8a80ca67688097f228ad0965d62bf50.jpg
 
@@ -46305,6 +47946,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/7a52c38e38aff4fec14d37fac94d6bb24c29ace39107809154fff16235363656.jpg
+
+    US Navy 051105-F-5480T-005 An F-14D Tomcat conducts a mission over the Persian Gulf-region.jpg
+    U.S. Navy photo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:US_Navy_051105-F-5480T-005_An_F-14D_Tomcat_conducts_a_mission_over_the_Persian_Gulf-region.jpg
+    Commons thumbnail as supplied.
 
 ## media/7a60886eb6c0f48afe21e7943deab083d299edec41b593c8d692f29ee15b68a7.jpg
 
@@ -46397,6 +48046,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/7aa01ad215d8029d5071ad93be8cb340158482d79bcfcc718addcaf263c00e49.webp
+
+    QuizReady study illustration · Mr. Bean
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/7aa0f2d1ff50ab2db3ca9457b80ec29725ba65aa79557ad3f433c850c169373d.jpg
 
     HOTSPOTATL - 21 Savage & J.Cole Light Birthday Bash ATL 2023 On FIRE (xu6HKf40MX0 - 2m38s) (cropped) (cropped).jpg
@@ -46458,6 +48115,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Manic_Street_Preachers_at_Ally_Pally_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7ac9577f44e06c55ef4b201f9b72eec4d54b9e70fa543806d0eb23cd8ef66ec1.webp
+
+    Margaret Qualley at the 2025 Cannes Film Festival 01 (cropped)(2).jpg
+    Gabriel Hutchinson
+    Gabriel Hutchinson / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01_(cropped)(2).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/7ad7fca834ba1e0213aff4e1fe4a698c4a6f807370d15dd963b2aaf23116bbf8.png
 
@@ -46876,6 +48543,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/7bd7aab5e14be335970e44424f3443f98c67bf122746bb16fa68710323b76d16.webp
+
+    Camryn Manheim TFF 2007 Shankbone.jpg
+    David Shankbone
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Camryn_Manheim_TFF_2007_Shankbone.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/7be274134af454d65152a2286a586a5c4361654c4013092a2ac9820f1de07ae9.jpg
 
     Ben Affleck at 83rd Venice International Film Festival-1 (cropped).jpg
@@ -47017,6 +48693,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Ardbeg_Distillery%2C_Islay_-_geograph.org.uk_-_4150964.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7c356e0ffbc8a6ca9712487507a6721555f15ecf992dd03bcb5febe1ed8a0834.webp
+
+    Steven Yeun at the 2025 Sundance Film Festival (cropped).jpg
+    Everwest
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Steven_Yeun_at_the_2025_Sundance_Film_Festival_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/7c35f09e4c6fa9f1b6c6ddb2d975ae3762f9e23bf1ebd40a5522a1f796628616.jpg
 
@@ -47241,6 +48926,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/7c939c5cd9d9acc582078c202362d5bd790f87af09e1aad9b7874046e7e4f6ce.webp
+
+    25th Laureus World Sports Awards - Red Carpet - Carlos Alcaraz - 240422 192324 (cropped).jpg
+    Barcex
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/7c982fda91bfe0e390f464a0da400ed159213690166f40ec4fa783d22e5fccd2.webp
 
@@ -47473,6 +49167,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/7d1289806c5c8805e75a5fde378b9cf21b8621460c7ff5ac383b7823b0ea4206.jpg
+
+    Bodega Schoolhouse (cropped).jpg
+    Frank Schulenburg
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Bodega_Schoolhouse_(cropped).jpg
+    Commons thumbnail as supplied.
 
 ## media/7d13279f8561129f51a2368f76a70f278b4e2f282298205e65d2617b99834b6f.webp
 
@@ -47739,6 +49442,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/7d8ee42d66938c04783d90b3502a7e3818148b142c3b09912204bc82594952dd.webp
+
+    FMurrayAbraham-byPhilipRomano2.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:FMurrayAbraham-byPhilipRomano2.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/7d8fcabbe1ec7b79bd97b18b6ecbae94eac8ad449ea39440747cf28ae4cbd220.webp
 
     Christine Sinclair 2016 (3x4 cropped).jpg
@@ -47757,6 +49469,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Pair_of_mandarin_ducks.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/7da157ad2da6e821ffb0f38a64bbf97fa22d44e560fb0dfaed48a2490848c973.webp
+
+    QuizReady study illustration · National Geographic
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/7da2cd89bbc55cb2522e49965efc2413d88db1afcc4a36eb9c1bc172dea0eab6.png
 
@@ -47843,6 +49563,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/7de5e6ec0fe1c48f1065af589041a6bc4efc4412ced0651c584c03c38707a030.jpg
+
+    Basalt breccia.jpg
+    No machine-readable author provided. Siim assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Basalt_breccia.jpg
+    Resized and recompressed.
 
 ## media/7de8d5dbb0c88d168a4e57077f247e81cb337a60bf35212d5c1b6210d43390ec.webp
 
@@ -47943,6 +49672,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/7e25130b1f7f07c6c194848f35b4baed7f54dcda5491d0f22d86b49dd2f408f8.webp
+
+    QuizReady study illustration · Trade deficit
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.bea.gov/help/glossary/balance-goods-and-services
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
+
 ## media/7e32f92f1814962b8b4e3d5a767755e47d029ccc2c78ab421ecdae41fce842bd.webp
 
     QuizReady study diagram
@@ -48013,6 +49750,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Hardy_-_Tess_d%27Urbervilles,_1891_-_3657925F.jpg
     Converted to WebP.
+
+## media/7e73ae2891e9fac7cb1c196fb41b4599c1323f96a43bb433d037d9b3f9417d8e.webp
+
+    Shea Whigham in 2018.jpg
+    Aubrey Gemignani
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Shea_Whigham_in_2018.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/7e82f9704597f40f0a448e8cbca9e987d70c42bed6f1312bc85fd2a2c96555f7.png
 
@@ -48276,6 +50021,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Charlotte_Cooper.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/7f2ca9a4e3a0fa6fe87d5ad0412aa524ba4b82c99e2d8dbe7dc89616cd7b5f4e.webp
+
+    Ana Girardot César 2018.jpg
+    Georges Biard
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Ana_Girardot_C%C3%A9sar_2018.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/7f3241257d41f0e5efc6bf4c963439c4af50bc98a884d0eca290f79eeb4b3a59.webp
 
@@ -48862,6 +50616,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Mary_Earps_Man_Utd.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/80c5de9431288e9ab89b216644d432bc3401afe09abaa6aad823e78136261f85.webp
+
+    MarkStrong-byPhilipRomano.jpg
+    PhilipRomano
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:MarkStrong-byPhilipRomano.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/80c719192e7143cb48fe18b384cf713e2beb88eb63328e6f98a21b83379fa89e.jpg
 
     Kiziba refugee camp.jpg
@@ -49293,6 +51056,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Thomas_Brodie-Sangster_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/81fc2e282ccc053f280427976f7ba104f33c0a3fba0fdd253677dd07ab8ad4ff.webp
+
+    QuizReady study illustration · Amazon
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original generated illustration reviewed for wording and answer clues.
+
 ## media/81fd592a923a5207d872be2dca239671dae2b06c45ffb45901a0d0b6d7f1b8e3.jpg
 
     Nas (52380600682) (cropped).jpg
@@ -49337,6 +51108,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:LitmanenAjaxShirt.JPG
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/8221ee075a9da02a2ff3212c60b9431f99c0c1c3ecbc414243d4dbe4df20773e.webp
+
+    QuizReady study illustration · DHL
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/8230bea76b3c2fbdaa9dcb795007d0d2b544fa653fbb633a8c060df9246fe205.jpg
 
@@ -49567,6 +51346,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:1_guilin_yangshuo_2017.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/82afeadf3e350d3ad2b73907950631ab55a7aaa7af536afdc0378e85e2e0f988.webp
+
+    Willem Dafoe at 78th Locarno Film Festival (cropped).jpg
+    Kalai Ramu
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Willem_Dafoe_at_78th_Locarno_Film_Festival_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/82b922add918faf485a4beb4478fe2491b94243c3a4a65c0b96a16de03a65016.webp
 
     Scott Bakula by Gage Skidmore.jpg
@@ -49602,6 +51390,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bamburgh_Castle%2C_beautiful_day.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/82da49e5f58298a1342839f7552822e1420eafd752a8dde74d22cec803681269.webp
+
+    Jackie Chan (3x4 cropped).jpg
+    Segolene Liger
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/82db5e7c6eebd90623f03d0b4f46675e9e8a001fa5adca37d0caf21589ad0bda.jpg
 
     Buste cuirassé d'Hadrien 3.jpg
@@ -49610,6 +51407,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Buste_cuirass%C3%A9_d%27Hadrien_3.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/82ebb37baf3d673dc9475398a92c4fcfa2d009fce3c9dcef8e1228022874c5b1.webp
+
+    Puto-bumbong.jpg
+    unknown
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Puto-bumbong.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/82f8a1e70b291bdb5f9c07022f88b9b8897a1f12e63c2c113065f86cf746cf5e.png
 
@@ -50076,6 +51882,25 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Diogenes_-_Walters_37131.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/83d662851b389d3154ed9f5f97b92bca97a6e92dc1aed30e82e2570fb197df62.webp
+
+    Tyler Posey GalaxyCon San Jose August-28-2026 242.jpg
+    John Manard
+    John Manard / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Tyler_Posey_GalaxyCon_San_Jose_August-28-2026_242.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/83dba86cdbfa7b4193c4d6a946b02c0745e2e14144e74af4e854b0011edf8381.webp
+
+    C2 lateral.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:C2_lateral.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/83e772d19bb0bd5b282ec9f7baae20638c3810f93fd14436511f2fccc2d6885c.jpg
 
@@ -50631,6 +52456,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Hannah_Murray_by_Gage_Skidmore.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/8531e33fb3c2040e64d3ceb082c618d614e4e48b3245e94f344fd41b25e5128b.webp
+
+    John William Waterhouse - The Lady of Shalott - Google Art Project.jpg
+    John William Waterhouse
+    Public domain
+    https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project.jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
+
 ## media/853499d49a524e00247c2c7e6888687d0b587fdb389da7894d3802f73d69ef1d.webp
 
     Strasbourg Cathedral.jpg
@@ -50711,6 +52544,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Silene_flos-cuculi_flower_-_Niitv%C3%A4lja.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/8567c0d7ff8e04b4308d8192b635b19e3b990bb410f3ae64dfdda8a6f18092f2.jpg
+
+    Alcatraz 2021.jpg
+    Chris6d
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Alcatraz_2021.jpg
+    Commons thumbnail as supplied.
+
 ## media/856a89a48b67562ab88ee4bc62dc83c8a25ae9af4016d1dec7e785f24d9c1fed.jpg
 
     Golfball.jpg
@@ -50774,6 +52616,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Interior_of_Biblioth%C3%A8que_Mazarine_003.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/858c2894d5f093d4465232ae6c5fdc24f638b8e7b7afbef1b7060a346a150815.webp
+
+    KumailAliNanjiani.jpg
+    Colleen Sturtevant
+    Colleen Sturtevant / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:KumailAliNanjiani.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/8591391efa308f8189729431f98adffce168b342b054cf1ea1968004e7d4caea.jpg
 
@@ -51023,6 +52875,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg
     Commons preview, unchanged. Same licence applies.
 
+## media/86334dd35b21ce7831d401d64cec00154435a6ea13549e2f725369a9b4a476df.webp
+
+    QuizReady study illustration · Tiffany & Co.
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original generated illustration reviewed for wording and answer clues.
+
 ## media/863bcff7bec5fef7c06d2b5780f1f90718f2b316cbeb761b7e4767ea545542d0.png
 
     Flag of Kagoshima Prefecture.svg
@@ -51110,6 +52970,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Internet2.svg
     Commons preview, unchanged. Same licence applies.
+
+## media/867f120ab2eecf245fab78d93f74c0ad3f2082668b3cb426bc6186097f1b5085.webp
+
+    QuizReady study illustration · Twitch
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/868232ba090cfcd334fbceacf2b4d4eed2abd12341f1734b3528711f1b325080.png
 
@@ -51271,6 +53139,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley%2C_1st_Duke_of_Wellington.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/86e87d85aadecaf1254273cdfa4ec08a33aaeec41247f3bcf65f953e2189ae11.webp
+
+    Whitney Houston (cropped3).JPEG
+    PH2 Mark Kettenhofen
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Whitney_Houston_(cropped3).JPEG
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/86eed960e71d0b31e5257f78c172bacba6d4c4d3fe8d619b6e8c5105a9ca0f4b.jpg
 
     Queen Conch (Lobatus gigas).jpg
@@ -51325,6 +53201,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Americium_microscope.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/870fe7c7ee6d806e7d13e981198e17cc289feea31aaba95e74d68323a31d73e8.webp
+
+    Charli XCX – Brat
+    Atlantic Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Charli_XCX_-_Brat_(album_cover).png
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/8710ea76f645167b80db01e38485f958a4649f7e623938aeeb4925c8b1f6ca81.png
 
     Bandera de la provincia de Toledo.svg
@@ -51377,6 +53262,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Franklin_J._Schaffner_(1977)_cropped.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/87241d1f5c7b3bd35204d693a59e280a92b09d726fb4395f0e3ba12defbf83bc.webp
+
+    JuliannaMargulies-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:JuliannaMargulies-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/87258c4c8007a2b8c9344688444850d7c6da2cd3bbf2c7812d7707385615779d.png
 
     Indiana flag
@@ -51411,6 +53305,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Bianco_Sardo_Granit_mit_polierter_Oberfl%C3%A4che.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8731da187286c19fff9c5570eb441a5073362c05cc5094ec186bc01d78257241.webp
+
+    Choi Min-sik.jpg
+    che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Choi_Min-sik.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/873ef01107ee70aff84d4da26d507777ab3ba1ec6152840cba9a9b19b8b91086.webp
 
@@ -51448,6 +53351,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Valeria_Golino_at_83rd_Venice_International_Film_Festival-45_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
+
+## media/8742c6760fd6e300e6c7e1022970997fe3b65d53eb882b14cd2f8ab6fb241319.webp
+
+    Anne Consigny 2017.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Anne_Consigny_2017.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/874aca5f04ce977e887215597353b5b4f30b079e81bff4f139f0c52368db3f3b.jpg
 
@@ -51775,6 +53687,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Maya_Bay%2C_Thailand_by_Mike_Clegg_Photography.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8862781e117ce20962ca7aaa4da8893b4cb10ba4b2831e020cbdf78b6a4e8b38.webp
+
+    Chicago Auditorium Building, interior from balcony.jpg
+    JW Taylor,, photographer.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Chicago_Auditorium_Building,_interior_from_balcony.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/8869db223077b80c83745f94619944d68b97de19cb8a08f8b174f78563ba637c.png
 
@@ -52149,6 +54069,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Original QuizReady illustration
     https://iupac.org/what-we-do/periodic-table-of-elements/
     Original layout using standard element order.
+
+## media/897429887c26bcb8429723ba9459ee96f60c47aea090f3beaf227e0c89cf08d3.webp
+
+    Caitríona Balfe at the 2026 New York Film Festival (1) (cropped).jpg
+    Amy Hecht
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Caitr%C3%ADona_Balfe_at_the_2026_New_York_Film_Festival_(1)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/89769b5634acc60d5f9b492453a9777ef264825ccb518fb73833b4ee18ca0123.png
 
@@ -53126,6 +55055,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Caravaggio_-_Bacco_adolescente_-_Google_Art_Project.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/8bd4543d4a13082e0a09c6f40c7d5e40abecf79f916cd939a1a96ec8d611d200.webp
+
+    Eva Birthistle 02 (cropped).jpg
+    Marlene Landu
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Eva_Birthistle_02_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/8bd588dc792fa49394b894647bbe35275ed221ee218c4cef034dbfd414c13c45.jpg
 
     RadioheadO2241125-12 (54952217862) (cropped).jpg
@@ -53506,6 +55444,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/publicdomain/zero/1.0/
     https://commons.wikimedia.org/wiki/File:Houndstooth.svg
     Wikimedia thumbnail as supplied.
+
+## media/8cd4b73ba4ade6669e1572e9fbeda5fd3beabbcc7de00c441e9729be4100bc0f.webp
+
+    Hannah Einbinder at the 2026 Cannes Film Festival-64547 (cropped).jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Hannah_Einbinder_at_the_2026_Cannes_Film_Festival-64547_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/8cddf9a24f4e370ca5d7fbdd32f6a562df5951bb647db9a0888d397a7e746dba.jpg
 
@@ -53927,6 +55874,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Carlotta_Grisi_Giselle_Colored.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/8e327de6efe1624f3e6076e866d9350c9763ff9165eff26848d60ef5af0618c3.webp
+
+    QuizReady study illustration · It falls
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
+
 ## media/8e3ef1b3bf37a0bc64b8279045daf08687c38d0544eb307b6e16e48bab53066b.jpg
 
     Orion's Belt Panorama.jpg
@@ -54176,6 +56131,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Eric_Mouquet_02.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/8ee24559f22c1378299982327f16c6ea20a53b9fd1aba2967ed0c02a8e2141e6.webp
+
+    Michael Fassbender at the 2026 Cannes Film Festival 02 (cropped).jpg
+    Gabriel Hutchinson
+    Gabriel Hutchinson / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Michael_Fassbender_at_the_2026_Cannes_Film_Festival_02_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/8ee39b18d750cf49c7fa1ea0d55298ca5bd867fc27cfa30297a85b41f0eff869.webp
 
     Birthplace locator
@@ -54407,6 +56372,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Home_Alone_House.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/8f8604eda9001b361fa00d72685b4c4248004226f5c0b876d717c1aa3018b57b.webp
+
+    Arctic Monkeys – Suck It and See
+    Domino Recording Company
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Suckitandsee.jpg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/8f86c09951f11581bf806bf1203836af99ca0e7a53bf447bbcf62ab7523188a4.webp
 
     QuizReady study diagram
@@ -54512,6 +56486,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bandera_de_la_provincia_de_Ja%C3%A9n.svg
     Wikimedia thumbnail as supplied.
 
+## media/8fde8862ac3380c11370fcbb7f3f8b3998bee959f81dfebd6ee3e0459e806941.webp
+
+    QuizReady study illustration · easyJet
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/8fdf338582912f10217e2b68dd4f5844c3a3977be8bd93a8d148c83b285fc0c4.jpg
 
     Tourtiere meat pie.jpg
@@ -54576,6 +56558,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/900b7f60a16713a819286f57ffc7e7da2c56529d6089e4fece6d83213a71d0d3.jpg
+
+    Danica Patrick 2025 1 secag.jpg
+    USDAgov
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Danica_Patrick_2025_1_secag.jpg
+    Resized and re-encoded for the app.
 
 ## media/901fea73574cfeca69ac1c6565995ff7089ee0164a436ee322e7fcdce8527d49.webp
 
@@ -55677,6 +57667,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Siemens_Magnetom_Aera_MRI_scanner.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/92d660d18c472f06efb3971c880af933e694579582cbcc30c5a7dce7c474aea1.webp
+
+    Johnny Depp 2020.jpg
+    Harald Krichel
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/92e2ad02481e30b9efb2cab6aba8494f3020d51cc3d7eef3645d582568b78be6.jpg
 
     Guisers at Uyeasound Up Helly Aa - geograph.org.uk - 1706010.jpg
@@ -55765,6 +57764,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_a_Man_(Self_Portrait%3F)_1433.jpg
     Wikimedia thumbnail as supplied.
+
+## media/933e87410d96a1b3c4f85bf004290463b00fdee467e45b05e6a90c303fa89859.webp
+
+    Emma Stone at the 2025 Venice Film Festival-6313 (cropped).jpg
+    Harald Krichel
+    Harald Krichel / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/934393aacf6e72f074362a37ae1c9d4a72d913327282b419ce1b694230659de5.jpg
 
@@ -56179,6 +58188,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Algiers.svg
     Wikimedia thumbnail as supplied.
+
+## media/946acae2e5a55b747327350d4993a3b2572e4a07499242aa710e8991e1a721f2.jpg
+
+    Jon Voight 2024 (2).jpg
+    Mass Communication Specialist 2nd Class Jonathan Estrada-Eguizabal
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Jon_Voight_2024_(2).jpg
+    Resized and recompressed as a front image.
 
 ## media/946ebe5ff5fa7884b6a4278dc3edf630b856d0e681a1668d0e6b82e9b350d092.webp
 
@@ -56666,6 +58683,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/95819c9705e63ff74300bc3542acddd4d70ee1ea48b37a5c5ff0cf5ac2cdf838.webp
+
+    Jackie Chan (3x4 cropped).jpg
+    Segolene Liger
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/9590d907fd65b9b44ef46aa5fa1073f297d074e3b1b1103e2bff42c9c7757f57.webp
 
     Webb captures detailed beauty of Ring Nebula (NIRCam image) (weic2320b).jpg
@@ -56683,6 +58709,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Portree_harbour%2C_Isle_of_Skye%2C_Scotland_-_53732030830.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/95956313f6a958e55945fdf0d7b790e7c63c313a64944842941f450afae0947f.webp
+
+    Eugene Levy at the 2025 Toronto International Film Festival (cropped).jpg
+    Desmond Herzfelder
+    Desmond Herzfelder / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Eugene_Levy_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/9595cb55802943549cc434018846ed51ab70f573bffcf731c6a5dbc284ce8066.webp
 
@@ -57002,6 +59038,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/967701df07441036b3bb357804ba7c5b121e22c13906b3157702410d0dbddde0.webp
+
+    Michael Keaton-63916 (cropped).jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Michael_Keaton-63916_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/967870f2dc832761c5c1bd880556182e8af0b4e783190bbdddc920749ee10750.webp
 
     Flag of Lorraine.svg
@@ -57137,6 +59182,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Christmas_spider_ornaments_ukraine.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/96d53c5dc62c217fe07d69665b1080e0ac2e2eb45e89fa8d5837c69a9f330256.webp
+
+    2014227235242 2014-08-15 Rock'n'Heim - Sven - 5D MK II - 250 - IMG 0063 mod.jpg
+    Sven Mandel
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:2014227235242_2014-08-15_Rock%27n%27Heim_-_Sven_-_5D_MK_II_-_250_-_IMG_0063_mod.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/96d7f748a8a729d4887c2ce4911ad7e5ea4ee339efcf51ec3e5bc21acd6d6866.png
 
@@ -57438,6 +59492,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/97bae0dd9c350025f9741ed35ebd174aab77537ff3c1cfd13a2e531970d605f2.webp
+
+    AbbiJacobson-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:AbbiJacobson-byPhilipRomano.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/97bbcaf18671e41ae02d6200d13e5bd0051f302c1a7e86934a965347ddce6bb2.jpg
 
     Gillette Stadium (Top View).jpg
@@ -57578,6 +59641,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/98141a70c64f7d9a907b99079b8fbfe72d2dcfb159fd16959db99587151a5b96.webp
+
+    Alex Borstein by Gage Skidmore 4 (retouched).jpg
+    File:Alex Borstein by Gage Skidmore 4.jpg : Gage Skidmore derivative work: Begoon
+    Gage Skidmore
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Alex_Borstein_by_Gage_Skidmore_4_(retouched).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/981bc347ea822929ca0994a42323f4b777573c119528fbacd721f2950cd22c3c.jpg
 
@@ -58075,6 +60148,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:ChristopherLloyd2022.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/99c70a2b1f3666e91885561d099ff5cec8dca342f3accd2012f317141ca3e35e.webp
+
+    Marina Bay Sands (I).jpg
+    This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่ง ข้อความบอกกล่าวด้วย ) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract .
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/99cdadb3fcdbd287a633326baf0894c7a73a6012bb30dfca92d5814d2ba2e11c.jpg
 
     Alpha, Beta and Proxima Centauri (1).jpg
@@ -58334,6 +60416,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Jai_alai_players.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9a8f7b1075d508c4264c3ae7688c7d8e9dc182a6aac0134339fc89441c1a7820.webp
+
+    QuizReady study illustration · Opportunity cost
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-1-opportunity-cost
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
+
+## media/9a948da3106e23f51c8a42872d70dc4fde34fc93b643206300cbd483cd57a7ae.webp
+
+    Toni Collette at the 2025 Toronto International Film Festival (cropped).jpg
+    Desmond Herzfelder
+    Desmond Herzfelder / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Toni_Collette_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/9a97466dcde2925b4bd07c3ef55d1284504dcbfa0d91521b329feb592c3eafa3.jpg
 
@@ -58631,6 +60731,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Sporting_Clube_de_Portugal.svg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/9b56ec351d0f763f47f1a05724c05289c52b071360fe21b7a53a076d53f02c66.jpg
+
+    OSH-JoshPartee-8840-west-facade.jpg
+    Josh Partee
+    CC BY-SA 2.5
+    https://creativecommons.org/licenses/by-sa/2.5
+    https://commons.wikimedia.org/wiki/File:OSH-JoshPartee-8840-west-facade.jpg
+    Commons thumbnail as supplied.
 
 ## media/9b696d95f82b963ff1742e1c4c2958d29b535efc20b6e6f1a20f170ffb4c733d.webp
 
@@ -59030,6 +61139,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/9c3da59c3e94b55849435cfd6c142d2660bad4fb74e470a414d545300284add3.webp
+
+    Jonathan Rhys Meyers Cabourg 2013.jpg
+    Georges Biard
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Jonathan_Rhys_Meyers_Cabourg_2013.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/9c406520d90ea5386eb6140bf40257888cab034b99c87998634700c4b3cc376f.webp
 
     QuizReady study diagram
@@ -59047,6 +61165,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Borscht_served.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/9c4909c503dfc1d2d305452609d6f5cb714a18dc0aa6caf6bba71f55d74bdf48.webp
+
+    Nigerian President Buhari Stands With Secretary Kerry, U.S. Delegation After They Attended His Inauguration Ceremony (cropped).jpg
+    U.S. Department of State
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Nigerian_President_Buhari_Stands_With_Secretary_Kerry,_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/9c500a6bb2a5d6ab9a87c0bc82d3bee893714d24266cacd2d6a81be511c67bc7.png
 
@@ -59589,6 +61715,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Katie_Holmes_at_the_2026_New_York_Film_Festival-094_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/9dc5ab65cfd048608dc1a26d33c3ee81a401fd0119de32945931e6551519ca86.webp
+
+    Sheffield Theatres.jpg
+    BCDS
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sheffield_Theatres.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
+
 ## media/9dc74c98c83db0d1b3be55680030be24831c6416152cd769d6d1b9575adc73d7.jpg
 
     Emeli Sandé September 2014.jpg
@@ -59597,6 +61732,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Emeli_Sand%C3%A9_September_2014.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/9ddf91208ffa81ce894cb247d99bfc47bf9ca8595c9d487221a4d38e05db5d80.webp
+
+    QuizReady study illustration · Pepsi
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/9ddffb762bef9caad82770a671cc3735ad4b6ff5fd8358efbee85b99f499473c.png
 
@@ -59721,6 +61864,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:Sydney-Hobart.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/9e31abb0130ef2181751e3de294fdc330628f5e98dbfbbac703e3dfe9f5c167e.webp
+
+    Hermann Maier (Gala-Nacht des Sports 2009).jpg
+    Manfred Werner / Tsui
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Hermann_Maier_(Gala-Nacht_des_Sports_2009).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/9e339d3558af5ac73d13578ad4dcb3e22e50eb6fe6e061b7d2e85648da0ac743.jpg
 
@@ -60264,6 +62416,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/9fd4dfabd92291f12bda99912a8302976b913346b4ee4ed515b5b5eccafa5003.webp
+
+    Joe Mantegna 2014.jpg
+    Cpl Tia Dufour
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Joe_Mantegna_2014.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/9fdef40cc1f009fe20b0c19e4053a38e00f0d2b06d3fdaacbd538f191cb2adc1.png
 
     North Dakota flag
@@ -60676,6 +62836,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Andy_Weir_at_Reader_Nation_2026.jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/a0e7827e8a06509c59f4064aea2489c8c14c442707a083017a84bf84bd059ef8.webp
+
+    QuizReady study illustration · Netflix
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/a0ee34b3ceff75328ee4c4a841d4cba3e2ab1045b1b66e59f57e687636997967.jpg
 
     Seismogram at Weston Observatory.JPG
@@ -60702,6 +62870,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_50m_admin_0_countries.geojson
     Rendered as an unlabeled map illustration from source boundary data. Re-encoded as lossless WebP at the original dimensions.
+
+## media/a1190375e81c82ee4554a4c4bf88dac5976f063aa37586c240029fba4fe7d618.webp
+
+    Neil Armstrong pose.jpg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/a11fde1c9d75f29f486bf1d04730c8f68ea5207df1045b6172ee156d74ffd43e.webp
 
@@ -60855,6 +63031,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a15b60435dc77d3e345949483ddac355af893637eb1ef0d5bf77f763b4525caf.webp
+
+    Germann with Sircar and McGinley 2022 (edited).png
+    U.S. Army National Guard photo by Spc. Kevin T. Brown Jr.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Germann_with_Sircar_and_McGinley_2022_(edited).png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/a15eb6148653b6e5494e7e804cf02131231db879fd8402bc3b3e445e78dd52ca.webp
 
@@ -61106,6 +63290,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sarnath_capital.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a238e6b6024b5d5f2ad703766adbc277e95d34816015ea76a96a94f979b229c1.webp
+
+    SimbiAjikawo-TIFF2025-01-Cropped.png
+    JoshPopov
+    JoshPopov / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:SimbiAjikawo-TIFF2025-01-Cropped.png
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/a23a0020ac7060e21b509853a4a95c49e5fd8538731a19935e13ccbc7b997128.jpg
 
     2006-07-08.Port Isaac, Cornwall, England.JPG
@@ -61131,6 +63325,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.5
     https://commons.wikimedia.org/wiki/File:Mince_Pie.jpg
     Commons preview, unchanged. Same licence applies.
+
+## media/a245ec955509102c810af74c745c7b897c44778c4c918b2cbe247a3be79606c7.webp
+
+    TIFF-2026-THE-ASSASSINS-LEE-MIN-HO-02.png
+    JoshPopov
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:TIFF-2026-THE-ASSASSINS-LEE-MIN-HO-02.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/a24b69fda37f95530c4a7a23aec2c3d9df39bc9d459aa7f28287daf786e3041b.jpg
 
@@ -61200,6 +63403,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/a277c7650ae0f9c89b32b7c26a3e08c6ed19a2355064e5be0d9096e2e6a6e8df.webp
+
+    Antimony-4.jpg
+    Unknown author Unknown author
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Antimony-4.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/a2783debd05141494c5f66a689cf405dc10fe0ccc5dbe46436c0145a159d2641.webp
 
@@ -61424,6 +63636,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up subdivision map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/a3410c55d7bc936a5d22e8cde5ab62ceba8498a3cb25088088991f0249535b96.jpg
+
+    Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg
+    Constitutional Convention
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg
+    Resized and recompressed.
+
 ## media/a3424cb0105af3cce62c54bab3698a0007d21f193b48be59265ca315dca25334.jpg
 
     Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg
@@ -61599,6 +63819,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://commons.wikimedia.org/wiki/File:Downing_Street_reception_28_July_2025_England_women%27s_football_team_35_(crop_2).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a3ed08bc795445c70f40918718d3d1335e46a09cc58de1ddd7e958bf97673d71.webp
+
+    Viktor Axelsen - Indonesia Masters 2018.jpg
+    Fauziananta
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Viktor_Axelsen_-_Indonesia_Masters_2018.jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/a3f5f417ed101ea9f33e766e90a6d753b5cecaef70ccf564ead1b2d212e9c8fd.jpg
 
@@ -61870,6 +64099,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Xiangqi_Board.svg
     Full frame resized and re-encoded by QuizReady.
 
+## media/a477d847112971b7bcdd626533ed44494e4f227b880699a895de350b105e5121.webp
+
+    QuizReady study illustration · Instagram
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/a477dd73e0dc6403610404bb435b14f16414ca51b4fab720bdc413950d929aa3.webp
 
     QuizReady study diagram
@@ -61941,6 +64178,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_South_Australia.svg
     Rendered for study. Where applicable, the same licence applies.
 
+## media/a495f6ea26f9671c65f0c27e5e0466d3fe5f52278369a5497ff9b3b09d5f05af.jpg
+
+    Battersea Power Station from the river.jpg
+    Alberto Pascual
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_from_the_river.jpg
+    Commons thumbnail as supplied.
+
 ## media/a498059057062e35c7c05e55689d07c5efde372037877a05a0cdc1d4fbef9836.jpg
 
     Sex On The Beach.jpg
@@ -61949,6 +64195,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:Sex_On_The_Beach.jpg
     Commons preview, unchanged. Same licence applies.
+
+## media/a4a2542c88b8cc14a154f17512b508388d808cabf445861a065ff81445329253.webp
+
+    QuizReady study illustration · Lidl
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/a4a89eb0e88d38ebf875c157ed1fdec0b284448d08d1d98bdd3bc8ab70782a63.webp
 
@@ -62029,6 +64283,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Nova_Scotia.svg
     Wikimedia thumbnail as supplied.
+
+## media/a4da4919ce348e4aa76600760e07bfffd8ec583aa529d237be8999268ccb6ec4.jpg
+
+    Hubble 2009 close-up 2.jpg
+    NASA
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg
+    Commons thumbnail as supplied.
 
 ## media/a4db0d183cc00477cbc09cb87a5fd2ade309bf41244732a7e923720858cdb64e.webp
 
@@ -62431,6 +64693,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/a5ea045b34bba588c911505d88cf12db8dc0d095296ad3c26015d67349989625.webp
+
+    Steffi Graf in Hamburg 2010 (cropped).jpg
+    Steffi_Graf_in_Hamburg.jpg : Mark Henckel from Hamburg-Altona, Deutschland ( http://sommer-in-hamburg.de/ ) derivative work: César
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Steffi_Graf_in_Hamburg_2010_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
+
 ## media/a5ee12da7d5ebe71f7b646472938dfbba31a1f0be1ff9f911969cac07fa8337f.png
 
     Periodic table · position clue
@@ -62501,6 +64772,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/a62c957cede7b4215063029eb7cbcb65b5e89a6f73a73d93463b9f5ac5dc3b94.webp
+
+    Pink Floyd – The Wall
+    Harvest Records/EMI / Columbia Records/Sony Music Entertainment
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:The_Wall_Cover.svg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
 
 ## media/a62d0e403cf2ad8777ab01422753f534123aa5f52c926b60f8daca2543379948.jpg
 
@@ -62981,6 +65261,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Becki_Newton_4th_Annual_Norma_Jean_Gala_(cropped).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/a73b6591b8e22c2b65d5d993a1ea791e2f8b7bb4becd1e8779ba6911982f19bb.webp
+
+    Winona Ryder-63849.jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Winona_Ryder-63849.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/a73d3733feb393bfefac582cae658c07d49ebb4231351eb9dce6fc0354b8f436.webp
 
     Birthplace locator
@@ -63053,6 +65342,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jodie_Comer%2C_The_Bikeriders_premiere.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a781e0c7f34f961660000c8fe94071af3bec4596c8f460eaf5c6f06b921da056.jpg
+
+    Evans City Cemetery Chapel, Evans City, PA - February 2009.jpg
+    Marty Aligata
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Evans_City_Cemetery_Chapel,_Evans_City,_PA_-_February_2009.jpg
+    Commons thumbnail as supplied.
+
 ## media/a787d49aec33ba55caee04bca15d772915483e08d0567bc80ea80a804fe00d5b.webp
 
     Birthplaces and final resting places
@@ -63071,6 +65369,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Milo_Ventimiglia_2019_by_Glenn_Francis.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/a7975f0b1d42bbeb99ac1c87e0fed189baf10700ed486c9d9049378e0d948da0.webp
+
+    Femur - anterior view2.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Femur_-_anterior_view2.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/a7aa41e2705f75c877b938f01678731f0bee40f76cb7ecee63b744cb726b7109.webp
 
@@ -63159,6 +65466,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Olivia_Colman_2022_(cropped_).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/a7e2c276318fc4e97c0dbd30386b64cd3bf5461d9264f0ec640b73065ea470ce.webp
+
+    Bill of Rights - DPLA - a65f6d0b6210c18d17c596908ebcf270 (page 1).jpg
+    National Archives and Records Administration. Office of the Federal Register. 4/1/1985
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/a7e9d1061c7c164c08c24c552caacc28a94165e2ab2b7d217e0e29a80dbbc80e.png
 
     Gauze bandage.png
@@ -63211,6 +65526,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:FranceShirtEuro2004.jpg
     Wikimedia Commons preview, unchanged. Club marks identify the subject only. No affiliation or endorsement.
+
+## media/a80b6f67af47c2b25f6e52087f18ce263ab5bb09e3041670e8444f2087805d35.jpg
+
+    San Juan Bautista Mission and Saint John the Baptist statue 02 2022.jpg
+    Dpalma01
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:San_Juan_Bautista_Mission_and_Saint_John_the_Baptist_statue_02_2022.jpg
+    Commons thumbnail as supplied.
 
 ## media/a811ccb0795d8aaa629c14dd07cb64580288cab5f9740b2c098ea665cf238b74.jpg
 
@@ -63679,6 +66003,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a955653c2b3a958547aa164a277954d60d78c6a7dd274c6e547d8eff5b8416c4.jpg
+
+    Acherontia atropos MHNT dos.jpg
+    Didier Descouens
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Acherontia_atropos_MHNT_dos.jpg
+    Commons thumbnail as supplied.
 
 ## media/a95766eb1490081189390ffa1a15598360950bd025b467c39beccaa8b2bae420.jpg
 
@@ -64292,6 +66625,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lepus_timidus_tracks.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/aabfb55bc9ff2ddd800ca533adb86180171898d9abf21bf6e7898f7e08a17a2e.webp
+
+    Lucy Hale at the 12 DATES OF CHRISTMAS premiere 2026 2.png
+    Janeirohy
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Lucy_Hale_at_the_12_DATES_OF_CHRISTMAS_premiere_2026_2.png
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/aad2d5a86c0c64534c3a4743c188b1b2b682e0d201949ed82c8ed58bcefcd183.webp
 
     Gaia Girace Déluge.png
@@ -64459,6 +66801,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Theater_Bielefeld_Schn%C3%BCrboden.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ab44e47e4f21bd514cef39dd606c097af6b9c022358b4a80ee64d2f69c699c1f.webp
+
+    SXSW-2024-alih-OB7A0752-Office Space Ron Livingston crop.jpg
+    Fuzheado
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:SXSW-2024-alih-OB7A0752-Office_Space_Ron_Livingston_crop.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/ab4635a4b9b5170669390aa259856d7363bbfb114d7f06a0e7ca2cd308183b10.webp
 
     Language samples · Greek
@@ -64474,6 +66825,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg
     Commons preview, unchanged. For identification only.
+
+## media/ab4c840a0a7cfaec802b996e5b0b5f1aa720dfdbe66143ba4617e166f00cf7b6.webp
+
+    Sebastian Koch at 82nd Venice International Film Festival-1 (cropped).jpg
+    LucaFazPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sebastian_Koch_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/ab4eea6e19df26b30299cff1575d582f4ae1711e76e8b89c22689eafd8fe9193.webp
 
@@ -64599,6 +66959,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/ab94b602c76325c3adfcd21b3c854e0a08941706b7ca85d639abf1d8f00e08e0.webp
+
+    Vibraphones.jpg
+    Drummerfrodo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Vibraphones.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/ab966a73c29b5eff5a09955d41ce9f133ed523862a0ac9af0185a9e4e6cdfa3e.webp
 
@@ -64793,6 +67161,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/ac14f87bb2ff0be279d16537b0eafa0d442a9581d005801d23846c3ac9faaf3a.webp
+
+    Mackenzie Crook at Series Mania 2026 for Small Prophets.jpg
+    Elyot Boudart
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Mackenzie_Crook_at_Series_Mania_2026_for_Small_Prophets.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/ac163021aae9aa66aace1394f8789234aa1afc3262f538b631bf8400747c0014.jpg
 
     Perth and Kinross Scone Palace 2.jpg
@@ -64828,6 +67205,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Ryogoku_Great_Sumo_Hall_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ac40e7e077c07ffecb192c852c3896dc223af334e8c9a222d4cada5dfcef0337.webp
+
+    QuizReady study illustration · Victoria’s Secret
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/ac433e62b0054470b73f543f2d7a9e94cab855ec98ae41c50b2da41ddd4afb87.png
 
@@ -65706,6 +68091,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:View_of_Delft%2C_by_Johannes_Vermeer.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
 
+## media/aeaaa56159174deb0bf07f1ac306ea7509615e286ba320951ae32164c8e5a407.jpg
+
+    Ladder82026.jpg
+    I ran with scissors
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/deed.en
+    https://commons.wikimedia.org/wiki/File:Ladder82026.jpg
+    Commons thumbnail as supplied.
+
 ## media/aeb098fa80ef3fa6cb678822d5b1aa31c62a86a345ef39600aa8ff7a9d809fec.webp
 
     Leucanthemum vulgare 'Filigran' Flower 2200px.jpg
@@ -65920,6 +68314,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Holyrood_Palace_-_aerial_-_2025-04-19_01_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/af82fd7b36d1436839a9fe7d5ea2cba28f53b28a0f7bb6e2fa8abf2216c0b818.webp
+
+    Henri Rousseau - Le Rêve - Google Art Project.jpg
+    Henri Rousseau
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
+
 ## media/af8358f22426d5d456bbef999bde331cc7f93b5d746a537f9f226bbc99c920d4.webp
 
     Shaun White in 2018 181222-D-PB383-014 (46423162561) (cropped).jpg
@@ -66072,6 +68474,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Lucy_Liu_Rosemead-13_(cropped).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/afff8981502d9f543502b415d8883cb4ecdf482e84991dc3f039b564956ede33.webp
+
+    QuizReady study illustration · Starsky & Hutch
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/b0022abd6339c1f3657b297566130e29eac4ed336ed7136847509a2d1a26ceb3.jpg
 
     Flight into Egypt - Capella dei Scrovegni - Padua 2016.jpg
@@ -66162,6 +68572,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/b025f495e31c230d26f6427fdc839f9b512f432c07e50a0211f178c7ee66eca3.webp
+
+    Seam ripper.jpg
+    No machine-readable author provided. Dmeranda assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Seam_ripper.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/b025f600ad449dec4707e8109466035d3661f0188af75104a21162ad12554804.webp
 
@@ -66414,6 +68833,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tigon_tiger_x_lion_hybrid_by_artbyjrc_df4918k.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/b0aa0ca17e7bd7580454c3dc5ba7592fbbf8bf20fd4167c0ea901c1325376593.webp
+
+    Frank Ocean – Channel Orange
+    Def Jam
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Channel_ORANGE.jpg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/b0acbcba7104c2b1efb21898028a43b3ff2bb183e47913efde750430bc19e6e1.png
 
     Saturn global view from Cassini, rings open Better Colour.png
@@ -66658,6 +69086,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Spalding_Building%2C_Portland%2C_Oregon_(2012)_-_15.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/b149812fc92b91aca327e74a9af9eb665462d675b064ef1a051565933df540cb.webp
+
+    Chapel2.jpg
+    No machine-readable author provided. Gakuro assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Chapel2.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/b14c0339970a25247f89642d5fdc7cf28b103df6873bbeae7427f6a02ec85bf6.png
 
@@ -67811,6 +70248,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/b478f01d027e59281353b2c23cfbdc744458d89519fe7069ccf6460de4c909af.webp
+
+    Malaga Film Festival 2025 - Emily Beecham (cropped).jpg
+    Pedro J Pacheco
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Malaga_Film_Festival_2025_-_Emily_Beecham_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/b4834c9fbe47e49f72f9efa121df231758a12d7e07668e2882320a7059c35de0.webp
 
     Christmascarol1843 -- Cover.jpg
@@ -67872,6 +70318,16 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · equal-tempered keyboard diagram
     None
+
+## media/b4be997e2f89bea1169ddb8add8430c17dc4f34b942acc63dd9f7a71b4925274.webp
+
+    Corey Hawkins at the 2024 Toronto International Film Festival 8.jpg
+    Adam Chitayat
+    Adam Chitayat / WikiPortraits
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Corey_Hawkins_at_the_2024_Toronto_International_Film_Festival_8.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/b4c357f73b1c7afb19cd7f0e4ac4eb5d52c4e6f0315f323a22f75b054b68b329.jpg
 
@@ -68010,6 +70466,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/b4eda68c6d57598670deaf888fdfd4a2cb4e83cca6ce5a245e4afd3bfdf2e578.webp
+
+    Sternum composition.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Sternum_composition.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/b4f0d6e7023dd2bd7bec8007dafab012950e0e9db9eac37bcd79900e9760140c.jpg
 
@@ -69338,6 +71803,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:%E3%81%A8%E3%82%93%E3%81%8B%E3%82%89%E4%BA%AD_%E6%AD%A6%E8%94%B5%E9%87%8E%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%81%8B%E3%81%A4%E3%82%AB%E3%83%AC%E3%83%BC_-_1.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b8263085519f200d0710096e7cb6a923efa635deaf4471be5b0c63cb526845f3.webp
+
+    Johnny Depp 2020.jpg
+    Harald Krichel
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/b83552cd7e718e373421409cca890c3d880ad40ff3aa83055a0dbce517d8d80b.jpg
 
     Antony with Octavian aureus.jpg
@@ -69415,6 +71889,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Tasmania.svg
     Wikimedia thumbnail as supplied.
+
+## media/b86a3694af6a345d3c85391f90edc973134a309886922e81351c6b6ca0f2334a.webp
+
+    25th Laureus World Sports Awards - Red Carpet - Jessica Ennis-Hill - 240422 175644 (cropped).jpg
+    Barcex
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/b86c9ddba19200e1270992b100820d0cf9f34f748cce8adeed34893bc4f3552b.jpg
 
@@ -69685,6 +72168,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Shirehampton_wassail_music.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/b8f28ff5c6fa458785650cea3930f554cc11db67302fed63792800b09097cbaa.webp
+
+    DavidZayas-byPhilipRomano2.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:DavidZayas-byPhilipRomano2.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/b912b750267a1bbb7067ad3a258b678fe5cd8a566287349c5bd202359346771b.jpg
 
     French 75.jpg
@@ -69767,6 +72259,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-physical-vectors/
     Rendered as an unlabeled atlas map with geographic context. Extents or channel alignments are generalized where appropriate. Re-encoded as lossless WebP at the original dimensions.
 
+## media/b92fcd2459351565cb8296aef2e5d5ac1fc6e36993110aaf795486575907d2e4.webp
+
+    QuizReady study illustration · €500
+    QuizReady editorial artwork
+    Original QuizReady illustration
+    https://www.ecb.europa.eu/euro/banknotes/current/html/index.en.html
+    Original instructional graphic drawn for this card. The linked source supports the topic. Re-encoded as lossless WebP at the original dimensions.
+
 ## media/b93e852586ff3e83915847a36c54ac47f1cf77d566ceb433349c487664236247.png
 
     Tonga flag
@@ -69783,6 +72283,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:241109_Shigaraki_ware_Koga_Shiga_pref_Japan01s3.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/b9466cc870824d4ab1ba2d69bd45f684446156c2f47f403b1a4ed49c9cd2bfab.webp
+
+    QuizReady study illustration · Taco Bell
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/b94e6145e5cf07b49876ba867a2bc8fa2f249a106085c472baf0fec9cbbe1127.jpg
 
@@ -70134,6 +72642,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:WhoopiGoldberg-byPhilipRomano2.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ba155feeeafce50f311dd912973371bd8fde9c8abc9038d56814aff1898c7afd.webp
+
+    Elizabeth Berkley at the 2024 Toronto International Film Festival (cropped).jpg
+    Kevin Payravi
+    Kevin Payravi / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Elizabeth_Berkley_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/ba18576dd262284a2f24cf21f277d0f7b0e51921cac5e75e3774436a68acff99.webp
 
     Chloé Zhao at the 2026 Berlin International Film Festival-68507.jpg
@@ -70262,6 +72780,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/ba72bc89dab777ca39b789dcf079191d708b0f33350a02b6c56c901cde03a2ca.webp
+
+    Patara 0005.jpg
+    Unknown author Unknown author
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Patara_0005.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/ba7c71a5043412389701ed9aaac942c0adf7d7e4b22de1102ae7253e330ef279.webp
 
@@ -70609,6 +73136,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/bba45d23c519a141db2dd60a20d98bb9fe78af1002b72afe657fc72b132fb14a.webp
+
+    De Gaulle-OWI (cropped) (c)(2).jpg
+    Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here .
+    Public domain
+    https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
 
 ## media/bba7fcdbe0c7295d5456d79f03f5675b1215269016fd2deffefbc8818be29f7f.webp
 
@@ -71177,6 +73712,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original diagram
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
+
+## media/bccf9a3d9233b1cb16430f33c01d7d1f7ac054da120d10a85153d3962033e13c.webp
+
+    James Arnold Taylor at Galaxy Con Columbus.jpg
+    John Manard
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:James_Arnold_Taylor_at_Galaxy_Con_Columbus.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/bcd2742edbb977fcf11658882d9be4c363047daa8d3cc94d3c41c0e18322a60c.png
 
@@ -72148,6 +74692,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Harry_Lennix_by_Gage_Skidmore.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/bf7c81c4147d069a3ef799556d860a8f04de51951182236d6ba21fb5e618991d.webp
+
+    Vostok spacecraft.jpg
+    The original uploader was HPH at German Wikipedia .
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Vostok_spacecraft.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/bf81394cd55e009ed3cdfdf288a4154023d508e603acf49049432d729d358ec6.webp
 
     Birthplaces and final resting places
@@ -72534,6 +75087,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Hevea_brasiliensis_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-071.jpg
     Wikimedia thumbnail as supplied.
+
+## media/c06e8e313a77377d4d5d5632f67695aed347d75c3ac65b372a65ca32d8f98e4a.webp
+
+    25th Laureus World Sports Awards - Red Carpet - Lindsey Vonn - 240422 181204 (cropped).jpg
+    Barcex
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Lindsey_Vonn_-_240422_181204_(cropped).jpg
+    Resized and re-encoded for the app. Re-encoded as WebP.
 
 ## media/c0723d8e674724411ef0c5ed8132a8b65dd22445828f2ed7faca900f471888b5.jpg
 
@@ -73005,6 +75567,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_Nagano,_Nagano.svg
     Wikimedia thumbnail as supplied.
 
+## media/c15cfc0e655437278ae0d968bcae93f95b0aa5309ad5cf59686821652fb6563b.webp
+
+    SarahSnook-byPhilipRomano3 (cropped).jpg
+    PhilipRomanoPhoto
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:SarahSnook-byPhilipRomano3_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/c1675dea6e2231e1362da0068571417ee6ed63bd5f9471b096d08abf8c19af7f.webp
 
     Napoli - Maschio Angioino - 202209302342 3.jpg
@@ -73094,6 +75665,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:Lautrec_in_bed_1893.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/c18dd5655083fca356c9202fe2ce51fae96c1f6f9ff8a27a5340fa722dd0af26.jpg
+
+    Timlodge.jpg
+    Kelvin Kay, Kkmd at en.wikipedia
+    Kkmd at the English-language Wikipedia
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Timlodge.jpg
+    Commons thumbnail as supplied.
 
 ## media/c18eb04a60903b85f011907664c0c4f96edc7ab7a26eb8e463af55dfc0fee898.jpg
 
@@ -73561,6 +76142,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/c2c8edbf0ff0ab1cc8c069d49862e1326c0b48f61ee9dbc86d5547777f5f0bba.webp
+
+    JeffreyDonovanUSONov09.jpg
+    Mass Communication Specialist 2nd Class Edwin L. Wriston
+    Public domain
+    https://commons.wikimedia.org/wiki/File:JeffreyDonovanUSONov09.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/c2ce545d911aa9d6399976af06f3c93f106759762765e1f1f80e7d73946f332a.jpg
 
     Exorcist Stairs.jpg
@@ -73865,6 +76454,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bust_of_Lucius_Verus_portrayed_as_a_arval_brother.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c39c9236e70816c6e4fefe82f2591c6089d9b9c58e1c1378857fdc64fe4aba32.webp
+
+    2026 Toronto International Film Festival - "Carrie" Premiere 06 (cropped).jpg
+    Gabriel Hutchinson
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:2026_Toronto_International_Film_Festival_-_%22Carrie%22_Premiere_06_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/c3a28027d6b3ef09dec9d6033b979412c85db96d15c0cc8ffcbf9e8011273554.jpg
 
     Damien Hirst 2 - West London studio, Jul 16, 2021.jpg
@@ -73943,6 +76541,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Fanny_Hensel_1842.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/c3c00af38d14e2c1096469fd375f8f7eadaf05b7cddac8d09bf2cb330ecaa5df.webp
+
+    Sting at 2026 Montreux Jazz Festival-12-CA (cropped).jpg
+    CamilaAlves.raf
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sting_at_2026_Montreux_Jazz_Festival-12-CA_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/c3c4b6db7aba14f4a28c6a83a0c38729bab7490f127bbddc5ca52734ab5af3f5.jpg
 
@@ -74239,6 +76846,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:FelicityHuffmanHWoFMar2012.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/c445e5d7bbe6819c15d135e148de710cd70bd0b5e89a677d2944aa45c7959a8e.webp
+
+    Denzel Washington at the 2025 Cannes Film Festival.jpg
+    Gabriel Hutchinson
+    Gabriel Hutchinson / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/c44622bacd9acb8857e4c6ff2dbcafff7f27976a92a2e2f305709f5f3cfa204c.webp
 
     SXSW 2019 2 - Jordan Peele (47282560202) (cropped).jpg
@@ -74309,6 +76926,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:Flag_of_Montpellier.svg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/c48d139989cd0a52f0270b34099b0379a1a5d98435a5246c87b7e90ac6f3f261.webp
+
+    Eric McCormack 2012 Shankbone 3.JPG
+    David Shankbone
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Eric_McCormack_2012_Shankbone_3.JPG
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/c48d35a102c17888a8ae4c62c3109b9724d5ab40973169cfe4c751c7878c1c09.jpg
 
@@ -74496,6 +77122,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/c4f3f28d20139c445d9b5a5a53348bedd0e3e1e50781ba0ab340576364b76315.png
+
+    Normandy American Cemetery.png
+    Hayden Soloviev
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Normandy_American_Cemetery.png
+    Commons thumbnail as supplied.
 
 ## media/c4f59d197f393555da5d576ae36c71cbfb672292747648511733c25fd545cf29.webp
 
@@ -74763,6 +77398,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/c590974fb408c31da129e78b14cc9c6325194d37203bece03162f8ab422c46de.webp
+
+    PhyliciaRashad-byPhilipRomano.jpg
+    Wiki-nPhoenix
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:PhyliciaRashad-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/c593468c87477aef56e9c1377ccd8843320eef0c3b9133ad3fa4223f7b58f31f.png
 
     Basel-Stadt regional detail
@@ -74999,6 +77643,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Houghton_EC65.M6427P.1667aa_-_Paradise_Lost%2C_1667.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/c628c69b56506ece718f951747635d7c1a1ae7602dec866e29ff793c5193694c.webp
+
+    Isabelle Huppert 79th Locarno Film Festival - Photocall-8 (cropped).jpg
+    LucaFazPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Isabelle_Huppert_79th_Locarno_Film_Festival_-_Photocall-8_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/c62952e8e6c539313701f2abe46d48c35f99f2e6d814dbbd894443b9a31a76ef.jpg
 
@@ -75348,6 +78001,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Sulfuric-acid-Givan-et-al-1999-3D-vdW.png
     Full frame resized and re-encoded by QuizReady.
 
+## media/c707b6a249b04b27a3e1dd15278d7c6dd8e91e6564b83cc38cea29182c595690.webp
+
+    QuizReady study illustration · Magnum, P.I.
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/c70d9fdb3d629996ce24c3c3dd3c8b3aa4beba308f7deffa9d56d162106e192d.jpg
 
     Lhasa - Potála - panoramio.jpg
@@ -75554,6 +78215,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0
     https://commons.wikimedia.org/wiki/File:Michael_Smiley_at_BAFTAs_2026_02.jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
+
+## media/c7850418f3cc393dc2de1fed43059818f5a927597fceda33e0e2c5f1c8a9b9b8.jpg
+
+    Chicago River ferry b.jpg
+    File:Chicago River ferry.jpg : John Picken derivative work: Georgfotoart
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg
+    Resized and recompressed as a front image.
 
 ## media/c785b33aa75d441d6626e92098b798a99edea4796f52f6d8ed28e1c37158af55.png
 
@@ -75987,15 +78657,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
-## media/c8a43a499e7964ef0dfe26b043aecbf0b890e550b6a0fcf5d9a1db4d4ca44111.jpg
-
-    Bernardo Bertolucci.jpg
-    © Elisa Caldana / Associazione Culturale Cinemazero from Pordenone, Italia
-    CC BY-SA 2.0
-    https://creativecommons.org/licenses/by-sa/2.0/
-    https://commons.wikimedia.org/wiki/File:Bernardo_Bertolucci.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/c8a4740576d1f25aba8fe6411e9658bb68cdd7bb48a825d869279f33cadcb087.webp
 
     Birthplaces and final resting places
@@ -76266,6 +78927,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · character_palettes.py
     None
+
+## media/c94bb003e56acd3c51eff806ad0b58d34d533fd03b26f9b90dd91d342769d248.webp
+
+    CharltonHestonCivilRightsMarch1963Retouched.jpg
+    Rowland Scherman
+    Public domain
+    https://commons.wikimedia.org/wiki/File:CharltonHestonCivilRightsMarch1963Retouched.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/c951b5d9e1c87a4ae03898a14eea4426e811c3ebabf311f14fd45a66f71c9c2b.webp
 
@@ -77345,6 +80014,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
 
+## media/cc280e098477e62c8f8ed0667356c7ad38082a02920ff44d83c86567e41caf22.webp
+
+    Robert de Niro Cannes Film Festival (3x4 cropped).jpg
+    Harald Krichel
+    Harald Krichel / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_(3x4_cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/cc29f9b15cefc2d1ced60f112394fbdd68e52242ec572159d73a0cd71a602b83.jpg
 
     Adam Smith The Muir portrait.jpg
@@ -77497,6 +80176,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/cc6a68d18cf1b487b8e8c45d46ea516b2c84911c6db2f034f26f0550617cf8a2.webp
+
+    Ben Wishaw at the 2025 Sundance Film Festival (cropped).jpg
+    Everwest
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Ben_Wishaw_at_the_2025_Sundance_Film_Festival_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/cc6cde18e73a53fd1260ded4ff03d47e3701d8618ced93d8c92ef07684e75263.webp
 
@@ -78337,6 +81025,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/cec9e7251157cb23535a4449c9f28e25ed7e865e4b619d623ab632a383f71ad2.jpg
+
+    JosephPistone.jpg
+    United States Federal Bureau of Investigation
+    Public domain
+    https://commons.wikimedia.org/wiki/File:JosephPistone.jpg
+    Resized and recompressed as a front image.
+
 ## media/cedc7ecd6ef685a593fb55a6ad0f821f6df45b6748ca18bf4509361cf5b66931.webp
 
     Pictor
@@ -78515,6 +81211,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Nutcracker1892.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/cf5570b89eab5ab8e12d95e10efdb2bf5c41e6f7a757beabd92027dc0a6eddad.webp
+
+    Juggernaut.jpeg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Juggernaut.jpeg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/cf63dc7e0707a7d568a1c9d4e344b9034ee93998fbe725cd655e54e5dc45c55e.png
 
     Haiti flag
@@ -78656,6 +81360,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Maria_Doyle_Kennedy_2014_crop.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/cfb8b3bc0f183bb67c5474f12c16b016e0d32147ac44c5a4d06265d27016d1a9.webp
+
+    QuizReady study illustration · The Italian Job
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/cfba43f8e69934340f1c5ab18f0c0c935047c011a4c7a42019def05af7105cf0.png
 
     West Virginia flag
@@ -78769,15 +81481,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Queretaro.svg
     Wikimedia thumbnail as supplied.
-
-## media/cff29b9cb4e4ca7e223da9943c2d31b1344168cbae02d3c32a507b1a96ba0aae.jpg
-
-    Emerald Fennell, 2023 (1).jpg
-    Margaret Gardiner
-    CC BY 3.0
-    https://creativecommons.org/licenses/by/3.0/
-    https://commons.wikimedia.org/wiki/File:Emerald_Fennell,_2023_(1).jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/cff7f18173829dd636a13fb0950f9b60b7728fab9f5fefd6870f34935898cedb.png
 
@@ -79131,15 +81834,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Timing_belt_drive_components.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
-
-## media/d0f8238dc4ca7c3b03f8b8ea765fdd7b8edcdc7b3413fe975b84f9fd0b28dc95.jpg
-
-    Charli xcx at Berlinale 2026-1.jpg
-    Elena Ternovaja
-    CC BY-SA 3.0
-    https://creativecommons.org/licenses/by-sa/3.0/
-    https://commons.wikimedia.org/wiki/File:Charli_xcx_at_Berlinale_2026-1.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/d0f9f83cc75ac74c305d26a02a05d4d2dfd0bcbff571688f40ad1c8fa7366df9.jpg
 
@@ -79799,6 +82493,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:John_Malkovich%2C_Berlinale_2023_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d28924e20a78b67b2040880b825628cb5d7806d291f0f86a8b64263bfe40e371.webp
+
+    Jonathan Frakes at Galaxy Con Columbus.jpg
+    John Manard
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jonathan_Frakes_at_Galaxy_Con_Columbus.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/d291a7ddf8590bc2d11756708c6051718405a72541290796ec67332fb66b8eab.webp
 
     Cities from space
@@ -79911,6 +82614,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Carlo_Collodi.jpg
     Wikimedia thumbnail as supplied.
+
+## media/d2e1686461f21776711121363773f6eee8eff49d6ce94d2462af58ffbd0446aa.webp
+
+    Will Arnett Is This Thing On-11 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Will_Arnett_Is_This_Thing_On-11_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/d2e493845dce90cb163825c20e753a5ec4b47341e60d4d08b651d4c17b35735b.png
 
@@ -80300,6 +83012,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched%2C_cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d3f52f609aee06e44cb795e863b0c276e807bf2996788275650b1e6abc0900f5.webp
+
+    Covent Garden Interior May 2006 crop.jpg
+    Covent_Garden_Interior_May_2006.jpg : Diliff derivative work: SilkTork ( talk )
+    CC BY 2.5
+    https://creativecommons.org/licenses/by/2.5
+    https://commons.wikimedia.org/wiki/File:Covent_Garden_Interior_May_2006_crop.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/d3f8ced59f50693d8c0e7d078add474cc6ad81e2b2dffe07e94c7a4c3c5b6d07.jpg
 
     Jessie Buckley at the Toronto International Film Festival 01.jpg (Cropped & Centered).jpg
@@ -80467,6 +83188,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Hairy_dragonfly_(Brachytron_pratense)_male_close_up.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/d45379afebe2ada768c4f5c4bb3467742ef8115a594ddcb1205faed9ed954d05.webp
+
+    JoanAllen2000TIFF.jpg
+    Jared Purdy at https://www.flickr.com/photos/jaredpurdy/
+    Jared Purdy
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:JoanAllen2000TIFF.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/d467de83ee6623500a4888cc4e007949441c6c4af43b5a78a7ae2532851d4d3a.webp
 
     Hydrus (Annotated)
@@ -80529,6 +83260,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/d4748d75f48be86e2462cfabad07ed0a22b2ac1257443cc2219efef0e9d7e764.webp
+
+    AnnaChlumsky-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:AnnaChlumsky-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/d47ac1ee1794789363d2e4bb080b13733cbdbdca0b12087ef4e1ed511efba286.webp
 
@@ -80767,6 +83507,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Adam_Scott_by_Gage_Skidmore_2.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d54a60b3cb1dc002adf4979474d87c126c634f823323da9f9e4ce28460d9f8d9.webp
+
+    Denzel Washington at the 2025 Cannes Film Festival.jpg
+    Gabriel Hutchinson
+    Gabriel Hutchinson / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/d54cb454a4c12cc913757b9564d90e100ac8198e1e6e9fb10242c6b665c6e6d3.jpg
 
     Sebastian Stan-64526.jpg
@@ -80775,6 +83525,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Sebastian_Stan-64526.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d551fb5def0b5b53a6f37bd949a97c6f0c2b9efba80032fda3888c09f2c38a2a.webp
+
+    Lockheed Vega 5B of Amelia Earhart c1932.jpg
+    U.S. Navy (Rear Admral Robert S. Quackenbush collection)
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Lockheed_Vega_5B_of_Amelia_Earhart_c1932.jpg
+    Source composition kept. Bundled at a display-sized resolution. Resized to 800 × 381 pixels and encoded as WebP.
 
 ## media/d5550b1fe09572c880b87f13cf7d4da5b7904e19c5f76a1156578ab18fe5aa95.webp
 
@@ -80836,6 +83594,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0/
     https://commons.wikimedia.org/wiki/File:TIFF_2019_jamie_foxx_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/d57cb558ac5feabfceff3656ca314ec7f43ac3a3fbd27a50230f59929ece264b.webp
+
+    Jan-Ove Waldner.JPG
+    Kanjitard
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0
+    https://commons.wikimedia.org/wiki/File:Jan-Ove_Waldner.JPG
+    Resized and re-encoded for the app. Re-encoded as WebP.
+
+## media/d57ddb3e1e030652976aed138d192a805d818be6035b91fff03d59fdcd0cfde8.webp
+
+    WilliamPetersen.jpg
+    Shane Saunders
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:WilliamPetersen.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/d57ffce5ceb2bb2e1cad1056d62cf16e95b117798d740b6e939735829506e273.webp
 
@@ -81235,6 +84011,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_Adoration_of_the_Shepherds_-_WGA12348.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/d67db3b0cb5de4fe71bbc29f82ba40f6ec80ff230d4489f32087090bc03e9ba7.webp
+
+    MollyRingwald-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:MollyRingwald-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/d6841b08fcae19fb3bef585faa40d322ae0d9a5bfa18da37846b9f5e20b45e46.png
 
@@ -82248,6 +85033,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Henry_Selick_2009_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d9537c4ac243104887c45408d72e6b3da5ab7cd0033ee356cea57bcdad7c819c.webp
+
+    Harvey Keitel VF 2012 Shankbone.JPG
+    David Shankbone
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Harvey_Keitel_VF_2012_Shankbone.JPG
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/d956506303677c5b0a8cc6cb59cb5a034fc4cfea4068775aaf737cdf6c844227.jpg
+
+    Arnold Schwarzenegger - Austrian World Summit 2026 BHO-2906.jpg
+    Bernhard Holub
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg
+    Resized and recompressed as a front image.
+
 ## media/d9573842f6c6a8ebba514222c9c5f4feeccadf0e26f03c646d9ed2ac262084fb.png
 
     Proposed flag of Doubs.svg
@@ -82444,6 +85247,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:IkerCasillas2010.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/d9e9004d807c6c2a6e9f6e81dce5824401142a6e8fbe924003260263e517f959.webp
+
+    Emma Stone at the 2025 Venice Film Festival-6313 (cropped).jpg
+    Harald Krichel
+    Harald Krichel / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/d9e9194829fbf4d535b4cb7b56d89e5bae2959c2acfe7928b938b8bac9b31e82.webp
 
     Food at WIkimanian 2017 02.jpg
@@ -82597,6 +85410,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Baden-W%C3%BCrttemberg.svg
     Full frame resized and re-encoded by QuizReady.
+
+## media/da3617912dae15b09ad2e562cc5561608a05686dd7fe092abf2e78bf81fa363b.webp
+
+    Imogen Poots at the 2025 Toronto International Film Festival. 02 (cropped).jpg
+    Sara Komatsu
+    Sara Komatsu / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Imogen_Poots_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/da447144e7ef4416923cc011b4b6cf642b15fc46f66c846481b8261a77017f6e.jpg
 
@@ -83174,6 +85997,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jaimie_Alexander,_London,_2013_(tone).jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/dbb8a286c33fd25514b729c52cba524391f001f0a7085e63228a864e9ab90e52.webp
+
+    The Swing (P430).jpg
+    Jean-Honoré Fragonard
+    Public domain
+    https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
+
 ## media/dbb8c18bd2efcfdba6dbaff1f20e5d406db04b523f3ea9ab3e1a95ea0d106ec8.webp
 
     Dylan McDermott by Gage Skidmore.jpg
@@ -83351,6 +86182,23 @@ Flag designs are study material for identification. They do not indicate endorse
     https://ciaaw.org/atomic-weights.htm
     Original periodic table layout using factual element data.
 
+## media/dc43909fe7fc9b322717376add4acbfa82d410b4b668bea9067ada2ae08224de.webp
+
+    Laura San Giacomo.jpg
+    Samhsa
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Laura_San_Giacomo.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/dc4c8b611a8f83ccf1389b960e634348728ff80ec0b5cf08736f743fc8b2a1c7.webp
+
+    Sarah Goldberg at the 2025 Sundance Film Festival 01 (cropped).jpg
+    Jay Dixit
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_01_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/dc542f43db4abf5a0fc9d60058228c98238444232eb648c581aa2ca81d9b8bc1.jpg
 
     Photolautrec.jpg
@@ -83367,6 +86215,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/dc5a737d0a0044fba19e5452bbae4ec6f4cab960b23b16add2816f84a5083b5f.webp
+
+    Fred Thompson (cropped).jpg
+    United States Senate
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Fred_Thompson_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/dc5d2d7e0406d51e2dbdc08d6a80396c71852c113310a5e62d2bc3b91f39da1e.jpg
 
@@ -83421,6 +86277,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Sugar_Ray_Leonard.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/dc8ea3fdcb78f5983d26fb94930811f43e1a4b2a6ba238bf554ed870120fe72b.webp
+
+    Claude Monet - Rouen Cathedral, Facade (Sunset).JPG
+    Claude Monet
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral,_Facade_(Sunset).JPG
+    Resized and re-encoded reproduction. Reference colours may vary.
 
 ## media/dc914d6b826716fc6fd3ce182c2e143d7f46f8124c840707b453625181994e11.jpg
 
@@ -83590,6 +86454,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/dd011cdab38350da68265b0fcd5652f714bf1734eeaa6a2bb545d02114b73327.webp
+
+    Taylor Russell-64289 (cropped).jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Taylor_Russell-64289_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/dd01cfd61d0eae22c229d2d12e97d98ecf52ba6264828178b9b6f7cbd1a7e18e.jpg
 
@@ -83876,6 +86749,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Unlabelled outline from map units. South Africa and Costa Rica show the mainland only.
+
+## media/ddc6aa80ffe0b99bff209e6e632d2d83c27a5923adc61ef4ec3b41cc9dec663a.webp
+
+    Clark Johnson.jpg
+    che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Clark_Johnson.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/ddc6c86e7d9991980f2ddff590f51b23559b1b3e4a480f226b6971198f4da54b.jpg
 
@@ -84262,6 +87144,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Haute-Vienne.svg
     Wikimedia thumbnail as supplied.
 
+## media/debc265c922f32c94ef0bfa4392cf8e53f7966162dacba60d1bd7314fc0fc1f3.webp
+
+    Renée Elise Goldsberry A House of Dynamite-41 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Ren%C3%A9e_Elise_Goldsberry_A_House_of_Dynamite-41_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/debcac8c0735b6eb361c846ea89cdcef3b824fd99d348d533e90c821f61397b0.jpg
 
     Old Monroe County Courthouse, Alabama.jpg
@@ -84339,6 +87230,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Flag_of_New_York_City.svg
     Wikimedia thumbnail as supplied.
 
+## media/dee52cd8d51e9795482b400978a36de52b5198b30c60498754a8ff70543485f6.webp
+
+    Washington, D.C. Miss Helen Ringwald works with the pneumatic tubes.jpg
+    Esther Bubley
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Washington,_D.C._Miss_Helen_Ringwald_works_with_the_pneumatic_tubes.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/dee7ae23167cbb84c46e8c838e5aa8fbc17a22fe7f29f5d91fcf54139b5b0a85.png
 
     Drapeau fr département Nièvre.svg
@@ -84356,6 +87255,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0
     https://commons.wikimedia.org/wiki/File:Mozzarella_di_bufala3.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/def06325f18e300c8de573249e72e1b5c4d1aa583ae73c0511c86aa7a8e4f0b7.webp
+
+    TIFF-2026-THE-ASSASSINS-PARK-HAI-IL-01.png
+    JoshPopov
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:TIFF-2026-THE-ASSASSINS-PARK-HAI-IL-01.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/def36f19db522cbe7b1b7345d106ac253fafd664058e520392588ba14ecf54a4.webp
 
@@ -86252,6 +89160,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:AurigaCC.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e3f0f9f862bd55a52baf34ee2996c744603024992c404bd6b5aacc025fc4f979.jpg
+
+    Pont de Moret, effet d'orage.jpg
+    Patrice78500
+    Alfred Sisley · painting. Photograph by Patrice78500.
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Pont_de_Moret,_effet_d%27orage.jpg
+    Commons thumbnail as supplied.
+
 ## media/e3f8230fab4b12d9a530d225aeb1cc9a7d2bd017c4b846f4d04525ed4bc06940.jpg
 
     US 199 Redwood Highway.jpg
@@ -86662,6 +89580,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
 
+## media/e4ec9b3fdbccbb2a007f6dfd126137d1c3d0f2268695859aa89cf2f0c570badf.webp
+
+    Panforte.jpg
+    No machine-readable author provided. Lucarelli assumed (based on copyright claims).
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Panforte.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
+
 ## media/e4f99484b16231daea0a08e97ca34d9d2017b248a0664ccd523ae35095f3c4c3.jpg
 
     HimeshPatel-byPhilipRomano.jpg
@@ -86696,6 +89622,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:George_R._R._Martin_(54743316729)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/e502d31f6bbf460e88fee03c105629573f85f085ff24351fd496468b1ee543a1.webp
+
+    Actor Cole Hauser visits US Special Operations Command (4) (cropped).jpg
+    Gunnery Sgt. Demetrius Munnerlyn
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Actor_Cole_Hauser_visits_US_Special_Operations_Command_(4)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/e50702f02f4b445cce19beda59c89ff571887de1d5819700ca93ebc289e25acb.webp
 
@@ -86972,6 +89906,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Graeme_Dott_at_Snooker_German_Masters_(Martin_Rulsch)_2014-01-29_01.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/e5c1fdf52c60d669c95d7dfa1ebe73caa784463c0b03f106ed12b8f9d69b0f81.webp
+
+    The Prodigy IMG 2972 (5353883317) (cropped).jpg
+    Silver Blu3
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0
+    https://commons.wikimedia.org/wiki/File:The_Prodigy_IMG_2972_(5353883317)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/e5c29258f437d8558eb37fd454179107bd082d1b7d3ac9af58c8ef5da8a8840e.webp
 
     Birthplaces and final resting places
@@ -87168,6 +90111,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Santana_Acer_Arena_(5558151833)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/e63a40b2b1bb06fc8bc7bdd66aaf329c63923040bbb510baa2134156dc476677.webp
+
+    Moby at the 2026 Montreux Jazz Festival 09.jpg
+    Quejaytee
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Moby_at_the_2026_Montreux_Jazz_Festival_09.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/e647ffca1206c78c8527639b33f6d71b5f40c159fbd82d12573cf04169455041.webp
 
@@ -87516,6 +90468,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     Original rendering with pin, inset and label
+
+## media/e73a4fd3b6dc9cce83181bc47f28e7cc1fc88eaca770840fe830e1618e43170a.jpg
+
+    Fiat Lingotto veduta-1928.jpg
+    The original uploader was Dgtmedia - Simone at Italian Wikipedia .
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Fiat_Lingotto_veduta-1928.jpg
+    Resized and recompressed as a front image.
 
 ## media/e73c1648614e47404ae813945b3b05e520a162f1f7fe3828a9c3344acaa0128e.jpg
 
@@ -87964,6 +90925,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Apollo_Theater_from_the_stage.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/e851811501bbb5ae4e14dd244993d158923030914607a675f2a264e99323666b.webp
+
+    Tom Cruise at 53rd Saturn Awards 2026-01.jpg
+    Kevin Paul
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/e8578e68d6597dc125366d12892d432264a5d02eb7a5a75cb66dd9a338a443a9.webp
 
     QuizReady study diagram
@@ -87990,6 +90960,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/2.0/
     https://commons.wikimedia.org/wiki/File:Nashville_Predators_at_Washington_Capitals_-_April_5%2C_2018_-_Nicklas_B%C3%A4ckstr%C3%B6m_and_Ryan_Johansen_face-off_(50121566747).jpg
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e86ee0af00048aef57532d3d7760280f544c5bf5c38e27e0e5634e095f7a1768.webp
+
+    Billie Jean King at the 2026 Sundance Film Festival 02 (crop 2).jpg
+    Claire Fridkin
+    Claire Fridkin / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_(crop_2).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/e8708e2df94d3e6ed5ab4327f5fabaab44e051164865dc235a3c1360958968e2.jpg
 
@@ -88704,15 +91684,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Depositphotos_287286904-stock-illustration-flag-kalmar-county-county-southern_(1).jpg
     Wikimedia thumbnail as supplied.
 
-## media/ea914fd19f867d56eecccf9e94bcb8fde43df03ddf0776094f06eb936718cd22.jpg
-
-    Paul Simon at the 9-30 Club (b).jpg
-    Matthew Straubmuller (imatty35)
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Paul_Simon_at_the_9-30_Club_(b).jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/ea9656c4b3d863ef72bd1cbbe00051c91b484b1beac4a79da433ab6908b487af.webp
 
     Nick Nolte 2008 (2544500287).jpg
@@ -89015,6 +91986,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:M%C3%A9lisse_Feuilles_FR_2013b.jpg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/eb7f72afae7b93db5cc53be801ffc46516b536a152d00ced260f47f61b43faca.webp
+
+    John Rhys-Davies NASA 2025.jpg
+    NASA Headquarters / NASA/Aubrey Gemignani
+    Public domain
+    https://commons.wikimedia.org/wiki/File:John_Rhys-Davies_NASA_2025.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/eb809bce72fb2ff8c9b171c6690c07ec66dc03a562009bdb6b675a3738a1edad.jpg
 
     Hukou Waterfall.jpg
@@ -89056,6 +92035,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:The_Jury_by_John_Morgan.jpg
     Wikimedia thumbnail as supplied.
+
+## media/eb8e670483fff16d868c52bd6a10ad5827472e0ad50481f8f050855f4c352f19.webp
+
+    Kevin Bacon The Best You Can-55 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Kevin_Bacon_The_Best_You_Can-55_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/eb9024299702cf3db4b81096fe10f88eb1bb961420fc3f4dba45b45e9edfa595.webp
 
@@ -89101,6 +92089,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/2.0
     https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
+
+## media/eb9e4741a237c318a6c46f8e952bf7ec81737f092b642b0f1f49225d68b83f07.webp
+
+    Clint Eastwood visits MCB Camp Pendleton (1) (cropped).jpg
+    Lance Cpl. Melissa I. Ugalde
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/eba270600902970c0913c8980497910ee9e13dd6d910f1a52a2f025aea1c1ae8.webp
 
@@ -89493,6 +92489,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Jada_pinkett_smith_2017_(cropped).png
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ec9235652fbba2d91bad32558b05328b668d445f8f3b413aaf907c6a755f791f.webp
+
+    IlanaGlazer-byPhilipRomano.jpg
+    PhilipRomanoPhoto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:IlanaGlazer-byPhilipRomano.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/ec9749adf72a641116fdf428e2bcafcbf6fed71059287982761b2858b90c785c.jpg
 
     Pizza with pineapple.jpg
@@ -89658,6 +92663,24 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Halit_(NaCl)_-_Kopalnia_soli_Wieliczka%2C_Polska.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/ed08d7bcda0ea0f84e69392a7fa4638cbeba8f91d237ef0a1810163e0c39b0e5.webp
+
+    Sope Dirisu at 2025 Cannes Photocall for My Father's Shadow 3.jpg
+    Kacy Bao
+    Kacy Bao / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Sope_Dirisu_at_2025_Cannes_Photocall_for_My_Father%27s_Shadow_3.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
+## media/ed0cb9b513fa24830a5be47f1732826619bb93140d877f2524f9e41d8cc921f2.webp
+
+    Oppenheimer (cropped).jpg
+    Unknown author Unknown author
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Oppenheimer_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/ed13ef61133c0615a82e685678d607b79bd2b4ed283e1dc558d50a0d658d7915.png
 
     Periodic table · position clue
@@ -89720,6 +92743,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_map_units.geojson
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/ed2bc5f680abe32f636260172ff134ab314fb5c72c1d78b89ce5d24aa53b65ef.webp
+
+    Handel, Lascia ch’io pianga autograph score, 1711.jpg
+    George Frideric Handel
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Handel,_Lascia_ch%E2%80%99io_pianga_autograph_score,_1711.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/ed2fc3c9c0c78bcc14f7512abb7c14dd018563766df3a9021997798ef332ec4d.webp
 
@@ -90025,6 +93056,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/4.0/
     https://commons.wikimedia.org/wiki/File:Arnhem%2C_de_John_Frostbrug_RM529907_vanaf_Arnhem_Zuid_IMG_8947_2019-03-31_20.13.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
+
+## media/ee1c56a7189f0b86ddea91ecdcc83252b4c31393dcdfad8d9cef222f04527c3e.webp
+
+    QuizReady study illustration · Oreo
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original generated illustration reviewed for wording and answer clues.
 
 ## media/ee1e64035a7d85617644a289cb29482f6449d67f574f5b76541372df2219d338.jpg
 
@@ -90380,6 +93419,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Raccoon_tracks_in_mud.jpeg
     Wikimedia thumbnail as supplied. Same licence applies.
 
+## media/ef085287fc9e3e6f9781a281c4c85c0b82fb89b865b9a760b0f9e02130796133.webp
+
+    Alice par John Tenniel 02.png
+    John Tenniel
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Alice_par_John_Tenniel_02.png
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
+
 ## media/ef0ba531c62ac9c7b16bea75ad7dd63a2dc63dcbad226c5d7ccb20061af168e1.jpg
 
     Edinburgh Quay (Union Canal).JPG
@@ -90476,6 +93523,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Bandeira_do_Paran%C3%A1.svg
     Wikimedia thumbnail as supplied.
 
+## media/ef4228beb1dc42da0c3dbea42fc07c455f2a293a0f3ad67a2b28530f6ecc4d72.webp
+
+    MKr377543 Kazuo Ishiguro (A Pale View of Hills, Cannes 2025).jpg
+    Martin Kraft
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:MKr377543_Kazuo_Ishiguro_(A_Pale_View_of_Hills,_Cannes_2025).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/ef4d2d4210a28da0f14bd6bb29970801d21074b90f36b8b377b26f56d6e58d8a.jpg
 
     Laxrätter.jpg
@@ -90493,6 +93549,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Flag_of_Guam.svg
     Wikimedia thumbnail as supplied. QuizReady conceals answer lettering on the question. Same licence as the source.
+
+## media/ef543969b6dd02260e215f7383f17d777eed5eb8166cf6257d23eb63ccac0fe0.webp
+
+    Greg Germann 2022.jpg
+    U.S. Army National Guard photo by Spc. Kevin T. Brown Jr.
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Greg_Germann_2022.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/ef59d3e15c5455d06196138f4cce4cfff188dc02a38906624bef7f8bc295786e.jpg
 
@@ -90610,6 +93674,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://noirlab.edu/public/images/gemini/
     Resized and re-encoded for study, CC BY 4.0.
 
+## media/ef93f8887f93a5ea6e31d3dd4d8f7e7cca729db7a87589626f493b8bf58f644a.webp
+
+    QuizReady study illustration · T-Mobile
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/ef9cfcaaf740fe51c4a3e61010433d813ed1558a423c6304806775b977489f2a.jpg
 
     A drop of dew on a clover.jpg
@@ -90705,6 +93777,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     QuizReady · language_samples.txt
     None
+
+## media/efdccfd44d731744c978eb143006e7a2dccd49b062e04a1e0bae9849d792ec28.webp
+
+    Radius - anterior view2.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Radius_-_anterior_view2.png
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/efe11977782e2b2b0614977411046ef27ef25608879feb0e4c4dc9b73823a793.jpg
 
@@ -91264,6 +94345,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ornithoptera_alexandrae.png
     Commons preview, unchanged. Same licence applies.
 
+## media/f149a4c10955307dc40e6c757e679ebda215ca71dda300926418d9b076394553.webp
+
+    QuizReady study illustration · Wayne’s World
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
+
 ## media/f152edf6df035d078a959c868c7634c542dd8b6ada3cecfe747af2f8cc1169fa.webp
 
     Actias luna-male.jpg
@@ -91477,6 +94566,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Itaipu_geral.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/f1c6f5a57884ccbf263820148f19b550da226694a3cd3c9ef151fce1a301ea11.webp
+
+    Premios Goya 2026 - Susan Sarandon (cropped).jpg
+    Pedro J Pacheco
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_Susan_Sarandon_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/f1c9eca41531ca0c0948f9605efb76077479fe192e7bdd1b96f1724131abfae2.webp
 
     Birthplaces and final resting places
@@ -91617,6 +94715,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by-sa/3.0/
     https://commons.wikimedia.org/wiki/File:0_Maincy_-_Ch%C3%A2teau_de_Vaux-le-Vicomte_(2).JPG
     Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f24fa99b26a4e9a59af8aac2a71f2bf272cfee4c6954e69faf61e1cbc6299e93.webp
+
+    QuizReady study illustration · LinkedIn
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
 
 ## media/f2535aaee8b9e062ea651cfdf16f2a0a556c07686c4aefd2bad884c9c37cab75.webp
 
@@ -92518,6 +95624,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Vincent_Cassel_Cannes_2018.jpg
     Commons preview, unchanged. For identification only. Same licence applies. Editorial identification only. Personality rights may apply. No endorsement.
 
+## media/f4f44d9c06bbe21767af4106aa8dd7addbebf03cd4a5187967911d442c091f11.webp
+
+    Last Judgement (Michelangelo).jpg
+    Michelangelo
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg
+    Resized and re-encoded reproduction. Reference colours may vary.
+
 ## media/f4fe4617f543dd285fbdf8844f810794ae63c1087cd4cdf3cd00a0cd9a01d321.jpg
 
     Krist Novoselic's Bona Fide Band 2024-07-23 - 13.jpg
@@ -92696,6 +95810,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/f5acca6fbfba9ac98d8fc1d1fae773e8aadbc6849d64f0710539beaee3303fe6.webp
+
+    Brad Pitt-69858.jpg
+    Harald Krichel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/f5b669f0afb85831f09c10a85fa1bd03feec2fb6c4fdc990f8efde5e0a0ceb60.webp
 
@@ -92940,6 +96063,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Tennis_%27great%27%2C_Rod_Laver_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f651a1848c94298d0971d73c928913b5dc24e5c8c24fe096492b8f0d22a9aec5.webp
+
+    Fran Drescher at the 2026 New York Film Festival-098.jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Fran_Drescher_at_the_2026_New_York_Film_Festival-098.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/f65a97b0372d8f5f1e539b8686a24678285677cd68106b4f6dd5d40a755fe9d1.jpg
 
     Sanchez-Casal Paddle Tennis Game.jpg
@@ -93064,6 +96196,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/f6a64e540578c5a2f22af4a188811cec8a6a919a1cbe902ceba64acb0f425ae1.webp
+
+    Clint Eastwood visits MCB Camp Pendleton (1) (cropped).jpg
+    Lance Cpl. Melissa I. Ugalde
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/f6b33bec04572d1ebb4191a4bbc80c727152bd0497c204e1ab585cb0f381bd53.webp
 
@@ -93315,6 +96455,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Ackee_and_Saltfish.jpg
     Full-frame study copy, resized and re-encoded by QuizReady. This copy is provided under the same licence.
 
+## media/f71ef4a4623f0ea2f08329f34c36a913ad378b5efb21a7790febee5c5dd1ff57.jpg
+
+    Templo IV - panoramio.jpg
+    ogwen
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:Templo_IV_-_panoramio.jpg
+    Commons thumbnail as supplied.
+
 ## media/f7210ccb784078c793bb6fce5c049c3956a1ec5210ddc1453a7ff637e2d352d1.png
 
     Periodic table · position clue
@@ -93430,6 +96579,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg
     Commons preview, unchanged. Same licence applies.
 
+## media/f76d67f4361e5b4ce92e9a71846a11fbd19900935739a865f71634567d6c821b.webp
+
+    QuizReady study illustration · Snapchat
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Generated original product image with brand colors only.
+
 ## media/f76e9ef526d2d27f0a107478e36ddf753903704afea31b0a1083a7961a3126df.jpg
 
     Claude Monet 1899 Nadar crop.jpg
@@ -93516,6 +96673,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://flagpedia.net/download/images
     None
 
+## media/f7b293b1ff5a49f96dc221d55caa3717f356aa376afb83ae1c7d01d751d36872.webp
+
+    Angela Basset at the 2025 Cannes Film Festival 04 (cropped).jpg
+    Gabriel Hutchinson
+    Gabriel Hutchinson / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Angela_Basset_at_the_2025_Cannes_Film_Festival_04_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/f7b87b8a54ae50646aa7bf2fd75061a7e9815bcd1740c6087d73fe8fbb7bce2a.jpg
 
     Fountains of Bellagio.jpg
@@ -93549,15 +96716,6 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg
     Full frame resized and re-encoded by QuizReady.
-
-## media/f7cc6900973d69417ddce81ee7cba51ae14ae63c782b1994491e861dd2a53535.jpg
-
-    Martin Campbell.jpg
-    PopCultureGeek.com
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Martin_Campbell.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
 
 ## media/f7cf52bb6c82522fbcd200c34eee0a8b88820788904fd4276d41d402c218d4f8.png
 
@@ -93609,6 +96767,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/f7de695bb92dcbcc5a7fe1c462724a443ce685ef3221f4a0909f03dfaf4a885a.webp
+
+    C1 lateral.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:C1_lateral.png
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/f7df585841fda962a39d1a8b256086b7d0d356351df7460c3939329f012192bb.jpg
 
     The Fighting Temeraire, JMW Turner, National Gallery.jpg
@@ -93616,6 +96783,14 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain · historical work, as identified by Wikimedia Commons
     https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg
     Full-frame study copy, resized and re-encoded by QuizReady.
+
+## media/f7e2f0314ad48afc34151e1cdab92f08a4102b67a7960d8f9458715bac6d9c0c.webp
+
+    Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg
+    US government photographer
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/f7e471b1b53feea38d13ed055fec6c7c6fcf5a18e0d80136f8a801489329160f.jpg
 
@@ -93881,6 +97056,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
 
+## media/f862db5791af62f01576617ec02a1e5f4cfa5f9e8d02e208db2d77fd31fff4b2.webp
+
+    Tibia - frontal view.png
+    Anatomography
+    CC BY-SA 2.1 jp
+    https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+    https://commons.wikimedia.org/wiki/File:Tibia_-_frontal_view.png
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/f867f8e6c4943b8bda18a5c7d6ba39ffdebe6085cbe6429895089af85e880160.webp
 
     World capitals
@@ -93890,6 +97074,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://creativecommons.org/licenses/by/4.0/
     https://www.geonames.org/export/
     QuizReady cartography. Source data projected and simplified for study, with selected locations or regions marked.
+
+## media/f8686550b5add07586aa2433645cc0ae785839aba2bfb07daf171a1a0e0304c8.webp
+
+    Ian Somerhalder GalaxyCon San Jose August-30-2026 761.jpg
+    John Manard
+    John Manard / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Ian_Somerhalder_GalaxyCon_San_Jose_August-30-2026_761.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/f86944b2636ff5530bf4ddd306b3913a34b8374842c10c7e38cd706690fab0cb.webp
 
@@ -94070,15 +97264,6 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Wells_-_The_Invisible_Man_-_Pearson_cover_1897.jpg
     Converted to WebP. Answer text obscured for identification.
 
-## media/f904767c4b66d9a799feb8a903facce5edeb6981792e2832ee2c5747d6219dc1.jpg
-
-    Jordan Vogt-Roberts in Rabbit Coat, Jesus.jpg
-    PunkToad from oakland, us
-    CC BY 2.0
-    https://creativecommons.org/licenses/by/2.0/
-    https://commons.wikimedia.org/wiki/File:Jordan_Vogt-Roberts_in_Rabbit_Coat,_Jesus.jpg
-    Wikimedia thumbnail as supplied. Same licence applies.
-
 ## media/f90d7e18fa329acac95d92351bace0cad8155135717a63355e2207540b3995f8.jpg
 
     Tay Road Bridge April 2026.jpg
@@ -94095,6 +97280,16 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain
     https://commons.wikimedia.org/wiki/File:Rachel_Ruysch_-_Flowers_in_a_vase_-_NG_6425.jpg
     Full frame resized and re-encoded by QuizReady.
+
+## media/f9142dfbad5826ba2c9ebc24521335ee1c6f6097f1d447cf127cbfb13c0bbb87.webp
+
+    JoanAllen2000TIFF.jpg
+    Jared Purdy at https://www.flickr.com/photos/jaredpurdy/
+    Jared Purdy
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0
+    https://commons.wikimedia.org/wiki/File:JoanAllen2000TIFF.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/f919fb19aac141c1d27c5bc81b9028451c1ab08809f21f0dc3b44fe43c5ce272.png
 
@@ -94612,6 +97807,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/fa5df48acaeb03f5f83e70a5d686eaa4650010cca21ff07bf1c7cee8fb887d61.webp
+
+    George Washington Bridge, HAER NY-129-68.jpg
+    Jet Lowe
+    Public domain
+    https://commons.wikimedia.org/wiki/File:George_Washington_Bridge,_HAER_NY-129-68.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/fa63048bbd2a933acd492be25940b1f3d1224666da2f0ce07331e4cc21e6fe74.webp
 
     Attila portrait (imaginary), by Giovio Paolo, 1483-1552, published 1575.jpg
@@ -95116,6 +98319,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:CHE_Z%C3%BCrich_Flag.svg
     Wikimedia thumbnail as supplied.
 
+## media/fbdef7d56689f58f73c13ebad816d8b9d5e8a6c835146cf1c58ba9e714774aa1.webp
+
+    Gneiss.jpg
+    No machine-readable author provided. Siim assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Gneiss.jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/fbe27615d9b45a917849c0378d067c26ab4da80028836fcf2d0151bae6c32f65.png
 
     Periodic table · position clue
@@ -95374,6 +98586,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Karen_Gillan_Photo_Op_GalaxyCon_Des_Moines_2025_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fcaffe6eaf22dc62c49edc3326180f7327bf120827adcbb24a7e8d36963dfc75.webp
+
+    John Mayer – Continuum
+    Aware Records / Columbia Records
+    Reference edition for comparison. Marks belong to their respective owners.
+    Simple type or geometry · identification only
+    https://commons.wikimedia.org/wiki/File:Continuum_by_John_Mayer_(2006).jpg
+    Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
 ## media/fcd1b67a75a18bd7931dc3b1686535015bd66f9a0b1966aa5752e58d0dc3d151.webp
 
     Birthplaces and final resting places
@@ -95506,6 +98727,15 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fd2c66654db9b13cc81b27730ce840412ece5a0f1cc35941211b1dd8068c3d66.webp
+
+    Jared Harris A House of Dynamite-08 (cropped).jpg
+    Bryan Berlin
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Jared_Harris_A_House_of_Dynamite-08_(cropped).jpg
+    Resized and recompressed. Re-encoded as WebP.
+
 ## media/fd2cddf848f91536bf2ec11e988614da281700f1b874355b1d5f324a63779985.webp
 
     Die Zwitscher-Maschine (Twittering Machine), 1922 - Paul Klee.jpg
@@ -95514,6 +98744,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:Die_Zwitscher-Maschine_(Twittering_Machine)%2C_1922_-_Paul_Klee.jpg
     Full frame resized and re-encoded by QuizReady.
 
+## media/fd34423c7d8a55b5d1899c4dd0d3a436bb7a92a196538b39259840bb33399228.webp
+
+    Farmer walking in dust storm Cimarron County Oklahoma2.jpg
+    Arthur Rothstein
+    Public domain
+    https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg
+    Resized for drill use and encoded as JPEG. Re-encoded as WebP.
+
 ## media/fd3535ab6642ed7ba9d0211a5729fd0482726344c9488942aa21fa0ead1c248d.png
 
     Morse exercise
@@ -95521,6 +98759,15 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
+
+## media/fd3996c17065ce9eae702d2369a23dbbee99a54fbae5c03780374089a314e813.webp
+
+    MKr384262 Nicole Kidman (Women In Motion, Cannes 2025).jpg
+    Martin Kraft
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/fd39d6d61fba2168c65285b6d5501d7af1b3779d3d2085fa30f6317bbbfbc60e.jpg
 
@@ -95538,6 +98785,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Rendered as a north-up country outline map with simplified styling and unlabeled boundaries. Re-encoded as lossless WebP at the original dimensions.
+
+## media/fd4eea36f6c07670ec703f8327b2e61f7c53b8eb34816e36ff06b96492e37f48.webp
+
+    Japanese Koto.jpg
+    Original uploader and author was Smgregory at en.wikipedia
+    Smgregory
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Japanese_Koto.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/fd559b7239701bed4e28c5b5ac28296ddfd6c4877abab73e8d88998e43c58b5b.jpg
 
@@ -95574,6 +98831,16 @@ Flag designs are study material for identification. They do not indicate endorse
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/
     Original map with city marker and regional inset
+
+## media/fd739172439c4d45dab5987641f8bcf03dad73f43e0490e3dbd09c2645c559d4.webp
+
+    Gael García Bernal-4065.jpg
+    Harald Krichel
+    Harald Krichel / WikiPortraits
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0
+    https://commons.wikimedia.org/wiki/File:Gael_Garc%C3%ADa_Bernal-4065.jpg
+    Resized and recompressed. Re-encoded as WebP.
 
 ## media/fd77dd838aa32cf845fee1a51d35b4b4ee0c4bf18f20e055a400f7d3212f6e0e.webp
 
@@ -95922,6 +99189,14 @@ Flag designs are study material for identification. They do not indicate endorse
     https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg
     Full frame resized and re-encoded by QuizReady. Same licence applies.
 
+## media/fe6c912b8e53edf4bebda63150e8867298653d8d616cddeb5093f5cd73fa755a.webp
+
+    David Frost Rumsfeld interview cropped.jpg
+    Robert D. Ward
+    Public domain
+    https://commons.wikimedia.org/wiki/File:David_Frost_Rumsfeld_interview_cropped.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
+
 ## media/fe6ed7ad0b0ff8807d3e16042c2b349f598c04ad7959e19c90a58264c6c4cc6f.jpg
 
     Elberadweg-pano-DSC06346 Dresden Altstadt bei Nacht.jpg
@@ -96108,6 +99383,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Public domain per supplier
     https://flagpedia.net/download/images
     Original chart of approximate colour proportions. Small shades grouped with nearest major colour.
+
+## media/fed23115c7768196144529712b3d4d2690a3c9e792cde17688f5cf87d9f822eb.webp
+
+    Asteroid belt positions-en.png
+    Thunkii
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0
+    https://commons.wikimedia.org/wiki/File:Asteroid_belt_positions-en.png
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/feda1cd4d6ac2d3c3ca501b18520ae92f24fc52ed91dbe65d231560127ce0066.webp
 
@@ -96342,6 +99626,14 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady original
     https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en
     None
+
+## media/ff5ff0c5e9f5efdf82a631f94047ad77ebe09d37240c3ca55c31f5b438c3974f.webp
+
+    QuizReady study illustration · Apple
+    QuizReady
+    Original QuizReady artwork
+    https://quizready.app
+    Original illustration generated with ImageGen and extracted from a review contact sheet. Re-encoded as WebP.
 
 ## media/ff622cec2963a18548cb61f07e2e05973170f98eb9c3212fb1a0551ab9e1e85e.jpg
 
@@ -96633,6 +99925,15 @@ Flag designs are study material for identification. They do not indicate endorse
     Original QuizReady illustration
     https://iupac.org/what-we-do/periodic-table-of-elements/
     Original layout using standard element order.
+
+## media/fff1dfb98f788e4ef1c2d05caa8f73b33097459c358270b56627337537a6aa50.webp
+
+    Aamir Khan at the success bash of Secret Superstar.jpg
+    Bollywood Hungama
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0
+    https://commons.wikimedia.org/wiki/File:Aamir_Khan_at_the_success_bash_of_Secret_Superstar.jpg
+    Resized and recompressed as a front image. Re-encoded as WebP.
 
 ## media/fff8cfa9fce44a641519231b9fc5950c0a1efdede840f0e9ebd7aed727073179.jpg
 
