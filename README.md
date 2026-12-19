@@ -2,9 +2,9 @@
 
 Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 19,212 cards across 137 drills and 386 list quizzes. After installation you can study offline.
 
-[Download the full library v60](https://github.com/sjosidan/quizready-public/releases/download/content-v60/quizready-general-v60.quizpack) · 541 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the full library v61](https://github.com/sjosidan/quizready-public/releases/download/content-v61/quizready-general-v61.quizpack) · 563 MB · [Catalogue and SHA-256 checksum](catalog.json)
 
-14,076 questions show a picture before the answer. The library includes 10,624 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+14,443 questions show a picture before the answer. The library includes 10,903 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
 
 ## Make your own pack
 
@@ -16,4 +16,4 @@ The [image credits](image-credits.md) and the copy inside the archive list the s
 
 Images of public figures, club emblems, shirts and flags are used for study and identification. No sponsorship, affiliation or endorsement is implied. Maps and labels do not express a position on sovereignty.
 
-[Corrections and removal requests](https://jadecircuit.com/quizready/content/) · Previous credits for [v44 and v45](credits-v45.md), [v42 and v43](credits-v43.md) and [v41](credits-v41.md).
+[Corrections and removal requests](https://jadecircuit.com/quizready/content/) · Previous credits for [v60](credits-v60.md), [v44 and v45](credits-v45.md), [v42 and v43](credits-v43.md) and [v41](credits-v41.md).
