@@ -1,27 +1,47 @@
 {
   "kind": "quizready-pack-catalog",
   "formatVersion": 1,
-  "updated": "2026-12-19T11:30:00Z",
+  "updated": "2026-12-19T13:00:00Z",
   "packs": [
     {
       "id": "quizready-general",
       "title": "QuizReady General Knowledge Library",
-      "description": "18,949 cards in 137 drills and 386 list quizzes. Includes maps, nature, food, art and more.",
+      "description": "12,155 picture questions across 137 drills, plus 386 list quizzes. Includes the entire picture core.",
       "author": "Jade Circuit",
-      "version": 41,
+      "version": 43,
       "language": "en",
       "tags": [
         "general knowledge"
       ],
       "license": "Mixed. See image-credits.md for individual licences.",
       "minAppVersion": 1,
-      "updated": "2026-12-19T11:30:00Z",
-      "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v41/quizready-general-v41.quizpack",
+      "updated": "2026-12-19T13:00:00Z",
+      "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v43/quizready-general-v43.quizpack",
       "downloadMode": "direct",
-      "size": 73864436,
-      "sha256": "95202f21348f2887afed9a24b9ac4f1783133e5526bcd8c825d0267d460fe17c",
-      "cardCount": 18949,
-      "chapterCount": 0
+      "size": 507934783,
+      "sha256": "08d0eb64c5d26b0a374842c0704bbf48a4e84fbde834c86f042e1db8023b9aab",
+      "cardCount": 19641,
+      "chapterCount": 0,
+      "core": {
+        "id": "quizready-general",
+        "title": "QuizReady Picture Core",
+        "description": "9,721 picture questions across 137 drills, plus 386 list quizzes.",
+        "author": "Jade Circuit",
+        "version": 42,
+        "language": "en",
+        "tags": [
+          "general knowledge"
+        ],
+        "license": "Mixed. See image-credits.md for individual licences.",
+        "minAppVersion": 1,
+        "updated": "2026-12-19T13:00:00Z",
+        "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v42/quizready-general-v42.quizpack",
+        "downloadMode": "direct",
+        "size": 476381107,
+        "sha256": "1abf93b475eb34235b1c2551571d37098330809972ce5abcef67c109806d18b9",
+        "cardCount": 10000,
+        "chapterCount": 0
+      }
     }
   ]
 }
