@@ -5,7 +5,7 @@
   "packs": [
     {
       "id": "quizready-general",
-      "title": "QuizReady General Knowledge Library",
+      "title": "QuizReady Full Library",
       "description": "12,155 picture questions across 137 drills, plus 386 list quizzes. Includes the entire picture core.",
       "author": "Jade Circuit",
       "version": 43,
@@ -13,7 +13,7 @@
       "tags": [
         "general knowledge"
       ],
-      "license": "Mixed. See image-credits.md for individual licences.",
+      "license": "Individual licences",
       "minAppVersion": 1,
       "updated": "2026-12-19T13:00:00Z",
       "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v43/quizready-general-v43.quizpack",
@@ -32,7 +32,7 @@
         "tags": [
           "general knowledge"
         ],
-        "license": "Mixed. See image-credits.md for individual licences.",
+        "license": "Individual licences",
         "minAppVersion": 1,
         "updated": "2026-12-19T13:00:00Z",
         "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v42/quizready-general-v42.quizpack",
