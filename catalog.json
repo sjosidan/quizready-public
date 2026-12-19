@@ -1,0 +1,27 @@
+{
+  "kind": "quizready-pack-catalog",
+  "formatVersion": 1,
+  "updated": "2026-12-19T11:30:00Z",
+  "packs": [
+    {
+      "id": "quizready-general",
+      "title": "QuizReady General Knowledge Library",
+      "description": "18,949 cards in 137 drills and 386 list quizzes. Includes maps, nature, food, art and more.",
+      "author": "Jade Circuit",
+      "version": 41,
+      "language": "en",
+      "tags": [
+        "general knowledge"
+      ],
+      "license": "Mixed. See image-credits.md for individual licences.",
+      "minAppVersion": 1,
+      "updated": "2026-12-19T11:30:00Z",
+      "url": "https://github.com/sjosidan/quizready-public/releases/download/content-v41/quizready-general-v41.quizpack",
+      "downloadMode": "direct",
+      "size": 73864436,
+      "sha256": "95202f21348f2887afed9a24b9ac4f1783133e5526bcd8c825d0267d460fe17c",
+      "cardCount": 18949,
+      "chapterCount": 0
+    }
+  ]
+}
