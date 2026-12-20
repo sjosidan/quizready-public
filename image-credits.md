@@ -1,3 +1,10784 @@
+# QuizReady v63 artwork review
+
+This offline edition restores 930 picture questions from the playtest. Distribution rights for the reviewed film frames, posters and album artwork remain unresolved. QuizReady grants no permission to reuse that artwork. Credit leads identify possible studios or labels. Work references identify the subject and do not establish authorship or permission. For corrections or removal requests contact hello@jadecircuit.com.
+
+media/190c5dbcad902116942c717d908b82f672e2aed5677940da01a0861d65ba2bab.webp
+Casablanca (1942)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures, Inc.
+https://en.wikipedia.org/wiki/Casablanca_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dbf36ac7487455cd27f457b51b5949110185df89de89ae8dc1875d408339e446.webp
+Casablanca (1942)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures, Inc.
+https://en.wikipedia.org/wiki/Casablanca_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d19e7257e42817b9015096de4470e8fc2d142c8a62f8fe516edf91c9d31432fb.webp
+Psycho (1960)
+Masked question · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/Psycho_%281960_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/75c42b12a635c1c8d9b90a79b25bfc8e43e0a01eab3927801f4a8c9de73185ae.webp
+Psycho (1960)
+Original poster · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/Psycho_%281960_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d24fe81faedaca6d7bbe09cf7c5bf5dae36c314a3b33b5ed3801c207b9467482.webp
+The Godfather (1972)
+Masked question · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/The_Godfather
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/58665ee75aab711f5976c20de03da125cdca56c5eda5d220c1d20b2928145502.webp
+The Godfather (1972)
+Original poster · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/The_Godfather
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/270a64337abcda0a2808005dbd1590496e623df813027a3e21af3655b1d111dc.webp
+One Flew Over the Cuckoo's Nest (1975)
+Masked question · Distribution rights unresolved
+Credit lead: United Artists
+https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e695e4e21878a5aa97acf8e41334da8f853c77b81d7d54154ca8684043fb2fd6.webp
+One Flew Over the Cuckoo's Nest (1975)
+Original poster · Distribution rights unresolved
+Credit lead: United Artists
+https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/893e334576973110356d9e32d1b652b3b2de79037637c6621d846529583421b4.webp
+Jaws (1975)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Jaws_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c5f9824e9aaef86f34405bdbf572ce1ae5b4492af1b65b09ce78b2ddbe91412f.webp
+Jaws (1975)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Jaws_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/73e8658ed5511b2826820dc41f8bc628f89ed0626a66570e3c784d97879d4606.webp
+The Rocky Horror Picture Show (1975)
+Masked question · Distribution rights unresolved
+Credit lead: Fox-Rank Distributors / (United Kingdom)
+https://en.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e07bcfc0401122caeac2aab45b6a23f87c23356922d399b9f58f7a94db4c52b5.webp
+The Rocky Horror Picture Show (1975)
+Original poster · Distribution rights unresolved
+Credit lead: Fox-Rank Distributors / (United Kingdom)
+https://en.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dea4bbcee78f20ea351d3d34cc6b646ef53515665c027ac00188ebdc335f5cc1.jpg
+Monty Python and the Holy Grail (1975)
+Film still · Distribution rights unresolved
+Credit lead: EMI Films
+https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aa50d4dc0690b98a0b0c6eac398cc24fc287d32fb7a6850d347ee1a44ae38fe1.webp
+Monty Python and the Holy Grail (1975)
+Original poster · Distribution rights unresolved
+Credit lead: EMI Films
+https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8db6f7d4ab1f4d30a9d5deb36ace4218d4866e51b3747eb36291a197506e6bd1.webp
+Taxi Driver (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/Taxi_Driver
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/45f2bdd39d090528c023a1b4b3cdd5c50b4144f1b117d396301055a9fe0630c0.webp
+Taxi Driver (1976)
+Original poster · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/Taxi_Driver
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8d64b41ba2195adc878779fe355a12b4cbced52d1dc93fdbbb1af0c0f434b7ba.webp
+Star Wars (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Twentieth Century-Fox
+https://en.wikipedia.org/wiki/Star_Wars_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2eb142859e75cd7439a1069d248b0d881fc91264a226b03cf769f57c5fbc3825.webp
+Star Wars (1977)
+Original poster · Distribution rights unresolved
+Credit lead: Twentieth Century-Fox
+https://en.wikipedia.org/wiki/Star_Wars_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9e485d8eeb5f252b76d793708a398974d649767ba3bf874b98f519442582516d.webp
+Alien (1979)
+Masked question · Distribution rights unresolved
+Credit lead: 20th Century-Fox
+https://en.wikipedia.org/wiki/Alien_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/397eca3a7bc2e9cddcb10da1c6676d31a86b68eddfa68c58d87cd5d92198d4f4.webp
+Alien (1979)
+Original poster · Distribution rights unresolved
+Credit lead: 20th Century-Fox
+https://en.wikipedia.org/wiki/Alien_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/907caf198f51504f595e3924ec14ca96599685f2f756b5f0f32e6af8b7aa6bd8.webp
+Apocalypse Now (1979)
+Masked question · Distribution rights unresolved
+Credit lead: United Artists
+https://en.wikipedia.org/wiki/Apocalypse_Now
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6ef005e55ac1fe4d69ee2ff5eebf3415742c1dfa695edfe83a7b77dc41f0cffa.webp
+Apocalypse Now (1979)
+Original poster · Distribution rights unresolved
+Credit lead: United Artists
+https://en.wikipedia.org/wiki/Apocalypse_Now
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e4cbc7e81cca0bc7568496d822154c901c9fea1d5804ac898c5c2690b4f09e15.webp
+The Shining (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/The_Shining_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0b81090c35c46216fd36ccc64d6dc93e24770f3db162531568b4331e6e8a3f8a.webp
+The Shining (1980)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/The_Shining_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fb1754ee405d131e8c9c2c185e15c3026df07f83274012403e787c7c7fe214f4.webp
+Raiders of the Lost Ark (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8d43811c87a3c24ce04c6e5ff8baf77b22e52c735650f25a76c5387a1ee027b8.webp
+Raiders of the Lost Ark (1981)
+Original poster · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/32e9ff699fd749f1cc9d5c196d0bc698c46e6f49e2e9c027f4ef9b178b570fd1.webp
+E.T. the Extra-Terrestrial (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/18bdd12afd8b3016608b02aa038865a8b4903e05a28b1524ee68187e7c63f42f.webp
+E.T. the Extra-Terrestrial (1982)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2937442e7e7049d119a071e154964926b84026e07c7274088f74bb53feb19127.webp
+Blade Runner (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (worldwide) / Shaw Brothers (Hong Kong)
+https://en.wikipedia.org/wiki/Blade_Runner
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/72cd95e13e4a35e67eb9582dbabc6d5707e658554754f0836556333974003e51.webp
+Blade Runner (1982)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (worldwide) / Shaw Brothers (Hong Kong)
+https://en.wikipedia.org/wiki/Blade_Runner
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/56c9452084c4a91df51486f30b652918a1892dd0f24f5cd1211a46626491db72.webp
+Tootsie (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/Tootsie
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/627184a3616f6f63a72a978a1556af64f232342f2ef233d05ac394ba3f157d7b.webp
+Tootsie (1982)
+Original poster · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/Tootsie
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e7823d709db49033b004c2f0fa0cd5d87d94df353ea6e2b992e89c35f03b9b2.jpg
+Scarface (1983)
+Film still · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Scarface_%281983_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a4122a6e3a1876f2666cba0c6e398f567a8668efee6d92fb7459917ebeaffbf2.webp
+Scarface (1983)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Scarface_%281983_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5d0cd72ac06b7819ddab08cf1f615ef14d0ab21ccb3ab82018d528351f566561.webp
+Back to the Future (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Back_to_the_Future
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2ec6b6e75decfbf31e1f3927bc5085b567ceb6a86bf364f4c322d83b8cf97b08.webp
+Back to the Future (1985)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Back_to_the_Future
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b84a3114109317e71e3d08edb5c28c970bc442ac39236b4b983f02c05513418d.webp
+The Princess Bride (1987)
+Masked question · Distribution rights unresolved
+Credit lead: 20th Century Fox (United States and Canada)
+https://en.wikipedia.org/wiki/The_Princess_Bride
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d925517a5a8e931eb1d60df6aabe08a2b7b1bb0eca5ddbc78b3ea7c1b3536db2.webp
+The Princess Bride (1987)
+Original poster · Distribution rights unresolved
+Credit lead: 20th Century Fox (United States and Canada)
+https://en.wikipedia.org/wiki/The_Princess_Bride
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dfeccec276df165bea65ac8af283afde4e70e42abd7463b5e8060cd12f1eac34.webp
+Die Hard (1988)
+Masked question · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Die_Hard
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f7ee847c9df35366056955db69ec8eb5c0396414036fb710a3ef8ffe251e8082.webp
+Die Hard (1988)
+Original poster · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Die_Hard
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/842da89d3c8f1095994c24f910f54e059c7a13242ac877dd3b99b81a089c6adc.webp
+Batman (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://en.wikipedia.org/wiki/Batman_%281989_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/caa625545a1e4ae34feb5e0698650b6b97853d49b2f929d524b44012cbd011b9.webp
+Batman (1989)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://en.wikipedia.org/wiki/Batman_%281989_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c860bdbe3ed52c29c0af324842aac4273e2983c7a97ae2fcedcc8ddd5652377e.webp
+Goodfellas (1990)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://en.wikipedia.org/wiki/Goodfellas
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0715b786889c1375a3c92622097c7a9cd2ba4d2ca0e0889eb320e14c12d9ac82.webp
+Goodfellas (1990)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://en.wikipedia.org/wiki/Goodfellas
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/27949185827ba7fc769b2de33453b198238cb5e41231e5254d32f641768cc85f.webp
+Home Alone (1990)
+Masked question · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Home_Alone
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a4746b63022fed2f9bc7453cecda91bed220b93e928fd56d05f62da7c9a72748.webp
+Home Alone (1990)
+Original poster · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Home_Alone
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/19e5d8a846c854cc38cc56cdeae72cae4191e4626e59f300090dfe8cde5ba73a.jpg
+Misery (1990)
+Film still · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/Misery_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9814ff20482ef5ff3d4ec604496232e7b02e4ce6b9d0a215a0a4912a0e2d5ebc.webp
+Misery (1990)
+Original poster · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/Misery_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c08d7e8b04267e9ed80b29f35d8b546e951ff6eb3215aea86120e5c891546d2b.webp
+The Silence of the Lambs (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Orion Pictures
+https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/752828eca8e79774f383a474d63d5e2cd2b9d012886db9176d28b605867afaaf.webp
+The Silence of the Lambs (1991)
+Original poster · Distribution rights unresolved
+Credit lead: Orion Pictures
+https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_%28film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/90014b09787f95922f1ca39170910dcbab272c66b3624cd5dec04e89aa82929a.webp
+Thelma & Louise (1991)
+Masked question · Distribution rights unresolved
+Credit lead: MGM-Pathé Communications
+https://en.wikipedia.org/wiki/Thelma_%26_Louise
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1f6210a274bf7646779cc347a839643a0658ca7c18dec96aac9d742fd98e381.webp
+Thelma & Louise (1991)
+Original poster · Distribution rights unresolved
+Credit lead: MGM-Pathé Communications
+https://en.wikipedia.org/wiki/Thelma_%26_Louise
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/352beb644632db7c5d3d6dc90b8cc6fee4a3fda7ceb1010ce65ca9058caa9fd1.webp
+Reservoir Dogs (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Miramax Films (United States) / Carolco Pictures (International)
+https://en.wikipedia.org/wiki/Reservoir_Dogs
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f120b89384ebbdee0d426c90a7a183fbeac8e345ff7cc5ea183fd4c8750ad671.webp
+Reservoir Dogs (1992)
+Original poster · Distribution rights unresolved
+Credit lead: Miramax Films (United States) / Carolco Pictures (International)
+https://en.wikipedia.org/wiki/Reservoir_Dogs
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/11e0eb84aa871ace41cfb63131785b1df78341147584c0fa3636f985810588eb.webp
+Jurassic Park (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Jurassic_Park
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/45cfba07e3bff1d698d2b001cd28293d448c6015355ac9f77fbcf67c4d48800a.webp
+Jurassic Park (1993)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Jurassic_Park
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/557949773793e15e80056fe041d2b739c559d074de4c87b9fbf2e7052a34ca0a.webp
+Mrs Doubtfire (1993)
+Masked question · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Mrs._Doubtfire
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b45dcae96e95e37d00245b6cde5bd6ff1ede1074beff5595ae3b470e77f92a02.webp
+Mrs Doubtfire (1993)
+Original poster · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Mrs._Doubtfire
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f428c7b977f591170f0f4091ffc7b092bef781ecc847947998ef5042f12cce7b.webp
+Schindler's List (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Schindler%27s_List
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/31d47bc6af120ddfc6849c951b9ca6200287a5e0218981cf6b01017ba5523276.webp
+Schindler's List (1993)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/Schindler%27s_List
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d8a7ca3cd41a969cafd017e4d4b0f03cc261ab319d3edb5dc292268d33e16e8b.jpg
+Forrest Gump (1994)
+Film still · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/Forrest_Gump
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c5bd57d0efb6d0e42e4f8bf230e218a2498d0b75486c949d69acc6eee16e5d55.webp
+Forrest Gump (1994)
+Original poster · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://en.wikipedia.org/wiki/Forrest_Gump
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f9aa4e2256951833535b5943238ed1d5596f2aa7a4aff1456ee1a049908b1087.webp
+Léon: The Professional (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Gaumont Buena Vista International
+https://en.wikipedia.org/wiki/L%C3%A9on%3A_The_Professional
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6022472120a2d37d5307edfbf0f7d8fa21635ec95f2dead209b2f31c2f7f8b3c.webp
+Léon: The Professional (1994)
+Original poster · Distribution rights unresolved
+Credit lead: Gaumont Buena Vista International
+https://en.wikipedia.org/wiki/L%C3%A9on%3A_The_Professional
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a97f0d19d9272e0b0e1af392e91a2f1347cf5e894f0dbc19773d9c0e6c4b7117.webp
+The Mask (1994)
+Masked question · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://en.wikipedia.org/wiki/The_Mask_%281994_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e98d1ad4de026f5e55c69da1d5ef039b8d17269743c9872a236c7d030883e71d.webp
+The Mask (1994)
+Original poster · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://en.wikipedia.org/wiki/The_Mask_%281994_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/57ccaffc1c320e828ad3061b12e8008876a888cdf6821cebdf3659af7e8abb15.webp
+Pulp Fiction (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Miramax Films
+https://en.wikipedia.org/wiki/Pulp_Fiction
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6ecdc4952a7cf83d91c5e173f1bf1efed70ccd658b48400644f9631342e5fd39.webp
+Pulp Fiction (1994)
+Original poster · Distribution rights unresolved
+Credit lead: Miramax Films
+https://en.wikipedia.org/wiki/Pulp_Fiction
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/28e43f32b8ae2a9abdac5426d3bc28175180150f38396b486ece6bc79f4fa816.webp
+The Shawshank Redemption (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/The_Shawshank_Redemption
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9bfa97262d1025449c748376afbd90a85d7256c83f1680f1e6abfd33e10e4e18.webp
+The Shawshank Redemption (1994)
+Original poster · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://en.wikipedia.org/wiki/The_Shawshank_Redemption
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4999cde78c1230410b9e4f27219ed33350f7a4e176f1d5f16f72ee5cc146c018.webp
+12 Monkeys (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/12_Monkeys
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cf9af69f9f36f9bb9c9ccfb979860303af38db84435a1a0b424af1868f5bba61.webp
+12 Monkeys (1995)
+Original poster · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://en.wikipedia.org/wiki/12_Monkeys
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6bfe10c94914a5b948d607e12295a576a162c2cca106d8a0a5aaeb3fd4e6466b.webp
+Braveheart (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada) / 20th Century Fox (International)
+https://en.wikipedia.org/wiki/Braveheart
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3f8463406b066bd4f741a421c7cc736cb88d0698166d17db04c11668bc66e503.webp
+Braveheart (1995)
+Original poster · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada) / 20th Century Fox (International)
+https://en.wikipedia.org/wiki/Braveheart
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f0be49d2e33cc8c0a1e828c85ed1d221bd788598f2c2243e9598341c3ceee133.webp
+Heat (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/Heat_%281995_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/948ed5dc936886ebdde999cd16cffcd1c0ef865826198ad651f3cae221f5793b.webp
+Heat (1995)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/Heat_%281995_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5292b20933d9db3772c43a6aef02b3b51742edb0dbd49b2795b20027b6c1bbc3.webp
+Fargo (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Gramercy Pictures (United States and Canada) / PolyGram Filmed Entertainment (International)
+https://en.wikipedia.org/wiki/Fargo_%281996_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4d3a2ebb2025996254487fc1063d15b0caf75b8c9c420b9f92deb60b1fb9dbb3.webp
+Fargo (1996)
+Original poster · Distribution rights unresolved
+Credit lead: Gramercy Pictures (United States and Canada) / PolyGram Filmed Entertainment (International)
+https://en.wikipedia.org/wiki/Fargo_%281996_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/323891bd57fce4848741dd38d176bcabadf56ebbed8c7fa7d1beede4ab7133d8.webp
+The Fifth Element (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Gaumont Buena Vista International
+https://en.wikipedia.org/wiki/The_Fifth_Element
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d8d432a2591680a0f1e5472e90d6ded095b57da115dc59208cbb4d8dfb78aee8.webp
+The Fifth Element (1997)
+Original poster · Distribution rights unresolved
+Credit lead: Gaumont Buena Vista International
+https://en.wikipedia.org/wiki/The_Fifth_Element
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/19b1557d2158888b9a76825e52ad9cdaa52fe79158adb5ce5da0205be31dd4be.webp
+Titanic (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada) / 20th Century Fox (International)
+https://en.wikipedia.org/wiki/Titanic_%281997_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8d5d29503b35b93fcf781140713bab02fe6015806d359312bf42637c5b23f551.webp
+Titanic (1997)
+Original poster · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada) / 20th Century Fox (International)
+https://en.wikipedia.org/wiki/Titanic_%281997_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2509fa093203a1a5f1e86baccebb93817c69fcbfde1d7fb4a5b8f6240407551c.webp
+The Big Lebowski (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Gramercy Pictures (U.S. & Canada) / PolyGram Filmed Entertainment (International)
+https://en.wikipedia.org/wiki/The_Big_Lebowski
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/20e4411d042efe38f737b49947d2a8a39725a9fa199092d64dff72fa814f1197.webp
+The Big Lebowski (1998)
+Original poster · Distribution rights unresolved
+Credit lead: Gramercy Pictures (U.S. & Canada) / PolyGram Filmed Entertainment (International)
+https://en.wikipedia.org/wiki/The_Big_Lebowski
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/784f4b650fdb4945dae7b5d1390bceaf15894c6c3f1ccecc36a2107739485085.webp
+Saving Private Ryan (1998)
+Masked question · Distribution rights unresolved
+Credit lead: DreamWorks Pictures
+https://en.wikipedia.org/wiki/Saving_Private_Ryan
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7674e692b9d67e7ca76b502fa227a4b3539c53578ef8ef9c3de8e4ab58960a5a.webp
+Saving Private Ryan (1998)
+Original poster · Distribution rights unresolved
+Credit lead: DreamWorks Pictures
+https://en.wikipedia.org/wiki/Saving_Private_Ryan
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5d1edfaa23402122fecf528b03e4bae5bbd53d54675e04fe8e47915b6456dc8c.webp
+Fight Club (1999)
+Masked question · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Fight_Club
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/da05b04b7d0de9dd847951b6210c289784d41dc233ba5b087016bd12b3d2df9a.webp
+Fight Club (1999)
+Original poster · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://en.wikipedia.org/wiki/Fight_Club
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/59443d23de4faba53ad2cf190c77bd54cb6b30adfe62d5849d77c253cc298835.webp
+The Matrix (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (worldwide) / Roadshow Entertainment (Australia)
+https://en.wikipedia.org/wiki/The_Matrix
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8964733b3600ab738d475ead72827816670aaa8f320657309f5ab683a24be2fc.webp
+The Matrix (1999)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (worldwide) / Roadshow Entertainment (Australia)
+https://en.wikipedia.org/wiki/The_Matrix
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8c01f8d0df4a9ecfda9fda11067972a0c81402907d3857e5461c658a1f4bcf80.webp
+The Sixth Sense (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://en.wikipedia.org/wiki/The_Sixth_Sense
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/25fb7b2e408d194e8e1fefaf4ed6193fc61e680e6be2a679bcb5b7fca06f24f0.webp
+The Sixth Sense (1999)
+Original poster · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://en.wikipedia.org/wiki/The_Sixth_Sense
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9f09fce9bd2b6bff3ee186abc3a4a7cc099506815ba5c45133e7f2c12d8027aa.webp
+Gladiator (2000)
+Masked question · Distribution rights unresolved
+Credit lead: DreamWorks Distribution LLC (United States, Canada and South Korea) / Universal Pictures (International; through United International Pictures)
+https://en.wikipedia.org/wiki/Gladiator_%282000_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd9947d1bdcd212ab0abf5661b9f5f04af40c6e1e88b011d22648bd8b5512458.webp
+Gladiator (2000)
+Original poster · Distribution rights unresolved
+Credit lead: DreamWorks Distribution LLC (United States, Canada and South Korea) / Universal Pictures (International; through United International Pictures)
+https://en.wikipedia.org/wiki/Gladiator_%282000_film%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ec083694bac5ce8858a470821b25c80b183c86659b240fe2f35b6105032d72f6.jpg
+The Departed (2006)
+Film still · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/The_Departed
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7a05e8f251f52510643f65da7d3693f87bc29704fd6fa2d8d6db00f13d91e379.webp
+The Departed (2006)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/The_Departed
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/511d7844d050bc4e9b18db95c4fda66f2b29658b0f5398944a6f2a1b1b641217.webp
+The Dark Knight (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/The_Dark_Knight
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b07764d2cb17b9101ad0b42fa0fdcfd6588a8ff8ca9b5ceb8d9cf3791e81f291.jpg
+The Dark Knight (2008)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/The_Dark_Knight
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c4b88a85d7077648ac8f971dd50623f1b4b5d3cefa02a66be1f488af1e12ac62.webp
+Inception (2010)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/Inception
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/416bf9166c163e681816335bad31f16e15cf1ada60c42dd323a19e6ff83a667c.webp
+Inception (2010)
+Original poster · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://en.wikipedia.org/wiki/Inception
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e49e809b02ac83d38611959e94d2c6e9b7378f9e087dce868766973c94a1e931.webp
+Michael Jackson – Thriller (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Thriller_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/99ecfdf53bfaf09904a4d33d071070a94a694f51aa1601bd5514473af744feab.webp
+Michael Jackson – Thriller (1982)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Thriller_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7f8a079f340b88f975c4940b58972d021b7ea9a6de61939f72aa7aeb17c49fbb.webp
+Pink Floyd – The Dark Side of the Moon (1973)
+Original album · Distribution rights unresolved
+Credit lead: Harvest Records (UK) / Capitol Records (US)
+https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a142f4df3a992629ec29e1f157fe4885b8f27446045237d1cee3a716d5f7be0c.webp
+Fleetwood Mac – Rumours (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Rumours_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aa9c12410077510f5e0795c6620a10d108cbfdef2a2746a3a41dd3c3f706a5e2.webp
+Fleetwood Mac – Rumours (1977)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Rumours_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f0357e6774774422923d99472ecc6bd79fc715440716a4251efdfa895cd7517b.webp
+Nirvana – Nevermind (1991)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records / Sub Pop
+https://en.wikipedia.org/wiki/Nevermind
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/320e07b6e40779c4e55381964680fd22d57dbb3569ec47d856f5c441fd991d6d.webp
+Nirvana – Nevermind (1991)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records / Sub Pop
+https://en.wikipedia.org/wiki/Nevermind
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/096c4784438ac59a481d1e4f30dd1870b11f976c70d95bac0a0ca8876e403395.webp
+Oasis – (What's the Story) Morning Glory? (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Creation Records
+https://en.wikipedia.org/wiki/%28What%27s_the_Story%29_Morning_Glory%3F
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/397e7dd5a0e63a1f67619835e5ad01d7e49617d766578f3ed1bc8756a1ea21a8.webp
+Oasis – (What's the Story) Morning Glory? (1995)
+Original album · Distribution rights unresolved
+Credit lead: Creation Records
+https://en.wikipedia.org/wiki/%28What%27s_the_Story%29_Morning_Glory%3F
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/da8172d135743d8c78d51883c9d0f1e8c40f8e8047ea1216b5c5a63755c29991.webp
+David Bowie – The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/862fc377d1019541428697ad0159647d25d922cebf1d031316b5fb356a353fdb.webp
+David Bowie – The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d0db7045053b5690d2ddb063e78c91f57bd23a86a0b2109e6c7c3a54033f6e50.webp
+Queen – A Night at the Opera (1975)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/A_Night_at_the_Opera_%28Queen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7f6772ca57a1bb9e392ba5c16e9a316682625a3104cab6c9e44fa9a42670fafa.webp
+Queen – A Night at the Opera (1975)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/A_Night_at_the_Opera_%28Queen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ccecfe86714e49df197e90bdee01dd571a6e672ccdaa20cfaa5d7a9a80298f0c.webp
+AC/DC – Back in Black (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Albert Productions / Atlantic Records
+https://en.wikipedia.org/wiki/Back_in_Black
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/04caaa6faf151dd25dbdc6134eff7974d30327654df939c0bda72d9a3e7d3ed6.webp
+AC/DC – Back in Black (1980)
+Original album · Distribution rights unresolved
+Credit lead: Albert Productions / Atlantic Records
+https://en.wikipedia.org/wiki/Back_in_Black
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d5674709980b16e6e7b64176e15d4b79fed27e11c0ead043711e0f1dfa42126d.webp
+Eagles – Hotel California (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Asylum Records
+https://en.wikipedia.org/wiki/Hotel_California_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/795f99de7059566a62ede7d2de2578f715c40f388bb9e8f0af6f14e04c7b5f67.webp
+Eagles – Hotel California (1976)
+Original album · Distribution rights unresolved
+Credit lead: Asylum Records
+https://en.wikipedia.org/wiki/Hotel_California_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e0a291065f479768dc3edc68853617f64b18e8a761aaddcf7c8339bdcae6c701.webp
+Bruce Springsteen – Born to Run (1975)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Born_to_Run
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d57f7748e1d6e8c6685476895ccc8ae6b180b4b0fadbc099c4100b62c03db86e.webp
+Bruce Springsteen – Born to Run (1975)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Born_to_Run
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/725a13498e2e516b59236781d93de4d73a645b4a5e1fabc5acb0c3652ccfa657.webp
+Prince and the Revolution – Purple Rain (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Purple_Rain_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c06d593cdbc91a1105727b10a5d493fc82065495d1051b5cc3a18c253b0b15b8.webp
+Prince and the Revolution – Purple Rain (1984)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Purple_Rain_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f74d3cc09b3314cc3217bb7a3edfa9adc92d75c7244db2bbafc77c41aa265b8b.webp
+Madonna – Like a Virgin (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Like_a_Virgin_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f6547fc21e5eaa3d3b2a9e14c3a26b37e0648d4785d9d5687438e6167305133c.webp
+Madonna – Like a Virgin (1984)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Like_a_Virgin_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ac03a58e08e843f82911afbcb4865a892e2a5498fac47827873195bbf2950b7b.webp
+Adele – 21 (2011)
+Masked question · Distribution rights unresolved
+Credit lead: XL Recordings / Columbia Records
+https://en.wikipedia.org/wiki/21_%28Adele_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f5ab9a13aad7f84d6c51b2eaff694bbdbc8d9e6cf05a990b23912f7a1606d4ba.webp
+Adele – 21 (2011)
+Original album · Distribution rights unresolved
+Credit lead: XL Recordings / Columbia Records
+https://en.wikipedia.org/wiki/21_%28Adele_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c189e62108d813af5b7584916b6cab0ec7ffae258912e23d8233de1a41f54178.webp
+Amy Winehouse – Back to Black (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Back_to_Black
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/42c9a18565e6580a09d34d2abc78170169a057a8d6ee89936a9653dc136ab047.webp
+Amy Winehouse – Back to Black (2006)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Back_to_Black
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/51f7faa7fc7154280f92f77bd33b7d2f34c027f095dbd2a298730b8790e267a2.webp
+Radiohead – OK Computer (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/OK_Computer
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a2a035e02072f7fac35f026be9e3729ecea448a08ff141e8eacf3aef80dd2422.webp
+Radiohead – OK Computer (1997)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/OK_Computer
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6d4cdaab769abba6ee20227723d4d7f9f7d25ec5a9286308ecd2a5db4bd40aa8.jpg
+Led Zeppelin – Led Zeppelin IV (1971)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Led_Zeppelin_IV
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/caa0a5a5c195eac461e68bae6fb4b70052be4e88ecfaf42d0a554241e5320fa6.webp
+The Rolling Stones – Sticky Fingers (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Rolling Stones Records
+https://en.wikipedia.org/wiki/Sticky_Fingers
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1481751064aebad7ed9ba3dcb0814faa9af3e81a3c2ad988e65022c0004c1694.webp
+The Rolling Stones – Sticky Fingers (1971)
+Original album · Distribution rights unresolved
+Credit lead: Rolling Stones Records
+https://en.wikipedia.org/wiki/Sticky_Fingers
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7b2eabdf8c5b808eb63830bcefa590c92e28d2976a2f206cab881abf79ec0a19.webp
+The Clash – London Calling (1979)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/London_Calling
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ef4820ecc6ddc8d6a87bd6be031814af96cc0ea93466fdb5eb1197e7aaf7c1a4.webp
+The Clash – London Calling (1979)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/London_Calling
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1a4e5ad07201f904e3e0c917cc05fa78b1436b63c3b8534bd63aac02921c1750.webp
+Paul Simon – Graceland (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Graceland_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Paul Simon – Graceland
+Warner Records
+Langmuir Collection, Peabody Museum of Salem
+Historical illustration and plain type
+https://commons.wikimedia.org/wiki/File:Graceland_cover_-_Paul_Simon.jpg
+Archived question version with identifying text concealed.
+
+media/5f8290c262b7d4e8b5a51aa918e73c602f14b94c96cc46631baa07bd653a2240.webp
+Paul Simon – Graceland (1986)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Graceland_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Paul Simon – Graceland
+Warner Records
+Langmuir Collection, Peabody Museum of Salem
+Historical illustration and plain type
+https://commons.wikimedia.org/wiki/File:Graceland_cover_-_Paul_Simon.jpg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/3d952e01d5d48869bc99b24a713f07ab31d69ac2a4ef98763e8ca535664b3555.webp
+U2 – The Joshua Tree (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/The_Joshua_Tree
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/73b79cf8265e2894a6a01df466c36f60b2cff7e6f78c833d0405884f363fa998.webp
+U2 – The Joshua Tree (1987)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/The_Joshua_Tree
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d2760e1e1ce328bafe44ba0aa1f8e5050a560d54fda9b6c05036b20695b188ba.webp
+Bon Jovi – Slippery When Wet (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records (NA) / Vertigo Records (WW)
+https://en.wikipedia.org/wiki/Slippery_When_Wet
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bd8dbfea80496ef6b5fde1a22ac88ad0bd29d4946f09dd9dba70543c2090a7bf.jpg
+Bon Jovi – Slippery When Wet (1986)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records (NA) / Vertigo Records (WW)
+https://en.wikipedia.org/wiki/Slippery_When_Wet
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8b074aadfe69421107bd3f96a760fb991179221840b689b078016d1910833558.webp
+Guns N' Roses – Appetite for Destruction (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Appetite_for_Destruction
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7bad4ddf24ab31311893c7f4792d5e5b8224cbd0a96fb31a97955c27c869815a.webp
+Guns N' Roses – Appetite for Destruction (1987)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Appetite_for_Destruction
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4ac059f4c485d73dfb1ef3203d4b7adef984e83d1705c8dac2df3515233d655b.webp
+Def Leppard – Hysteria (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Bludgeon Riffola / Mercury Records
+https://en.wikipedia.org/wiki/Hysteria_%28Def_Leppard_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d9e528f4f2997d5884f6ed4bae997b3be548b13747f602ce41d94a2c9b160e73.webp
+Def Leppard – Hysteria (1987)
+Original album · Distribution rights unresolved
+Credit lead: Bludgeon Riffola / Mercury Records
+https://en.wikipedia.org/wiki/Hysteria_%28Def_Leppard_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d1679f854c74dd9bd0e8eba6ab0fa3a983057e27555769b20f753a437d7eed41.webp
+Bee Gees and Various Artists – Saturday Night Fever (1977)
+Masked question · Distribution rights unresolved
+Credit lead: RSO Records
+https://en.wikipedia.org/wiki/Saturday_Night_Fever_%28soundtrack%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e6dd6f3120d0a77e31442fb058b9563c57e0b8978c00c8d36871e843bed77d4f.webp
+Bee Gees and Various Artists – Saturday Night Fever (1977)
+Original album · Distribution rights unresolved
+Credit lead: RSO Records
+https://en.wikipedia.org/wiki/Saturday_Night_Fever_%28soundtrack%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/31bf718eb4d6a4ec0aabda10fd21f278c87c25ccd1ec25d2a67350d96dea4011.webp
+Simon & Garfunkel – Bridge over Troubled Water (1970)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Bridge_over_Troubled_Water
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c3233205832b2a61293b6e11efb2c0693a0c5b8b21157b8de14e4608ee23b90d.webp
+Simon & Garfunkel – Bridge over Troubled Water (1970)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Bridge_over_Troubled_Water
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4e66e78c22d40b4c27f8738980969686b107ce299d4f6c8d08ad4175d558ae37.webp
+Meat Loaf – Bat Out of Hell (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Cleveland International Records / Epic Records
+https://en.wikipedia.org/wiki/Bat_Out_of_Hell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b5ed79873ae22385a46a5ce1fb141e43e7b56841b1b20969ddd7e03660423b57.webp
+Meat Loaf – Bat Out of Hell (1977)
+Original album · Distribution rights unresolved
+Credit lead: Cleveland International Records / Epic Records
+https://en.wikipedia.org/wiki/Bat_Out_of_Hell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/273267661f79e27c6014a49f8c69578a24575f542e2226c8555d02fbbd109f5c.webp
+Dire Straits – Brothers in Arms (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Records
+https://en.wikipedia.org/wiki/Brothers_in_Arms_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5f440d8f498a7e9f702ef03cd17221e71b91a615fecedf6c69dfb9199f4b26b7.webp
+Dire Straits – Brothers in Arms (1985)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Records
+https://en.wikipedia.org/wiki/Brothers_in_Arms_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/23d25879d4d9d7307b2e129ae109a84dedfb1ea216c5d0d7adbe47ce64ee8f3a.webp
+Phil Collins – ...But Seriously (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records, Atlantic Records
+https://en.wikipedia.org/wiki/...But_Seriously
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8f0fafa3b7f1f25abdeff992279d67240877fe40de5ea0d6adedbbf9395aafe0.webp
+Phil Collins – ...But Seriously (1989)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records, Atlantic Records
+https://en.wikipedia.org/wiki/...But_Seriously
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6163cd0163f0a735cc9f9344baa159ac9beabdd26463204a91c2db5c356be520.webp
+Whitney Houston and Various Artists – The Bodyguard (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records / Bertelsmann Music Group
+https://en.wikipedia.org/wiki/The_Bodyguard_%28soundtrack%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/64f35911b34961bbe3812b7dbe431b35bc3957058bfbb890763104c8579987f8.webp
+Whitney Houston and Various Artists – The Bodyguard (1992)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records / Bertelsmann Music Group
+https://en.wikipedia.org/wiki/The_Bodyguard_%28soundtrack%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c1d1c47b2bb10e9be69c6289dec3079bc1303ce2b13193694ba5d35db1fe54e.webp
+Shania Twain – Come On Over (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records
+https://en.wikipedia.org/wiki/Come_On_Over
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/48f3b5082f10918e6c7ef8be56e773c53f7d0d317cd401f7b4d2b16c52b0eec1.webp
+Shania Twain – Come On Over (1997)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records
+https://en.wikipedia.org/wiki/Come_On_Over
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8f89c502f99d1242bdd4d9415101769062b9b6d369b93776f23ad5cc28f71b09.webp
+Alanis Morissette – Jagged Little Pill (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Maverick (company) / Reprise Records
+https://en.wikipedia.org/wiki/Jagged_Little_Pill
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c47bab0f846cc1089883b78233dc8396b61c858ba334edbd151d127ea9e449c2.webp
+Alanis Morissette – Jagged Little Pill (1995)
+Original album · Distribution rights unresolved
+Credit lead: Maverick (company) / Reprise Records
+https://en.wikipedia.org/wiki/Jagged_Little_Pill
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5978ab0544b3c1f2c1c82288ec97e5f8e5bd70ba4a32c26dc82ac2d9d9e91420.webp
+Céline Dion – Falling into You (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/Falling_into_You
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c563a8e5c772ffe8579c796de15eb2f83e7d212af1226304939f8d15c124537b.webp
+Céline Dion – Falling into You (1996)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/Falling_into_You
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a36f26b3e88fa1472565021504270f6efb0f609d8776e968ae0f6cd1aa10dabf.webp
+Britney Spears – ...Baby One More Time (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Jive Records
+https://en.wikipedia.org/wiki/...Baby_One_More_Time_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/53906c2ccbe645322ef34c189416a716d1a5837038e31a35b125a3e0a870f46a.webp
+Britney Spears – ...Baby One More Time (1999)
+Original album · Distribution rights unresolved
+Credit lead: Jive Records
+https://en.wikipedia.org/wiki/...Baby_One_More_Time_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9ea278e7e8a21814b5481d1e78858827cb50b4acba390af8dbd4d1b978c76a16.webp
+Backstreet Boys – Millennium (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Jive Records
+https://en.wikipedia.org/wiki/Millennium_%28Backstreet_Boys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d56266d648c3548b52bbe235c8265b7969283699b09592270967c03826d840d4.webp
+Backstreet Boys – Millennium (1999)
+Original album · Distribution rights unresolved
+Credit lead: Jive Records
+https://en.wikipedia.org/wiki/Millennium_%28Backstreet_Boys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/be75974418bf4df582f26c984a5c48352a817b7749c6935fa17ef7b44169c6a9.webp
+Coldplay – Parachutes (2000)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Nettwerk Music Group
+https://en.wikipedia.org/wiki/Parachutes_%28Coldplay_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d3884466b2b8984d561c5f894356489a697a037ecc4e0beb90ba225c310d4440.webp
+Coldplay – Parachutes (2000)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Nettwerk Music Group
+https://en.wikipedia.org/wiki/Parachutes_%28Coldplay_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e7d427b86718bc7a8ccbc85d9537c3d6bdfc9c08f2e10d707f4b7dd2ea06cb78.webp
+Billie Eilish – When We All Fall Asleep, Where Do We Go? (2019)
+Original album · Distribution rights unresolved
+Credit lead: Darkroom / Interscope
+https://en.wikipedia.org/wiki/When_We_All_Fall_Asleep%2C_Where_Do_We_Go%3F
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2447e9697300a14439799adef4e7c099cab004a4f21540ed643aa7a6f86ee1ef.webp
+Imagine Dragons – Night Visions (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope Records / Kidinakorner
+https://en.wikipedia.org/wiki/Night_Visions
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/37952ed27f2493a66cc7f100830e6dcd54b3d1186256802b7a3c412f18a4fe51.webp
+Imagine Dragons – Night Visions (2012)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records / Kidinakorner
+https://en.wikipedia.org/wiki/Night_Visions
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a4aaa8798e09726b275e81849fe131728c15b3e64266cb99b047f8c0264fd59.webp
+Lana Del Rey – Born to Die (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Stranger / Interscope Records / Polydor Records
+https://en.wikipedia.org/wiki/Born_to_Die
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bb1f7146bcbf620f72ffd3af1060a82a6d4ca0d734211a21e548c481ebb3469c.webp
+Lana Del Rey – Born to Die (2012)
+Original album · Distribution rights unresolved
+Credit lead: Stranger / Interscope Records / Polydor Records
+https://en.wikipedia.org/wiki/Born_to_Die
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/77e6c3d04dfd6b31fec2f597b2eca57db33d5fb984d8aae1f26618a52f68a48a.webp
+Kendrick Lamar – DAMN. (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Top Dawg Entertainment / Aftermath Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/Damn_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/481fc49637f717e0aa3e8339dba9fadcdd9d57f715e94ae591590f00e17445e6.webp
+Kendrick Lamar – DAMN. (2017)
+Original album · Distribution rights unresolved
+Credit lead: Top Dawg Entertainment / Aftermath Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/Damn_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0cc663a565b8749f291e4f022b5fe62c9561c08a60e3581ea2a84d4f8580c526.webp
+Kanye West – My Beautiful Dark Twisted Fantasy (2010)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella / Def Jam
+https://en.wikipedia.org/wiki/My_Beautiful_Dark_Twisted_Fantasy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/05d40178d859e53d8ad2f42173f4156e3cb10ad502022d8634b14956fe15daaf.webp
+Daft Punk – Random Access Memories (2013)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Random_Access_Memories
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6a0ebe821e15e6e6d2b954a3da5971fb49b40e0e583a1bfda5da96f72a251a9f.webp
+Daft Punk – Random Access Memories (2013)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Random_Access_Memories
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/156312ac65d99e4bbd4f4f0852f36622ce2d3b6c91512f16f93c5314db46a500.webp
+Arctic Monkeys – AM (2013)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/AM_%28Arctic_Monkeys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1158e420c02402606855d101b9020801c86e16a971ca40f70b4f4b02dfdab00e.webp
+The Weeknd – After Hours (2020)
+Original album · Distribution rights unresolved
+Credit lead: XO (record label) / Republic Records
+https://en.wikipedia.org/wiki/After_Hours_%28The_Weeknd_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a88f4b58ed72f2e01673f9863461942987ddb7213f5dae0a72ea5403005c1e82.webp
+Bruno Mars – 24K Magic (2016)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/24K_Magic_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bdca0d0e05e61d3509b33bfcacc98807e461ef907c4aeb1d7004962a180d5e5c.webp
+Bruno Mars – 24K Magic (2016)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/24K_Magic_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/915921523c5e3cad91ece7596566874ac417dcef55e8628e220f5fa5cff16b87.webp
+Taylor Swift – 1989 (2014)
+Masked question · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/1989_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/69b6848e33c1bbbcc8299727a06f101d40a2af072bd41b37d6a0e2749a91aa46.webp
+Taylor Swift – 1989 (2014)
+Original album · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/1989_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f77bfa9512cec8b1ae9503412450e59249af8ffe635a08afa0ede8a5e838756f.webp
+Ed Sheeran – Divide (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Asylum Records / Atlantic Records
+https://en.wikipedia.org/wiki/%C3%B7_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5bff4117102ac48f880594f8818f6fe526e7b1bfe4bfd4b376e0fdadf1e68325.webp
+Ed Sheeran – Divide (2017)
+Original album · Distribution rights unresolved
+Credit lead: Asylum Records / Atlantic Records
+https://en.wikipedia.org/wiki/%C3%B7_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c13d7c88a3a6e55cc2cd04025880d1df35bb9a50b03a179b15fd7b365e17b98c.webp
+Dua Lipa – Future Nostalgia (2020)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Future_Nostalgia
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/456e0cfda5d3cbfe7957e4299e5d777c0132a37459396120cf5285e4bca58218.webp
+The Beach Boys – Pet Sounds (1966)
+Masked question · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Pet_Sounds
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/51ac674c1e6dc9fb09b3da552ec36ab5de9a25f273d2b6fb9f9c2ca286a34107.webp
+The Beach Boys – Pet Sounds (1966)
+Original album · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Pet_Sounds
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0cb03078c763b051c7a82151b4fca554c3c5af72d306e219b993d90337fe20c1.webp
+Bob Dylan – Highway 61 Revisited (1965)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Highway_61_Revisited
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/79557913157eba17a4638ce96545124eef75d62acc5667f6ed20041b5d5a7e30.webp
+Bob Dylan – Highway 61 Revisited (1965)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Highway_61_Revisited
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/394d10940bf3d365ebdd714bd203ce25570fcf24e35fced7245026062432dbda.webp
+The Jimi Hendrix Experience – Are You Experienced (1967)
+Masked question · Distribution rights unresolved
+Credit lead: Polydor / Track Records
+https://en.wikipedia.org/wiki/Are_You_Experienced
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d86901ca4934a34d15dad8e43be1b570021c3051e6679715bedc3dde1e58eb3a.webp
+The Jimi Hendrix Experience – Are You Experienced (1967)
+Original album · Distribution rights unresolved
+Credit lead: Polydor / Track Records
+https://en.wikipedia.org/wiki/Are_You_Experienced
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ee8d31932805330f07177b7af7ca1f8db9b988381c889a3713955ba9564c9255.webp
+The Velvet Underground & Nico – The Velvet Underground & Nico (1967)
+Original album · Distribution rights unresolved
+Credit lead: Verve Records
+https://en.wikipedia.org/wiki/The_Velvet_Underground_%26_Nico
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b532f0e441427eec17a15ad2b7b1b2a7ecf892afb59698c343e39b9b1c204411.webp
+The Doors – The Doors (1967)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/The_Doors_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bc88c47c4ccb7e23a47a86f45f0a25884e737999d6843743b8d2e259cdde8b6d.webp
+The Doors – The Doors (1967)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/The_Doors_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8111ac31846d5cc453f16d7b9e39cd5725a56cc5ab2ea8d15ef264ae8b4d8e08.webp
+Cream – Disraeli Gears (1967)
+Masked question · Distribution rights unresolved
+Credit lead: Reaction Records
+https://en.wikipedia.org/wiki/Disraeli_Gears
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c316d7f47f48ecc7daf891be0acc4359cc1b0f97e16910ce9b23b9f7a0ebc9d1.webp
+Cream – Disraeli Gears (1967)
+Original album · Distribution rights unresolved
+Credit lead: Reaction Records
+https://en.wikipedia.org/wiki/Disraeli_Gears
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/663659671e610fd17eb0e504281168d0309003840065cd66cb6f3444eedb857c.webp
+The Who – Tommy (1969)
+Masked question · Distribution rights unresolved
+Credit lead: Track Records (UK) / Decca Records (US)
+https://en.wikipedia.org/wiki/Tommy_%28The_Who_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ae930496705d6229a82b5defbe056764fb6226a78f299d4d86b8a9274fd20a7b.webp
+The Who – Tommy (1969)
+Original album · Distribution rights unresolved
+Credit lead: Track Records (UK) / Decca Records (US)
+https://en.wikipedia.org/wiki/Tommy_%28The_Who_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/612a8dce18ec41a94418e18606e211669af81d650fa6fefbda2357857cb7f1b8.webp
+King Crimson – In the Court of the Crimson King (1969)
+Original album · Distribution rights unresolved
+Credit lead: Island Records / Atlantic Records / E.G. Records
+https://en.wikipedia.org/wiki/In_the_Court_of_the_Crimson_King
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5c041eeca1890fdbe5868696bff959679b519db07797e2d45e7ad41ee423828c.webp
+Van Morrison – Astral Weeks (1968)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Astral_Weeks
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/86ed82f36e0881a063c1a2c12d1ecce4acf1fef99709b1b9bd6ed791e395d130.webp
+Van Morrison – Astral Weeks (1968)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Astral_Weeks
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/745b6220801c50ad322c50575efca01429787213f9ba62d1b4af56af523a1258.webp
+Johnny Cash – At Folsom Prison (1968)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/At_Folsom_Prison
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6b1ecaac3ddfe00986c01aa1db167085f745b65501d492f3acfae0de0784b0b1.webp
+Johnny Cash – At Folsom Prison (1968)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/At_Folsom_Prison
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5fa7b93ddba22cf70f5f3449fce6b44162e7292d6e77f50b222126c93c0b8505.webp
+Black Sabbath – Paranoid (1970)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Records
+https://en.wikipedia.org/wiki/Paranoid_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0a96891776e1129e6fb75d50ec065b2dfd65fd038179994694871dd4abec7931.webp
+Black Sabbath – Paranoid (1970)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Records
+https://en.wikipedia.org/wiki/Paranoid_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ffde8adf38a54a9806f9f0540a7ffe75fd1cc6c677049b20d15966108187f8dc.webp
+Deep Purple – Machine Head (1972)
+Masked question · Distribution rights unresolved
+Credit lead: Purple Records / Warner Bros. Records (US & Canada)
+https://en.wikipedia.org/wiki/Machine_Head_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/32395ce589ff22624fd527203369d122344b32e52e7e664c7902ae7c4bb9fd62.webp
+Deep Purple – Machine Head (1972)
+Original album · Distribution rights unresolved
+Credit lead: Purple Records / Warner Bros. Records (US & Canada)
+https://en.wikipedia.org/wiki/Machine_Head_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/09d768e89d51c372de2464fa88da1b54ef02d8332a26bf1813c7e100dacb71fc.webp
+Michael Jackson – Bad (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Bad_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/42554b450417eb05a85915ee7ae191ec83fc9e996989850dfed907fba34af107.webp
+Michael Jackson – Bad (1987)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Bad_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a32d73ac203c0571d2916cf4ba77bb2b105de4f59f3a8acfcf898e1616d0edd5.webp
+Michael Jackson – Off the Wall (1979)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records / CBS Records International
+https://en.wikipedia.org/wiki/Off_the_Wall
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6ad9723cef364b318bc660a1b5181ab6137ac9993aacb6bd1c8f0197bc6cec86.webp
+Michael Jackson – Off the Wall (1979)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records / CBS Records International
+https://en.wikipedia.org/wiki/Off_the_Wall
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7eed2665f079a2858ae99f2d88262298c3a8fa6f51b3b373a3a2355f7dd28fd4.webp
+Michael Jackson – Dangerous (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Dangerous_%28Michael_Jackson_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f65496cae4c71fc7b4faff1ca2b68216e4bf07c35b7b85ceb3b536e6ca854f79.webp
+Michael Jackson – Dangerous (1991)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Dangerous_%28Michael_Jackson_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a78c75cdc8749bb54f97ea9266919fbee402916144cb3b7887a43187c0b65300.webp
+Michael Jackson – HIStory: Past, Present and Future, Book I (1995)
+Masked question · Distribution rights unresolved
+Credit lead: MJJ / Epic Records
+https://en.wikipedia.org/wiki/HIStory%3A_Past%2C_Present_and_Future%2C_Book_I
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/75b63eee38e57706df436efd3248a40db2800e6e134ce097acca011ceba94e0c.webp
+Michael Jackson – HIStory: Past, Present and Future, Book I (1995)
+Original album · Distribution rights unresolved
+Credit lead: MJJ / Epic Records
+https://en.wikipedia.org/wiki/HIStory%3A_Past%2C_Present_and_Future%2C_Book_I
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a62c957cede7b4215063029eb7cbcb65b5e89a6f73a73d93463b9f5ac5dc3b94.webp
+Pink Floyd – The Wall (1979)
+Original album · Distribution rights unresolved
+Credit lead: Harvest Records/EMI / Columbia Records/Sony Music Entertainment
+https://en.wikipedia.org/wiki/The_Wall
+Distribution rights unresolved · hello@jadecircuit.com
+
+Pink Floyd – The Wall
+Harvest Records/EMI / Columbia Records/Sony Music Entertainment
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:The_Wall_Cover.svg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/a8225908ccff89c0192a595944c96ab9f770a52e6e8b8469888825c5a7bef1ad.webp
+Pink Floyd – Wish You Were Here (1975)
+Original album · Distribution rights unresolved
+Credit lead: Harvest Records / Columbia Records
+https://en.wikipedia.org/wiki/Wish_You_Were_Here_%28Pink_Floyd_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0eb7b571bc0d224d470e26555c06e5cfa9e5a68a879212eb1af32d28428b76bc.webp
+David Bowie – Heroes (1977)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/%22Heroes%22_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8a8dec55e9969caed216ffc29d31d403faa9f2959c65e792fe4af8d422627100.webp
+David Bowie – Heroes (1977)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/%22Heroes%22_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5cefc1cea3c21ab51ec5b73ea8b1ec427d925c9bbe1d05ad2e42c8decce04e3b.webp
+AC/DC – Highway to Hell (1979)
+Masked question · Distribution rights unresolved
+Credit lead: Albert Productions / Atlantic Records
+https://en.wikipedia.org/wiki/Highway_to_Hell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c2289d106cf36decbd3bd101be6a997aabbbee626201c3536001d4af5cc5780b.webp
+AC/DC – Highway to Hell (1979)
+Original album · Distribution rights unresolved
+Credit lead: Albert Productions / Atlantic Records
+https://en.wikipedia.org/wiki/Highway_to_Hell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7b5a852e458110ad4c22bf152b060cb93e48d7ead40c19b5c70326969fa0566c.webp
+Bruce Springsteen – Born in the U.S.A. (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Born_in_the_U.S.A.
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a70982a20cf729a0c2153ab5681efe455197d84097574ddec12a590435fb96af.webp
+Bruce Springsteen – Born in the U.S.A. (1984)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Born_in_the_U.S.A.
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/62b3b24016ce2c4633d2c3a954f6abc43fede0433fc486cbc8e2bc141ca20a11.webp
+Madonna – Like a Prayer (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records / Warner Records
+https://en.wikipedia.org/wiki/Like_a_Prayer_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/97d22584df8b054796c2078db47c39ff24badb33bd7ae49bc1494e7f2cf3e58e.webp
+Madonna – Like a Prayer (1989)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records / Warner Records
+https://en.wikipedia.org/wiki/Like_a_Prayer_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a17ad7fd557349d53346d42417c27001cdda015b3cf4d7e3a2860d6718a9a81.webp
+Coldplay – A Rush of Blood to the Head (2002)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/A_Rush_of_Blood_to_the_Head
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/794f669a4d5608a1edfc1cea95eb5cdcb94dcdd8f22a6084768599f73dc632d6.webp
+Kendrick Lamar – To Pimp a Butterfly (2015)
+Original album · Distribution rights unresolved
+Credit lead: Top Dawg Entertainment / Aftermath Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/To_Pimp_a_Butterfly
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fce5080eee5340a733ca78bd05a0f696e62c35f5f6cada79e61ca814cd205b07.webp
+The Beatles – Rubber Soul (1965)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Rubber_Soul
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/99bacc36f022a87a9458b7700d07c6085f90187142ffb949bae0b1564e99bd73.webp
+The Beatles – Rubber Soul (1965)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Rubber_Soul
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c6f707403f6fb2b424770d047fb251651ca274919d0f396fbdf0c6fcbf3bd8ed.webp
+Bob Dylan – Blonde on Blonde (1966)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Blonde_on_Blonde
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/43a2ec0ce2886eb63c2cedba21c1f81d81e33218775bc4b7e3ae113ae7e8d0d2.webp
+Led Zeppelin – Led Zeppelin (1969)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Led_Zeppelin_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/69e3379b6079a5f198fd85307268d4252d77ab31e281c60108577e86e973c17c.webp
+Led Zeppelin – Led Zeppelin (1969)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Led_Zeppelin_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e9331c94750d7d8bd4df2aa99871cd0f4499d9c03166145e9325ffe2dd6f49fe.webp
+Led Zeppelin – Led Zeppelin II (1969)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Led_Zeppelin_II
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/283aad0bf8d9d8bfa9c7042b8d23cbb19a061d2402c9aacc8f7dccae14718fb1.webp
+Led Zeppelin – Led Zeppelin II (1969)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Led_Zeppelin_II
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7cd9e18528f68528580724d19b57a8716e2f806a9672d6af638de70ec1cd347d.webp
+The Who – Who's Next (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Track Records (UK) / Decca Records (US)
+https://en.wikipedia.org/wiki/Who%27s_Next
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d352d9fa0ec428f96be9378b17eec601a5c9f921aef0a6071dff518b7560f525.webp
+The Who – Who's Next (1971)
+Original album · Distribution rights unresolved
+Credit lead: Track Records (UK) / Decca Records (US)
+https://en.wikipedia.org/wiki/Who%27s_Next
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e37f362ed0dca584af653faa21db5dd24492114cfb3c30ae264e3853e0f0ef5.webp
+The Who – Quadrophenia (1973)
+Masked question · Distribution rights unresolved
+Credit lead: Track Records (UK) / Track Records/MCA Records (US)
+https://en.wikipedia.org/wiki/Quadrophenia
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/241dc0678a287e4b92fed9c0ea58c8f505b9863dad6fdcbb89b09a237167430a.webp
+The Who – Quadrophenia (1973)
+Original album · Distribution rights unresolved
+Credit lead: Track Records (UK) / Track Records/MCA Records (US)
+https://en.wikipedia.org/wiki/Quadrophenia
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4f88304852dbd1870d3c26a796fe866c61b318d91ff18126a0ab2ebaf2ede682.webp
+David Bowie – Hunky Dory (1971)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Hunky_Dory
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/73d355061f0fddad3312dcf98a4f2ef1f2f7315ebfd35aaeec0c1680b0980e11.webp
+David Bowie – Hunky Dory (1971)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Hunky_Dory
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c5f703a7ccbb913a3e19e33727bda332790389f7b89d9de377194d3b6c0c730c.webp
+David Bowie – Aladdin Sane (1973)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Aladdin_Sane
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9789a5d1ff890f215f568e6855bbe69dfdc32dce8cf7c1f5e0595b4cb08c06aa.webp
+David Bowie – Aladdin Sane (1973)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Aladdin_Sane
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e784c4c179575425ac793a82bdf8c4b8b61d49a90c1bf73168913aac84befe4b.webp
+David Bowie – Station to Station (1976)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Station_to_Station
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/11e23d199bd50d90c23b6114798fa0bcaba7395a25834c21d14d22ed66a9b0a3.webp
+David Bowie – Station to Station (1976)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Station_to_Station
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f57aa1eaae94c684639bace4e24d06b46cc8dc8d5cf1fd8a117ca1d7c06778de.webp
+David Bowie – Low (1977)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Low_%28David_Bowie_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/82f2c02a6fe86582d1489d391f240b8f7693f191c78b2bc834fe06e4c68d796b.webp
+David Bowie – Low (1977)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Low_%28David_Bowie_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/af5172e000d819f4a1dc94bc333e9780b553b1464f03e97c98d990182b04bd3d.webp
+Black Sabbath – Master of Reality (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records (Europe) / Warner Records (US)
+https://en.wikipedia.org/wiki/Master_of_Reality
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/756186dc02b26dcd96c1c8e7cc2d56f6a41d01c74ed324822640583322e11578.webp
+Black Sabbath – Master of Reality (1971)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records (Europe) / Warner Records (US)
+https://en.wikipedia.org/wiki/Master_of_Reality
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a309457eb49d986f6aca16c176a3dabf8730b4fa8367576ddb2259062d1b391e.webp
+Led Zeppelin – Houses of the Holy (1973)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Houses_of_the_Holy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1cd3ce4ce06c1e2beca8a167f3841398a8b1aec942cdc3b8264ed0b6af958b40.webp
+Led Zeppelin – Physical Graffiti (1975)
+Original album · Distribution rights unresolved
+Credit lead: Swan Song Records
+https://en.wikipedia.org/wiki/Physical_Graffiti
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/28f49dec348a66fe46b6d38cda5ff80ac28e62b6c7ccc499c2bcdd6a278f0dc6.webp
+Jethro Tull – Aqualung (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Chrysalis Records/Island Records (Europe) / Reprise Records (America, Japan and Oceania)
+https://en.wikipedia.org/wiki/Aqualung_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4cceb722a515c3309a25471f6daafb5ad8f10698a5ffcb6f9d79e8a3fc313dfb.jpg
+Jethro Tull – Aqualung (1971)
+Original album · Distribution rights unresolved
+Credit lead: Chrysalis Records/Island Records (Europe) / Reprise Records (America, Japan and Oceania)
+https://en.wikipedia.org/wiki/Aqualung_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/13eadd8ee3fbdd5c66349ca12b1a05ce60fb4f587184fac63b52452e2ae4060d.webp
+Yes – Fragile (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Fragile_%28Yes_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bdca4752b3cd39b7631dd6d30a7e64c2bdc705a2a1022bb50c5dc90d48f7fd17.webp
+Yes – Fragile (1971)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Fragile_%28Yes_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1af3103220d83c90f2e49ddf5606dfdd69ad697b063900ac8cb831123210d227.webp
+Yes – Close to the Edge (1972)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Close_to_the_Edge
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/09525450190c565742a7222a8c37fcd6c761ad60366b586d0011cd81d11f4c52.webp
+Yes – Close to the Edge (1972)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Close_to_the_Edge
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/16d5386a00952ea9d4ca9015c4f28be463491a352cc3a821071172fc94e9744e.webp
+Mike Oldfield – Tubular Bells (1973)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Tubular_Bells
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f40104f25bfc9df1e3cd6a39fe481fa88f57420ad80b2e7b88f1a2ff022ada98.webp
+Mike Oldfield – Tubular Bells (1973)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Tubular_Bells
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7849eca95af5dc68d8ce1edcdac19b9df9febaa96837037a94b7605a58a6621c.webp
+Paul McCartney and Wings – Band on the Run (1973)
+Masked question · Distribution rights unresolved
+Credit lead: Apple Records
+https://en.wikipedia.org/wiki/Band_on_the_Run
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4018eae1425f2d471440fc2ebe642d2debf32eb89c452a84c161a6dab1187001.webp
+Paul McCartney and Wings – Band on the Run (1973)
+Original album · Distribution rights unresolved
+Credit lead: Apple Records
+https://en.wikipedia.org/wiki/Band_on_the_Run
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4a9ca615dd195f3667f8686d8c4d843af06a684eebd7f6f94c574c582c6a407e.webp
+John Lennon – Imagine (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Apple Records
+https://en.wikipedia.org/wiki/Imagine_%28John_Lennon_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7e3781436ff55ec09510aee5c8a3b9086dfd4b79eb41fec22b3c06dea990db3d.webp
+John Lennon – Imagine (1971)
+Original album · Distribution rights unresolved
+Credit lead: Apple Records
+https://en.wikipedia.org/wiki/Imagine_%28John_Lennon_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/879d0e6b863b5dd42bced416569cea89ac729aeb554281589fb8ff691b97d8fb.webp
+George Harrison – All Things Must Pass (1970)
+Masked question · Distribution rights unresolved
+Credit lead: Apple Records
+https://en.wikipedia.org/wiki/All_Things_Must_Pass
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3ee99fd74717c761346bf7a165fac1d1ab84c49264c08ae96466b25a7d653b89.webp
+George Harrison – All Things Must Pass (1970)
+Original album · Distribution rights unresolved
+Credit lead: Apple Records
+https://en.wikipedia.org/wiki/All_Things_Must_Pass
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8b3fdd4145d44cbb1116f535a49c6d3ca494d9296a99e5f717d1e2426a633996.webp
+Carole King – Tapestry (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Ode Records / A&M Records
+https://en.wikipedia.org/wiki/Tapestry_%28Carole_King_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fca273af976120d97088200f135dce9f7ffd1634e5d2b2f0088129ee7e47d66b.webp
+Carole King – Tapestry (1971)
+Original album · Distribution rights unresolved
+Credit lead: Ode Records / A&M Records
+https://en.wikipedia.org/wiki/Tapestry_%28Carole_King_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2800e9450e76f7241425b50a6f5df5b54311e7a95201a1a38cc5583ab6096623.webp
+Joni Mitchell – Blue (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Blue_%28Joni_Mitchell_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fea3c62a98f53ec39084e6d03e3b37554f7e39cc136e676de750b23b1ab50c0f.webp
+Joni Mitchell – Blue (1971)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Blue_%28Joni_Mitchell_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/04ee054babdef28ee364a7b25139f9cc29122967646db2fd71b1350d58df52f0.webp
+Neil Young – Harvest (1972)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Harvest_%28Neil_Young_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/881d28d4d2f0f97c5338d64f5ec1ee6ac3e70ff25c03c463d42780b0d1f04d71.webp
+Neil Young – Harvest (1972)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Harvest_%28Neil_Young_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e2fba22bac3ba7c9a8e3e492a455f4bebc64f9d01205ca647194396b624aa398.webp
+Cat Stevens – Tea for the Tillerman (1970)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records (UK/Europe) / A&M Records (US/Canada)
+https://en.wikipedia.org/wiki/Tea_for_the_Tillerman
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5868b2d466367a352a4802b7d9e7e82ccfaacd92adc3ae5e24427fbd712dcac7.webp
+Cat Stevens – Tea for the Tillerman (1970)
+Original album · Distribution rights unresolved
+Credit lead: Island Records (UK/Europe) / A&M Records (US/Canada)
+https://en.wikipedia.org/wiki/Tea_for_the_Tillerman
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e42f2b3d41f37fdaf2f114c45fe114d2290663c00ca2bc92857301a58432e01.webp
+Marvin Gaye – What's Going On (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/What%27s_Going_On_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/122a9c54891598eca135e52976d339573f718738cca9738c9513c84ae8d39648.webp
+Marvin Gaye – What's Going On (1971)
+Original album · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/What%27s_Going_On_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/45a05fb2775d96cf95531e8720e93abe5bc59e75a5ecfcc08587f05bc0d0182e.webp
+Stevie Wonder – Innervisions (1973)
+Masked question · Distribution rights unresolved
+Credit lead: Tamla
+https://en.wikipedia.org/wiki/Innervisions
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e6680fe459016c0e4c95ce743b232b81f67e93bab1b724da000db662f2b6182.webp
+Stevie Wonder – Innervisions (1973)
+Original album · Distribution rights unresolved
+Credit lead: Tamla
+https://en.wikipedia.org/wiki/Innervisions
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/89e2532811f92efde66d88bfa36f1a01d208e8d8da2735e4a4820f96039dd626.webp
+Stevie Wonder – Songs in the Key of Life (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/Songs_in_the_Key_of_Life
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/446b9989854aaff6bd78ca037487a60ecf6108759f587546f428ac7d62831321.webp
+Stevie Wonder – Songs in the Key of Life (1976)
+Original album · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/Songs_in_the_Key_of_Life
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/94a4342f285e2cfe268a89a8363ef9852aca619bcb7d1e77c67bc45b81b9cd10.webp
+T. Rex – Electric Warrior (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Fly Records (UK) / Reprise Records (US)
+https://en.wikipedia.org/wiki/Electric_Warrior
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/374fe69d0d251320164e7c27d5fd9032a89c753475dd886a03ca5afadb005afb.webp
+T. Rex – Electric Warrior (1971)
+Original album · Distribution rights unresolved
+Credit lead: Fly Records (UK) / Reprise Records (US)
+https://en.wikipedia.org/wiki/Electric_Warrior
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/eb4751bf63fc6f06edae60962fc666ae16eefe186b323cf1b1adae2c81063e6a.webp
+Lou Reed – Transformer (1972)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Transformer_%28Lou_Reed_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/657f2b0b79bad11543fdef14b568a64a8c119c02b84f2d19a78bae429a991056.webp
+Lou Reed – Transformer (1972)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Transformer_%28Lou_Reed_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b04c14755a7099eed3eaf2b1bc8a6c7b0c71d029fbe15a48f18d2f424a3f574d.webp
+The Rolling Stones – Exile on Main St. (1972)
+Masked question · Distribution rights unresolved
+Credit lead: Rolling Stones Records
+https://en.wikipedia.org/wiki/Exile_on_Main_St.
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/02cb845310b07232c8bd370d93ad573113fd03e524b70465cdb0b1a57770079d.webp
+The Rolling Stones – Exile on Main St. (1972)
+Original album · Distribution rights unresolved
+Credit lead: Rolling Stones Records
+https://en.wikipedia.org/wiki/Exile_on_Main_St.
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/354301fa019556888e5674b978b15684b40342ed29fc0260ee877cfcca3ed9fb.webp
+The Rolling Stones – Some Girls (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Rolling Stones Records
+https://en.wikipedia.org/wiki/Some_Girls
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/19548602f7b070281cb0361a5f8c5b850ac3c2a85ae8addf4d737ad50d34b756.webp
+The Rolling Stones – Some Girls (1978)
+Original album · Distribution rights unresolved
+Credit lead: Rolling Stones Records
+https://en.wikipedia.org/wiki/Some_Girls
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/33745ba7342e2b7849e90577f5c15fd27f27803774462a8e11cbb61a32ed6ed0.webp
+The Rolling Stones – Let It Bleed (1969)
+Masked question · Distribution rights unresolved
+Credit lead: Decca Records (UK) / London Records (US)
+https://en.wikipedia.org/wiki/Let_It_Bleed
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e6ff48b659341e7dd7c6dd9bb25d55c01f8eac0e4df7427165b066f95ce874b.webp
+The Rolling Stones – Let It Bleed (1969)
+Original album · Distribution rights unresolved
+Credit lead: Decca Records (UK) / London Records (US)
+https://en.wikipedia.org/wiki/Let_It_Bleed
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6cfd1a70ccf634275c3c2f0cd620ac76cdddfae3b23c1b82b5cea88a73cb43ea.webp
+Elton John – Goodbye Yellow Brick Road (1973)
+Masked question · Distribution rights unresolved
+Credit lead: DJM Records
+https://en.wikipedia.org/wiki/Goodbye_Yellow_Brick_Road
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/702c4dd7ac2d62d386239dc13b936376bd172ccc993f920331076e56c2843bd7.webp
+Elton John – Goodbye Yellow Brick Road (1973)
+Original album · Distribution rights unresolved
+Credit lead: DJM Records
+https://en.wikipedia.org/wiki/Goodbye_Yellow_Brick_Road
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ecae09ec7fa6eedfaadb1547bd7ee2f52ed3da6eab12e8a62687f04d2d57fa49.webp
+Elton John – Captain Fantastic and the Brown Dirt Cowboy (1975)
+Masked question · Distribution rights unresolved
+Credit lead: DJM Records (UK) / MCA Records (US)
+https://en.wikipedia.org/wiki/Captain_Fantastic_and_the_Brown_Dirt_Cowboy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/869a22731a91530dfd813f34311f15f5cf29a7b7a3e7b49a858a13a6c1d97838.webp
+Elton John – Captain Fantastic and the Brown Dirt Cowboy (1975)
+Original album · Distribution rights unresolved
+Credit lead: DJM Records (UK) / MCA Records (US)
+https://en.wikipedia.org/wiki/Captain_Fantastic_and_the_Brown_Dirt_Cowboy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9d5b8388a96e1c10671cb19214ad47afd6932c3814ae5cf5bc129a5d90080a56.webp
+Billy Joel – The Stranger (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/The_Stranger_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/acbfb2ebd5f2fc988a6d155ef23001c004142d06ecd176c4330375ba2667818a.webp
+Billy Joel – The Stranger (1977)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/The_Stranger_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bd5918b513eb0467c8b1bf78673d24ceec8fbdd23e504ca1f157e374a3576668.webp
+Billy Joel – 52nd Street (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Family Productions/Columbia Records
+https://en.wikipedia.org/wiki/52nd_Street_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/55c05225a0b4d4ed37acfc929894ee03c913bb59968a2007d16111cfb74afeeb.webp
+Billy Joel – 52nd Street (1978)
+Original album · Distribution rights unresolved
+Credit lead: Family Productions/Columbia Records
+https://en.wikipedia.org/wiki/52nd_Street_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0ffb4c5c5b25e28aeeba743602710e1e2d4462a99d3a03dfbfe35adff08e053c.webp
+Fleetwood Mac – Fleetwood Mac (1975)
+Masked question · Distribution rights unresolved
+https://en.wikipedia.org/wiki/Fleetwood_Mac
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/efb5fbc784a1da531d5d6e10b4a0f81a82ca87cc92355c282d670dc7ae4bcd6c.webp
+Fleetwood Mac – Fleetwood Mac (1975)
+Original album · Distribution rights unresolved
+https://en.wikipedia.org/wiki/Fleetwood_Mac
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cf9939f10ab4ab5eeb3385b9985550f4586f4230d90c167989945f3244f3789a.webp
+Fleetwood Mac – Tusk (1979)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Tusk_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/165b2a8076d4b7a7fa51dcd6e8b3dbabec5324394a4b4e6238a1058900ab3ccc.webp
+Fleetwood Mac – Tusk (1979)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Tusk_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/99df1a36e8a4ad868f58dd2cb23fb21c7263692fadf4bbfb56a20268af420f17.webp
+Pink Floyd – Animals (1977)
+Original album · Distribution rights unresolved
+Credit lead: Harvest Records / Columbia Records
+https://en.wikipedia.org/wiki/Animals_%28Pink_Floyd_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8c749fa7cb9013efac666933f349835d881b9c0322fc0fbc41fbee340f08a109.webp
+Queen – Sheer Heart Attack (1974)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/Sheer_Heart_Attack
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dbce8ed0ddbb5cab1d1549d5fa3c08c5dfdbcf90507274a84ca81583c4e36db4.webp
+Queen – Sheer Heart Attack (1974)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/Sheer_Heart_Attack
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bf3a144abd1353479c1eb084a7182a03c677794febf59fc4bcfa737188f5e3ba.webp
+Queen – A Day at the Races (1976)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/A_Day_at_the_Races_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d45f598a54e40bd9488ef095248482f577d694e7fb351f1bc5494d166db8b0d.webp
+Queen – A Day at the Races (1976)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/A_Day_at_the_Races_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f5711907ec96edafa1398700daf6f5f8ccd94c410955e78aeb8f97166202998e.webp
+Queen – News of the World (1977)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/News_of_the_World_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4482cf3a09bb7f3d1a1ee731de5870c07e556461c4f177b43d641a5b60e3ddc1.webp
+Queen – News of the World (1977)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/News_of_the_World_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/59c8984b8d1fbb2538584fa0da494b5169397b125bf124e2c8273b29decaef60.webp
+Queen – Jazz (1978)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records / Ariola Records (France)
+https://en.wikipedia.org/wiki/Jazz_%28Queen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/be32a8d5bbdbf909f784b3c8f9d27c8cc92b6114e4ad8934a3e3ecf6b977ef40.webp
+Queen – Jazz (1978)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records / Ariola Records (France)
+https://en.wikipedia.org/wiki/Jazz_%28Queen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/60205ca28da39ed3786b433745032f7d5286596c163b3f69956fc151f0b14d9a.webp
+Eagles – Their Greatest Hits (1971–1975) (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Asylum Records
+https://en.wikipedia.org/wiki/Their_Greatest_Hits_%281971%E2%80%931975%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/095a453891bb24ef98fa3d5ee7eea51de5dc5e2bba14c09ae1ea620d77c5d95c.webp
+Eagles – Their Greatest Hits (1971–1975) (1976)
+Original album · Distribution rights unresolved
+Credit lead: Asylum Records
+https://en.wikipedia.org/wiki/Their_Greatest_Hits_%281971%E2%80%931975%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/25d7d45ce647d87fd5058600320454499411eadef98d1d6e99a748a0443a0994.webp
+Boston – Boston (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Boston_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ec3947d1daee20edf1838cb64a5671318aac8e071be3d8a855a65b92cee08c3f.webp
+Boston – Boston (1976)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Boston_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/19356c3b8796e2f044bee1ef85bb657fb14328869b4f32f300af07a8f21791fb.webp
+Peter Frampton – Frampton Comes Alive! (1976)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Frampton_Comes_Alive%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/030044264f4fd34b1b7ff30f34aca90f4b2fa2f0232d79b81189b2ce1de2b4d6.webp
+Peter Frampton – Frampton Comes Alive! (1976)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Frampton_Comes_Alive%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b2d55981fa96560288cf532271678b58e8f834a4e70675974b9b9398508e3a9a.webp
+Supertramp – Crime of the Century (1974)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Crime_of_the_Century_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6dd0f3b6f3396a1bb1d89d2414d106dfe112e972a5f5c010bb1d2877add6c713.webp
+Supertramp – Crime of the Century (1974)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Crime_of_the_Century_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9f61eee3a7f4937048c16cb4e68eaa74f79cdf63b1b67b1a09540fb9e38d2a8d.webp
+Supertramp – Breakfast in America (1979)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Breakfast_in_America
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f898a724b8d8a2e62ffc3c329dde87d119eea6a615c5baa55ac69911e4daf600.webp
+Supertramp – Breakfast in America (1979)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Breakfast_in_America
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/153465cfbcabdfbaf5a615c4279737fd845a14f8a7ed97de5e50f6771bcda4d5.webp
+Blondie – Parallel Lines (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/Parallel_Lines
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5008f016ca87e2f88047c321f184859725ad4e8b3ab404eaf908994d8e5c5607.webp
+Blondie – Parallel Lines (1978)
+Original album · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/Parallel_Lines
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e6c9c785125f3960a935dc595affd6bc3ccc1ea2694e85e526de60f110614fc5.webp
+Sex Pistols – Never Mind the Bollocks, Here's the Sex Pistols (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records / Barclay (record label) (FR)
+https://en.wikipedia.org/wiki/Never_Mind_the_Bollocks%2C_Here%27s_the_Sex_Pistols
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/21f33d4cdbd00773d6a3e940546f42bd50073f02287c745e386e66b5df9dd901.webp
+Sex Pistols – Never Mind the Bollocks, Here's the Sex Pistols (1977)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records / Barclay (record label) (FR)
+https://en.wikipedia.org/wiki/Never_Mind_the_Bollocks%2C_Here%27s_the_Sex_Pistols
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ff911b7475c9b37c19eaa79d4f296f98b16020e68929018df19dd00614fa8303.webp
+The Clash – The Clash (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/The_Clash_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/65ea1c88e1f6f60965caa22976b1d304687d22c4561f6f3c1c4199f15165f427.webp
+The Clash – The Clash (1977)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/The_Clash_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6196f582c50d5b38c44ea95c7b601b84ee27268923fbc3183b6c06c29271689f.webp
+Joy Division – Unknown Pleasures (1979)
+Original album · Distribution rights unresolved
+Credit lead: Factory Records
+https://en.wikipedia.org/wiki/Unknown_Pleasures
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/74fe379bf5a2bd842fdc7becd82ba130591d7138eb88586f51afc31521aba3fe.webp
+Ramones – Ramones (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records
+https://en.wikipedia.org/wiki/Ramones_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cb42bde0d075e32b87f4b58f4f2065a639dd659209b2b4b9b10b5f37ca41c2a4.webp
+Ramones – Ramones (1976)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records
+https://en.wikipedia.org/wiki/Ramones_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/015ece70c6c4758371e147605f38ec7db40b37322202fe2eff2aa0644ec0b9d5.webp
+Television – Marquee Moon (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Marquee_Moon
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ccb1e60c789869f96d3d0d77871cd4c9cf350598cc0119b3f8ba522f7a29a435.webp
+Television – Marquee Moon (1977)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Marquee_Moon
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c0260309d1ab8e13e1e01b6a5f5746577d88b5db95c9cd93f1ab514c4aaafeb0.webp
+Patti Smith – Horses (1975)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Horses_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c4c68a7fb3e39a4e05ea9b326f9de3ff59905d6a09fba18709ec080539b325a.webp
+Patti Smith – Horses (1975)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Horses_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3acd6d2b4f3883605a6c416fec6e8104a4c4a74eb69ec2ae24f87297c5e45ce5.webp
+Elvis Costello – My Aim Is True (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Stiff Records / Columbia Records
+https://en.wikipedia.org/wiki/My_Aim_Is_True
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3cd8398ca1c5e7372fdb7006fdacba7d7f7645bf6734a6eecde8820023cec08c.jpg
+Elvis Costello – My Aim Is True (1977)
+Original album · Distribution rights unresolved
+Credit lead: Stiff Records / Columbia Records
+https://en.wikipedia.org/wiki/My_Aim_Is_True
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a58fd5057d10a1ce46de1842b4cd877c086e7c5feeef9f6a7b96da8c2bd217e2.webp
+Bob Marley and the Wailers – Exodus (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records / Tuff Gong (reissue)
+https://en.wikipedia.org/wiki/Exodus_%28Bob_Marley_and_the_Wailers_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2b8dfb61b035cec163bacd89b3b6ef0eaf0080868714dd4f1f7f89b0877097f1.webp
+Bob Marley and the Wailers – Exodus (1977)
+Original album · Distribution rights unresolved
+Credit lead: Island Records / Tuff Gong (reissue)
+https://en.wikipedia.org/wiki/Exodus_%28Bob_Marley_and_the_Wailers_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ace08047435058f7db438b31c40f619784b08a4566071385065b1ebf1de9d6d4.webp
+ABBA – Arrival (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (1976 UK release)
+https://en.wikipedia.org/wiki/Arrival_%28ABBA_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/efaabee7bf91cb25c3f4fc3fe59b1c2c622e3cc0b0e5a3be089ffce8a3111529.webp
+ABBA – Arrival (1976)
+Original album · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (1976 UK release)
+https://en.wikipedia.org/wiki/Arrival_%28ABBA_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8dcc27fce8d9bd24c0e9da53320b189c6deca95b7f499c50017f1c9142aea1cd.webp
+ABBA – ABBA: The Album (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (UK) / Atlantic Records (US original release)
+https://en.wikipedia.org/wiki/ABBA%3A_The_Album
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/275a4c5a4555bcff354231290cec0c881d8bd5c0b8d990aed008db8c3cbc0509.webp
+ABBA – ABBA: The Album (1977)
+Original album · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (UK) / Atlantic Records (US original release)
+https://en.wikipedia.org/wiki/ABBA%3A_The_Album
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5fc86d7d28cb31d0aa1ba3204572db42a7650cae2138a5064e3ee75a573a5565.webp
+ABBA – Voulez-Vous (1979)
+Masked question · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (UK) / Atlantic Records (US original release)
+https://en.wikipedia.org/wiki/Voulez-Vous
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/61305bc2fb71d37459475d557ef507aa74e9c8d2e61e815a4c6275b316898bed.webp
+ABBA – Voulez-Vous (1979)
+Original album · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (UK) / Atlantic Records (US original release)
+https://en.wikipedia.org/wiki/Voulez-Vous
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d028158c065845fc5cfb8b375233ba9bb27a79a8778a5c3bf647ebdd9def5ff3.webp
+Jean-Michel Jarre – Oxygène (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Disques Motors/Polydor Records
+https://en.wikipedia.org/wiki/Oxyg%C3%A8ne
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b6ce022e2fec968958dc5a92040ef8dd33a387a8b2b4bc09c255d325248ca206.webp
+Jean-Michel Jarre – Oxygène (1976)
+Original album · Distribution rights unresolved
+Credit lead: Disques Motors/Polydor Records
+https://en.wikipedia.org/wiki/Oxyg%C3%A8ne
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6f0407a0785d1a81c61b6964f5871c2f8d641190c6424660004db7061b8781c1.webp
+Kraftwerk – Trans-Europe Express (1977)
+Masked question · Distribution rights unresolved
+Credit lead: Kling Klang Studio
+https://en.wikipedia.org/wiki/Trans-Europe_Express_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/86b00c273ed58be28ef18acd925609a9b10cd9f04b08da8cea20b9cae3bb05fd.webp
+Kraftwerk – Trans-Europe Express (1977)
+Original album · Distribution rights unresolved
+Credit lead: Kling Klang Studio
+https://en.wikipedia.org/wiki/Trans-Europe_Express_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0036bf6585d678e05e90cf5b477a4de50213d70d9532b5031f77b05e5574b37f.webp
+Kraftwerk – The Man-Machine (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Kling Klang Studio / EMI Electrola
+https://en.wikipedia.org/wiki/The_Man-Machine
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e4647f57ccea19a0816ac60222f97a599954146f9d673e320fbfbacf349e5351.webp
+Kraftwerk – The Man-Machine (1978)
+Original album · Distribution rights unresolved
+Credit lead: Kling Klang Studio / EMI Electrola
+https://en.wikipedia.org/wiki/The_Man-Machine
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/079782494ddf02d8ac8d8208d279c5734183fa40b95ce90fc0dfa85344141db7.webp
+Van Halen – Van Halen (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Van_Halen_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/463e413f026d4bd1ba6967b79aef423e18d4b1c494baaf11519f73ecb13bef18.webp
+Van Halen – Van Halen (1978)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Van_Halen_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0964d4c8578858b0919f333f3bb78fcdcaa4636627bedad1d1decbe77c4fb99e.webp
+Dire Straits – Dire Straits (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Bros. Records / Mercury Records
+https://en.wikipedia.org/wiki/Dire_Straits_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e732a1062d04f5748725dbedcc2cb975eaeaaf19bf40a7a196625170f7a02927.webp
+Dire Straits – Dire Straits (1978)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Bros. Records / Mercury Records
+https://en.wikipedia.org/wiki/Dire_Straits_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/db23701002910723e78c313d2d9bb66574c4a3c1214bf0188b09efbbd9af1bac.webp
+Bruce Springsteen – Darkness on the Edge of Town (1978)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Darkness_on_the_Edge_of_Town
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/29dad47755c7a8b8c25264b2e8a240ab98aa6d75ffd839f0acb66e32d595a5e5.webp
+Bruce Springsteen – Darkness on the Edge of Town (1978)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Darkness_on_the_Edge_of_Town
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/342bdcbc876c56639f4c0c80195f323e968910e658f77b79c9249ac7b42cad1b.webp
+Tom Petty and the Heartbreakers – Damn the Torpedoes (1979)
+Masked question · Distribution rights unresolved
+Credit lead: Backstreet Records
+https://en.wikipedia.org/wiki/Damn_the_Torpedoes_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b889ba6c1c19c3ce923f10cce766d966c81a00e33d6333276ea058c370394208.webp
+Tom Petty and the Heartbreakers – Damn the Torpedoes (1979)
+Original album · Distribution rights unresolved
+Credit lead: Backstreet Records
+https://en.wikipedia.org/wiki/Damn_the_Torpedoes_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9aaf13542be6a627af11beb17d9e0bfd520342d7d4a5c0334574180e25935986.webp
+Santana – Abraxas (1970)
+Masked question · Distribution rights unresolved
+https://en.wikipedia.org/wiki/Abraxas_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e0c904f0cc30222bcd3bcea4aa4db58c96535c8544765ce7c60c8b99fab51849.jpg
+Santana – Abraxas (1970)
+Original album · Distribution rights unresolved
+https://en.wikipedia.org/wiki/Abraxas_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8041bc47b364959cd1eca364d7f969cf2048fbf41ee49d362aea9111ebef1d2c.webp
+Rod Stewart – Every Picture Tells a Story (1971)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records
+https://en.wikipedia.org/wiki/Every_Picture_Tells_a_Story
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/25da09c4c257d287f55acf45106308124762591b551c2968b6fd0c5c48954ec0.webp
+Rod Stewart – Every Picture Tells a Story (1971)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records
+https://en.wikipedia.org/wiki/Every_Picture_Tells_a_Story
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/caf27b82a8b7075f10a6d9808cb303663216e7999079d08f1ec8d9cf38bb564e.webp
+Aerosmith – Toys in the Attic (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Toys_in_the_Attic_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/527171f676787fdba4b04b8153220e5047ddf7e3551ad04168ed56d56a6a4d78.webp
+Aerosmith – Toys in the Attic (2015)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Toys_in_the_Attic_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6e5686a034b32867549ab57af4d65aaa6781285c02a97b4176a740e4d07f8c3e.webp
+Kiss – Destroyer (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Casablanca Records
+https://en.wikipedia.org/wiki/Destroyer_%28Kiss_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5102406de3d858773eb4b8f4cfda6ede589b934c59ae52717109141d680d9b62.webp
+Kiss – Destroyer (1976)
+Original album · Distribution rights unresolved
+Credit lead: Casablanca Records
+https://en.wikipedia.org/wiki/Destroyer_%28Kiss_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7b50ab9e96894ec64d61270403f896173f7bd91d0ef4271f675e3e085b40b8dc.webp
+Rush – 2112 (1976)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records
+https://en.wikipedia.org/wiki/2112_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ec752aa99787cc04e9237f266df6665fd844caaf5c15a080679230b4b82f6a3.webp
+Rush – 2112 (1976)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records
+https://en.wikipedia.org/wiki/2112_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ab60cf9d42052376ded37d845cc37d1b3133a47f60089de400e6fe090d28ef48.webp
+The Police – Outlandos d'Amour (1978)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Outlandos_d%27Amour
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/06c1db0d8ccdbc9e66c641755aa490ea8ab236d004dcee8564deea9f35bf06b7.webp
+The Police – Outlandos d'Amour (1978)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Outlandos_d%27Amour
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1d25615ac1289c1eaa0ef8567609b055d4105068fc3002fbe91da2e9aa2f9c7.webp
+The Police – Reggatta de Blanc (1979)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Reggatta_de_Blanc
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7cf4657d45e754a681adabf87e39dc182c3ea300fad54c60ed3ce89ec046778a.webp
+The Police – Reggatta de Blanc (1979)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Reggatta_de_Blanc
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/96a918849abb4c3a0a0ba071eac8b97ef7cef18c9ed6986f1034a383ba5b4c6d.webp
+Queen – The Game (1980)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/The_Game_%28Queen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9d9ce7f186c3d69e98325bfa53eaf1d4b1d550587c3ae7b7a2ac92ea0236b46e.webp
+Queen – The Game (1980)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Elektra Records
+https://en.wikipedia.org/wiki/The_Game_%28Queen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f41733b7937e02b405fbe7121fd182802d673ea6f9c47de2489fc1454d10c42c.webp
+Queen – A Kind of Magic (1986)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Capitol Records
+https://en.wikipedia.org/wiki/A_Kind_of_Magic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9403e7640c793ee3f25a3538206e20d7fd22e6914d3cbd2e925d225509b17024.webp
+Queen – A Kind of Magic (1986)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Capitol Records
+https://en.wikipedia.org/wiki/A_Kind_of_Magic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7a485bd016f154727b1fd83201705484b1cd3807aeb0228bc1ed3c27d66ee2b8.webp
+David Bowie – Let's Dance (1983)
+Masked question · Distribution rights unresolved
+Credit lead: EMI America
+https://en.wikipedia.org/wiki/Let%27s_Dance_%28David_Bowie_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e22937c6c65bf2d4c1ae87ff1d9417ae2ffbdbd02f9e979e679af5375adcee15.webp
+David Bowie – Let's Dance (1983)
+Original album · Distribution rights unresolved
+Credit lead: EMI America
+https://en.wikipedia.org/wiki/Let%27s_Dance_%28David_Bowie_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e978c12d951ea8a12825d22482670162ad6bd772ee916ed35ad13e9e074dc88c.webp
+David Bowie – Scary Monsters (and Super Creeps) (1980)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Scary_Monsters_%28and_Super_Creeps%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4bce279a4c9e41c0d6b3c50b44dd44569a5aafe9694b253205e56c56b7eba89f.webp
+David Bowie – Scary Monsters (and Super Creeps) (1980)
+Original album · Distribution rights unresolved
+Credit lead: RCA Victor
+https://en.wikipedia.org/wiki/Scary_Monsters_%28and_Super_Creeps%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d8a864c04962be36ce48ddb135c85b965742e45cb4108ea4b79bd6c61831628c.webp
+The Police – Zenyatta Mondatta (1980)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Zenyatta_Mondatta
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/699c1a96ad254edeab03aaa2ce54469e50bb81ce6df3794b420558e62a2ba611.webp
+The Police – Zenyatta Mondatta (1980)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Zenyatta_Mondatta
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7956b074135aa64509eb634a025a28b8b54af905e8c36fabac5380c39781a7b2.webp
+The Police – Ghost in the Machine (1981)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Ghost_in_the_Machine_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/144f56b80e0e1e62803f9c0078455e6223960729fd9a0d5112072f7255b5191e.webp
+The Police – Ghost in the Machine (1981)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Ghost_in_the_Machine_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e077510eec644326c827306e4a4e5f371722a8191deecc60e9312b27b8f461da.webp
+The Police – Synchronicity (1983)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Synchronicity_%28The_Police_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9a3209fbc275dd6bb221b827c9fedc2cc07c9460479ff175da087e513e7d43a4.webp
+The Police – Synchronicity (1983)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Synchronicity_%28The_Police_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b0c98dd789512c71c6ccc7d7232e93077ad49f2f2faf4193c91824b2c156845a.webp
+Talking Heads – Remain in Light (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records
+https://en.wikipedia.org/wiki/Remain_in_Light
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0f63efef6518f990ab69365d03371cba28548e62a464537e96d6ad0986259e13.webp
+Talking Heads – Remain in Light (1980)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records
+https://en.wikipedia.org/wiki/Remain_in_Light
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7a35011788897d649462df0d7a3ce51a353e6db59b1fbe62d9bd0662184bfe07.webp
+Talking Heads – Speaking in Tongues (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records
+https://en.wikipedia.org/wiki/Speaking_in_Tongues_%28Talking_Heads_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/394f034f634a46f2f6daad4b30cf0162222723ef3ae567d2bce64100497259f3.webp
+Talking Heads – Speaking in Tongues (1983)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records
+https://en.wikipedia.org/wiki/Speaking_in_Tongues_%28Talking_Heads_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3260cafdf5975243f2ca0a14488395c6bc552f267e0b33c7f1c1bb3aa5efaa4a.webp
+Talking Heads – Stop Making Sense (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Stop_Making_Sense_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f0287a2d449b7012019ff5b6f570c1827d227b69a08504c8f9ef58d25db0a141.webp
+Talking Heads – Stop Making Sense (1984)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Stop_Making_Sense_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/32f2e9d3f5198c0520fd9d90e74da37766408edaad51d17750211d9a16fe22af.webp
+Bruce Springsteen – The River (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/The_River_%28Bruce_Springsteen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c48da7ee8bc2d842faaa67f8c97d5e593fb1cd241bf446410d36b97c6afdad6c.webp
+Bruce Springsteen – The River (1980)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/The_River_%28Bruce_Springsteen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4eddc89570e92a0a7407aa1e1d18f0ef0f2241b0a84fc8c2012e1e3838b25f4a.webp
+Bruce Springsteen – Nebraska (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Nebraska_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/227b9e203deeea1e70604f8fb0696294f2d788710ba42d9abcb6a85ba2404b8c.webp
+Bruce Springsteen – Nebraska (1982)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Nebraska_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dff481318febb754036edeb176e6406534191972f04a748168e7eb1faf5ae393.webp
+Bruce Springsteen – Tunnel of Love (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Tunnel_of_Love_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b3078406d793fa4eb0ec74dd8a0485612494c066eb8c32f5d82aae75d4d5d4db.webp
+Bruce Springsteen – Tunnel of Love (1987)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Tunnel_of_Love_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/eb16c3ddcc97f6f6bf9126adead088d589a3c9a866deb10bac59b2dbeea39137.webp
+Dire Straits – Making Movies (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records (UK) / Warner Bros. Records (US) / Mercury Records (Canada)
+https://en.wikipedia.org/wiki/Making_Movies
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/37976d130a245912f39993fc5ddac37d03e708fafd10b718d3b38169caf9c186.webp
+Dire Straits – Making Movies (1980)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records (UK) / Warner Bros. Records (US) / Mercury Records (Canada)
+https://en.wikipedia.org/wiki/Making_Movies
+Distribution rights unresolved · hello@jadecircuit.com
+
+Dire Straits – Making Movies
+Vertigo Records (UK) / Warner Bros. Records (US) / Mercury Records (Canada)
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Sleeve_of_Making_Movies.svg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/00bb9c63773d4d7d3d6e24abee8f4e603008f30563ed41a228b303354d28ba18.webp
+Dire Straits – Love over Gold (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Love_over_Gold
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/63f937c435357e6d39070d05b8e83972195336096a0a23e264dd2e77c4114f23.webp
+Dire Straits – Love over Gold (1982)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Love_over_Gold
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/14ea621e73d16d842a8ef5be67cb302ad94a30cff1003e4faca7b4aa731db67d.webp
+Phil Collins – Face Value (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Face_Value_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/de31749e6f5d5e38ec4c4abca459bab737f96d53f3e7075d501733bfe7b59a9e.webp
+Phil Collins – Face Value (1981)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Face_Value_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/950714dcc8e8faaa32fdb131cd0727183201d2ab6e1c47d857072c6387cde9f0.webp
+Phil Collins – Hello, I Must Be Going! (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records, Atlantic Records
+https://en.wikipedia.org/wiki/Hello%2C_I_Must_Be_Going%21_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/428a8f0e5c76c25771caddddb6cfc67c7a36c52b86bef666fa144e74dc6d5c6a.webp
+Phil Collins – Hello, I Must Be Going! (1982)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records, Atlantic Records
+https://en.wikipedia.org/wiki/Hello%2C_I_Must_Be_Going%21_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9828ebbd7fe6e8d45de5b5f371549731d744d4dd10ec4d194e22b0fe47681f96.webp
+Phil Collins – No Jacket Required (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records (UK) / Atlantic Records (US)
+https://en.wikipedia.org/wiki/No_Jacket_Required
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f2415058b6238531d272e7723c8eb5d1168618d9e9af44dee297e2067cd3cc38.webp
+Phil Collins – No Jacket Required (1985)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records (UK) / Atlantic Records (US)
+https://en.wikipedia.org/wiki/No_Jacket_Required
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5751a030198863997516c76777bbbed513654e5620fe0d16ad5e124fe3393204.webp
+Peter Gabriel – So (1986)
+Original album · Distribution rights unresolved
+Credit lead: Charisma Records / Virgin Records / Geffen Records
+https://en.wikipedia.org/wiki/So_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e998a1a1fae95a39c4ec9e79b69c135826b33d4683a78294a8d8d7b9e70ec9e.webp
+Genesis – Duke (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Charisma Records / Atlantic Records
+https://en.wikipedia.org/wiki/Duke_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7bf308866ab987621c17b36fa285155f82c3f6663f96d9a491f6986de2e2eb0a.webp
+Genesis – Duke (1980)
+Original album · Distribution rights unresolved
+Credit lead: Charisma Records / Atlantic Records
+https://en.wikipedia.org/wiki/Duke_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/082fd52a11ba2b55a3d1f5586a167ce3f18200f5497acbb59a61538eab60ff8d.webp
+Genesis – Abacab (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Charisma Records UK; Atlantic Records US; Vertigo Records Europe/Japan/Australasia
+https://en.wikipedia.org/wiki/Abacab
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7beb6bbb415ce57cc5ecf58fb8d9c873b13896521d0bd8132ce62001d6196ce4.webp
+Genesis – Abacab (1981)
+Original album · Distribution rights unresolved
+Credit lead: Charisma Records UK; Atlantic Records US; Vertigo Records Europe/Japan/Australasia
+https://en.wikipedia.org/wiki/Abacab
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3753d02ed13af56f7713fca2c4c96d28479b4dd09b33366df19964bc52fd2617.webp
+Genesis – Invisible Touch (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Charisma Records/Virgin Records / Atlantic Records
+https://en.wikipedia.org/wiki/Invisible_Touch
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/71a42df5480e78bc404e18eb45180299d254e3bd70b3b1cce331a46a719b84a9.webp
+Genesis – Invisible Touch (1986)
+Original album · Distribution rights unresolved
+Credit lead: Charisma Records/Virgin Records / Atlantic Records
+https://en.wikipedia.org/wiki/Invisible_Touch
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/be830e9f93c54e279aa4c2b3a3b26ec4e6e47ea81fe8c4f622221b092686f55a.webp
+U2 – Boy (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Boy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0b0706c9562005b83856f903e81b881b6fdf5e9974243d20f384a4e89f8e41db.webp
+U2 – Boy (1980)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Boy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7c35ee79592e212d3b572f2fdfca072a2eed9ca73c10f850353c0417033ac6f8.webp
+U2 – War (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/War_%28U2_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e1d5e2d4c3463f62e0e9130c09f4d15b494a47f874ae6b4afa6d0a85336445c.webp
+U2 – War (1983)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/War_%28U2_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0a8c40e74ee5c3a0d8c03411f0a3904ba14c36f4d5aec3917f5ab755585d3a49.webp
+U2 – The Unforgettable Fire (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/The_Unforgettable_Fire
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fc072cde288159b4f95cd172dc35a93ca9e0ddff9c965f1efc21c1650cdf0ad0.webp
+U2 – The Unforgettable Fire (1984)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/The_Unforgettable_Fire
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/01d3b815d29e6ef4da4e90247bd4ba705920ff7019f1a4b9198df1f6b6ca0808.webp
+U2 – Rattle and Hum (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Rattle_and_Hum
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f09bce9a3046632f27a317ef2b28bebe402a76d5313add85f0e133f88d5cbc7f.webp
+U2 – Rattle and Hum (1988)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Rattle_and_Hum
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0bf93d7a1eb288909e68b68f740838ee685a9033e73ad56dc2ce3a52615ba4e5.webp
+Def Leppard – Pyromania (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Vertigo Records
+https://en.wikipedia.org/wiki/Pyromania_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0990825170424bfe44db2462111ff2d7ae729e849a27b7088751311d7c43b688.webp
+Def Leppard – Pyromania (1983)
+Original album · Distribution rights unresolved
+Credit lead: Vertigo Records
+https://en.wikipedia.org/wiki/Pyromania_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ab05a17a73f5836ef897465f35f4c56958a5dd63f73bf9558e19ac9779181734.webp
+Bon Jovi – New Jersey (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records (North America) / Vertigo Records (worldwide)
+https://en.wikipedia.org/wiki/New_Jersey_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fdd6d682d8f4fd57898601bac226894ebda3197fe8d810fcd7beb3903b34c2d6.webp
+Bon Jovi – New Jersey (1988)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records (North America) / Vertigo Records (worldwide)
+https://en.wikipedia.org/wiki/New_Jersey_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1570306412bc242cfc23ef37e18091cff4b25ebf2f92323cca611c51b1e797b2.webp
+Metallica – Kill 'Em All (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Megaforce Records
+https://en.wikipedia.org/wiki/Kill_%27Em_All
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d5c4a1e7a739d602b2a639337cdbc486be41c5d3ccb609fe6c421af916980a47.webp
+Metallica – Kill 'Em All (1983)
+Original album · Distribution rights unresolved
+Credit lead: Megaforce Records
+https://en.wikipedia.org/wiki/Kill_%27Em_All
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/13ed041bbbdd6fe8ba76b1b835e0d6f3d8910c515358edd484bfebc457fa38d1.webp
+Metallica – Ride the Lightning (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Megaforce Records
+https://en.wikipedia.org/wiki/Ride_the_Lightning
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4fd5f7625f9193e9d32bcb7c00a40e6f016a50b74cbad731ac86f0a7bb06c69d.webp
+Metallica – Ride the Lightning (1984)
+Original album · Distribution rights unresolved
+Credit lead: Megaforce Records
+https://en.wikipedia.org/wiki/Ride_the_Lightning
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/29bc7c597d18f22b75e6706a17563b61c05909338054533a2787b3fb27d7f668.webp
+Metallica – Master of Puppets (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Master_of_Puppets
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0978caf6ea1a3fb27ff9b1c19e6f3e8cd99d4471229c020450b624d5f5e562c4.webp
+Metallica – Master of Puppets (1986)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Master_of_Puppets
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/064bc9c52b991ed17f0f220264180c4a655d08607ba5432ae7415ae3bd21689c.webp
+Metallica – ...And Justice for All (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/...And_Justice_for_All_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fffb585e6081a50f577ff1c7fec35523f9d7fbff3b7fc78c978e4f05b987cd14.webp
+Metallica – ...And Justice for All (1988)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/...And_Justice_for_All_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/00f3a3767a431e2f3f0f60c928c5d5e4b5c456237ac2c8d5ce1aa98852d54a69.webp
+Iron Maiden – The Number of the Beast (1982)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/The_Number_of_the_Beast_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ebc8e3b33c9ffdfc204ca677172ee6eca0a4b85f449d6987b2c0ccc466c8d99c.webp
+Iron Maiden – The Number of the Beast (1982)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/The_Number_of_the_Beast_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d99c07f59b38f30d479ef7821b80d17265db736cc2e322b0c296fdf205115bbe.webp
+Iron Maiden – Piece of Mind (1983)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Piece_of_Mind
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/877f77eeb5f7a91fb514a07a3dd91946a06a078d5a71d37238b39288baf7a2a0.webp
+Iron Maiden – Piece of Mind (1983)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Piece_of_Mind
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/face0f4d25a5fa27f2bc7b58b2135e25f8657123f36045aa0e257478f7827784.webp
+Iron Maiden – Powerslave (1984)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Powerslave
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/649e00f9faa98989f68174bcac9ffc36a0fc0aa617c3ceeed0c5791ef762cbcc.webp
+Iron Maiden – Powerslave (1984)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Powerslave
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d2f68b1e7a055f54177bae4ca8c2793657bd2097a1fca3db0fa5eabce3717743.webp
+Iron Maiden – Seventh Son of a Seventh Son (1988)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Seventh_Son_of_a_Seventh_Son
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/01f94532e3b81692b644e6e7828d86175d4cbd64376df0f9b940472998c65cbb.webp
+Iron Maiden – Seventh Son of a Seventh Son (1988)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Seventh_Son_of_a_Seventh_Son
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/df2ba9250a0f12dd7698a0e3e8ff5efbce5c0298d893f4fde51081e6f54381da.webp
+Van Halen – 1984 (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/1984_%28Van_Halen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4a8b042321b65462240e03bab888c15f90a7f1605526f73ec9aa8845c2437ece.webp
+Van Halen – 1984 (1984)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/1984_%28Van_Halen_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d182b3e438f7d2b8c1c652ce110d5a46f9d061fc8c3586fbf4bbc5e7ea2562fa.webp
+Van Halen – 5150 (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/5150_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a861259ed9aa3e9f4c063f986911b606bf5a5b6789b34cc6a070ad8e6c9fed2c.webp
+Van Halen – 5150 (1986)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/5150_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/445533f864150eb195507735bdb6371f72eb624a2410767b777c370eab92f382.webp
+ZZ Top – Eliminator (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Eliminator_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/76f0fd6764549029f8d069bd295e753a9806238d623163a726dc81e387e2dd8d.webp
+ZZ Top – Eliminator (1983)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Eliminator_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/37ec0ee2dfb8c898ef95b082b01fd731021c903b005a847a004d2050df160755.webp
+Rush – Permanent Waves (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Anthem Records
+https://en.wikipedia.org/wiki/Permanent_Waves
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/24601ec964f579bb4c73b61759331ff85b583da454ea7318157fb72ba16dbe32.webp
+Rush – Permanent Waves (1980)
+Original album · Distribution rights unresolved
+Credit lead: Anthem Records
+https://en.wikipedia.org/wiki/Permanent_Waves
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/91ed14bb046fdcec2b840dd838ba754c7c177cb938f805dfc81a635a64a244bf.webp
+Rush – Moving Pictures (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Anthem Records
+https://en.wikipedia.org/wiki/Moving_Pictures_%28Rush_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cc392380911318a7b5dd156e7998cb0059944b1ec252e3e3b843aa72df81a78d.webp
+Rush – Moving Pictures (1981)
+Original album · Distribution rights unresolved
+Credit lead: Anthem Records
+https://en.wikipedia.org/wiki/Moving_Pictures_%28Rush_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4332c1f250a1aad9bdda5832fa3aa3574e67e7f05a8e8d85bf568a28d3d1cef1.webp
+Aerosmith – Permanent Vacation (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1243afb496958fffa830d86d5050ecf7ff1b01bf0e64d97b021914186ba03f5.webp
+Aerosmith – Permanent Vacation (1987)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/786f9e0e53543a50d12d373bb3035d2be03e7a604ff3fdaee7533b284ce468de.webp
+Aerosmith – Pump (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Pump_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c44de18751921dd9e08530ca176e37e64d63f76e5ee70e4456933a51ea7f7634.webp
+Aerosmith – Pump (1989)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Pump_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d407564ae2d681379073862c92cb7ced8fd03982c5d22cd16204ede670b3c515.webp
+INXS – Kick (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Music Group#1980s
+https://en.wikipedia.org/wiki/Kick_%28INXS_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d6e7c5bd146eabbf2f7a500e586bd26d9e8aa7990636545cf71fd5ca70a35027.webp
+INXS – Kick (1987)
+Original album · Distribution rights unresolved
+Credit lead: Warner Music Group#1980s
+https://en.wikipedia.org/wiki/Kick_%28INXS_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ebd8be7f8b6c43d3d3cd5e35fce3b3c8f1cc34945341426d288b0a382ac1af6.webp
+Simple Minds – Once Upon a Time (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records / A&M Records (US)
+https://en.wikipedia.org/wiki/Once_Upon_a_Time_%28Simple_Minds_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ddb256c1c340727fa4b7a95da73342d5eccdc05e89bdd34469cd458ae1eda825.webp
+Simple Minds – Once Upon a Time (1985)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records / A&M Records (US)
+https://en.wikipedia.org/wiki/Once_Upon_a_Time_%28Simple_Minds_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5b7f9d42be809bf900a0aaf930a0220c74c502ea2ce6c236d7f07339607acec1.webp
+Tears for Fears – The Hurting (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records / Phonogram Inc.
+https://en.wikipedia.org/wiki/The_Hurting
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/509854d8fbde541ae5d36f8551895b2abade1edf5b795abe5c9fccb195f97ec5.webp
+Tears for Fears – The Hurting (1983)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records / Phonogram Inc.
+https://en.wikipedia.org/wiki/The_Hurting
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7d30bd56256226cd70ad86b8546b201ea32b6081e8293061759e17b3cc6b78b2.webp
+Tears for Fears – Songs from the Big Chair (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Mercury Records / Phonogram Inc.
+https://en.wikipedia.org/wiki/Songs_from_the_Big_Chair
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/16225fd6eb326781f466a728f10adafedcc624fb2e1cd0c510345e136ff45718.webp
+Tears for Fears – Songs from the Big Chair (1985)
+Original album · Distribution rights unresolved
+Credit lead: Mercury Records / Phonogram Inc.
+https://en.wikipedia.org/wiki/Songs_from_the_Big_Chair
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f6d999b4d55ac6817044842c7768ef9b2beaeee2d2b4b963d6a1a868d2178ace.webp
+The Human League – Dare (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Dare_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/19ccbd467eacf1cb094cb49a844afecc0baae5971048711c702651fada4445f4.webp
+The Human League – Dare (1981)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Dare_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e84f333fafdb14ac57651ec19d095ff5438ebaed84337a87d246077280ab8a0.webp
+Duran Duran – Rio (1982)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records / Capitol Records
+https://en.wikipedia.org/wiki/Rio_%28Duran_Duran_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5bba0a55206e0dbcbeceb5d7a5603e010c8113dffe92232084f06f5d033813b8.webp
+Duran Duran – Rio (1982)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records / Capitol Records
+https://en.wikipedia.org/wiki/Rio_%28Duran_Duran_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/85cfe5d6fc35b66ee44b9e2a8e0d07146fbbb113105ae482e818002f1098e70e.webp
+Wham! – Make It Big (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records (UK) / Columbia Records (US)
+https://en.wikipedia.org/wiki/Make_It_Big
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/af88bc8987052af1397860768fa4dbd9f6d533cab4dab843d496e69b77b54dcb.webp
+Wham! – Make It Big (1984)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records (UK) / Columbia Records (US)
+https://en.wikipedia.org/wiki/Make_It_Big
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/06121a978f386fbd5fb48bc61b73b850835da18c5be619a06be355727f4c7b2c.webp
+George Michael – Faith (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/Faith_%28George_Michael_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/016fe498b634d740d3255d617f8c7e9c434d213fce6f83ddf6ce296028f6ab0f.webp
+George Michael – Faith (1987)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/Faith_%28George_Michael_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d2819448d9a6a5fd4589a5b2f3ec0322f650cd63919e41fe5dc442a5f5c6a359.webp
+Culture Club – Colour by Numbers (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records (UK) / Epic Records (US)
+https://en.wikipedia.org/wiki/Colour_by_Numbers
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2fb9cb64a5d07178dff229e874725029cfc0daa00b8bcc89d9909b60a5ee4bc7.webp
+Culture Club – Colour by Numbers (1983)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records (UK) / Epic Records (US)
+https://en.wikipedia.org/wiki/Colour_by_Numbers
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/455420e9c90a9b0985a9ee1670d34773632058b8ec51ddb670332f194bb8f33b.webp
+Cyndi Lauper – She's So Unusual (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Portrait Records
+https://en.wikipedia.org/wiki/She%27s_So_Unusual
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ea2fb186fd767afb0aeed8407d974c45955fb9f0be86ac517fb1f61ee3593de9.webp
+Cyndi Lauper – She's So Unusual (1983)
+Original album · Distribution rights unresolved
+Credit lead: Portrait Records
+https://en.wikipedia.org/wiki/She%27s_So_Unusual
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/90ee9fe18403471d7ccf9e3af7a3243a6c5b77ce351fe8f207ba8c3818f4205e.webp
+Tina Turner – Private Dancer (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Private_Dancer
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/de0fdada168f7e5b43c12823aef4f7e0f4a9cdf40200b1a47856264397084f9c.webp
+Tina Turner – Private Dancer (1984)
+Original album · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Private_Dancer
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dd2ea5a6905daf5deefde7180de2771904812805b044c95e460eed59aa27de57.webp
+Lionel Richie – Can't Slow Down (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/Can%27t_Slow_Down_%28Lionel_Richie_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/23dca0fd39d6615aa41f8943810f1d77348c6ecea90e3d261a16e0cc656537a8.webp
+Lionel Richie – Can't Slow Down (1983)
+Original album · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/Can%27t_Slow_Down_%28Lionel_Richie_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d657d98dc5fc2455c8b9857011b6b0308619b8a26496212573c00172d177e21d.webp
+Whitney Houston – Whitney Houston (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Whitney_Houston_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/57d295c75e8d5f0d40f868c4353b51854729cb2f9a1fe474f9ba8eb87e401a24.webp
+Whitney Houston – Whitney Houston (1985)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Whitney_Houston_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a6f5c2235877d0ffd41699d6442c781f402eacad4ecaa3afc45424d654810f1a.webp
+Whitney Houston – Whitney (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Whitney_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e3a0ba6d203d33bd2ff4cf9f6e88212d453f69d64f98d1331d4542a198fb16bd.webp
+Whitney Houston – Whitney (1987)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Whitney_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/292cc0b03143995c6f291fcb22d626caa0219c7ffe6bd69da3788c7d6377b4da.webp
+Janet Jackson – Control (1986)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Control_%28Janet_Jackson_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/09322179baf8895de938709e08d2eb7e6144cf8939361849412e0f7698db797d.webp
+Janet Jackson – Janet Jackson's Rhythm Nation 1814 (1989)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Janet_Jackson%27s_Rhythm_Nation_1814
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/85e0db5580fc302b6ae5ce940e49119b5ddbec77fb1dc5e62853855821c6b246.webp
+Janet Jackson – Janet Jackson's Rhythm Nation 1814 (1989)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Janet_Jackson%27s_Rhythm_Nation_1814
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2e073394d3802acbc7f31bd4d0d178bab65eac3ee714b8c77a3e8b11e2e87698.webp
+Madonna – Madonna (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Sire Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Madonna_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8493c5691944cd1ad654f5a71aa53fa1d76c41f03565d487b560c7b255f128d0.webp
+Madonna – Madonna (1983)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Madonna_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/40e396b9ff378839e113e89e4db36127100966589f2a92f34d11236900a1f398.webp
+Madonna – True Blue (1986)
+Original album · Distribution rights unresolved
+Credit lead: Sire Records / Warner Records
+https://en.wikipedia.org/wiki/True_Blue_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f9a7ed08961ebff1a4942da0f86bec3e984107e8ccc40aed6dd3376bc7e8f137.webp
+Prince – 1999 (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/1999_%28Prince_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1d997e62e3642ceb942fd0de42a635cb0130043fabc771d70fb36578753824e.webp
+Prince – 1999 (1982)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/1999_%28Prince_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/21b9eab2a752d9fe1dafc4af3ab237e062b3400249357882c849b25f502a5585.webp
+Prince – Sign o' the Times (1987)
+Original album · Distribution rights unresolved
+Credit lead: Paisley Park Records / Warner Bros. Records
+https://en.wikipedia.org/wiki/Sign_o%27_the_Times
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e667b833b5a15eb452f2b9d14f514bd1d4b1ebb94ac44572ac8fbc2b81f1a9f6.webp
+Beastie Boys – Licensed to Ill (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Def Jam Recordings / Columbia Records
+https://en.wikipedia.org/wiki/Licensed_to_Ill
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7dc73a88fcd6dcf9d8e9fe07171a7ac238e8ac3ab60942667b009eb45efd6b80.webp
+Beastie Boys – Licensed to Ill (1986)
+Original album · Distribution rights unresolved
+Credit lead: Def Jam Recordings / Columbia Records
+https://en.wikipedia.org/wiki/Licensed_to_Ill
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cfc6a839102f61853f2e75c15036dba812b1a168aebe1c469d7eaf3e9c2c61d5.webp
+Beastie Boys – Paul's Boutique (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Paul%27s_Boutique
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ae4a275fe2e935bcd56e9f72b701e55e9789d14d67a10541447268c2184eff6d.webp
+Beastie Boys – Paul's Boutique (1989)
+Original album · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Paul%27s_Boutique
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/05e0e5a7045ce48e5e49f7f1b93ac4a3df987f8afb6e02b50c9437facd00f39a.webp
+Run-DMC – Raising Hell (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Profile Records
+https://en.wikipedia.org/wiki/Raising_Hell_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e61966b11ba50466ba228879bd6cc60e32a0ad5eb21176f46cb856335519f61.webp
+Run-DMC – Raising Hell (1986)
+Original album · Distribution rights unresolved
+Credit lead: Profile Records
+https://en.wikipedia.org/wiki/Raising_Hell_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/768609a3adf3747189f5250df0f25eacfd8a254291b0957836b15e9b3764df83.webp
+Public Enemy – It Takes a Nation of Millions to Hold Us Back (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Def Jam Recordings / Columbia Records
+https://en.wikipedia.org/wiki/It_Takes_a_Nation_of_Millions_to_Hold_Us_Back
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/65c0e67b7dd47ddbc70d85bd593f07186463f2ec618e462972b124b9432a4323.webp
+Public Enemy – It Takes a Nation of Millions to Hold Us Back (1988)
+Original album · Distribution rights unresolved
+Credit lead: Def Jam Recordings / Columbia Records
+https://en.wikipedia.org/wiki/It_Takes_a_Nation_of_Millions_to_Hold_Us_Back
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3cbe8a498760d6f99d9df543b4155698c53c04e16073700946d7d4fb7205f5e6.webp
+N.W.A – Straight Outta Compton (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Ruthless Records / Priority Records
+https://en.wikipedia.org/wiki/Straight_Outta_Compton
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/86b97f6804bb518df08c4f5892293f5d91a4e8a853c892ab912fd9c1e5751aa5.webp
+N.W.A – Straight Outta Compton (1988)
+Original album · Distribution rights unresolved
+Credit lead: Ruthless Records / Priority Records
+https://en.wikipedia.org/wiki/Straight_Outta_Compton
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d4ea8e1640ce083ef713299567d52b342d4a3a93d18accbfa35071abb1635eb5.webp
+De La Soul – 3 Feet High and Rising (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Tommy Boy Records
+https://en.wikipedia.org/wiki/3_Feet_High_and_Rising
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/20c75ea9aa8f924a63bfbf156dc13815a1baab999e0c16bfd8274f3b7222aa6e.webp
+De La Soul – 3 Feet High and Rising (1989)
+Original album · Distribution rights unresolved
+Credit lead: Tommy Boy Records
+https://en.wikipedia.org/wiki/3_Feet_High_and_Rising
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e33510c28742369ff0d5a6d8111bcf4120f2e6b626d961ef1c003148395b2287.webp
+Pixies – Surfer Rosa (1988)
+Masked question · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/Surfer_Rosa
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2466a5f87f829972bbc2aec04c4cd77951f3b1fb6e71d09f7c462f1bd04118e0.webp
+Pixies – Surfer Rosa (1988)
+Original album · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/Surfer_Rosa
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fa4aabda2ed12d15d37dc0a639af8757d43a5c207c435467195403a551ffb244.webp
+Pixies – Doolittle (1989)
+Masked question · Distribution rights unresolved
+Credit lead: 4AD / Elektra Records
+https://en.wikipedia.org/wiki/Doolittle_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7a8df8f3a64ba386bc02bd4308b00398c6c386fbbb56857201c9153d81e88318.webp
+Pixies – Doolittle (1989)
+Original album · Distribution rights unresolved
+Credit lead: 4AD / Elektra Records
+https://en.wikipedia.org/wiki/Doolittle_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1779eb2f5cf0895065b88597e96b1b928f0bd2f93f6b7581b7f7fc87a23fe901.webp
+Sonic Youth – Daydream Nation (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Enigma Records
+https://en.wikipedia.org/wiki/Daydream_Nation
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/792b5bc0d6f8ae1a871450f73665d5390dec0e10413440be4cc5270a0d12ff27.webp
+Sonic Youth – Daydream Nation (1988)
+Original album · Distribution rights unresolved
+Credit lead: Enigma Records
+https://en.wikipedia.org/wiki/Daydream_Nation
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7d52fe8909ac61b54fb8abfa9f3ca6fe09b48b84a67c2ef96cf0305b1bed3aca.webp
+Kate Bush – Hounds of Love (1985)
+Masked question · Distribution rights unresolved
+Credit lead: EMI
+https://en.wikipedia.org/wiki/Hounds_of_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b221f44bf274d06a7518e7bb262d510c6d9f7b9a9cc33e51820b5bf6f7dcddcb.webp
+Kate Bush – Hounds of Love (1985)
+Original album · Distribution rights unresolved
+Credit lead: EMI
+https://en.wikipedia.org/wiki/Hounds_of_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/444d0d770a365eaa3fede1b1e2d2f5780d634df6b74f385158a410688f1e3764.webp
+The Cure – The Head on the Door (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Fiction Records
+https://en.wikipedia.org/wiki/The_Head_on_the_Door
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/415a19582debde655ef1a811172c7c9f1dd63c4fee2fa9ae53e76c9d95012fec.webp
+The Cure – The Head on the Door (1985)
+Original album · Distribution rights unresolved
+Credit lead: Fiction Records
+https://en.wikipedia.org/wiki/The_Head_on_the_Door
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2dfbcd41aaa9221109ca3beb60bcd4f3d415de8ee42cacc4542860270d837d8e.webp
+The Cure – Kiss Me, Kiss Me, Kiss Me (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Fiction Records
+https://en.wikipedia.org/wiki/Kiss_Me%2C_Kiss_Me%2C_Kiss_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/55210a94f5b07565a516ebb5b2cb986fe7e3f74a1a4f08c120a1143d2278f18a.webp
+The Cure – Kiss Me, Kiss Me, Kiss Me (1987)
+Original album · Distribution rights unresolved
+Credit lead: Fiction Records
+https://en.wikipedia.org/wiki/Kiss_Me%2C_Kiss_Me%2C_Kiss_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/44f42d64c7d2072f25d7705e9dfa08dd507003868a590089dfcf65e16bac670a.webp
+The Cure – Disintegration (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Fiction Records (UK) / Elektra Records (US)
+https://en.wikipedia.org/wiki/Disintegration_%28The_Cure_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f0dc972a22c29df2f1c127b9c91643162d64888599eeec1f20a601f15d4bce40.webp
+The Cure – Disintegration (1989)
+Original album · Distribution rights unresolved
+Credit lead: Fiction Records (UK) / Elektra Records (US)
+https://en.wikipedia.org/wiki/Disintegration_%28The_Cure_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/96d1a113a4ddc1869d96b2f995b41230ad4f09c522ef5c21187a4d87f3995954.webp
+The Smiths – The Smiths (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/The_Smiths_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/adaa7f15f9a963bcec428021aa70f4217073cc8d16a0ca9fc0fa4304c85c584f.webp
+The Smiths – The Smiths (1984)
+Original album · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/The_Smiths_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/315dc16867c7afad2aa2af30c9c0f43c705743d2d925e63dfb2732c74e5b3552.webp
+The Smiths – Meat Is Murder (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/Meat_Is_Murder
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c2e0a3102c61615b6af7b0bd724a9ada5188756c48eeadb753b6bb6b9b7d4bf6.webp
+The Smiths – Meat Is Murder (1985)
+Original album · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/Meat_Is_Murder
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f737c9b01d720f2175e79e28d71de8ef65a91f5af87d29c20a5ce7a2f7741f0a.webp
+The Smiths – The Queen Is Dead (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/The_Queen_Is_Dead
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7dd26e3d5010ad3a77e109ae392ace376ae17e31813ba89ea4ea6760b2eca33c.webp
+The Smiths – The Queen Is Dead (1986)
+Original album · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/The_Queen_Is_Dead
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c915194a2461522b6ca59e1a226ea44dbe62ae872c10c5db20bf728cb834d568.webp
+The Smiths – Strangeways, Here We Come (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/Strangeways%2C_Here_We_Come
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e70e6d0f72898fa5ae55102708be74b86ec03d7f8b37dcdc4d1668fa14b62903.webp
+The Smiths – Strangeways, Here We Come (1987)
+Original album · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/Strangeways%2C_Here_We_Come
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7e822743994521383ac6a2e98c94566ae81aef457fe0e95b510b4230002cd750.webp
+Depeche Mode – Some Great Reward (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Some_Great_Reward
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0fb59bb22f9fdce2baa3785a123702c6bd25c7d4ab0a248754d579e040d38ad2.webp
+Depeche Mode – Some Great Reward (1984)
+Original album · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Some_Great_Reward
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/517be44179dca55f637028996f12071edd5e4d2e94a1bc2da899a471a6d23836.webp
+Depeche Mode – Black Celebration (1986)
+Masked question · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Black_Celebration
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4a2c10286bf1d8bfbffd81c8e107d29bb5825a9622d34e27f42b0f16b4ece34e.webp
+Depeche Mode – Black Celebration (1986)
+Original album · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Black_Celebration
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b404728680f06a4000f2a23340f7b21bf90211eb7bccdba469c44ac159ecd179.webp
+Depeche Mode – Music for the Masses (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Music_for_the_Masses
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8b5f0b8a906818e3a75abd5851f452883aceaec75e495889426ea84270e594e2.webp
+Depeche Mode – Music for the Masses (1987)
+Original album · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Music_for_the_Masses
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/549a10a263e0a28ca0cdc34fe4739dd7623a8fb0301c40c74369fe2eb2eded7a.webp
+New Order – Power, Corruption & Lies (1983)
+Original album · Distribution rights unresolved
+Credit lead: Factory Records
+https://en.wikipedia.org/wiki/Power%2C_Corruption_%26_Lies
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a1be31b3cd26c181fe676e6f36e496768925d1da78622405be4293ffd34593e2.webp
+New Order – Brotherhood (1986)
+Original album · Distribution rights unresolved
+Credit lead: Factory Records
+https://en.wikipedia.org/wiki/Brotherhood_%28New_Order_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4a8baed1c810aeba9f6cfd53e138bb54cdaac549cb0de440ed9c8694bcb91fa0.webp
+New Order – Technique (1989)
+Original album · Distribution rights unresolved
+Credit lead: Factory Records
+https://en.wikipedia.org/wiki/Technique_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c759fe2518906ee0c9812ad5b2c218fcd4aee2338952f220e982771dd035cfa6.webp
+R.E.M. – Murmur (1983)
+Masked question · Distribution rights unresolved
+Credit lead: I.R.S. Records
+https://en.wikipedia.org/wiki/Murmur_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6b971b16d706565aa0da57289be273a544fc3b4264287730322d1323651316de.webp
+R.E.M. – Murmur (1983)
+Original album · Distribution rights unresolved
+Credit lead: I.R.S. Records
+https://en.wikipedia.org/wiki/Murmur_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/644dce0bfad491b91350a7535620f8a704f82eed3036dc9c73689c5b9717e252.webp
+R.E.M. – Lifes Rich Pageant (1986)
+Masked question · Distribution rights unresolved
+Credit lead: I.R.S. Records
+https://en.wikipedia.org/wiki/Lifes_Rich_Pageant
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/05e11b8c8325061f7d95669b6e4d82ac6893cfb79c2c20ebc14e0994613431df.webp
+R.E.M. – Lifes Rich Pageant (1986)
+Original album · Distribution rights unresolved
+Credit lead: I.R.S. Records
+https://en.wikipedia.org/wiki/Lifes_Rich_Pageant
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/601bcb4b7e69181ae3c1feb82174719adce0b208a6ede592c5267967b0c4d814.webp
+R.E.M. – Document (1987)
+Masked question · Distribution rights unresolved
+Credit lead: I.R.S. Records
+https://en.wikipedia.org/wiki/Document_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/27aa395aa79498c363d85e6eeb132f00c3b8775ecd8adee2e782577f88bf2c2d.jpg
+R.E.M. – Document (1987)
+Original album · Distribution rights unresolved
+Credit lead: I.R.S. Records
+https://en.wikipedia.org/wiki/Document_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/baa91bc3d458592e0683f135ca2fef7f225f49c12ef00daeb5a29afcc5dceaae.webp
+R.E.M. – Green (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Green_%28R.E.M._album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/228a061b67721141716358d359d3be44cd15217bce66bc706864ce3ede37f874.webp
+R.E.M. – Green (1988)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Green_%28R.E.M._album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e84fc028fde75dfcf1427243df41b3e618f11747e3cb8c092b04d9765915c85.webp
+Fleetwood Mac – Tango in the Night (1987)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Tango_in_the_Night
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e9aa4cd329e5ca5ea7da41acb46c02200b97a0569f9ec337f4f30781360a680c.webp
+Fleetwood Mac – Tango in the Night (1987)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Tango_in_the_Night
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0426393de2016ca2f16fd5a1176bdc1694decf1fbcb9e26d648e355be33bfeaf.webp
+a-ha – Hunting High and Low (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Hunting_High_and_Low
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1efb88d460f94ac7d1cd736e01f573677dd9706a72fcece5646a4e4a816bb79c.webp
+a-ha – Hunting High and Low (1985)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Hunting_High_and_Low
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/67bdf8a20c2cd205a6da826a19d807044dc7cafc077ba4ec2f2e9ba6bc87a5db.webp
+Bryan Adams – Reckless (1984)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Reckless_%28Bryan_Adams_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7153fddfb6cd27e441228cf30212f78061829683dc63c5bf7f1b30ca7204c021.webp
+Bryan Adams – Reckless (1984)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Reckless_%28Bryan_Adams_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2041a7a02ad394e19f3bac2802c578c7e2baf2aa354319e8a05acd9a4dc4b8be.webp
+John Cougar – American Fool (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Riva Records
+https://en.wikipedia.org/wiki/American_Fool
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/65a7f9ddbf5889056c64359d2e583792340d10d6b9a6334498d21ae2f076d766.webp
+John Cougar – American Fool (1982)
+Original album · Distribution rights unresolved
+Credit lead: Riva Records
+https://en.wikipedia.org/wiki/American_Fool
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/387cf709f9ca56d2ade3c9126c3635289b66e83e7c1b5cd22a7691414adc91af.webp
+John Cougar Mellencamp – Scarecrow (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Riva Records
+https://en.wikipedia.org/wiki/Scarecrow_%28John_Mellencamp_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6de485719f9cd32632d403a3632fc4c569b69b29b467f5d5f38e8e26f8d7f37f.webp
+John Cougar Mellencamp – Scarecrow (1985)
+Original album · Distribution rights unresolved
+Credit lead: Riva Records
+https://en.wikipedia.org/wiki/Scarecrow_%28John_Mellencamp_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7411fa194c98305a6604d766aa9894e8d0996b89b65acf3823b5fbaeace2ab2e.webp
+Tom Petty – Full Moon Fever (1989)
+Masked question · Distribution rights unresolved
+Credit lead: MCA Records
+https://en.wikipedia.org/wiki/Full_Moon_Fever
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d3cdc79e2ae1a50abc9f1ccfce998e75c5438ec41f3737f3bf5d06d20ee50e20.webp
+Tom Petty – Full Moon Fever (1989)
+Original album · Distribution rights unresolved
+Credit lead: MCA Records
+https://en.wikipedia.org/wiki/Full_Moon_Fever
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2b774508c5ced4426f30a449ddb8d3d8a7775d528d0d81c92adb5010176034fe.webp
+Toto – Toto IV (1982)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Toto_IV
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d9a228d841da026440fcdbfd9e7d9be179a0bbcb0a328212a3cca87a506ffc77.webp
+Toto – Toto IV (1982)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Toto_IV
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/371076863065d188ed17d58142ef408cd35c53c4d04d72db410c440d38770ca9.webp
+REO Speedwagon – Hi Infidelity (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Hi_Infidelity
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a21308c5a66c8b7e2734830b7b6883bd5c07e2c0a576d5f43907151756d9bb03.webp
+REO Speedwagon – Hi Infidelity (1980)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Hi_Infidelity
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a183a933522c6c546ea4322c04dabefd5b0fa96abe7819c36f0afb807650e7fa.webp
+Journey – Escape (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Escape_%28Journey_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9a740bbf842d158bded8e51fd08730a9bc5eb908d1c415db8332fe9ff944dee8.webp
+Journey – Escape (1981)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Escape_%28Journey_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/877a53d6dd60595c739b51816794e7e1498ff0b6c416a5ccf1feb27bcb3b4442.webp
+Foreigner – 4 (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/4_%28Foreigner_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/09c282c7f192e0a5c1c96886706814ec2f149b9230c354f2ca557c42034fb9a8.webp
+Foreigner – 4 (1981)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/4_%28Foreigner_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/03796889489d9e7177853ea3aba592cbc6a7a11408ed785afcba4a63bad191d6.webp
+Yes – 90125 (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Atco Records
+https://en.wikipedia.org/wiki/90125
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f9955a34b5e1824811124e23c8810a64bf41dc401ae54a75efe4139881173da8.webp
+Yes – 90125 (1983)
+Original album · Distribution rights unresolved
+Credit lead: Atco Records
+https://en.wikipedia.org/wiki/90125
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7390d025f358af6674574476d5f6cc4e281fbd14df5b061da7db503ac6aee32d.webp
+Eurythmics – Sweet Dreams (Are Made of This) (1983)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Sweet_Dreams_%28Are_Made_of_This%29_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/92423b3e9989dcd4380274a060a1b1d6234aa1cb1dcf5078c0ab2569fc9d3409.webp
+Eurythmics – Sweet Dreams (Are Made of This) (1983)
+Original album · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Sweet_Dreams_%28Are_Made_of_This%29_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/752d854eb7f14da9672286ee37c88e7f749a1ca58f12ffcfe2b4b64f6fb1cd13.webp
+Eurythmics – Touch (1983)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Touch_%28Eurythmics_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/56dc3740da5525d9b6dd6a7e241dc936fd38cfad165d776f7262d070e6e14257.webp
+Eurythmics – Touch (1983)
+Original album · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Touch_%28Eurythmics_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd1ea6fc9b35463632d0b981b5499df22407e3878106e94d9903b1a170e50476.webp
+Tracy Chapman – Tracy Chapman (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Tracy_Chapman_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c4296935710dbb9bafe7ab8a2c173934030e6e15290a63dff845d222137bd643.webp
+Tracy Chapman – Tracy Chapman (1988)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Tracy_Chapman_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/287b555a7d2a364f97848f5d48c76a3652ede2cb939a2772cf302fe743a09f34.webp
+The Pogues – Rum Sodomy & the Lash (1985)
+Masked question · Distribution rights unresolved
+Credit lead: Stiff Records (UK & Europe) / MCA Records (US & Canada)
+https://en.wikipedia.org/wiki/Rum_Sodomy_%26_the_Lash
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6be43ac4733a1f9fc4b7030015789fa18c90f82075497e368c43bb5041f243a2.webp
+The Pogues – Rum Sodomy & the Lash (1985)
+Original album · Distribution rights unresolved
+Credit lead: Stiff Records (UK & Europe) / MCA Records (US & Canada)
+https://en.wikipedia.org/wiki/Rum_Sodomy_%26_the_Lash
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6ffdd28b799638377590005289342209337f656dd64bcbf9ff7279462078dd5b.webp
+The Pogues – If I Should Fall from Grace with God (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Pogue Mahone/Warner Music Group (UK and Europe) / Island Records (US and Canada)
+https://en.wikipedia.org/wiki/If_I_Should_Fall_from_Grace_with_God
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b194a8cd15b0bec123ab5c5a4c80f178caafa5b369c05391a84a0e3d6a6b938d.webp
+The Pogues – If I Should Fall from Grace with God (1988)
+Original album · Distribution rights unresolved
+Credit lead: Pogue Mahone/Warner Music Group (UK and Europe) / Island Records (US and Canada)
+https://en.wikipedia.org/wiki/If_I_Should_Fall_from_Grace_with_God
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/320570c237377156b3128013180f4c404c1645ef8d6dd40ed02b68f221080853.webp
+Men at Work – Business as Usual (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Business_as_Usual_%28Men_at_Work_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/06e3c07c5b8730ab20fa708caf372b66dbeb8b5ebb4cfe66f9f9c3a5edb53d0d.webp
+Men at Work – Business as Usual (1981)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Business_as_Usual_%28Men_at_Work_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2f43c9dcddf8243c7d5e4dbf36cd45e48a76a05fd437ca50e6a757e3609191af.webp
+Sade – Diamond Life (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Diamond_Life
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/242308002685bce974c01d170c68f05911abf36484c1b00908d6ea9dd8db9cc9.webp
+Sade – Diamond Life (1984)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Diamond_Life
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f293da6e297a48a9c25a5242a229b3bbe7048f5148240c4150358f5c91d9dd11.webp
+Roxy Music – Avalon (1982)
+Masked question · Distribution rights unresolved
+Credit lead: E.G. Records / Polydor
+https://en.wikipedia.org/wiki/Avalon_%28Roxy_Music_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/61abc05637ceba025a99aa89da06139839c3c29df161253efff666dae543533e.webp
+Roxy Music – Avalon (1982)
+Original album · Distribution rights unresolved
+Credit lead: E.G. Records / Polydor
+https://en.wikipedia.org/wiki/Avalon_%28Roxy_Music_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0cfb57d0322abfe1df4c1fa18628bb71ef55c9a594011b32a5cb27b647ef211b.webp
+The Cars – Heartbeat City (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Heartbeat_City
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0d640a72abf16ad200277e389d7ef222696e25c220eec4d7358412d50cb2777e.webp
+The Cars – Heartbeat City (1984)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Heartbeat_City
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/77b7eb6e3ab51092791944124b2ee903278d6063d2e7fc2a6c129f8675c8c8f8.webp
+Huey Lewis and the News – Sports (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/Sports_%28Huey_Lewis_and_the_News_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/474590fbca41a9779a954ca87ef81190771e54bcae1544a022d693b34d272f04.webp
+Huey Lewis and the News – Sports (1983)
+Original album · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/Sports_%28Huey_Lewis_and_the_News_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/821cfbfa54cd60cc252fed54e1ee82844cc8dd0f7d0df65a6f6a8876be3bcb73.webp
+Billy Joel – An Innocent Man (1983)
+Masked question · Distribution rights unresolved
+Credit lead: Family Productions/Columbia Records
+https://en.wikipedia.org/wiki/An_Innocent_Man
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/917e190b4180d37a4bf9f5cfe42b294a211d4909d58e77ac081471f1cc86963f.webp
+Billy Joel – An Innocent Man (1983)
+Original album · Distribution rights unresolved
+Credit lead: Family Productions/Columbia Records
+https://en.wikipedia.org/wiki/An_Innocent_Man
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/28b838408520a41595a6a8d117b237564f29e3d349f07d3e90ebd2157ada2e2e.webp
+Billy Joel – Glass Houses (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Glass_Houses_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1a6fe74a5294f86a1bcbd5c467a1262bd9631877c7cce45e1d791f3dcf89d6e2.webp
+Billy Joel – Glass Houses (1980)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Glass_Houses_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0652c41cb2a71cf739368b5aafbbdfd7814f9760c212dca865c26d24af38eb5f.webp
+Stevie Wonder – Hotter than July (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/Hotter_than_July
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/32be27d3585a77d148cc0e6d742f9e768f370340befe2696f75f1ca27557ba35.webp
+Stevie Wonder – Hotter than July (1980)
+Original album · Distribution rights unresolved
+Credit lead: Motown
+https://en.wikipedia.org/wiki/Hotter_than_July
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2c14d99f45d06bab97d2bbf735a30d888d3caac537c49c69d459e71b24a1af83.webp
+ABBA – Super Trouper (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (UK) / Atlantic Records (US original release)
+https://en.wikipedia.org/wiki/Super_Trouper_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/94bf1e9c9714c43a69751f1f29ca231caff73c82865dbd5cf7112a4ba09af848.webp
+ABBA – Super Trouper (1980)
+Original album · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (UK) / Atlantic Records (US original release)
+https://en.wikipedia.org/wiki/Super_Trouper_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/31c2e5a62cafe1da5bdb0653c3f71bda480936d9c2b2fecd148487decd7ec22e.webp
+ABBA – The Visitors (1981)
+Masked question · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (1981 UK release)
+https://en.wikipedia.org/wiki/The_Visitors_%28ABBA_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/12299b8ff5023983ddf08219345c738bb249a5ceb0e9d10193ed4cc731dcd819.webp
+ABBA – The Visitors (1981)
+Original album · Distribution rights unresolved
+Credit lead: Polar Music / Epic Records (1981 UK release)
+https://en.wikipedia.org/wiki/The_Visitors_%28ABBA_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1281c08760699ba13d240e72916d7cdccae6a7ce8acb0edbab74f74770a9e76c.webp
+John Lennon and Yoko Ono – Double Fantasy (1980)
+Masked question · Distribution rights unresolved
+Credit lead: Geffen Records / Warner Records
+https://en.wikipedia.org/wiki/Double_Fantasy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0da8405912105f32786cc55c2d23a52927f697cc2f00cf8a560a206df3aaecb1.webp
+John Lennon and Yoko Ono – Double Fantasy (1980)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records / Warner Records
+https://en.wikipedia.org/wiki/Double_Fantasy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e735b2c341ef2cb18aad34d6a48242c0b2d87d6cb3459e9d51c41f79c9484bfa.webp
+Bob Marley and the Wailers – Legend (1984)
+Masked question · Distribution rights unresolved
+Credit lead: Tuff Gong / Island Records
+https://en.wikipedia.org/wiki/Legend_%28Bob_Marley_and_the_Wailers_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a6ef2c020e8d11f6a5862e1e8d86e0958a116bdc5be37355e2bface6a5ca88db.webp
+Bob Marley and the Wailers – Legend (1984)
+Original album · Distribution rights unresolved
+Credit lead: Tuff Gong / Island Records
+https://en.wikipedia.org/wiki/Legend_%28Bob_Marley_and_the_Wailers_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5f1ff17aff94d14613d966636bc25aacb18661967d535f0301c2e81b68a1023c.webp
+Enya – Watermark (1988)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Music Group (Europe) / Geffen Records / Reprise Records
+https://en.wikipedia.org/wiki/Watermark_%28Enya_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/293c54dfd7e3f9fc364fa72cbc5a58772527687c13c4a843d54cf7585c289c7a.webp
+Enya – Watermark (1988)
+Original album · Distribution rights unresolved
+Credit lead: Warner Music Group (Europe) / Geffen Records / Reprise Records
+https://en.wikipedia.org/wiki/Watermark_%28Enya_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f983db35724bb48d2bb48e3d6644df69d1dced355e2df492697dd98217a9bf9f.webp
+Nine Inch Nails – Pretty Hate Machine (1989)
+Masked question · Distribution rights unresolved
+Credit lead: TVT Records
+https://en.wikipedia.org/wiki/Pretty_Hate_Machine
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fd13e9e65340ee5d6755b3e118dd1ee83a5c26dbab916d3fd36065244cde2873.webp
+Nine Inch Nails – Pretty Hate Machine (1989)
+Original album · Distribution rights unresolved
+Credit lead: TVT Records
+https://en.wikipedia.org/wiki/Pretty_Hate_Machine
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/07a87bcde78249d9398faddd3aa738ab0a46705e8daafa286890e9b7a457d276.webp
+The Stone Roses – The Stone Roses (1989)
+Masked question · Distribution rights unresolved
+Credit lead: Silvertone Records (1980)
+https://en.wikipedia.org/wiki/The_Stone_Roses_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/76394cb297e57fb12c75118f562ba662f75f46544e4cdb09b5564261ff35bec5.webp
+The Stone Roses – The Stone Roses (1989)
+Original album · Distribution rights unresolved
+Credit lead: Silvertone Records (1980)
+https://en.wikipedia.org/wiki/The_Stone_Roses_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1258aaa2728a9c65348daf84de0498c22d79a9d699f3914e4fb1b34d51cfbaa3.webp
+Primal Scream – Screamadelica (1991)
+Original album · Distribution rights unresolved
+Credit lead: Creation Records (UK) / Sire Records/Warner Records (US)
+https://en.wikipedia.org/wiki/Screamadelica
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6810f16b7220b4aac51c5165d1ea62d17ebf6f84a7ada0ae323d751c62a44eea.webp
+Oasis – Definitely Maybe (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Creation Records
+https://en.wikipedia.org/wiki/Definitely_Maybe
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7e9013d6faa1ee2e94ae13577c29482463a181b8d3b00d12c8553deffd7f7857.webp
+Oasis – Definitely Maybe (1994)
+Original album · Distribution rights unresolved
+Credit lead: Creation Records
+https://en.wikipedia.org/wiki/Definitely_Maybe
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/040df2a618b54815419b862c67085fa1bd978f1a3d647cdee51b3a15494d6bd4.webp
+Oasis – Be Here Now (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Creation Records
+https://en.wikipedia.org/wiki/Be_Here_Now_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2e0acb6acd41b6c475d5b8cbd319e5c24d7509ea05f74d56d895514794282d83.webp
+Oasis – Be Here Now (1997)
+Original album · Distribution rights unresolved
+Credit lead: Creation Records
+https://en.wikipedia.org/wiki/Be_Here_Now_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/347dabf08a7e85b828bca13407a832e2c33492085e4f67f8a2fcec99fedb2130.webp
+Blur – Parklife (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Food Records
+https://en.wikipedia.org/wiki/Parklife
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8d7c32dd983812fb0e0cce4dc913d43c145b1f29405f6e5f3a1f9439fb042ecd.webp
+Blur – Parklife (1994)
+Original album · Distribution rights unresolved
+Credit lead: Food Records
+https://en.wikipedia.org/wiki/Parklife
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ee02330aaaf6d53cda5559ed43f0dc68cd7cda0406f55b1d368df5ba0b63d458.webp
+Blur – The Great Escape (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Food Records / Virgin Records
+https://en.wikipedia.org/wiki/The_Great_Escape_%28Blur_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/699aaa9fc65c21420fb2217d622d41899df1a9a2cd76b735c438e1c5ad221ff5.webp
+Blur – The Great Escape (1995)
+Original album · Distribution rights unresolved
+Credit lead: Food Records / Virgin Records
+https://en.wikipedia.org/wiki/The_Great_Escape_%28Blur_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a50f3a7f5fb25de18c52f0cbd9be85672c1d1c7219effa385060cf7e98d0eeff.webp
+Blur – Blur (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Food Records
+https://en.wikipedia.org/wiki/Blur_%28Blur_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8fa223c02c0165991f21901827372c0b7adffe36b6265cc19fea8db85333a7ac.webp
+Blur – Blur (1997)
+Original album · Distribution rights unresolved
+Credit lead: Food Records
+https://en.wikipedia.org/wiki/Blur_%28Blur_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8c455ddb27cfa669b8f60620cae6cc91484796b1be037a804f414938ba9c7437.webp
+Blur – 13 (1999)
+Original album · Distribution rights unresolved
+Credit lead: Food Records / Parlophone
+https://en.wikipedia.org/wiki/13_%28Blur_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e79b60e0e4374a9523ca9bd55a6e13da94d0c862351030ca94655d9f38b4b105.webp
+Pulp – Different Class (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Different_Class
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e582e95f64891e075aee7ddcf5760aeff1f9d0d04d91a1863ff979afa0bf1588.webp
+Pulp – Different Class (1995)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Different_Class
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0bf15322743ee309f9410986e11cf9ad5cbc5e85ff50531c4b0d6f9a45b99a56.webp
+The Verve – Urban Hymns (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Hut Records
+https://en.wikipedia.org/wiki/Urban_Hymns
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/142bf3d458cd758fe308d8bf1d3434db36917385ca24a5c241a69c541855e999.webp
+The Verve – Urban Hymns (1997)
+Original album · Distribution rights unresolved
+Credit lead: Hut Records
+https://en.wikipedia.org/wiki/Urban_Hymns
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f18300850e3f6ce2ceb5559f635d063b57cc867deca4e1517c6a99861a338024.webp
+Manic Street Preachers – Everything Must Go (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Everything_Must_Go_%28Manic_Street_Preachers_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8fcd8476b8493cc889fa71977d7f31bbee590f1fb75a0f2cef404760af590b2a.webp
+Manic Street Preachers – Everything Must Go (1996)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Everything_Must_Go_%28Manic_Street_Preachers_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/355e76d4ed1d86fa734a759d3830d352fd214e0508760d47eb0121fbef7ddc12.webp
+Manic Street Preachers – This Is My Truth Tell Me Yours (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/This_Is_My_Truth_Tell_Me_Yours
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/924aa9d40cde9ba1ce518668706f5e605faa234202212f37865980dd5a22214c.webp
+Manic Street Preachers – This Is My Truth Tell Me Yours (1998)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/This_Is_My_Truth_Tell_Me_Yours
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9476b4f49a1c1201efa0e998f0f5eae97625d4d9c06e0b441f316d182c705516.webp
+Radiohead – The Bends (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/The_Bends_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b574c6890f0fb439b9d156ca662a23cfb46ac887ed49e8640b250f8fd839cb2d.webp
+Radiohead – The Bends (1995)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/The_Bends_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/50c7d74acece1af187c50b27a530c669ce42cf908b5ee42aa63cf1f72048c04d.webp
+Nirvana – In Utero (1993)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/In_Utero
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e2581b2818de9d9d2679186fa4f97030ba0185e4479a7f44d45c21af9ca3bc4e.webp
+Nirvana – In Utero (1993)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/In_Utero
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d462e91db0e264693f4df06ef5e1c373919edde144dfd790817b129c05e85a1.webp
+Pearl Jam – Ten (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Ten_%28Pearl_Jam_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1644072a316b73e91b1401f4b4a088ee4715587f7b61e397bd69439c4359420.webp
+Pearl Jam – Ten (1991)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Ten_%28Pearl_Jam_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/066b7df4b95bcebcdcab340b3526bf481d8a5ecb41aee3fa6893f765acb20e6d.webp
+Pearl Jam – Vs. (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Vs._%28Pearl_Jam_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2796206c630b37be07953a85cdc455613b71c5531b567bd98c743bf3fcadfa75.webp
+Pearl Jam – Vs. (1993)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Vs._%28Pearl_Jam_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/773399be038849a9cb17a22344bc84bec80b86e60b8cb579dda9b3e31718a3be.webp
+Pearl Jam – Vitalogy (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Vitalogy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/45825b9ebfdf2c2cb1aafa4439068c7b544cfb53600ff978807df94ae2aaa3a4.jpg
+Pearl Jam – Vitalogy (1994)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Vitalogy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/29ce22816e731e2ec4cd9ac2077b8933f8eeca114062735dcca0690c6b82d0fd.webp
+Soundgarden – Superunknown (1994)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Superunknown
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/abc3df92e9a0869fb8c74d675c1a17c71af333c1c5a7b2603f683957431e1937.webp
+Soundgarden – Superunknown (1994)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Superunknown
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0efab332d9a7b71cbfcd03295371c8c562d7ff7af2b4e8937332a76e56a7dec4.webp
+Alice in Chains – Dirt (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Dirt_%28Alice_in_Chains_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/58bd075108a96a9706c9c652875f30c3abf2c1c211a0ca86db5850ddc2ada1ac.webp
+Alice in Chains – Dirt (1992)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Dirt_%28Alice_in_Chains_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1a9653b7092344c25536863cf2aa344d2c5e35328260bc5c41745ea9ee9a9486.webp
+Stone Temple Pilots – Core (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Core_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/061824ac3d6b71a504f789cc7f97754ffe69a9be4d793a89c5032bb778ea91bd.webp
+Stone Temple Pilots – Core (1992)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Core_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cfbe38c6bd5b623fd1fa9161bf5e80d6c5beaaef5360043ac1f8e0d7ae409fc0.webp
+Stone Temple Pilots – Purple (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Purple_%28Stone_Temple_Pilots_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cdd9b5a83aec837cfa3674fd24dcb7a7c478ac570d610550f33960f794debd88.webp
+Stone Temple Pilots – Purple (1994)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Purple_%28Stone_Temple_Pilots_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/405a9fa546e80d06a4ec780211ad149f22d819e97a07e3a452690e28a69bcf8b.webp
+The Smashing Pumpkins – Siamese Dream (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Siamese_Dream
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b5bd708e6454f2f8c816ec28222259a9e77a51a2ad0f7a65a0ccfb31605f6d37.webp
+The Smashing Pumpkins – Siamese Dream (1993)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Siamese_Dream
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b5c62cb03ffebdbd4d2ea6d66125057a7f1c37c764abd0c6e32565f783246779.webp
+The Smashing Pumpkins – Mellon Collie and the Infinite Sadness (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Mellon_Collie_and_the_Infinite_Sadness
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ea23a0c1f9bfa066c74e9157f4b46537e5494952b886a87a0d227f3d8ec5cf98.webp
+The Smashing Pumpkins – Mellon Collie and the Infinite Sadness (1995)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Mellon_Collie_and_the_Infinite_Sadness
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a765f5e23de35a2d7ea4265dd48f689ce65379b986d25ae757c8929170569ed.webp
+Green Day – Dookie (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Dookie
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/06a51b8365b8e09349b2e438332cf49745037e9522e98eb337a9fb8faac64749.webp
+Green Day – Dookie (1994)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Dookie
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/12dd7fc2aa4588a4d5fef5ca46b3612bc5e7af2d4d08fb7928b34e67a4fb7854.webp
+The Offspring – Smash (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Epitaph Records
+https://en.wikipedia.org/wiki/Smash_%28The_Offspring_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/54185593512ddde8341bbda274949338d73d3e7a3ba3c5277a485453bdef1904.webp
+The Offspring – Smash (1994)
+Original album · Distribution rights unresolved
+Credit lead: Epitaph Records
+https://en.wikipedia.org/wiki/Smash_%28The_Offspring_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ad93b46779c9dac82fd5cf671097843bf3ec3147c109f9a459660f079b849d7.webp
+The Offspring – Americana (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Americana_%28The_Offspring_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/526eb1efcba434971955cd8e9fe2e75427d88eed35cb5b115faa0866304ae223.webp
+The Offspring – Americana (1998)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Americana_%28The_Offspring_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/129f343933ae4cb56e65273161144ed771ee65dc52b9b1db948609653a192bbe.webp
+blink-182 – Enema of the State (1999)
+Masked question · Distribution rights unresolved
+Credit lead: MCA Records
+https://en.wikipedia.org/wiki/Enema_of_the_State
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/40abf92556d829bdba8fe4b5cce1cd8a4fee42ab0ea307c7cdf11b7be084876c.webp
+blink-182 – Enema of the State (1999)
+Original album · Distribution rights unresolved
+Credit lead: MCA Records
+https://en.wikipedia.org/wiki/Enema_of_the_State
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f56ede0636e5654f09c38b81e5e1abbaa49d96544ea6458a9f1ede744007fd20.webp
+Red Hot Chili Peppers – Blood Sugar Sex Magik (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Blood_Sugar_Sex_Magik
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/751c4fbf45724666a028c231a2807c068cb992cc3ae7fc9bce873c90606a137c.webp
+Red Hot Chili Peppers – Blood Sugar Sex Magik (1991)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Blood_Sugar_Sex_Magik
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8e670f00cbd2a321c0a256c3f1ab57534a40278478d2404f3b84bbf80fe8e0f1.webp
+Red Hot Chili Peppers – Californication (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Californication_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9e7ce7611c9f7ab444e4d55951deb4e0979eff0d3c45eea92916a72f799512a6.webp
+Red Hot Chili Peppers – Californication (1999)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Californication_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3269107ae2962eed43dd66755cfda2d8f7586d5bb6cad08a085fab1f49c0d0a4.webp
+Metallica – The Black Album (1991)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records
+https://en.wikipedia.org/wiki/Metallica_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/22d4952a18c86f1ddf24df7f45555e6841f40d4845d844a62d8d13682222c9ce.webp
+Metallica – Load (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Elektra Records / Vertigo Records
+https://en.wikipedia.org/wiki/Load_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6dc17bf7913228d68275d9ee27d39a0037664865e9e779495460aa29aaf7af8c.webp
+Metallica – Load (1996)
+Original album · Distribution rights unresolved
+Credit lead: Elektra Records / Vertigo Records
+https://en.wikipedia.org/wiki/Load_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ee783ced66504f9da298465aad14895a1bd4c4b25442235b499af89f00bb43fe.webp
+Guns N' Roses – Use Your Illusion I (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Use_Your_Illusion_I
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/471a93616ad63fcb1810ba3ab62d4dd6e967d792981a93be4c19c2ef1565ba6d.webp
+Guns N' Roses – Use Your Illusion I (1991)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Use_Your_Illusion_I
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/73b611d744780c01b0c03cf0f85220f39f0cf238de4f61bd91580200f300928b.webp
+Guns N' Roses – Use Your Illusion II (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Use_Your_Illusion_II
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1a5552c31714da0271a5f0514c244ac098c6d2aad3da1391f89d4295b503a9b1.webp
+Guns N' Roses – Use Your Illusion II (1991)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Use_Your_Illusion_II
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5b46e26e405af2ef2c1cc694ac58be07a6c0a21213ca811ab12bacf008113a9a.webp
+Rage Against the Machine – Rage Against the Machine (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Rage_Against_the_Machine_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/96c47ad2258fb97ef95bf411c5578104e2fbd598d722218b2f05718ebe598353.webp
+Rage Against the Machine – Rage Against the Machine (1992)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Rage_Against_the_Machine_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ad5b408d343c8e4441f122a675983405af87c149b2e7361a91599b8a193d470c.webp
+Rage Against the Machine – Evil Empire (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Evil_Empire_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1a80f0182db888e25f015edfd4370a9f77dd107146ec94d8fe1a21ce7d7005ae.webp
+Rage Against the Machine – Evil Empire (1996)
+Original album · Distribution rights unresolved
+Credit lead: Epic Records
+https://en.wikipedia.org/wiki/Evil_Empire_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fd5737e6c9775b5a69276587652bed3ba98d0f9e3a87d2741a943a6641c0ba47.webp
+Nine Inch Nails – The Downward Spiral (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Nothing Records / Interscope Records / Island Records (EU)
+https://en.wikipedia.org/wiki/The_Downward_Spiral
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e04b4acdc9d584a878b848317c3fc0565b29ae649c21e2b1f2616409d25f2727.webp
+Nine Inch Nails – The Downward Spiral (1994)
+Original album · Distribution rights unresolved
+Credit lead: Nothing Records / Interscope Records / Island Records (EU)
+https://en.wikipedia.org/wiki/The_Downward_Spiral
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b3ab022dc0e02441abc5542c06dc0a7a1a641c4052a8caa7bbe3d32097f34f2a.webp
+Tool – Ænima (1996)
+Original album · Distribution rights unresolved
+Credit lead: Zoo Entertainment (record label) / Volcano Entertainment
+https://en.wikipedia.org/wiki/%C3%86nima
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/80ea46537ec661140c08d683d3aa5d436312150333f863e2cd1ba1fae5dab856.webp
+Korn – Korn (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Immortal Records / Epic Records
+https://en.wikipedia.org/wiki/Korn_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a5dbb0bb905bb1590258336db2e5d25961a699c829586f72a9deaf833583fe47.webp
+Korn – Korn (1994)
+Original album · Distribution rights unresolved
+Credit lead: Immortal Records / Epic Records
+https://en.wikipedia.org/wiki/Korn_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d8f27538117cc9ed58d0a58df5171e84b2ac1d907ec8d024e22102b7f8f9a76b.webp
+Korn – Follow the Leader (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Immortal Records / Epic Records
+https://en.wikipedia.org/wiki/Follow_the_Leader_%28Korn_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fa2cd1814e2af747dd959c492d009e1500fdc2294499bd52e76c5e58f58ce852.webp
+Korn – Follow the Leader (1998)
+Original album · Distribution rights unresolved
+Credit lead: Immortal Records / Epic Records
+https://en.wikipedia.org/wiki/Follow_the_Leader_%28Korn_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b94239820ef80ee777760475e1760788c31662eed47bf1da5ab4db59074b41f8.webp
+Limp Bizkit – Significant Other (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Flip Records (1994) / Interscope Records
+https://en.wikipedia.org/wiki/Significant_Other_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/72351247251f2a6bd7749fabe001e84c88015f9b375837f9f06a55b5d49081fa.webp
+Limp Bizkit – Significant Other (1999)
+Original album · Distribution rights unresolved
+Credit lead: Flip Records (1994) / Interscope Records
+https://en.wikipedia.org/wiki/Significant_Other_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/575597cf794852f005b0f018ab93d6afc4746d00cbd8dbeb038e8f79139539f0.webp
+Foo Fighters – Foo Fighters (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Roswell Records / Capitol Records
+https://en.wikipedia.org/wiki/Foo_Fighters_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1035547fcc3dbcbbeb7d7cf8b55ce45ce4d8a7c4657718432828cfd9b4c1abc7.webp
+Foo Fighters – Foo Fighters (1995)
+Original album · Distribution rights unresolved
+Credit lead: Roswell Records / Capitol Records
+https://en.wikipedia.org/wiki/Foo_Fighters_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/99c28d2548c2999eed8299db96a0bcc78653eaa54b10da338025ff2734f6ecb0.webp
+Foo Fighters – The Colour and the Shape (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Roswell Records / Capitol Records
+https://en.wikipedia.org/wiki/The_Colour_and_the_Shape
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/559e963bd5245c1dd22578093a2c24a56dee7ef3a3ce0b5f872d114133a15542.webp
+Foo Fighters – The Colour and the Shape (1997)
+Original album · Distribution rights unresolved
+Credit lead: Roswell Records / Capitol Records
+https://en.wikipedia.org/wiki/The_Colour_and_the_Shape
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d6487de1041d67cf92452bb198438cf03b5dac6e396b2badf619ebfb58b5fd30.webp
+Weezer – The Blue Album (1994)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/Weezer_%28Blue_Album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/83b092ac4ca0ea9e1e93c76d4b9c0b9bd1b60458742a96cec37f07e62f7062a3.webp
+Weezer – The Blue Album (1994)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/Weezer_%28Blue_Album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/40cc847c58391ae5837432c0e27e2798c04f7b4bd34f72bd2c8c683fab0225bd.webp
+Weezer – Pinkerton (1996)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/Pinkerton_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5ffcf5f55e89f3f26a863b9238457eea0c37f3e9def3564ad133d345ee0fa53a.webp
+Weezer – Pinkerton (1996)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/Pinkerton_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/74c3ad0e816ef66ade72c9e373ff36fcff2629b16562e754e933595cd6ad58fc.webp
+Beck – Odelay (1996)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records / Bong Load Records
+https://en.wikipedia.org/wiki/Odelay
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ef007861ef2e36b4748d55f6a619bcd9956e011d95fe23619e08dc08d18a2cdb.webp
+Beck – Odelay (1996)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records / Bong Load Records
+https://en.wikipedia.org/wiki/Odelay
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/18b32090bcf325e0162bf9b23bb6162f5fa8ef298f81f045550db0a65243acb0.webp
+Beastie Boys – Check Your Head (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Grand Royal / Capitol Records
+https://en.wikipedia.org/wiki/Check_Your_Head
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bbf4102320cedaaea9385d3f3b650019c30333c211064a082294d7bf658e3a04.webp
+Beastie Boys – Check Your Head (1992)
+Original album · Distribution rights unresolved
+Credit lead: Grand Royal / Capitol Records
+https://en.wikipedia.org/wiki/Check_Your_Head
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8292cd6549cbc979aafd7ee87ffb44ae879ef8314117206da112ac1f851bfae0.webp
+Beastie Boys – Ill Communication (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Grand Royal / Capitol Records
+https://en.wikipedia.org/wiki/Ill_Communication
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6fc682d774e7ec5de807e0c809f54f645e8c37dcd3f1929d267f954820d97405.webp
+Beastie Boys – Ill Communication (1994)
+Original album · Distribution rights unresolved
+Credit lead: Grand Royal / Capitol Records
+https://en.wikipedia.org/wiki/Ill_Communication
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7975260bd1bd7848624ef63dea431bdb6f875be97cb697f3cce8897f2455d0a7.webp
+Beastie Boys – Hello Nasty (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Grand Royal / Capitol Records
+https://en.wikipedia.org/wiki/Hello_Nasty
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9957407898b55e8e5b454b55ee3f57ef80e3052ce34fc018fd93ea4a30cce124.webp
+Beastie Boys – Hello Nasty (1998)
+Original album · Distribution rights unresolved
+Credit lead: Grand Royal / Capitol Records
+https://en.wikipedia.org/wiki/Hello_Nasty
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/774d1acbdf617e2409aeaf7cdebef7da67106bb4cf3818f3d69a6066dcb70c1d.webp
+Dr. Dre – The Chronic (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Death Row Records / Priority Records / Interscope
+https://en.wikipedia.org/wiki/The_Chronic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3b7b93414ce40d7c2d9de11105f3101d2d28e78257063363a2ed10ccbf7783f3.webp
+Dr. Dre – The Chronic (1992)
+Original album · Distribution rights unresolved
+Credit lead: Death Row Records / Priority Records / Interscope
+https://en.wikipedia.org/wiki/The_Chronic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8e1e876588be3d1d7febe4cb703fc3e16123ac5698463446bad7d0c2beef296c.webp
+Snoop Doggy Dogg – Doggystyle (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Death Row Records / Interscope Records / Atlantic Records
+https://en.wikipedia.org/wiki/Doggystyle
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0970caf7c2c91f03424df2c36614d26fc74b6b9d22a66c88de5ad0eb1bb1e910.webp
+Snoop Doggy Dogg – Doggystyle (1993)
+Original album · Distribution rights unresolved
+Credit lead: Death Row Records / Interscope Records / Atlantic Records
+https://en.wikipedia.org/wiki/Doggystyle
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8e60f7c0b1c9ab85d5a35143f8ffdab42841415e5faac0d5e1944d5bcafcd10c.webp
+2Pac – Me Against the World (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Out da Gutta Records / Interscope Records / Atlantic Records
+https://en.wikipedia.org/wiki/Me_Against_the_World
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d9dec1ee0ebc081b505cb2b936558039128c5a9dde331a939b9cfeb99ad16c0a.webp
+2Pac – Me Against the World (1995)
+Original album · Distribution rights unresolved
+Credit lead: Out da Gutta Records / Interscope Records / Atlantic Records
+https://en.wikipedia.org/wiki/Me_Against_the_World
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c3562d0a9d41635cdc68c0545249fa489e6017c024e5121b624ab1e429ac304f.webp
+2Pac – All Eyez on Me (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Death Row Records / Interscope
+https://en.wikipedia.org/wiki/All_Eyez_on_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/44b8fb50a5188b4369e695fa7e765342318a9ee263782bb8a0db1b45b0a424d2.webp
+2Pac – All Eyez on Me (1996)
+Original album · Distribution rights unresolved
+Credit lead: Death Row Records / Interscope
+https://en.wikipedia.org/wiki/All_Eyez_on_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0da18412720a3b3bf41d4d2584c6aca4fe7f220e021ca0d708dce3895d74e483.webp
+The Notorious B.I.G. – Ready to Die (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Bad Boy Records / Arista Records
+https://en.wikipedia.org/wiki/Ready_to_Die
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/153c90390b0baefc81584b8351da414c26eb64569a31ce6c9b3899f78b558848.webp
+The Notorious B.I.G. – Ready to Die (1994)
+Original album · Distribution rights unresolved
+Credit lead: Bad Boy Records / Arista Records
+https://en.wikipedia.org/wiki/Ready_to_Die
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/094c7b9f2b7a373d9f43688406b1808ea93343f2c6e98c2a39f6a909cd0df539.webp
+The Notorious B.I.G. – Life After Death (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Bad Boy Records / Arista Records
+https://en.wikipedia.org/wiki/Life_After_Death
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/92473802193894306170ced8ab82a183e6523b822d4dacc2cdc54be9207c3898.webp
+The Notorious B.I.G. – Life After Death (1997)
+Original album · Distribution rights unresolved
+Credit lead: Bad Boy Records / Arista Records
+https://en.wikipedia.org/wiki/Life_After_Death
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/66cf26a0bc4e797471130dd1867b685878ffb81195ea14aedd3c042df4528676.webp
+Wu-Tang Clan – Enter the Wu-Tang (36 Chambers) (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Loud Records / RCA Records
+https://en.wikipedia.org/wiki/Enter_the_Wu-Tang_%2836_Chambers%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d4b1f4c886713dc8a09454b5ccbbd1769e1fb0a29dc6cb76c3f8342354bba33f.webp
+Wu-Tang Clan – Enter the Wu-Tang (36 Chambers) (1993)
+Original album · Distribution rights unresolved
+Credit lead: Loud Records / RCA Records
+https://en.wikipedia.org/wiki/Enter_the_Wu-Tang_%2836_Chambers%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8011c7ddfbb2a972dbc3b22bd2d668567f14b043d28afb11cff86f6d124b4df5.webp
+Nas – Illmatic (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Illmatic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/493c661efaf0ea9d8a210301de436f0c453492a0c2aaccf75d15763c0d5756ea.webp
+Nas – Illmatic (1994)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Illmatic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e464b1f2238ecd093dbd351e2c30bfde8cd2d276b8617108ef63399e691c3fb4.webp
+Jay-Z – Reasonable Doubt (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Priority Records
+https://en.wikipedia.org/wiki/Reasonable_Doubt_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e2107c1f6c520018944a3c7ddbb0f701975b46a22f1d65e50b28a8fdd81d47a9.webp
+Jay-Z – Reasonable Doubt (1996)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Priority Records
+https://en.wikipedia.org/wiki/Reasonable_Doubt_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c2481b3a56c60c079dbfdd4142017e08c9154c1bd774af24aad76778d16bfb3c.webp
+Fugees – The Score (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Ruffhouse Records / Columbia Records
+https://en.wikipedia.org/wiki/The_Score_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/282f8844a21de04152c0fa3403b4b008961cc445b42abe8a7d1af000a10739da.webp
+Fugees – The Score (1996)
+Original album · Distribution rights unresolved
+Credit lead: Ruffhouse Records / Columbia Records
+https://en.wikipedia.org/wiki/The_Score_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fb96943deaec02028733fcddf9901185249d7c901969c25cbc39c5cf09b528f6.webp
+Lauryn Hill – The Miseducation of Lauryn Hill (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Ruffhouse Records / Columbia Records
+https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2bb54cad4fa60ec9883e9537d9cdfbdd6d9dd5e04b4e2b9758c3d2daa23d6401.webp
+Lauryn Hill – The Miseducation of Lauryn Hill (1998)
+Original album · Distribution rights unresolved
+Credit lead: Ruffhouse Records / Columbia Records
+https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f17976ec282755d73b9ba1fcb27fb73413b2199b6f341e923a4c99018529d0e3.webp
+Outkast – Aquemini (1998)
+Masked question · Distribution rights unresolved
+Credit lead: LaFace Records / Arista Records
+https://en.wikipedia.org/wiki/Aquemini
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/02ce52172a45e2a30e050a6d98d2119753eed955d87684dfbff357b480c2c786.webp
+Outkast – Aquemini (1998)
+Original album · Distribution rights unresolved
+Credit lead: LaFace Records / Arista Records
+https://en.wikipedia.org/wiki/Aquemini
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ec6e2df529dff298989b491159e045d95c0dc7c9140f4c6516cf06e8da162005.webp
+TLC – CrazySexyCool (1994)
+Masked question · Distribution rights unresolved
+Credit lead: LaFace Records / Arista Records
+https://en.wikipedia.org/wiki/CrazySexyCool
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e37a06e012dcc1e808cd5266e9ff9cb136e39e47c5de6c816b19a11157336217.webp
+TLC – CrazySexyCool (1994)
+Original album · Distribution rights unresolved
+Credit lead: LaFace Records / Arista Records
+https://en.wikipedia.org/wiki/CrazySexyCool
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8f9786a179d1450eaf4fbf32d5773369a0bd75b3625d477d45242cf125a8c258.webp
+Mariah Carey – Music Box (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Music_Box_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c4d67c988fa7fef575af3dc198ba78cfa5070965135dbc23fcc2b0602ca09f57.webp
+Mariah Carey – Music Box (1993)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Music_Box_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6a803f8de8dd6cae8d15281a0963d48c8d40551433dd26742ee4ebae2038acbb.webp
+Mariah Carey – Daydream (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Daydream_%28Mariah_Carey_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/48757dc53cd5c265179be19423f0f35c10f0818fa25f188dc20922eea0193c8b.webp
+Mariah Carey – Daydream (1995)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Daydream_%28Mariah_Carey_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/62b6e1a37d87efe8348fe67629af11b6de75a8c684381e306222cd690e03bb57.webp
+Céline Dion – Let's Talk About Love (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/Let%27s_Talk_About_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4060b01a0e18db07754b1b6245d440d832becc994b6b7ba214fe311321ba64b2.webp
+Céline Dion – Let's Talk About Love (1997)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records / Epic Records
+https://en.wikipedia.org/wiki/Let%27s_Talk_About_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8a5303d7399fbac1e1370ff8458968c717c0d82f2dc1a06933c7bf491c852a06.webp
+Shania Twain – The Woman in Me (1995)
+Masked question · Distribution rights unresolved
+Credit lead: PolyGram Records / Mercury Records
+https://en.wikipedia.org/wiki/The_Woman_in_Me_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/87b3c57371e904593c7f0a8e7888567a1e6f6d61f5b81184d3d5692d93360a39.webp
+Shania Twain – The Woman in Me (1995)
+Original album · Distribution rights unresolved
+Credit lead: PolyGram Records / Mercury Records
+https://en.wikipedia.org/wiki/The_Woman_in_Me_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f14fc839a97d3b7212669fe532648ec7b2faa4c83e052d5152f1da14e69541fb.webp
+No Doubt – Tragic Kingdom (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Trauma Records / Interscope Records
+https://en.wikipedia.org/wiki/Tragic_Kingdom
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/43622f4b70bab6a80f060d276ab57d6174678fc5a5917c226403bc0d6957569a.webp
+No Doubt – Tragic Kingdom (1995)
+Original album · Distribution rights unresolved
+Credit lead: Trauma Records / Interscope Records
+https://en.wikipedia.org/wiki/Tragic_Kingdom
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/663ce57bae2d730f18e0188e2b1221c3875998733caf2df37cccb4e62ea93314.webp
+Spice Girls – Spice (1996)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Spice_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6be778e0334fc86d4659a4c9de1d3c8a8b3c4db2c036d5ac08a54a1156a206e7.webp
+Spice Girls – Spice (1996)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Spice_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a7808adf6d896fbc1c31f174f9a28525d5ec764835a0171fca413b21efdfe5a9.webp
+Spice Girls – Spiceworld (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Spiceworld_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b81d52a817c28066945538ba1cf1a1f832ee7d28c9e8fbad8f1c0d976eff7cf9.webp
+Spice Girls – Spiceworld (1997)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Spiceworld_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/229437b4e04daa8f1e27c75aaa11e1f7589a020f83c61dfdbb197aca38036eca.webp
+Backstreet Boys – Backstreet's Back (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Jive Records / Lou Pearlman
+https://en.wikipedia.org/wiki/Backstreet%27s_Back
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/286d53e07a5dbf6dafe53e0715f45ddfebb02a919925505faf9361a06995f5d3.webp
+Backstreet Boys – Backstreet's Back (1997)
+Original album · Distribution rights unresolved
+Credit lead: Jive Records / Lou Pearlman
+https://en.wikipedia.org/wiki/Backstreet%27s_Back
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0caa490aa2351d36d39d186b93e5f57c3b74d59b7a7712a251898427e50df899.webp
+Robbie Williams – Life thru a Lens (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/Life_thru_a_Lens
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e8ef64000f3759f24f5d17eb49aedb83de1b6b552b58d1e4836c84b5420fe107.webp
+Robbie Williams – Life thru a Lens (1997)
+Original album · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/Life_thru_a_Lens
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e225134bf7a4068d77bcf9b83e28b4724286be06fc886d28f22c46faeb1d4f2f.webp
+Robbie Williams – I've Been Expecting You (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/I%27ve_Been_Expecting_You
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e2370282ff1c6b4a2a6722c3d9337b60216af7dd7a47588c9d3701d36924b66b.webp
+Robbie Williams – I've Been Expecting You (1998)
+Original album · Distribution rights unresolved
+Credit lead: Chrysalis Records
+https://en.wikipedia.org/wiki/I%27ve_Been_Expecting_You
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2bfe3ac3bc2e9d2bd6bee67beb3852f90f3db6a6d8803101c7576b3a132c3f73.webp
+Madonna – Ray of Light (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Maverick (company) / Warner Bros. Records
+https://en.wikipedia.org/wiki/Ray_of_Light
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9d03926b0a82d4c4dfc67f6f5b4641e70ca6ae445f65d1340ddde8c58393f2b0.webp
+Madonna – Ray of Light (1998)
+Original album · Distribution rights unresolved
+Credit lead: Maverick (company) / Warner Bros. Records
+https://en.wikipedia.org/wiki/Ray_of_Light
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bfc3a01001bb90e785114c8d805c474ab73873b3cf455d9d67f3cd6d3e691241.webp
+U2 – Achtung Baby (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Achtung_Baby
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/158bcf99f43528cddc406288ca7f172b062fa397a443902d330b3651a4e8b14b.webp
+U2 – Achtung Baby (1991)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Achtung_Baby
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/72b6d70853afc861f610ec11928fae4481f898c9673b09f164ee325ab1e6ec62.webp
+R.E.M. – Out of Time (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Out_of_Time_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/967d28da6091aa198d950e67a61994fc27d40a4a2f0cb7aaba2fdc97edce0159.webp
+R.E.M. – Out of Time (1991)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Out_of_Time_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/688748ba2e96b759e03a4d3b93b685f7e6c69b4e9fff2615a734da458fde24ef.webp
+R.E.M. – Automatic for the People (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Automatic_for_the_People
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd7b422667c9f4c68bfc1705a97514a28d085a174623d5de65612299eae8b85c.webp
+R.E.M. – Automatic for the People (1992)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Automatic_for_the_People
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/41e315e2e776b3bc715bcc5e22207be0065457ac202c2af9d9d20b7f9bcf0d6b.webp
+Depeche Mode – Violator (1990)
+Masked question · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Violator_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c72be0f4084e99bd7c042acef3ef3dcc0a791cc491721ea0482590ac213f6d18.webp
+Depeche Mode – Violator (1990)
+Original album · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Violator_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/49401df765b9aeac737c29da2ec50bee9f800d4e14d976993770827310ac0206.webp
+Depeche Mode – Songs of Faith and Devotion (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Songs_of_Faith_and_Devotion
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/55446558d9926440753949e346ef351d528698cddfcd67a566ebbbd15240345f.webp
+Depeche Mode – Songs of Faith and Devotion (1993)
+Original album · Distribution rights unresolved
+Credit lead: Mute Records
+https://en.wikipedia.org/wiki/Songs_of_Faith_and_Devotion
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/925f7be9fca26822de285c958823278d8cf0b4faa7b93b23f7707c6fab19cfcb.webp
+Eric Clapton – Unplugged (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records / Eric Clapton discography / MTV
+https://en.wikipedia.org/wiki/Unplugged_%28Eric_Clapton_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/169f0c2a449f5442d9c173dd737c1f5c366435538e8b59569cddcbee883ee068.webp
+Eric Clapton – Unplugged (1992)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records / Eric Clapton discography / MTV
+https://en.wikipedia.org/wiki/Unplugged_%28Eric_Clapton_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/84d22b2b579f7fde8b0c794b2c7c1a1558dd59846da7c8984d154f92039c4e99.webp
+Bryan Adams – Waking Up the Neighbours (1991)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Waking_Up_the_Neighbours
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0571f4ba62ae2d423f613c32364ff4fbf52afce42b46aef88d82f0db80cd29e8.webp
+Bryan Adams – Waking Up the Neighbours (1991)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Waking_Up_the_Neighbours
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/24bf6fd373446fe040c2c11c4683810b92b529dd647f989004eccd8e5a50e194.webp
+Meat Loaf – Bat Out of Hell II: Back into Hell (1993)
+Masked question · Distribution rights unresolved
+Credit lead: MCA Records (North America) / Virgin Records (worldwide)
+https://en.wikipedia.org/wiki/Bat_Out_of_Hell_II%3A_Back_into_Hell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0b5a0560104f9ed180d083c8d317b33d3c795b91bb9d5133e80e118d8afc6266.webp
+Meat Loaf – Bat Out of Hell II: Back into Hell (1993)
+Original album · Distribution rights unresolved
+Credit lead: MCA Records (North America) / Virgin Records (worldwide)
+https://en.wikipedia.org/wiki/Bat_Out_of_Hell_II%3A_Back_into_Hell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ae55bb9f2b3f336e00463afc53e30eaf1c9324d52eb223fa9157ba93f7f90c89.webp
+Roxette – Joyride (1991)
+Masked question · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Joyride_%28Roxette_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cea866ce6c741b4ae83b155c879579332494f254953f1c5a7ef3e4cf4a64b4d8.webp
+Roxette – Joyride (1991)
+Original album · Distribution rights unresolved
+Credit lead: EMI Records
+https://en.wikipedia.org/wiki/Joyride_%28Roxette_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ab7c95c29ff49328f14364619ba563d4bb32635c03586648efdd56ce650f925.webp
+Roxette – Tourism (1992)
+Masked question · Distribution rights unresolved
+Credit lead: EMI
+https://en.wikipedia.org/wiki/Tourism_%28Roxette_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/77293521705ec5c7b6c7e1e6fc8e717c3a56ba39d46938a826eaf8d133a596a7.webp
+Roxette – Tourism (1992)
+Original album · Distribution rights unresolved
+Credit lead: EMI
+https://en.wikipedia.org/wiki/Tourism_%28Roxette_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/448104bec25f5cb5254faf90fc41daa90b9a4ba3add89555e3782ef26f6c3c5c.webp
+Roxette – Crash! Boom! Bang! (1994)
+Masked question · Distribution rights unresolved
+Credit lead: EMI
+https://en.wikipedia.org/wiki/Crash%21_Boom%21_Bang%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/17b5b0eecf346d3ae209e09568e0c7b5a37ad2bf87f959b6c244cbd43140bcd9.webp
+Roxette – Crash! Boom! Bang! (1994)
+Original album · Distribution rights unresolved
+Credit lead: EMI
+https://en.wikipedia.org/wiki/Crash%21_Boom%21_Bang%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e57b26c719004d0006a4ca84b30ceadf55b4ab9f6706be3d3a3c3de68fec55fb.webp
+Ace of Base – Happy Nation (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Edel-Mega Records / PolyGram / Mushroom Records / Festival Records
+https://en.wikipedia.org/wiki/Happy_Nation
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bbde7cd832240fde8ce9ac499fdf0e7720f17f23f093ea0dbdc809b7bc2a4b48.webp
+Ace of Base – Happy Nation (1992)
+Original album · Distribution rights unresolved
+Credit lead: Edel-Mega Records / PolyGram / Mushroom Records / Festival Records
+https://en.wikipedia.org/wiki/Happy_Nation
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/28c52cf55ea2ab4bd9ae2af6543556c58c2a130abed8d886f0712f44e65333e7.webp
+Simply Red – Stars (1991)
+Masked question · Distribution rights unresolved
+Credit lead: EastWest Records
+https://en.wikipedia.org/wiki/Stars_%28Simply_Red_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/788a10d5802c32d793b9f4c0b7f2d2b187474ea339e2132a6d166081019c0f8e.webp
+Simply Red – Stars (1991)
+Original album · Distribution rights unresolved
+Credit lead: EastWest Records
+https://en.wikipedia.org/wiki/Stars_%28Simply_Red_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aca2b952b08eaeb8f993f27fba52b6f263f835b526cf00ec0938279b96aecfe9.webp
+Sinéad O'Connor – I Do Not Want What I Haven't Got (1990)
+Masked question · Distribution rights unresolved
+Credit lead: Ensign Records / Chrysalis Records
+https://en.wikipedia.org/wiki/I_Do_Not_Want_What_I_Haven%27t_Got
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2f2375a7a5974a4b91c6a0061da4a3160bdc0fff10f8d8d3f4b9b66b4948ed00.webp
+Sinéad O'Connor – I Do Not Want What I Haven't Got (1990)
+Original album · Distribution rights unresolved
+Credit lead: Ensign Records / Chrysalis Records
+https://en.wikipedia.org/wiki/I_Do_Not_Want_What_I_Haven%27t_Got
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1d2ae7b75646b92fe5ee55ca3d0eff71ac8ff50add2898f359d41a0fb97c185f.webp
+Enya – Shepherd Moons (1991)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Music Group (UK) / Reprise Records (US)
+https://en.wikipedia.org/wiki/Shepherd_Moons
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b985978e98a8779d7a0cc6c4b238633ba88b555a7400aaa46ee81ca7dfb30763.webp
+Enya – Shepherd Moons (1991)
+Original album · Distribution rights unresolved
+Credit lead: Warner Music Group (UK) / Reprise Records (US)
+https://en.wikipedia.org/wiki/Shepherd_Moons
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b3dd33e2ab3f1a3f266fb06719c8ab10aef15e0ecef9e44f923d5b228456f1b0.webp
+Johnny Cash – American Recordings (1994)
+Masked question · Distribution rights unresolved
+Credit lead: American Recordings (record label)
+https://en.wikipedia.org/wiki/American_Recordings_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dd3452d857151d637c15433243160a7e82715dd7ecaa7bb6b86794d2cfa92da7.webp
+Johnny Cash – American Recordings (1994)
+Original album · Distribution rights unresolved
+Credit lead: American Recordings (record label)
+https://en.wikipedia.org/wiki/American_Recordings_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/73c6a2cc6e8c19b7031907bee06f19daa82cebc39f57a87da55ea8913766c513.webp
+Tom Petty – Wildflowers (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Wildflowers_%28Tom_Petty_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/22ab70ae2a03bcd21191855779a9ba00b75a26d61952cc82f424d568802fd876.webp
+Tom Petty – Wildflowers (1994)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Wildflowers_%28Tom_Petty_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9356a208366e465bbdebeec7716760049028865d31456bf9cebb180f4068e97d.webp
+Neil Young – Harvest Moon (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Harvest_Moon_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f525d4ef4ed4b986d3c09de06a69d760ea8ae62ea70772482ff625e5e65ce4a8.webp
+Neil Young – Harvest Moon (1992)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/Harvest_Moon_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/005c18f1cce33b3e0b889727f0df84f480f2782cc3378fdb6f5415c9d31b1991.webp
+Tori Amos – Little Earthquakes (1992)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records (US) / East West Records (Europe)
+https://en.wikipedia.org/wiki/Little_Earthquakes
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0eaf65f9b8e1332ffc5546079c3a82d7a30cffe3187031264d217d41ec56a9e5.webp
+Tori Amos – Little Earthquakes (1992)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records (US) / East West Records (Europe)
+https://en.wikipedia.org/wiki/Little_Earthquakes
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e9e9584a4515506aae2963078ff019bf95d47bd9b4dc6075b20e6334060ee7cb.webp
+PJ Harvey – Rid of Me (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Rid_of_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5f2c9c520316849316eae8b63bff70a4da7a50bd8bf12d8bb99cd9bf5db28d07.webp
+PJ Harvey – Rid of Me (1993)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Rid_of_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f3b2d6ee115621497352eec88783337974de5777193132b4f298d51144a60147.webp
+PJ Harvey – To Bring You My Love (1995)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/To_Bring_You_My_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/31d97696db9de558ff3416620d2bd2a532c3c0946359d5fc058b10f3ca479c27.webp
+PJ Harvey – To Bring You My Love (1995)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/To_Bring_You_My_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bc34e1d9a5ee00c3d6a84fe17de103c2fc8de46a013b9a688ae496444844a8c5.webp
+Hole – Live Through This (1994)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/Live_Through_This
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fb2e2ebbbf83c6d27548624a67aa30647616255b459979d0b432258d8434f279.webp
+Hole – Live Through This (1994)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/Live_Through_This
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/324ef19837d6e262cf63295380d648a52cfcac1e7779b620fb8281f55818a49e.webp
+Sheryl Crow – Tuesday Night Music Club (1993)
+Masked question · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Tuesday_Night_Music_Club
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9bea497f5a1d826b3434723658f8fb4f4a7415adfb7e0f69f78c4b3518019cb6.webp
+Sheryl Crow – Tuesday Night Music Club (1993)
+Original album · Distribution rights unresolved
+Credit lead: A&M Records
+https://en.wikipedia.org/wiki/Tuesday_Night_Music_Club
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b4390eb9a2a618b897588e1df517e038773f8e6299818a9b349129e23967286c.webp
+Hootie & the Blowfish – Cracked Rear View (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Cracked_Rear_View
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9d5219b3fc4e3681736b6aae1720a6647ea9741b4016d72f54ce20187849686b.webp
+Hootie & the Blowfish – Cracked Rear View (1994)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Cracked_Rear_View
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d5ec74496b04df83d48f0c81efd0c0a52dc28fd36f9eb7a830fca4c87d702e35.webp
+Counting Crows – August and Everything After (1993)
+Masked question · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/August_and_Everything_After
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0cb5ae648d270cafad2c4524558d3126ba13f1ce2445ba154455cfbcd804cb95.webp
+Counting Crows – August and Everything After (1993)
+Original album · Distribution rights unresolved
+Credit lead: DGC Records
+https://en.wikipedia.org/wiki/August_and_Everything_After
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0cb35100a562e77a894737864654ee37947efa4be2d4fdb2e35c8c650f01d6b5.webp
+The Cranberries – Everybody Else Is Doing It, So Why Can't We? (1993)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Everybody_Else_Is_Doing_It%2C_So_Why_Can%27t_We%3F
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7026166bf224b0a1988569fc1797cb323dd479d929468593296d139aa12dcb5b.webp
+The Cranberries – Everybody Else Is Doing It, So Why Can't We? (1993)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Everybody_Else_Is_Doing_It%2C_So_Why_Can%27t_We%3F
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c662d14847523e815c9f71fb23872b99eac1117ea4a888e5992f3ba21dee8c2c.webp
+The Cranberries – No Need to Argue (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/No_Need_to_Argue
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/04088686b2aa818e733aa716576b6ca056d3fab5fee2f4b978c50a18aeb62225.webp
+The Cranberries – No Need to Argue (1994)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/No_Need_to_Argue
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e9effb3f90f953cecf6c4c98ba38aff8028e64cfa4939c01e01287e8362182ce.webp
+Björk – Debut (1993)
+Original album · Distribution rights unresolved
+Credit lead: One Little Independent Records / Elektra Records
+https://en.wikipedia.org/wiki/Debut_%28Bj%C3%B6rk_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8a7f231b21a86689833bbaeed3764c1b52031f5aa07e855ba85f8808b98184f8.webp
+Björk – Post (1995)
+Original album · Distribution rights unresolved
+Credit lead: One Little Independent Records / Elektra Records / Mother Records / Polydor Records
+https://en.wikipedia.org/wiki/Post_%28Bj%C3%B6rk_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e40756ea8968b72ddd330a28072912a405249e701a960edd2eb253634e26621e.webp
+Björk – Homogenic (1997)
+Original album · Distribution rights unresolved
+Credit lead: One Little Independent Records
+https://en.wikipedia.org/wiki/Homogenic
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9dd4f5946484391169c01eafa9d229da643bc020b6ae82b86963bc06564fc7c3.webp
+Portishead – Dummy (1994)
+Masked question · Distribution rights unresolved
+Credit lead: Go! Discs / London Records
+https://en.wikipedia.org/wiki/Dummy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4b0990dd3b44c1f857775b86c1fe07a9d50e579432fb519c739cd22dc51a44d1.webp
+Portishead – Dummy (1994)
+Original album · Distribution rights unresolved
+Credit lead: Go! Discs / London Records
+https://en.wikipedia.org/wiki/Dummy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f36fd5d0233acb62cfd85afa7bb5ae3c385c2f54dcae4ee632f904272c19f06a.webp
+Massive Attack – Blue Lines (1991)
+Masked question · Distribution rights unresolved
+Credit lead: The Wild Bunch (sound system) / Virgin Records
+https://en.wikipedia.org/wiki/Blue_Lines
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2c0fa68b940363cd9ee6b73dbc873231e12deb2f15664614c9100383440d5b86.webp
+Massive Attack – Blue Lines (1991)
+Original album · Distribution rights unresolved
+Credit lead: The Wild Bunch (sound system) / Virgin Records
+https://en.wikipedia.org/wiki/Blue_Lines
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bf7ba0ca49e01fbbe7b25282ae4827f70440c298c379f3b19469f1c2a62354b4.webp
+Massive Attack – Mezzanine (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records / Circa
+https://en.wikipedia.org/wiki/Mezzanine_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/477d5e921b8fa91fbe5085941ea4673570c2506a1c633fc8c51eb433b9e9619d.webp
+Massive Attack – Mezzanine (1998)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records / Circa
+https://en.wikipedia.org/wiki/Mezzanine_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/49577ea9573db4b451afe7cc8bd3c4312443fbcf84e211246b01db0ef14ccfab.webp
+The Prodigy – Music for the Jilted Generation (1994)
+Masked question · Distribution rights unresolved
+Credit lead: XL Recordings
+https://en.wikipedia.org/wiki/Music_for_the_Jilted_Generation
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8afb93e12d486d946a828243ca8be4c67fc45bc62f87549bc3b2b1b0945266ec.webp
+The Prodigy – Music for the Jilted Generation (1994)
+Original album · Distribution rights unresolved
+Credit lead: XL Recordings
+https://en.wikipedia.org/wiki/Music_for_the_Jilted_Generation
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b8600c118d5b71a45f0c05df1c6dbd656cfa8178f7bff07868cddb40abaf37d8.webp
+The Prodigy – The Fat of the Land (1997)
+Masked question · Distribution rights unresolved
+Credit lead: XL Recordings (UK) / Maverick (company) (US)
+https://en.wikipedia.org/wiki/The_Fat_of_the_Land
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/644f0c9f7ac02925e28b2390f645943a446a07546230ed494e1d1d2cca8e04bc.webp
+The Prodigy – The Fat of the Land (1997)
+Original album · Distribution rights unresolved
+Credit lead: XL Recordings (UK) / Maverick (company) (US)
+https://en.wikipedia.org/wiki/The_Fat_of_the_Land
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/683db119f3915223297aaed1f05f15800decbc9505bf3172b71850d8c48d1cf2.webp
+The Chemical Brothers – Dig Your Own Hole (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Freestyle Dust / Virgin Records (UK) / Astralwerks (US)
+https://en.wikipedia.org/wiki/Dig_Your_Own_Hole
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7f112139cc93a5084e1bf0676ccca1283e5f1882d66ce04742e709c8e6b2b96f.webp
+The Chemical Brothers – Dig Your Own Hole (1997)
+Original album · Distribution rights unresolved
+Credit lead: Freestyle Dust / Virgin Records (UK) / Astralwerks (US)
+https://en.wikipedia.org/wiki/Dig_Your_Own_Hole
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/069437f2e805c687e3dfe4f1f31100788a55829ad63d72062dea6b7027f94cc0.webp
+Fatboy Slim – You've Come a Long Way, Baby (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Skint Records / Astralwerks
+https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way%2C_Baby
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b44c97e04d80e1fb060b08be2fb4a1d4743f3acf22661b4c32a6e2e45925b4f3.webp
+Fatboy Slim – You've Come a Long Way, Baby (1998)
+Original album · Distribution rights unresolved
+Credit lead: Skint Records / Astralwerks
+https://en.wikipedia.org/wiki/You%27ve_Come_a_Long_Way%2C_Baby
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f05d5855f97044fca9def987d4c2db211820d54618ab47e585ecf26077752bc2.webp
+Daft Punk – Homework (1997)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records / Soma Quality Recordings
+https://en.wikipedia.org/wiki/Homework_%28Daft_Punk_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/077e3c9ea128f32dcc5cb96dd823f6fc04ff2945d6128db46ec38298ce6b2f9d.webp
+Daft Punk – Homework (1997)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records / Soma Quality Recordings
+https://en.wikipedia.org/wiki/Homework_%28Daft_Punk_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ccb7e73af8fa12ffdc24c5ee30b7e3b4fbdda9169cbf66d48d78cfde3e18e347.webp
+Moby – Play (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Mute Records / V2 Records
+https://en.wikipedia.org/wiki/Play_%28Moby_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c0fa7e0d2c1efd36621151cf51c5329be1b7203d38cb40429999e67db845cb53.webp
+Moby – Play (1999)
+Original album · Distribution rights unresolved
+Credit lead: Mute Records / V2 Records
+https://en.wikipedia.org/wiki/Play_%28Moby_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4d9bfe37dc3f7952ac05f05cdfd7ab84912009af4bad6194a52400f86431b7da.webp
+Air – Moon Safari (1998)
+Masked question · Distribution rights unresolved
+Credit lead: Source / Virgin Records
+https://en.wikipedia.org/wiki/Moon_Safari
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bba8f8a238ad5f84e13c89fb808dc11ba0005e36fd38901070f5927d8c2b7210.webp
+Air – Moon Safari (1998)
+Original album · Distribution rights unresolved
+Credit lead: Source / Virgin Records
+https://en.wikipedia.org/wiki/Moon_Safari
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8890335e6ba389eed99137ed6d66da9045f300b82e98beb8ab464ec1d291c78f.webp
+Travis – The Man Who (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Independiente (record label)
+https://en.wikipedia.org/wiki/The_Man_Who
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/10922b7cb2b102cd4f8797f618eaa7bd3557db4005f6b7bd2404e238a9b5288c.webp
+Travis – The Man Who (1999)
+Original album · Distribution rights unresolved
+Credit lead: Independiente (record label)
+https://en.wikipedia.org/wiki/The_Man_Who
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/69f03640d7ec5a922455239271892161f95b9ebd5f7761a35a1638cb87af492c.webp
+The Flaming Lips – The Soft Bulletin (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/The_Soft_Bulletin
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/70846c7caa625ce91624abb44239c190a631dbb0513adc2775135ea981436071.webp
+The Flaming Lips – The Soft Bulletin (1999)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/The_Soft_Bulletin
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fd6baa8bc5f1d434ab37e96761891303ab80be42bc7f254e9d6cdb15545955f1.webp
+Sigur Rós – Ágætis byrjun (1999)
+Original album · Distribution rights unresolved
+Credit lead: Fat Cat Records / Smekkleysa Records
+https://en.wikipedia.org/wiki/%C3%81g%C3%A6tis_byrjun
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7673538d12c42f0260bd441d3fb72548edfd57cc66ef3ca18f3c288b79eeec5f.webp
+Linkin Park – Hybrid Theory (2000)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Hybrid_Theory
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b6edf966881cc4ef5836d19c2f9947f78c2ed7fe1eaedc3318a81c37d8518803.webp
+Linkin Park – Hybrid Theory (2000)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records
+https://en.wikipedia.org/wiki/Hybrid_Theory
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8487ddb695068852bf7cb37a351e344854387c1664d6ed3749ea5e5197bac888.webp
+Linkin Park – Meteora (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Machine Shop Recordings
+https://en.wikipedia.org/wiki/Meteora_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0bc04d990623f79e27332370231c5451fbff9c346b38c172b7a261fd44bc721f.webp
+Linkin Park – Meteora (2003)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Machine Shop Recordings
+https://en.wikipedia.org/wiki/Meteora_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9c76bd6e86263c8515a6ccef2dd0a55a5090390d8af96534ba01c53e321f811d.webp
+The Strokes – Is This It (2001)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Records / Rough Trade Records
+https://en.wikipedia.org/wiki/Is_This_It
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b3dbadd6480d31e84d7a7f118343ecdde8605046cfa0208e673c51e2652a2257.webp
+The Strokes – Is This It (2001)
+Original album · Distribution rights unresolved
+Credit lead: RCA Records / Rough Trade Records
+https://en.wikipedia.org/wiki/Is_This_It
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4e45097436fac83c362d53b830e96f94e36df7f249377eadc83b1d762cd9334e.webp
+The White Stripes – White Blood Cells (2001)
+Original album · Distribution rights unresolved
+Credit lead: Sympathy for the Record Industry / V2 Records
+https://en.wikipedia.org/wiki/White_Blood_Cells
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f654a23199aefc098c981bc8f5c96f81596f2427c249c0495285822de996aa5c.webp
+The White Stripes – Elephant (2003)
+Original album · Distribution rights unresolved
+Credit lead: V2 Records / XL Recordings / Third Man Records
+https://en.wikipedia.org/wiki/Elephant_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/22c6e442e8f49677ffe2b8c91d82c906fc383521cb77d538e2c3c571e53c6ece.webp
+The Killers – Hot Fuss (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Hot_Fuss
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/38f3124ca64a14b02fb46a083b46da4f2b1f8bed10f7878c2a91e9c5901afd84.webp
+The Killers – Hot Fuss (2004)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Hot_Fuss
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/88dc42142f0d7261436acdc3f1c55e6be9072142ca1846d44dd30ac5f2a575b9.webp
+The Killers – Sam's Town (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Sam%27s_Town
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6bea58015d889a170a3074d2f3e021f4dc718fa23379bbdb9ba02833dbc6dbf0.webp
+The Killers – Sam's Town (2006)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Sam%27s_Town
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/48e5afea28ec2a84ed919232bf069727f4a86b3a1842a892d61347b1ef57c578.webp
+Arctic Monkeys – Whatever People Say I Am, That's What I'm Not (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Whatever_People_Say_I_Am%2C_That%27s_What_I%27m_Not
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b6843a4329ab244c28b2bbce589853220a7c6c48b16bc492d1e519e6c8d52329.webp
+Arctic Monkeys – Whatever People Say I Am, That's What I'm Not (2006)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Whatever_People_Say_I_Am%2C_That%27s_What_I%27m_Not
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f42bae2bab1124322547d4927189020882c6ba86f27693c962c9e9ec631183ab.webp
+Arctic Monkeys – Favourite Worst Nightmare (2007)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Favourite_Worst_Nightmare
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/958015d1d27b9c078810d51389752bc96dede8d3957355ea6f618077cbc465dd.webp
+Arctic Monkeys – Favourite Worst Nightmare (2007)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Favourite_Worst_Nightmare
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ea19f729693e66a929c1451a3a8b392937aa44e2b0dd920319ce503e7102f655.webp
+Arctic Monkeys – Humbug (2009)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Humbug_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bdf9d9d3747d4a134eb929cae8231db2dd812d62182e12a7d746b8dfe0c20d49.webp
+Arctic Monkeys – Humbug (2009)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Humbug_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/45eb95d80e063eb282e079a8177b2fa01977c603ecb6c89876a44048d3566f3f.webp
+The Libertines – Up the Bracket (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/Up_the_Bracket
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/65db6013a656e0f106684a7eb09a2b6c4fc8ebb659745877a263f3d667c4ede4.webp
+The Libertines – Up the Bracket (2002)
+Original album · Distribution rights unresolved
+Credit lead: Rough Trade Records
+https://en.wikipedia.org/wiki/Up_the_Bracket
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ac062e961cfe25921c721d7f734afe6f1853c281ce0b4734e78d83746aa4c368.webp
+Franz Ferdinand – Franz Ferdinand (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Franz_Ferdinand_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5b04bfbebbd4463598792a459bd75a098deaecc881345701d37e3e8b2e019d7a.webp
+Franz Ferdinand – Franz Ferdinand (2004)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Franz_Ferdinand_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Franz Ferdinand – Franz Ferdinand
+Domino Recording Company
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Franz_Ferdinand_(2004)_cover.svg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/e60b558440351a3d3b0a6214a5224c218ab2c5ee3194f2c2465e7746168aeef3.webp
+Bloc Party – Silent Alarm (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Wichita Recordings
+https://en.wikipedia.org/wiki/Silent_Alarm
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/724a0d74901bf5389d9e888bcd2c0e7323ddf7f0234f78cd6eda816cc722edc2.webp
+Bloc Party – Silent Alarm (2005)
+Original album · Distribution rights unresolved
+Credit lead: Wichita Recordings
+https://en.wikipedia.org/wiki/Silent_Alarm
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d271d7c717180b56e93b4efa613cb3c22aeb7bd63cab6486fd2ec56a54c8b5d8.webp
+Kaiser Chiefs – Employment (2005)
+Masked question · Distribution rights unresolved
+Credit lead: B-Unique Records
+https://en.wikipedia.org/wiki/Employment_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/06a1932b9521e4d81e66f5956bce51ff351741d51f4bd84dbb0dbf83324b6ff2.jpg
+Kaiser Chiefs – Employment (2005)
+Original album · Distribution rights unresolved
+Credit lead: B-Unique Records
+https://en.wikipedia.org/wiki/Employment_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/301b813807deb9d911149301fbd1b94b395c7966a84ff4ca94532c1a3c8767fa.webp
+Arcade Fire – Funeral (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Merge Records
+https://en.wikipedia.org/wiki/Funeral_%28Arcade_Fire_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ebc7061341446df8d7d3632e8376a1aaf993ecb479421d7c0e9a37ca50a90e88.webp
+Arcade Fire – Funeral (2004)
+Original album · Distribution rights unresolved
+Credit lead: Merge Records
+https://en.wikipedia.org/wiki/Funeral_%28Arcade_Fire_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/861728c59b5227bb58eae5db7f9b04c6eadf4fa7eb509d6d2f84a85a1aed4bb9.webp
+Arcade Fire – Neon Bible (2007)
+Original album · Distribution rights unresolved
+Credit lead: Merge Records
+https://en.wikipedia.org/wiki/Neon_Bible
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6469f33a807bf7b3af7a9855d9b66b4a98b02bcdb47dd3d606091d1a17ec0610.webp
+Interpol – Turn on the Bright Lights (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Matador Records
+https://en.wikipedia.org/wiki/Turn_On_the_Bright_Lights
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ef4632a33f50737824bebb2560b96e598b7249000348d2f7a82d18325867f837.webp
+Interpol – Turn on the Bright Lights (2002)
+Original album · Distribution rights unresolved
+Credit lead: Matador Records
+https://en.wikipedia.org/wiki/Turn_On_the_Bright_Lights
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1fb1cf3cbae94012b283f37d9c873943ba48790a1ad4746e597e1ed545e3f90d.webp
+Queens of the Stone Age – Rated R (2000)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope Records
+https://en.wikipedia.org/wiki/Rated_R_%28Queens_of_the_Stone_Age_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Queens of the Stone Age – Rated R
+Interscope Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Queens_of_the_Stone_Age_-_Rated_R.png
+Archived question version with identifying text concealed.
+
+media/0af42aba8021184c4c6a75f918f797d726afd9b3c67756d2f3438947221e9927.webp
+Queens of the Stone Age – Rated R (2000)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records
+https://en.wikipedia.org/wiki/Rated_R_%28Queens_of_the_Stone_Age_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Queens of the Stone Age – Rated R
+Interscope Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Queens_of_the_Stone_Age_-_Rated_R.png
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/4f4895c3d91af4ca68719cf8903f1dc5299f35156d1197b8e499a26a19e3f1bf.webp
+Queens of the Stone Age – Songs for the Deaf (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope Records
+https://en.wikipedia.org/wiki/Songs_for_the_Deaf
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/08bbffadc530de2fac7098ed24ff5f59704a4c4737fdae0229d04ebd3ae5778b.webp
+Queens of the Stone Age – Songs for the Deaf (2002)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records
+https://en.wikipedia.org/wiki/Songs_for_the_Deaf
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/14437c8f4414824cb5ea6ec5d1e530920392b18a4215dc9b78b5ba4061989f3f.webp
+Radiohead – Kid A (2000)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Kid_A
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/24732ada1b9c786336a0cbfc34b1548ff055d538d91a23cd42fc348e5de085c9.webp
+Radiohead – Kid A (2000)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Kid_A
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2573da41be8cc614f582ce6db239c7f684dddeef87ee6b7c558174a7865a5f71.webp
+Radiohead – Amnesiac (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Amnesiac_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e7496b44ebb39eca35d5d236bd408187e3a3b0bb4122f703acf78af6aa96b201.webp
+Radiohead – Amnesiac (2001)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Amnesiac_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/22549f399da5c4188650afbe313ab5c7a44ae8ff0947750500736e8d8ff73a72.webp
+Radiohead – In Rainbows (2007)
+Masked question · Distribution rights unresolved
+Credit lead: Self-released / XL Recordings / TBD Records (North America)
+https://en.wikipedia.org/wiki/In_Rainbows
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6aa60045882e380a3dfea0e1b994b999547463f87c9065030c8591b373f07899.webp
+Radiohead – In Rainbows (2007)
+Original album · Distribution rights unresolved
+Credit lead: Self-released / XL Recordings / TBD Records (North America)
+https://en.wikipedia.org/wiki/In_Rainbows
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f0d1dee110205cdeb396f9c7b38e38cd0b27159a0f1b7d4237c30800ab637472.webp
+Coldplay – X&Y (2005)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/X%26Y
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/10522be3a969c54bfb23755edb804e4e38065e490ca64f4211920297fe6b0623.webp
+Coldplay – Viva la Vida or Death and All His Friends (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Viva_la_Vida_or_Death_and_All_His_Friends
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/76e7d7a8e54066d41b7f6df00eb3795f6f60aa003fabf3d67648d75e3bb6f9cb.webp
+Coldplay – Viva la Vida or Death and All His Friends (2008)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Capitol Records
+https://en.wikipedia.org/wiki/Viva_la_Vida_or_Death_and_All_His_Friends
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6997b4df67f69f59b46662721a89a1a4f71e4a959451a2ef133add156fe5a851.webp
+Muse – Origin of Symmetry (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Taste Media
+https://en.wikipedia.org/wiki/Origin_of_Symmetry
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ed1bc2b47451e72fadf2306fb12e03318a62efeab95f293b3257c7aef6fa2364.webp
+Muse – Origin of Symmetry (2001)
+Original album · Distribution rights unresolved
+Credit lead: Taste Media
+https://en.wikipedia.org/wiki/Origin_of_Symmetry
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9f6a67d8607e60868eb894cf9d485d1732446b9d15cf120ee20d28bfe317e2dd.webp
+Muse – Absolution (2003)
+Original album · Distribution rights unresolved
+Credit lead: Taste Media
+https://en.wikipedia.org/wiki/Absolution_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cbc9833734b5b3af46ae4986f1c5d9209b5ac637190e7bf8e506df94fc82e802.webp
+Muse – Black Holes and Revelations (2006)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Helium-3
+https://en.wikipedia.org/wiki/Black_Holes_and_Revelations
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/896edd4764bc5210c1ae93cce6745a7100dd2cdfdf54845ba41821191fe2d0e5.webp
+Green Day – American Idiot (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/American_Idiot
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9bf8e19bbc3f6913ca87a09a6f5a0422aa12fe672c683157b517b4829566c3f2.webp
+Green Day – American Idiot (2004)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/American_Idiot
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/76fb0c6930f607764862b86290e81177aeb5586f33261def22ecd07d80931ba6.webp
+System of a Down – Toxicity (2001)
+Masked question · Distribution rights unresolved
+Credit lead: American Recordings (record label) / Columbia Records
+https://en.wikipedia.org/wiki/Toxicity_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fcc715cd5000a14b2f3a1e22259b5e5a1a02ef46d6cc5450a1feab9d4fef6f87.webp
+System of a Down – Toxicity (2001)
+Original album · Distribution rights unresolved
+Credit lead: American Recordings (record label) / Columbia Records
+https://en.wikipedia.org/wiki/Toxicity_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ccb834a4565ee9120b786609fa05356018ec96348aead44c4cd33b5debe3c95e.webp
+Evanescence – Fallen (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Wind-up Records
+https://en.wikipedia.org/wiki/Fallen_%28Evanescence_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2b2505c3911c78d84f93f5c62cd019eb941c6f9af70f83b0d70423052947d58d.webp
+Evanescence – Fallen (2003)
+Original album · Distribution rights unresolved
+Credit lead: Wind-up Records
+https://en.wikipedia.org/wiki/Fallen_%28Evanescence_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0df2159ce9440dfd4cd88d5c1bdca470cd3baab6d03bc283d9d54b92f4c6e708.webp
+Gorillaz – Gorillaz (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Virgin Records / EMI Records
+https://en.wikipedia.org/wiki/Gorillaz_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ca8ee78ca61b3d84731aafb25e0acd3603734cb2c24c9e27a0b1e6ae7ead0366.webp
+Gorillaz – Gorillaz (2001)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Virgin Records / EMI Records
+https://en.wikipedia.org/wiki/Gorillaz_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ed502231369a5ea7aa89c270387c94567157163ce68e0b529bb8c46f24efa54.webp
+Gorillaz – Demon Days (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Virgin Records / EMI Records
+https://en.wikipedia.org/wiki/Demon_Days
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/22dff2541e708487dc38d9aa989b35a757d958265410d50367eb4c6b3ccf8fb3.webp
+Gorillaz – Demon Days (2005)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Virgin Records / EMI Records
+https://en.wikipedia.org/wiki/Demon_Days
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/49c384b537f9b9597cfefb26a827028f9773d0b4da5993e0b48becc0bef0ba96.webp
+Daft Punk – Discovery (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Discovery_%28Daft_Punk_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a5a71fdc02e70d634ebbd9eadff7d92ec7f5c498e87b2407e6aa204f70f1bd44.webp
+Daft Punk – Discovery (2001)
+Original album · Distribution rights unresolved
+Credit lead: Virgin Records
+https://en.wikipedia.org/wiki/Discovery_%28Daft_Punk_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a6c2a076d0effc55b66d03ad0516a19bb942711dbe31d54b7cab6e867a80762.webp
+Kings of Leon – Only by the Night (2008)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Only_by_the_Night
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e9aa458a9532edd1ab409c622b829879a58c199be7dd13a3fa92db99e0e08c2c.webp
+Kings of Leon – Only by the Night (2008)
+Original album · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Only_by_the_Night
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3f2016097a6cc72b415d6d79955718acc70177a61694ef96b7a68242131fc2cc.webp
+Eminem – The Slim Shady LP (1999)
+Masked question · Distribution rights unresolved
+Credit lead: Aftermath Entertainment / WEB Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/The_Slim_Shady_LP
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/36a204f4e5bfcb3ca48a17b7b559a0fa4629f7d3003e9ea79d297eeb21aa8eb4.webp
+Eminem – The Slim Shady LP (1999)
+Original album · Distribution rights unresolved
+Credit lead: Aftermath Entertainment / WEB Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/The_Slim_Shady_LP
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/58d81586edf45b7867cb0dfdaff48601956c10432b66b1c840f86ed5544608f1.webp
+Eminem – The Marshall Mathers LP (2000)
+Masked question · Distribution rights unresolved
+Credit lead: Goliath Artists / Aftermath Entertainment / WEB Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/The_Marshall_Mathers_LP
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e44cbf9ae64c8efca181074a02112bdcecf8edcc283bbb3d1d97bbd69a8cf5c.webp
+Eminem – The Marshall Mathers LP (2000)
+Original album · Distribution rights unresolved
+Credit lead: Goliath Artists / Aftermath Entertainment / WEB Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/The_Marshall_Mathers_LP
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/eb44be1eb208fc0532017a536e00e695c54b5e9be18990d0c70b4dc5e1093000.webp
+Eminem – The Eminem Show (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Shady Records / Goliath Artists / Aftermath Entertainment / WEB Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/The_Eminem_Show
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/88fdfc9d7ae228406ffd19b28b29d52d3c37f46d6efecdff0c06dfd4652b9ebf.webp
+Eminem – The Eminem Show (2002)
+Original album · Distribution rights unresolved
+Credit lead: Shady Records / Goliath Artists / Aftermath Entertainment / WEB Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/The_Eminem_Show
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1f5283d770a444f344272e13d3e7776217c8fdaa1e010619e19a227609e84157.webp
+50 Cent – Get Rich or Die Tryin' (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope Records / G-Unit Records / Shady Records / Aftermath Entertainment / Violator Records
+https://en.wikipedia.org/wiki/Get_Rich_or_Die_Tryin%27
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f14910c8f8021ef5073bd40690f028741a171016c943902345417e6e15f90e24.webp
+50 Cent – Get Rich or Die Tryin' (2003)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records / G-Unit Records / Shady Records / Aftermath Entertainment / Violator Records
+https://en.wikipedia.org/wiki/Get_Rich_or_Die_Tryin%27
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9681ef6e16770a7e648598aabe6e6d82e0cc8ee0cf29daadca57f0a9d0a6c6dd.webp
+Jay-Z – The Blueprint (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Island Def Jam
+https://en.wikipedia.org/wiki/The_Blueprint
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ce6bfcea9c4e15706d1fac4a758d99fa4d2b856ea5212a0ba3f06364a7ded392.webp
+Jay-Z – The Blueprint (2001)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Island Def Jam
+https://en.wikipedia.org/wiki/The_Blueprint
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/593ae508219e41b14421b9f87438b2c30af5ab59c3a885bfdc325c60a413f27b.webp
+Jay-Z – The Black Album (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Island Def Jam
+https://en.wikipedia.org/wiki/The_Black_Album_%28Jay-Z_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a9e46f4a60aaa20eac31224616bf2ca4985a7d4a2183ae8e0f646d03b9e39ef1.webp
+Jay-Z – The Black Album (2003)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Island Def Jam
+https://en.wikipedia.org/wiki/The_Black_Album_%28Jay-Z_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3933b943e2c846ae733fc5f6d8073bc25b23faf20b1c71e84f096c814befed43.webp
+Kanye West – The College Dropout (2004)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Def Jam Recordings
+https://en.wikipedia.org/wiki/The_College_Dropout
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7c6f23c193d15a4748820da2c3f0d96df2d38c134e03c3d21ca48ce072443282.webp
+Kanye West – Late Registration (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Def Jam Recordings
+https://en.wikipedia.org/wiki/Late_Registration
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/86d850d746b9c913c7ec1c47b24e04763a37295e5054105c4409c2079aaa24b9.webp
+Kanye West – Late Registration (2005)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Def Jam Recordings
+https://en.wikipedia.org/wiki/Late_Registration
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/14fc824ba034ca0083a65b3d7691a63377ddbf8c3ea40422f3b49c13cda11fe9.webp
+Kanye West – Graduation (2007)
+Masked question · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Def Jam Recordings
+https://en.wikipedia.org/wiki/Graduation_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c23cb861bf1f74ac45a5e44c96ad7d42b92d16d256a0ac074c45c7eabc67121.webp
+Kanye West – Graduation (2007)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella Records / Def Jam Recordings
+https://en.wikipedia.org/wiki/Graduation_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/109ee5bb34d1fc154baea9199b743cbba5144a000ca4ae2da492b9124b61d0a1.webp
+Outkast – Stankonia (2000)
+Masked question · Distribution rights unresolved
+Credit lead: LaFace / Arista Records
+https://en.wikipedia.org/wiki/Stankonia
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1a1e0f4c8f500e6df4d307eb64fc44b816979e3d75477f91a1fd76da87a9580d.webp
+Outkast – Stankonia (2000)
+Original album · Distribution rights unresolved
+Credit lead: LaFace / Arista Records
+https://en.wikipedia.org/wiki/Stankonia
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1758337993d38bc352a1dac6e570a565cd091ddc6a98603cf9dc206439562017.webp
+Outkast – Speakerboxxx/The Love Below (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Speakerboxxx/The_Love_Below
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2fe327ecbf212fb51e0f9ee5cf8965430b7b1fd231ec0171f7752f2873fc63f5.webp
+Outkast – Speakerboxxx/The Love Below (2003)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Speakerboxxx/The_Love_Below
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e45be848ec2177de887f1079dddc9a32ccbcdfaaeab0ba53c2c3ecd125f78574.webp
+Usher – Confessions (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Confessions_%28Usher_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/34091d4f9f202a0026e52adff77e8c24ce30f3476572bd344baee292e6eb2d92.webp
+Usher – Confessions (2004)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Confessions_%28Usher_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5b6e209cebeb73c735a69b7cc03814746d144f1b602767c11748d3cf490a5db0.webp
+Alicia Keys – Songs in A Minor (2001)
+Masked question · Distribution rights unresolved
+Credit lead: J Records
+https://en.wikipedia.org/wiki/Songs_in_A_Minor
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f695c7f69af25581d73c12c1133aff611408b37c727577c327abc6ecd00668bd.webp
+Alicia Keys – Songs in A Minor (2001)
+Original album · Distribution rights unresolved
+Credit lead: J Records
+https://en.wikipedia.org/wiki/Songs_in_A_Minor
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/86c43e9350ebe01acee916167eb937f70a928c253bf43ce23974808c0618de45.webp
+Norah Jones – Come Away with Me (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Blue Note Records
+https://en.wikipedia.org/wiki/Come_Away_with_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2e36f989648b90c9601a7ef8a35df600b92d0686c81ae91150524ee3cbd8b3ed.webp
+Norah Jones – Come Away with Me (2002)
+Original album · Distribution rights unresolved
+Credit lead: Blue Note Records
+https://en.wikipedia.org/wiki/Come_Away_with_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/202076dfeefac4bbc20ffab5b94a75713280184d19fbd75e7f9f74b263c5d294.webp
+Beyoncé – Dangerously in Love (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Music World Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Dangerously_in_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3870240ec1193b9d324227a50301cb02f09672f414d8ee3a0f6f558155e1e9b0.webp
+Beyoncé – Dangerously in Love (2003)
+Original album · Distribution rights unresolved
+Credit lead: Music World Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Dangerously_in_Love
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/14809c255cbba52a6ffa774ded7f4c934fdb2a18bea59fb0ae24552821bd55aa.webp
+Beyoncé – I Am... Sasha Fierce (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Music World Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/I_Am..._Sasha_Fierce
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ce30a0e45e5c6d08fcb1559eb120498c56be51d8d3af12a3e6f69f3378a00c1e.webp
+Beyoncé – I Am... Sasha Fierce (2008)
+Original album · Distribution rights unresolved
+Credit lead: Music World Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/I_Am..._Sasha_Fierce
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/779e66e8093e073ba50c7d75ba8aca6884469753e9e5c4e6f4da023568e67c62.webp
+Rihanna – Good Girl Gone Bad (2007)
+Masked question · Distribution rights unresolved
+Credit lead: SRP / Def Jam Recordings
+https://en.wikipedia.org/wiki/Good_Girl_Gone_Bad
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b9a7d88368653de5c159a59288f6238112331a96270170aa3a46dc2f107bd59a.webp
+Rihanna – Good Girl Gone Bad (2007)
+Original album · Distribution rights unresolved
+Credit lead: SRP / Def Jam Recordings
+https://en.wikipedia.org/wiki/Good_Girl_Gone_Bad
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5991ebb5fcd0a9d09f179ced6e1fc475a42017abb91decab2b4f8d3a15b70659.webp
+Justin Timberlake – Justified (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Jive Records
+https://en.wikipedia.org/wiki/Justified_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/568f5769f467da512400684e0c73038e66e551e18ead0b260f12f1c6b1121b7d.webp
+Justin Timberlake – Justified (2002)
+Original album · Distribution rights unresolved
+Credit lead: Jive Records
+https://en.wikipedia.org/wiki/Justified_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/82302b37811f42267ff80f9365ba2fa88722ed2ed86fdc8c53e66b0945c17837.webp
+Justin Timberlake – FutureSex/LoveSounds (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Jive Records / Zomba Group of Companies
+https://en.wikipedia.org/wiki/FutureSex/LoveSounds
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d62fba9031e6c25f71f516d862a3de50cf6a092c823551851a8df25938dd1fda.webp
+Justin Timberlake – FutureSex/LoveSounds (2006)
+Original album · Distribution rights unresolved
+Credit lead: Jive Records / Zomba Group of Companies
+https://en.wikipedia.org/wiki/FutureSex/LoveSounds
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4b59b24521fbbd8e5a20fd28fd99dbc74169f078bb2b516f8d61acf1ad6e6e9c.webp
+Kylie Minogue – Fever (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Parlophone / Festival Records
+https://en.wikipedia.org/wiki/Fever_%28Kylie_Minogue_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c79e90ddf15af22b7ff0c6d01d2eb02833d3b9fa7c6396915b7ad35d83794ed.webp
+Kylie Minogue – Fever (2001)
+Original album · Distribution rights unresolved
+Credit lead: Parlophone / Festival Records
+https://en.wikipedia.org/wiki/Fever_%28Kylie_Minogue_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a9d4a6fef55297f8069f4fe5e951c94e4605ba4c10be224264d71f799ba98bc8.webp
+Madonna – Music (2000)
+Masked question · Distribution rights unresolved
+Credit lead: Maverick (company) / Warner Records
+https://en.wikipedia.org/wiki/Music_%28Madonna_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c979ae122e45510c6080ea45f1cf5470c661fc75d3a94bbc817a04a65247ded3.webp
+Madonna – Music (2000)
+Original album · Distribution rights unresolved
+Credit lead: Maverick (company) / Warner Records
+https://en.wikipedia.org/wiki/Music_%28Madonna_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/47ff6538d26fb78fb085578d60fdffd891469e54f795c8a2028cb76d5cd492bf.webp
+Madonna – Confessions on a Dance Floor (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Confessions_on_a_Dance_Floor
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/68aa57386374f761288257500f031f4ec67cdb8f47947de589d3ee84d693ced4.webp
+Madonna – Confessions on a Dance Floor (2005)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Confessions_on_a_Dance_Floor
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6900987e36ace02b3b6fd228b67232a45f03c78de5eff593dad1348ad1c4f947.webp
+Avril Lavigne – Let Go (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Let_Go_%28Avril_Lavigne_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3dbe29e16b63f02eaa360c8bc84c1d69af6ceaf044b95796af9cac2580c0c202.webp
+Avril Lavigne – Let Go (2002)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Let_Go_%28Avril_Lavigne_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/096169a92359f3d96e7ab5c71584b01a50ef8b816964176263160a9d35139e6f.webp
+Pink – Missundaztood (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Missundaztood
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/afc3feb1b47e4e6f7c14c284715a7f743f57108b4a3c09e410d66df5a7cb8d70.webp
+Pink – Missundaztood (2001)
+Original album · Distribution rights unresolved
+Credit lead: Arista Records
+https://en.wikipedia.org/wiki/Missundaztood
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/caa510c7ca6a889f7c9ab1472fa213ac84165948af7712ef204068e0d3945307.webp
+Lady Gaga – The Fame (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Streamline / KonLive Distribution / Cherrytree Records / Interscope
+https://en.wikipedia.org/wiki/The_Fame
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9c62633c71a7c2f5139f4072d199ada14630ae3669db7a75910af7b686246fd7.webp
+Lady Gaga – The Fame (2008)
+Original album · Distribution rights unresolved
+Credit lead: Streamline / KonLive Distribution / Cherrytree Records / Interscope
+https://en.wikipedia.org/wiki/The_Fame
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f35feecca33ad19604bd3cebd260bda398cf58b9e0f7ec86f9ada6169df57989.webp
+Katy Perry – One of the Boys (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/One_of_the_Boys
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b9b9ca5aef37a10d7c27a3c15a444b2f18eeb91dfd9c07cfd557a516d811574a.webp
+Katy Perry – One of the Boys (2008)
+Original album · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/One_of_the_Boys
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9bda12f07206d41a113f52d095a1365cd635f30ed817b9da7bdeed933091915d.webp
+Taylor Swift – Fearless (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/Fearless_%28Taylor_Swift_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c4b5b33d90b240c70ea54ea7a57c429c5b4852a428f499f255831071dbce25e.webp
+Taylor Swift – Fearless (2008)
+Original album · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/Fearless_%28Taylor_Swift_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f675c0daa9f5d93a614cdf2b5363f7b9bdc8a0a569df9896b07c345e2fcaeed4.webp
+James Blunt – Back to Bedlam (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records / Custard Records
+https://en.wikipedia.org/wiki/Back_to_Bedlam
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/71085330278d2ea13ead750bd5e8382c0ca95b9d6afdff06ca348f12a6eeeb39.webp
+James Blunt – Back to Bedlam (2004)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records / Custard Records
+https://en.wikipedia.org/wiki/Back_to_Bedlam
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ed102bb308b5d9cc4d327c977f1caf28d447829aae724d59e517d556bce9ace0.webp
+Scissor Sisters – Scissor Sisters (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Polydor Records / Universal Records (1995−2006)
+https://en.wikipedia.org/wiki/Scissor_Sisters_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/297170157f0a715ed084ad212e2df350964fcab6a08528dd60efe2142be5bf5a.webp
+Scissor Sisters – Scissor Sisters (2004)
+Original album · Distribution rights unresolved
+Credit lead: Polydor Records / Universal Records (1995−2006)
+https://en.wikipedia.org/wiki/Scissor_Sisters_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/440f62b7453ba58624a670f6d5b5e232e21ac13c6e48d5f41cf01a06fc8fe55a.webp
+The Darkness – Permission to Land (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Permission_to_Land
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a5735fc6c00858a2762950a8dd5cbdd01e25c3e5f43ba2bdc3a91368d098d1d4.webp
+The Darkness – Permission to Land (2003)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Permission_to_Land
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2ca6685d73f9eb40c83569ae92de98a7f52401c1ffb808f514c5d029ed7c828b.webp
+Jet – Get Born (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Capitol Records / Elektra Records
+https://en.wikipedia.org/wiki/Get_Born
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/15b7354b8fae698cbfc9ac353236296cf52b7556d4dc0d7b3ed7081a0d63988e.webp
+Jet – Get Born (2003)
+Original album · Distribution rights unresolved
+Credit lead: Capitol Records / Elektra Records
+https://en.wikipedia.org/wiki/Get_Born
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7d70c43538482efae5f0ac6be0868babdeee31b8ec464fcfa39260bcf1506792.webp
+John Mayer – Room for Squares (2001)
+Masked question · Distribution rights unresolved
+Credit lead: Aware Records / Columbia Records
+https://en.wikipedia.org/wiki/Room_for_Squares
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6f3f308137660832e9ed7fa87255872dbf0f6c9c2351d6064563743183019f0c.webp
+John Mayer – Room for Squares (2001)
+Original album · Distribution rights unresolved
+Credit lead: Aware Records / Columbia Records
+https://en.wikipedia.org/wiki/Room_for_Squares
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/656743ec88384c4777423731846b0a74e0eff11a87472351b64e898b7be3d878.webp
+John Mayer – Continuum (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Aware Records / Columbia Records
+https://en.wikipedia.org/wiki/Continuum_%28John_Mayer_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fcaffe6eaf22dc62c49edc3326180f7327bf120827adcbb24a7e8d36963dfc75.webp
+John Mayer – Continuum (2006)
+Original album · Distribution rights unresolved
+Credit lead: Aware Records / Columbia Records
+https://en.wikipedia.org/wiki/Continuum_%28John_Mayer_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+John Mayer – Continuum
+Aware Records / Columbia Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Continuum_by_John_Mayer_(2006).jpg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/5c38a8573af83159400574a90df212548b2b44925ee32d7e70a599a3d1d947ad.webp
+Jack Johnson – In Between Dreams (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Brushfire Records, Universal Records
+https://en.wikipedia.org/wiki/In_Between_Dreams
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1297e0262c338059242f63168fc3efd920c5afabdeb01aa3c8d07cb25ad78a2f.webp
+Jack Johnson – In Between Dreams (2005)
+Original album · Distribution rights unresolved
+Credit lead: Brushfire Records, Universal Records
+https://en.wikipedia.org/wiki/In_Between_Dreams
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f29026ba48899291ab49fb9cc281289b2c8468a9b19d06062830ee037f8509e4.webp
+Amy Winehouse – Frank (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Frank_%28Amy_Winehouse_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/640a35bb57e7be6c2bd01809d0f69bfa85d7c1790fefd6fb7be11f38b3508c1b.webp
+Amy Winehouse – Frank (2003)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Frank_%28Amy_Winehouse_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d90d3c7a3bb521a785bc0a996ca763d6d59dfb046afa3ba47c2032a2dd83656f.webp
+Adele – 19 (2008)
+Masked question · Distribution rights unresolved
+Credit lead: XL Recordings / Columbia Records
+https://en.wikipedia.org/wiki/19_%28Adele_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f489000f7b53f73a525d23b43758e2f3da7efa72be6ae98ca1e239f9134bc554.webp
+Adele – 19 (2008)
+Original album · Distribution rights unresolved
+Credit lead: XL Recordings / Columbia Records
+https://en.wikipedia.org/wiki/19_%28Adele_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/53ce97daea2c9164f2093a1a8af2c5148c4d248cb0515d105afbb5b94da5da10.webp
+Florence + the Machine – Lungs (2009)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Lungs_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2b7455689b50152fe11e7e7a1451a5c7f41a3bf86a0e956de9b0d1a19babf0b0.webp
+Florence + the Machine – Lungs (2009)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Lungs_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1379c4ebca9de9a4a55b4730ca4f81e2d7462d425c0de5ed322c16af737e205b.webp
+The xx – xx (2009)
+Original album · Distribution rights unresolved
+Credit lead: Young Turks (record label)
+https://en.wikipedia.org/wiki/Xx_%28The_xx_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+The xx – xx
+Young Turks (record label)
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Xx_album_cover.svg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/0cfef40eb049b282f684bf87ed745f3a2f5dbf9d1d271ee0f7eb9bf363a903ec.webp
+MGMT – Oracular Spectacular (2007)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records / RED Ink Records
+https://en.wikipedia.org/wiki/Oracular_Spectacular
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9440bd7b55af16722926b51b20f0e6764239b732aaabb56b90da2f51fe3e6902.webp
+MGMT – Oracular Spectacular (2007)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records / RED Ink Records
+https://en.wikipedia.org/wiki/Oracular_Spectacular
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5b17bb755d5e3460536320c216ccab3c5cce956f2570ae9bb6c16eee97245d42.webp
+Phoenix – Wolfgang Amadeus Phoenix (2009)
+Masked question · Distribution rights unresolved
+Credit lead: V2 Records / Loyauté / Glassnote Records / PIAS Cooperative
+https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Phoenix
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0bac96f40a7eadac4de09f9ee60e2766295ba6485a4489e9c2fe99d6981ceab9.webp
+Phoenix – Wolfgang Amadeus Phoenix (2009)
+Original album · Distribution rights unresolved
+Credit lead: V2 Records / Loyauté / Glassnote Records / PIAS Cooperative
+https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Phoenix
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/61e3562aaa1f75cb2ec14770e2a5769d6b1ce22b31e089358774b188f9db3b79.webp
+Bon Iver – For Emma, Forever Ago (2007)
+Masked question · Distribution rights unresolved
+Credit lead: Jagjaguwar / 4AD
+https://en.wikipedia.org/wiki/For_Emma%2C_Forever_Ago
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aaf2b3101afb17a137d926ea378f73728bcd44b6c80ce9bb2da16bdcc0e065c1.webp
+Bon Iver – For Emma, Forever Ago (2007)
+Original album · Distribution rights unresolved
+Credit lead: Jagjaguwar / 4AD
+https://en.wikipedia.org/wiki/For_Emma%2C_Forever_Ago
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dbbfb65cff1625250c2d249daf5e176c0dc445655ccbd434e520491fde8c46a9.webp
+Fleet Foxes – Fleet Foxes (2008)
+Masked question · Distribution rights unresolved
+Credit lead: Sub Pop / Bella Union
+https://en.wikipedia.org/wiki/Fleet_Foxes_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/20165b6e529f223d3e238505154f318a7c752e2e5d4dad18198ea663a63ef889.webp
+Fleet Foxes – Fleet Foxes (2008)
+Original album · Distribution rights unresolved
+Credit lead: Sub Pop / Bella Union
+https://en.wikipedia.org/wiki/Fleet_Foxes_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/02dc97189029e8665bfcf45e4d9adb98030cf1d8558110a599309e7ec57f1626.webp
+Snow Patrol – Final Straw (2003)
+Masked question · Distribution rights unresolved
+Credit lead: Fiction Records (UK) / A&M Records (US)
+https://en.wikipedia.org/wiki/Final_Straw
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/250bca4fd56bb08fe44a591d95267823d139d61d75dcd48f79cd350ddc4dc015.webp
+Snow Patrol – Final Straw (2003)
+Original album · Distribution rights unresolved
+Credit lead: Fiction Records (UK) / A&M Records (US)
+https://en.wikipedia.org/wiki/Final_Straw
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1c564bdd1731040a70af53d999c4ecda4a0fd6b0c23777eb72e016e10839012c.webp
+Snow Patrol – Eyes Open (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Fiction Records / Polydor Records / A&M Records
+https://en.wikipedia.org/wiki/Eyes_Open_%28Snow_Patrol_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8187e70f6f3f8b23150f7694840e2f6a517f58b8294cc7ae6ad48d07e4b33bae.webp
+Snow Patrol – Eyes Open (2006)
+Original album · Distribution rights unresolved
+Credit lead: Fiction Records / Polydor Records / A&M Records
+https://en.wikipedia.org/wiki/Eyes_Open_%28Snow_Patrol_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd47554c3d314abdb0efb5677aa125b33421de2108a329fb91b87833d64458fd.webp
+Keane – Hopes and Fears (2004)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Hopes_and_Fears
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/095f36f790a2d0953dd84272c7fa8ff70ed6f32c962e246c427d105444b2808a.webp
+Keane – Hopes and Fears (2004)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Hopes_and_Fears
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8347bb21d279333ab4aa2fbf541299177440b628b20c5e99f1eb955db1751e1b.webp
+Doves – The Last Broadcast (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Heavenly Recordings
+https://en.wikipedia.org/wiki/The_Last_Broadcast_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a02aa3b35037a224f720d1858ac6c933f1e5e7766bf6ece917f7d6149b0448ba.webp
+Doves – The Last Broadcast (2002)
+Original album · Distribution rights unresolved
+Credit lead: Heavenly Recordings
+https://en.wikipedia.org/wiki/The_Last_Broadcast_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e111c6ae7bcee6534e74eaf05393f38859b265ccf00a871fac58221419f75099.webp
+The Flaming Lips – Yoshimi Battles the Pink Robots (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Yoshimi_Battles_the_Pink_Robots
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/41812b3c025a7f6fa5cf7425511ffcb41eecc0d87b9ed9b9c12db189bf52ed26.webp
+The Flaming Lips – Yoshimi Battles the Pink Robots (2002)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records
+https://en.wikipedia.org/wiki/Yoshimi_Battles_the_Pink_Robots
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6a2a4b1f4a50209d51af4602d7b51f8e4fbef33c7d968bcc8184ee2de6d31f5b.webp
+Wilco – Yankee Hotel Foxtrot (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Self-released (original) / Nonesuch Records (retail)
+https://en.wikipedia.org/wiki/Yankee_Hotel_Foxtrot
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e562bf15a2b0f58ab413b8605d976844f8bc6704cef9943ff74fe60b8774a23e.webp
+Wilco – Yankee Hotel Foxtrot (2002)
+Original album · Distribution rights unresolved
+Credit lead: Self-released (original) / Nonesuch Records (retail)
+https://en.wikipedia.org/wiki/Yankee_Hotel_Foxtrot
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6198e9172131a1bc9c488d01d6a16aebac607c329cbc007abbff0e1633266a25.webp
+Sufjan Stevens – Illinois (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Asthmatic Kitty/Secretly&nbsp;Canadian and Rough Trade Records
+https://en.wikipedia.org/wiki/Illinois_%28Sufjan_Stevens_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/16721e4b3833d0f535fca64a61aa2c6c6799d966ccdf0654382b6e0664725c55.webp
+Sufjan Stevens – Illinois (2005)
+Original album · Distribution rights unresolved
+Credit lead: Asthmatic Kitty/Secretly&nbsp;Canadian and Rough Trade Records
+https://en.wikipedia.org/wiki/Illinois_%28Sufjan_Stevens_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d4f051194da9c89d30682a8d6998d2cb963a062c0432c67a96509235b68fe4a.webp
+LCD Soundsystem – Sound of Silver (2007)
+Original album · Distribution rights unresolved
+Credit lead: DFA Records / Capitol Records / EMI
+https://en.wikipedia.org/wiki/Sound_of_Silver
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6452cf49200d443e2d3e5ae8ec846dd5cd2f179be85aa545e5c176f9122355ff.webp
+Foo Fighters – One by One (2002)
+Masked question · Distribution rights unresolved
+Credit lead: Roswell Records / RCA Records
+https://en.wikipedia.org/wiki/One_by_One_%28Foo_Fighters_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/85aefdbab60dc65f1eef80fcd504468c0993eeede84c84f965297262c80b0bbf.webp
+Foo Fighters – One by One (2002)
+Original album · Distribution rights unresolved
+Credit lead: Roswell Records / RCA Records
+https://en.wikipedia.org/wiki/One_by_One_%28Foo_Fighters_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c95224bf8018127c0871c62217e2063e0292463b7cb887563a7bbfb7554770c8.webp
+Foo Fighters – In Your Honor (2005)
+Masked question · Distribution rights unresolved
+Credit lead: Roswell Records / RCA Records
+https://en.wikipedia.org/wiki/In_Your_Honor
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a28246135cda26a716efb40ddca06442dfcc57a0776b0dde97b8bfc85736df93.webp
+Foo Fighters – In Your Honor (2005)
+Original album · Distribution rights unresolved
+Credit lead: Roswell Records / RCA Records
+https://en.wikipedia.org/wiki/In_Your_Honor
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/101baab235d30f1ccefddf1c20f1ba15b0d9cb1a5a1e3be284ed2f23f0fd6c9d.webp
+Mumford & Sons – Sigh No More (2009)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records / Glassnote Records
+https://en.wikipedia.org/wiki/Sigh_No_More_%28Mumford_%26_Sons_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/386856eab73bb181cdcfdce98eb25802209c8390a364a348d531775a6f94349d.webp
+Mumford & Sons – Sigh No More (2009)
+Original album · Distribution rights unresolved
+Credit lead: Island Records / Glassnote Records
+https://en.wikipedia.org/wiki/Sigh_No_More_%28Mumford_%26_Sons_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/301b1e4fd781a4db1867f7637174738336a95848f2a0ecc765bda29e60da11d4.webp
+My Chemical Romance – The Black Parade (2006)
+Masked question · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/The_Black_Parade
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/06dbf9a3c9736a30f63696afb9db8556156571c8b938bb69290b340bbe435c80.webp
+My Chemical Romance – The Black Parade (2006)
+Original album · Distribution rights unresolved
+Credit lead: Reprise Records
+https://en.wikipedia.org/wiki/The_Black_Parade
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e7821f593ee39ee94a524334e61b8e8eb15df1b5d416c30952a83392225619b2.webp
+Paramore – Riot! (2007)
+Masked question · Distribution rights unresolved
+Credit lead: Fueled by Ramen
+https://en.wikipedia.org/wiki/Riot%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f4b4ab956abb4ce8914bd6b5a1015935c38acf1643653e7730ff52424f305fb1.webp
+Paramore – Riot! (2007)
+Original album · Distribution rights unresolved
+Credit lead: Fueled by Ramen
+https://en.wikipedia.org/wiki/Riot%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/17451bca849148bb925bdf6e57a86cb7c8a94dcbf93bae37be97fb03c9845495.webp
+Drake – Take Care (2011)
+Masked question · Distribution rights unresolved
+Credit lead: OVO Sound / Young Money Entertainment / Cash Money Records / Republic Records
+https://en.wikipedia.org/wiki/Take_Care
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2163991d06312b50d31715174c3b121f0ec4445e383c1598286d1871e3cca2e6.webp
+Drake – Take Care (2011)
+Original album · Distribution rights unresolved
+Credit lead: OVO Sound / Young Money Entertainment / Cash Money Records / Republic Records
+https://en.wikipedia.org/wiki/Take_Care
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/951af97b8e4b55b2ecdc2540ad10ae8ed4f0544826a0d74cdfb571d58c7b1019.webp
+Drake – Nothing Was the Same (2013)
+Masked question · Distribution rights unresolved
+Credit lead: OVO Sound / Young Money Entertainment / Cash Money Records / Republic Records
+https://en.wikipedia.org/wiki/Nothing_Was_the_Same
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/db9e15a6ca183fbbacd2c21d29f64d7ca66d65f10ec078bf2a5f4c5987e898e1.webp
+Drake – Nothing Was the Same (2013)
+Original album · Distribution rights unresolved
+Credit lead: OVO Sound / Young Money Entertainment / Cash Money Records / Republic Records
+https://en.wikipedia.org/wiki/Nothing_Was_the_Same
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/66fc80c67252e2d2268cf8a71b542b7d9c6a58cd60b006bf7a7ab702c3985d34.webp
+Drake – Views (2016)
+Original album · Distribution rights unresolved
+Credit lead: Cash Money Records / Republic Records / Young Money Entertainment
+https://en.wikipedia.org/wiki/Views_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a15dcd1c05528d328794748b7e6e4fe8067da9f737cbbb3e2b99d7a95f25bf99.webp
+Drake – Scorpion (2018)
+Masked question · Distribution rights unresolved
+Credit lead: Cash Money Records / Republic Records / Young Money Entertainment
+https://en.wikipedia.org/wiki/Scorpion_%28Drake_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d3fabc17338a1d6ce2ab4494864e8699ee5cff38541058c0a36ef56396a87215.webp
+Drake – Scorpion (2018)
+Original album · Distribution rights unresolved
+Credit lead: Cash Money Records / Republic Records / Young Money Entertainment
+https://en.wikipedia.org/wiki/Scorpion_%28Drake_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4f601beb05d8f7958b0589eea2935bda4f078943988d504a2062fdbe3021b24b.webp
+Kendrick Lamar – good kid, m.A.A.d city (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope / Top Dawg Entertainment / Aftermath Entertainment
+https://en.wikipedia.org/wiki/Good_Kid%2C_M.A.A.D_City
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/544e11b42b9e81336dfb4986a4b52ad218cbc4acc0de8b444d33d7d5c8b398e0.webp
+Kendrick Lamar – good kid, m.A.A.d city (2012)
+Original album · Distribution rights unresolved
+Credit lead: Interscope / Top Dawg Entertainment / Aftermath Entertainment
+https://en.wikipedia.org/wiki/Good_Kid%2C_M.A.A.D_City
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/16e255c96b2678182bdf88c2d2e7e7cf68101b3168d80d1f9fbbe2cf420976ed.webp
+Kendrick Lamar – Mr. Morale & the Big Steppers (2022)
+Original album · Distribution rights unresolved
+Credit lead: PGLang / Top Dawg Entertainment / Aftermath Entertainment / Interscope Records
+https://en.wikipedia.org/wiki/Mr._Morale_%26_the_Big_Steppers
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1724d04a72f5ce44a6dd3d0af5cab2acb6e1a9adc2977cefb1c247aa6f0a2e47.webp
+Frank Ocean – Channel Orange (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Def Jam
+https://en.wikipedia.org/wiki/Channel_Orange
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b0aa0ca17e7bd7580454c3dc5ba7592fbbf8bf20fd4167c0ea901c1325376593.webp
+Frank Ocean – Channel Orange (2012)
+Original album · Distribution rights unresolved
+Credit lead: Def Jam
+https://en.wikipedia.org/wiki/Channel_Orange
+Distribution rights unresolved · hello@jadecircuit.com
+
+Frank Ocean – Channel Orange
+Def Jam
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Channel_ORANGE.jpg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/c7c751074ecd5158cb114f6529d5c9cf6146fb7078e1824fed7acd19843ee2f8.webp
+Frank Ocean – Blonde (2016)
+Masked question · Distribution rights unresolved
+Credit lead: Boys Don't Cry
+https://en.wikipedia.org/wiki/Blonde_%28Frank_Ocean_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/223ed4442a572688c4b1ab88ac51c3705d992406ce8c612987b1ca19b932f27c.webp
+Frank Ocean – Blonde (2016)
+Original album · Distribution rights unresolved
+Credit lead: Boys Don't Cry
+https://en.wikipedia.org/wiki/Blonde_%28Frank_Ocean_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4bb3694b5e2819d2109efd8ebe90eac5274a8e355b4436ea0b311f2346eeda6e.webp
+The Weeknd – Beauty Behind the Madness (2015)
+Original album · Distribution rights unresolved
+Credit lead: XO (record label) / Republic Records
+https://en.wikipedia.org/wiki/Beauty_Behind_the_Madness
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7bad23762784fd128710bc9015a480a636422e89eb723c14aeb8af7bd0af1781.webp
+The Weeknd – Starboy (2016)
+Masked question · Distribution rights unresolved
+Credit lead: XO (record label) / Republic Records
+https://en.wikipedia.org/wiki/Starboy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6fde50ef0ee559792f58dd701e7520957b4be652ab2eff5893aa440689f2b552.webp
+The Weeknd – Starboy (2016)
+Original album · Distribution rights unresolved
+Credit lead: XO (record label) / Republic Records
+https://en.wikipedia.org/wiki/Starboy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/167094f395fed00e7632b44d4edae7b2bfa5db2aa871332d24112595c9997e5a.webp
+Kanye West – Yeezus (2013)
+Original album · Distribution rights unresolved
+Credit lead: Roc-A-Fella / Def Jam
+https://en.wikipedia.org/wiki/Yeezus
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1c3371d710b47b585b14a36d5385b3d5d7e1970f25c4f64b69eba1d4c68f91ac.webp
+Kanye West – The Life of Pablo (2016)
+Masked question · Distribution rights unresolved
+Credit lead: GOOD Music / Def Jam
+https://en.wikipedia.org/wiki/The_Life_of_Pablo
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0493ed79cf0286073c6ae976687fa0df219044516582b0a75326c14c8f03dda1.webp
+Kanye West – The Life of Pablo (2016)
+Original album · Distribution rights unresolved
+Credit lead: GOOD Music / Def Jam
+https://en.wikipedia.org/wiki/The_Life_of_Pablo
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a83c51719779f34db41dd496a188a292d79988cbc0d3fba7c2b3bc6ae71170c.jpg
+Jay-Z and Kanye West – Watch the Throne (2011)
+Original album · Distribution rights unresolved
+Credit lead: Roc Nation / Roc-A-Fella / Def Jam
+https://en.wikipedia.org/wiki/Watch_the_Throne
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6840b989d174bf9fbd43ddbbbd584434ad903eaeb4e06039d002488bf546e870.webp
+J. Cole – 2014 Forest Hills Drive (2014)
+Masked question · Distribution rights unresolved
+Credit lead: ByStorm / Columbia Records / Dreamville Records / Roc Nation
+https://en.wikipedia.org/wiki/2014_Forest_Hills_Drive
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/94aa433dc645d828df9ba79ae0b6711b9ee0222430d9c46410efd965bf995153.webp
+J. Cole – 2014 Forest Hills Drive (2014)
+Original album · Distribution rights unresolved
+Credit lead: ByStorm / Columbia Records / Dreamville Records / Roc Nation
+https://en.wikipedia.org/wiki/2014_Forest_Hills_Drive
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9fb2baba276e729a7fe642fa7b99799d8e4b9425ae46c9083d6580c0fd14856c.webp
+Travis Scott – Astroworld (2018)
+Original album · Distribution rights unresolved
+Credit lead: Cactus Jack Records / Grand Hustle Records / Epic Records
+https://en.wikipedia.org/wiki/Astroworld_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/68cccf4d335347c5247b8181948c503112999536e08d0fcf3d069b74ae8536ff.webp
+Cardi B – Invasion of Privacy (2018)
+Masked question · Distribution rights unresolved
+Credit lead: KSR
+https://en.wikipedia.org/wiki/Invasion_of_Privacy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e209579ec38bfc58cec04f4b0892b4cd4bb137ec30818df72bcfba38c5b597d1.webp
+Cardi B – Invasion of Privacy (2018)
+Original album · Distribution rights unresolved
+Credit lead: KSR
+https://en.wikipedia.org/wiki/Invasion_of_Privacy_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/892b3c6c2820098ad356aebd13ffc1984262b867a40dd990365dd1aebc90a653.webp
+Nicki Minaj – Pink Friday (2010)
+Masked question · Distribution rights unresolved
+Credit lead: Cash Money Records / Young Money Entertainment / Universal Motown Records
+https://en.wikipedia.org/wiki/Pink_Friday
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/85377c3b02f0da5f96c0f883c4464e792314ae31fedb69738b153379dd8a4902.webp
+Nicki Minaj – Pink Friday (2010)
+Original album · Distribution rights unresolved
+Credit lead: Cash Money Records / Young Money Entertainment / Universal Motown Records
+https://en.wikipedia.org/wiki/Pink_Friday
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/574d3dbd0662c114a6c73bcfb9ddb149437c92558ed03b6dfa9e45d9c4bb4fc9.webp
+SZA – Ctrl (2017)
+Original album · Distribution rights unresolved
+Credit lead: Top Dawg Entertainment / RCA Records
+https://en.wikipedia.org/wiki/Ctrl_%28SZA_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/89752b6a51dced10c01fbe1e1b8f8074e15811045c008bdcdc595ba2b5486823.webp
+SZA – SOS (2022)
+Original album · Distribution rights unresolved
+Credit lead: Top Dawg Entertainment / RCA Records
+https://en.wikipedia.org/wiki/SOS_%28SZA_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9b43fe9988de7140c470fd9cbf2193e22b4410d23c688dd112222d2db9865b6e.webp
+Tyler, the Creator – IGOR (2019)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Igor_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d2c05870bcbb91708582cc62c791f1f1c0f0e0021af3961009da89f71132fe77.webp
+Tyler, the Creator – IGOR (2019)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Igor_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b636ec783bf0606fc4335f4f562881404393ca9e6e07e3dcf8f8a2f4ea0103d6.webp
+Childish Gambino – Awaken, My Love! (2016)
+Original album · Distribution rights unresolved
+Credit lead: Glassnote Records
+https://en.wikipedia.org/wiki/%22Awaken%2C_My_Love%21%22
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/37a8b683ea30ca84bc01f7905d00f7a4a092899998fd09c0aa921bc71ca71921.png
+Chance the Rapper – Coloring Book (2016)
+Original album · Distribution rights unresolved
+https://en.wikipedia.org/wiki/Coloring_Book_%28mixtape%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/899355e528b9dcb571cec318c1ab6f75708c53f19ba7678f058cd3b492f5eed0.webp
+Mac Miller – Swimming (2018)
+Original album · Distribution rights unresolved
+Credit lead: REMember / Warner Records
+https://en.wikipedia.org/wiki/Swimming_%28Mac_Miller_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/abd1c607cc44c76ba46f7ab89659c0b16cd29011ae7c733a1f8a3e84e3c56bba.webp
+Post Malone – Stoney (2016)
+Masked question · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Stoney_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/217cc47c2f71d0ec42909a222f7ea00fbe81b7c9d7efca412544f21d25975c31.webp
+Post Malone – Stoney (2016)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Stoney_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/32a1a1a6547cb2fa36c3429a8eff229b7fdb6953207e5fdd48073554905f193b.webp
+Post Malone – Beerbongs & Bentleys (2018)
+Masked question · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Beerbongs_%26_Bentleys
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/37d6697250609d9afaea5387f9562fa1fdf5f1b861660cb7d222caead6bf225a.webp
+Post Malone – Beerbongs & Bentleys (2018)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Beerbongs_%26_Bentleys
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d7749b9b3bb469939805fd75dfd55878620bf2417e1438abd490bf8a6d24c2a8.webp
+Post Malone – Hollywood's Bleeding (2019)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Hollywood%27s_Bleeding
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c633a4be33948e15b82c5cfbf73fbf0d5228ebb5653154b25620f958885dae71.webp
+Adele – 25 (2015)
+Original album · Distribution rights unresolved
+Credit lead: XL Recordings / Columbia Records
+https://en.wikipedia.org/wiki/25_%28Adele_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0163336760ae70c8408fcb4c712fa5ba7c317af1cb83d9cf5a139826ec71d4c5.webp
+Adele – 30 (2021)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/30_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/93646e432116be70b9e16457fe98433e5eeb37bb267e0747ff314506fe0275f0.webp
+Ed Sheeran – Plus (2011)
+Original album · Distribution rights unresolved
+Credit lead: Asylum Records / Atlantic Records
+https://en.wikipedia.org/wiki/%2B_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e9a4322d4d54c87f64902bba8ed920ee4fd58d0268d185dfab044a34d31d09c4.webp
+Ed Sheeran – Multiply (2014)
+Original album · Distribution rights unresolved
+Credit lead: Asylum Records / Atlantic Records
+https://en.wikipedia.org/wiki/X_%28Ed_Sheeran_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/309c4f0e7f86c153ee683d93e2b340eb20165450c2f3a1ff547fbab9a7580a37.webp
+Taylor Swift – Red (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/Red_%28Taylor_Swift_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/25d52863cfbad4d00161359cbd9b90904e339cc72f823dc9d9338845a4a633c9.webp
+Taylor Swift – Red (2012)
+Original album · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/Red_%28Taylor_Swift_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9b5e66589c7655bd728ba247d536cfb6935fc01b9024b3151898baea83c6bdfc.webp
+Taylor Swift – Reputation (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/Reputation_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/796a4c928eb3487e495746d32f70904ed93c65a54dae926f7878a14d7b748cc2.webp
+Taylor Swift – Reputation (2017)
+Original album · Distribution rights unresolved
+Credit lead: Big Machine Records
+https://en.wikipedia.org/wiki/Reputation_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cf12c9835aef80f65211efe01fbbd49ba87eaff5e53632969fc86049b36ec30f.webp
+Taylor Swift – Lover (2019)
+Masked question · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Lover_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/173f1482a3683fd1da01f1c95737fd9d935e6297485e4c3347cba9dfc49a9248.webp
+Taylor Swift – Lover (2019)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Lover_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d84c2cf87459b047e1b5998717a926812ce45132fb67d132e4cc4ed100e0810.webp
+Taylor Swift – Folklore (2020)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Folklore_%28Taylor_Swift_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/60028aaed731d0f008b96db00c50abf62d63a3df514c7cc19ee469e605559109.webp
+Taylor Swift – Evermore (2020)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Evermore
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f6c2e82a5e7683466d17286c47e8e79ea25af7daffa0bc5f4761e44474cf27d4.webp
+Taylor Swift – Midnights (2022)
+Masked question · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Midnights
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7c2086e1a2311ee915647dbca0b97b4ef2a90fd710eb0ac2f9f565d2164cde37.webp
+Taylor Swift – Midnights (2022)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Midnights
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/de23ce25733b03f778844c143c4578aaa7e51bd8562a57976a915ded4c63c184.webp
+Taylor Swift – The Tortured Poets Department (2024)
+Masked question · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/The_Tortured_Poets_Department
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1b5cabdf7f068755e4548a5ee368eac071e46248a53400179ddf3f60d37d921a.webp
+Taylor Swift – The Tortured Poets Department (2024)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/The_Tortured_Poets_Department
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7ee769af086fc3436c24288ac74dd47edbe2218932eab47f8ad667b8dcdca8df.webp
+Dua Lipa – Dua Lipa (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Records.
+https://en.wikipedia.org/wiki/Dua_Lipa_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/15d43555ce4164af613a4375e54f1b6a76c7364956a02245aa7bebe340c8922e.webp
+Dua Lipa – Dua Lipa (2017)
+Original album · Distribution rights unresolved
+Credit lead: Warner Records.
+https://en.wikipedia.org/wiki/Dua_Lipa_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/af1fa2529438bc1256830ac4e177083a0970e5d0ee887a4fe21b48828d13ca20.webp
+Katy Perry – Teenage Dream (2010)
+Original album · Distribution rights unresolved
+Credit lead: Capitol Records
+https://en.wikipedia.org/wiki/Teenage_Dream
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/51dfc0aa401a55d0e8b3371202e0a0e6d451292de22904e2b76e5cc578cf26d9.webp
+Lady Gaga – Born This Way (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Streamline / KonLive Distribution / Interscope Records
+https://en.wikipedia.org/wiki/Born_This_Way_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4d6935cd0dbace94323c653e4a90500db051ab819bb4db26ae36299405cc7f48.webp
+Lady Gaga – Born This Way (2011)
+Original album · Distribution rights unresolved
+Credit lead: Streamline / KonLive Distribution / Interscope Records
+https://en.wikipedia.org/wiki/Born_This_Way_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/19a1379314aeec8859d54344e3d395eee9df96805b04537a087b4be9b170a60e.webp
+Lady Gaga – Chromatica (2020)
+Original album · Distribution rights unresolved
+Credit lead: Streamline / Interscope
+https://en.wikipedia.org/wiki/Chromatica
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/78276ae193ee94597040ebc6185851cafafec07ffbe47127aa3defef2bf7ecf7.webp
+Lady Gaga and Bradley Cooper – A Star Is Born (2018)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope
+https://en.wikipedia.org/wiki/A_Star_Is_Born_%282018_soundtrack%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c739535e625a4ca0531a6511a8cefa093499a4e6012b52e8501375efc1434a7.webp
+Lady Gaga and Bradley Cooper – A Star Is Born (2018)
+Original album · Distribution rights unresolved
+Credit lead: Interscope
+https://en.wikipedia.org/wiki/A_Star_Is_Born_%282018_soundtrack%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1cbe3c272f52458cfdb6bdf02c4a0a77b6504b297aba5d47c4b25457eba52c6f.webp
+Ariana Grande – Sweetener (2018)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Sweetener_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8bb234b3704e27e2c04d043b57f6840c00b3f43b1f2fe20835a24adcb1a6c6c8.webp
+Ariana Grande – Thank U, Next (2019)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Thank_U%2C_Next
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e16712516aab4a26b01e12b3cd342d0019cfa50cd67b012d0aff0a8ce3787f00.webp
+Ariana Grande – Positions (2020)
+Original album · Distribution rights unresolved
+Credit lead: Republic Records
+https://en.wikipedia.org/wiki/Positions_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c330521d46b564d865e37af0ca1445bdb23362061a004842f733636794c78a5.webp
+Billie Eilish – Happier Than Ever (2021)
+Masked question · Distribution rights unresolved
+Credit lead: Darkroom / Interscope Records
+https://en.wikipedia.org/wiki/Happier_Than_Ever
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4ba71bfef2f9d82eaacece90bcce1ce7dbc3d2008773ade61f2f6c0dbb012aaf.webp
+Billie Eilish – Happier Than Ever (2021)
+Original album · Distribution rights unresolved
+Credit lead: Darkroom / Interscope Records
+https://en.wikipedia.org/wiki/Happier_Than_Ever
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/12772c5c90dad4327af51d92a62681cdb526fea70624b37c458949e176c935e5.webp
+Olivia Rodrigo – Sour (2021)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Sour_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/957517894a30d72f3f4f4a6528ab46688d5d1716440f1a10be8b1ced0d6bca62.webp
+Olivia Rodrigo – Guts (2023)
+Original album · Distribution rights unresolved
+Credit lead: Geffen Records
+https://en.wikipedia.org/wiki/Guts_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fed801e757a52c567c4f9e137b4f191cf7b4f72404091e3d548a74a9df92b57b.webp
+Lana Del Rey – Norman Fucking Rockwell! (2019)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope Records / Polydor Records
+https://en.wikipedia.org/wiki/Norman_Fucking_Rockwell%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/75c14a2c91c430cd56e5119711922233576c077b098785c6dbe8e84a3bf0bd96.webp
+Lana Del Rey – Norman Fucking Rockwell! (2019)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records / Polydor Records
+https://en.wikipedia.org/wiki/Norman_Fucking_Rockwell%21
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/548a56eacf8b53c4f85de522be1da4b5a89446e173bdb20f82d846ca76ba23c4.webp
+Lana Del Rey – Ultraviolence (2014)
+Masked question · Distribution rights unresolved
+Credit lead: Polydor Records / Interscope Records
+https://en.wikipedia.org/wiki/Ultraviolence_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2b39ab33ae5a3407df59f240b608dca41afb8e155d1e6b40477ab9c1874a077b.webp
+Lana Del Rey – Ultraviolence (2014)
+Original album · Distribution rights unresolved
+Credit lead: Polydor Records / Interscope Records
+https://en.wikipedia.org/wiki/Ultraviolence_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a2c1bc2e341af66f9fba07c81ee569584a98b9efe023aba4ccea515c8bb6f63a.webp
+Lorde – Pure Heroine (2013)
+Masked question · Distribution rights unresolved
+Credit lead: Universal Music Group / Lava Records / Republic Records
+https://en.wikipedia.org/wiki/Pure_Heroine
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5aa9057ba49bc4c3de07e7eb207a7ee9ef40048957b4090f81671d17d7997c28.webp
+Lorde – Pure Heroine (2013)
+Original album · Distribution rights unresolved
+Credit lead: Universal Music Group / Lava Records / Republic Records
+https://en.wikipedia.org/wiki/Pure_Heroine
+Distribution rights unresolved · hello@jadecircuit.com
+
+Lorde – Pure Heroine
+Universal Music Group / Lava Records / Republic Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Lorde_Pure_Heroine.png
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/9616649fdc9521db10182e9fd7ecbfae9de3d2673db512821c76a6823f38102d.webp
+Lorde – Melodrama (2017)
+Original album · Distribution rights unresolved
+Credit lead: Universal Music Group / Lava Records / Republic Records
+https://en.wikipedia.org/wiki/Melodrama_%28Lorde_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/880c1d0065f9f669f715c13f987ce519e5960c1254006d79f9232ae14b162e58.webp
+Harry Styles – Harry Styles (2017)
+Original album · Distribution rights unresolved
+Credit lead: Erskine Records / Columbia Records
+https://en.wikipedia.org/wiki/Harry_Styles_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dc30665b7ac4093508314ba1f0103a270fccfe0d627f6e90778e39f677458213.webp
+Harry Styles – Fine Line (2019)
+Original album · Distribution rights unresolved
+Credit lead: Erskine Records / Columbia Records
+https://en.wikipedia.org/wiki/Fine_Line_%28Harry_Styles_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dc57ca41e8281e1038065a4bed6376795bb695174adf76976ae9293644f097d0.webp
+Harry Styles – Harry's House (2022)
+Original album · Distribution rights unresolved
+Credit lead: Erskine Records / Columbia Records
+https://en.wikipedia.org/wiki/Harry%27s_House
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e32fe723201ec2082eeaad4178e6696bf4578143ab7657bccc692e65a1a5f5a4.webp
+One Direction – Up All Night (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Syco Music / Columbia Records
+https://en.wikipedia.org/wiki/Up_All_Night_%28One_Direction_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1c4eff2bb2e2cd7fd3a08d049cb34fa8a8ffcedf3024166d32140b9bf9aa36b6.webp
+One Direction – Up All Night (2011)
+Original album · Distribution rights unresolved
+Credit lead: Syco Music / Columbia Records
+https://en.wikipedia.org/wiki/Up_All_Night_%28One_Direction_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b795f2873bd0950453d1e684ff0226082f97b81c6c62447e0b20c05a6a33fe04.webp
+One Direction – Midnight Memories (2013)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records / Syco Music
+https://en.wikipedia.org/wiki/Midnight_Memories
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0f66fa5810bfb0d5882a56e39dc8f7578b0e870ba8ed5a683cfc951ecfe2e1ce.webp
+One Direction – Midnight Memories (2013)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records / Syco Music
+https://en.wikipedia.org/wiki/Midnight_Memories
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f52f65be17feda86e6685fb5c936b1de17a46d0a8051b5b6278d0e897d6d7bcb.webp
+Rihanna – Loud (2010)
+Original album · Distribution rights unresolved
+Credit lead: SRP / Def Jam Recordings
+https://en.wikipedia.org/wiki/Loud_%28Rihanna_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e3df78895bff64adb49c72220fb99d4c75def4ada168a9c2a1e3abb289a59e8.webp
+Rihanna – Anti (2016)
+Original album · Distribution rights unresolved
+Credit lead: Westbury Road / Roc Nation
+https://en.wikipedia.org/wiki/Anti_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d2a0b9c214616eebfb42449abe02340ba9c39c0c810c937a1b7a75b9e46f475.webp
+Bruno Mars – Doo-Wops & Hooligans (2010)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records / Elektra Records
+https://en.wikipedia.org/wiki/Doo-Wops_%26_Hooligans
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3dfba68e2a5b5de384b77ae3353e1e7715d834ce18de590fbb7e653a2f64fc14.webp
+Bruno Mars – Doo-Wops & Hooligans (2010)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records / Elektra Records
+https://en.wikipedia.org/wiki/Doo-Wops_%26_Hooligans
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/53948898d95dcb86814c6d2ae59ba5c3ebd5634ad48a29e5ed0851ce50e6be57.webp
+Bruno Mars – Unorthodox Jukebox (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Unorthodox_Jukebox
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c91e43e3649945f4fc09ae0c2f0513a20c4c4c55712195f63800ee9c03a8ff84.webp
+Bruno Mars – Unorthodox Jukebox (2012)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Unorthodox_Jukebox
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6b2329fdade1269f78e6972bbb22aaa03c3794182aa84a2b55d33aa86f063c3f.webp
+Beyoncé – 4 (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/4_%28Beyonc%C3%A9_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0d5746e048b78d0f141b416941cd861411037cdcd3bc493d1506feb09cc311fb.webp
+Beyoncé – 4 (2011)
+Original album · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/4_%28Beyonc%C3%A9_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/066100b7cf1fb714680f73073255726ac19bd64f53b3404443798d4c07a87a3f.webp
+Beyoncé – Beyoncé (2013)
+Masked question · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Beyonc%C3%A9_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/56a100c9a29dff3bd588b3715734ff5c3f6a1aa69e216856c797a91086539473.webp
+Beyoncé – Beyoncé (2013)
+Original album · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Beyonc%C3%A9_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Beyoncé – Beyoncé
+Parkwood Entertainment / Columbia Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Beyonc%C3%A9.svg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/68b6ab0b6b276fa53799b1a03d9a4681fe23084571198ce69d7cbd89c6c8a28d.webp
+Beyoncé – Lemonade (2016)
+Masked question · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Lemonade_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/59eb6b9d41807e5bb70e508aa8d944db87294f5f997e6466462fa264d8fb570b.webp
+Beyoncé – Lemonade (2016)
+Original album · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Lemonade_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4aa8b9063bab0aebaf1a5c8acefe6d03789cf6dae42d16a6d681df76d8316d9f.webp
+Beyoncé – Renaissance (2022)
+Original album · Distribution rights unresolved
+Credit lead: Parkwood Entertainment / Columbia Records
+https://en.wikipedia.org/wiki/Renaissance_%28Beyonc%C3%A9_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9e19c9953d75331b8bbcf31361e30916a8582e4b908133cac78218cf55df3f5c.webp
+Miley Cyrus – Bangerz (2013)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Bangerz
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/09f844db70afb86a138605c3844b758931b45222e212b977e0ebc09cb6e067ab.webp
+Miley Cyrus – Bangerz (2013)
+Original album · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Bangerz
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f2753037f51ecc70e381b05ddfd5e64435892285a0c4bca6f6b1e2be5ce89194.webp
+Miley Cyrus – Plastic Hearts (2020)
+Masked question · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Plastic_Hearts
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2305e288558cabca8f541b2d8c754447046b0b01b6349d25e3ef72a1f2945960.webp
+Miley Cyrus – Plastic Hearts (2020)
+Original album · Distribution rights unresolved
+Credit lead: RCA Records
+https://en.wikipedia.org/wiki/Plastic_Hearts
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bf78a35e379643a7d9d4b295b61f28210f42597c11e8fd34a6dc18341f805d6e.webp
+Mumford & Sons – Babel (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records / Glassnote Records / Gentlemen of the Road
+https://en.wikipedia.org/wiki/Babel_%28Mumford_%26_Sons_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ee330d81a2a9d40cbba482afa4d141aaf5ae58e99d3e6d71be0cc50f61f3198d.webp
+Mumford & Sons – Babel (2012)
+Original album · Distribution rights unresolved
+Credit lead: Island Records / Glassnote Records / Gentlemen of the Road
+https://en.wikipedia.org/wiki/Babel_%28Mumford_%26_Sons_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/04da5251057167fa3165527bf1de1faafba430d5d317932dd3bfd192cd03a7b0.webp
+The Black Keys – Brothers (2010)
+Masked question · Distribution rights unresolved
+Credit lead: Nonesuch Records
+https://en.wikipedia.org/wiki/Brothers_%28The_Black_Keys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8d3be9f066a5581e13e6a00da4ed69e578253080e8c623013151b336d12d2e89.webp
+The Black Keys – Brothers (2010)
+Original album · Distribution rights unresolved
+Credit lead: Nonesuch Records
+https://en.wikipedia.org/wiki/Brothers_%28The_Black_Keys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2614fbe4d5c3217fa14b8cf047b561f6eecf4cb516b893274c1d341cef3a1de6.webp
+The Black Keys – El Camino (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Nonesuch Records
+https://en.wikipedia.org/wiki/El_Camino_%28The_Black_Keys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/72cf0345dccfaafae57176c60e5fecc0020761d6ccc640a86330f969ee290bbe.webp
+The Black Keys – El Camino (2011)
+Original album · Distribution rights unresolved
+Credit lead: Nonesuch Records
+https://en.wikipedia.org/wiki/El_Camino_%28The_Black_Keys_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4c99b85f2d9c2d9af4da4caacef55df7ff043082777d4a4f6297e5901bb2d70b.webp
+Tame Impala – Lonerism (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Modular Recordings
+https://en.wikipedia.org/wiki/Lonerism
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e46842cc1f2275fdef6f5a2f8fd6dbd138fd27653e962eaf6b116801039bc631.webp
+Tame Impala – Lonerism (2012)
+Original album · Distribution rights unresolved
+Credit lead: Modular Recordings
+https://en.wikipedia.org/wiki/Lonerism
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e624423d55cd62c6958471fa75a2fefbaf27d5a76f9bb5e967c07bdbc8871b6.webp
+Tame Impala – Currents (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Modular Recordings (Australia) / Fiction Records (UK) / Interscope Records (US)
+https://en.wikipedia.org/wiki/Currents_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e3f2a5761db6771a26e344d70e3fdcbcc288f912aa578dcefed53c315ca1744b.jpg
+Tame Impala – Currents (2015)
+Original album · Distribution rights unresolved
+Credit lead: Modular Recordings (Australia) / Fiction Records (UK) / Interscope Records (US)
+https://en.wikipedia.org/wiki/Currents_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/889705f01a09b55bbccdc5a96ae2ea00a029dd0be19c8a4eb22fe63b7e38e0b2.webp
+Tame Impala – The Slow Rush (2020)
+Masked question · Distribution rights unresolved
+Credit lead: Modular Recordings / Island Records Australia / Interscope Records / Fiction Records / Caroline Distribution
+https://en.wikipedia.org/wiki/The_Slow_Rush
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a7db9d6c48f60406c88e947ae053aa436bc40e30cab39392c0f31835b04827ca.webp
+Tame Impala – The Slow Rush (2020)
+Original album · Distribution rights unresolved
+Credit lead: Modular Recordings / Island Records Australia / Interscope Records / Fiction Records / Caroline Distribution
+https://en.wikipedia.org/wiki/The_Slow_Rush
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a75b81357aa01ff0b0e216a8cc0c5a7e9550d787683026328c2db02b9bb8d6b0.webp
+Arcade Fire – The Suburbs (2010)
+Masked question · Distribution rights unresolved
+Credit lead: Merge Records / City Slang / Mercury Records
+https://en.wikipedia.org/wiki/The_Suburbs
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7368888daf86ffd076e907a7b7e04b82e20bb773ce0b74800fa333106b951310.jpg
+Arcade Fire – The Suburbs (2010)
+Original album · Distribution rights unresolved
+Credit lead: Merge Records / City Slang / Mercury Records
+https://en.wikipedia.org/wiki/The_Suburbs
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3b4fced9162a9f64f516982241dd1e3d5fa879fee7e605bac9f771fe8bcb739f.webp
+Vampire Weekend – Modern Vampires of the City (2013)
+Masked question · Distribution rights unresolved
+Credit lead: XL Recordings
+https://en.wikipedia.org/wiki/Modern_Vampires_of_the_City
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a412219cddef0067d2ee1f42bf477b1bc1e4b26d4b27f8632c3d1970f9a2fbb2.webp
+Vampire Weekend – Modern Vampires of the City (2013)
+Original album · Distribution rights unresolved
+Credit lead: XL Recordings
+https://en.wikipedia.org/wiki/Modern_Vampires_of_the_City
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/87a310c9cf4996bc1148d64d8e6af5faf1ac5341c15fe8672dc6cf3b652c23b9.webp
+Vampire Weekend – Father of the Bride (2019)
+Masked question · Distribution rights unresolved
+Credit lead: Spring Snow / Columbia Records
+https://en.wikipedia.org/wiki/Father_of_the_Bride_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/faccc57cfe2a3286239f30e53c5563eb1720c565bdbfb77580fb71d12aa836ad.webp
+Vampire Weekend – Father of the Bride (2019)
+Original album · Distribution rights unresolved
+Credit lead: Spring Snow / Columbia Records
+https://en.wikipedia.org/wiki/Father_of_the_Bride_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/25665433a0adf6bfe69c94e8bc14fc2fced114064391213696550f08dd97ebe5.webp
+Haim – Days Are Gone (2013)
+Masked question · Distribution rights unresolved
+Credit lead: Polydor Records
+https://en.wikipedia.org/wiki/Days_Are_Gone
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7f24600c661adf99afeb420a47b1beb66737abd72264d074e4ed7aaedba12e46.jpg
+Haim – Days Are Gone (2013)
+Original album · Distribution rights unresolved
+Credit lead: Polydor Records
+https://en.wikipedia.org/wiki/Days_Are_Gone
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d5e7ddc9431d6a066c205b9736f3ea1a0c3d320070d007688c434827cc298278.webp
+Haim – Women in Music Pt. III (2020)
+Masked question · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Women_in_Music_Pt._III
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d511edaab202d8524b5cde09f7cb9c15dc74a48ce0f894c309db1912de949e20.webp
+Haim – Women in Music Pt. III (2020)
+Original album · Distribution rights unresolved
+Credit lead: Columbia Records
+https://en.wikipedia.org/wiki/Women_in_Music_Pt._III
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4aca3fee5f2b5e0b6f1552b750921019e46f0c90cb7f4438a310b570639edb73.webp
+Charli XCX – Brat (2024)
+Masked question · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Brat_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Charli XCX – Brat
+Atlantic Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Charli_XCX_-_Brat_(album_cover).png
+Archived question version with identifying text concealed.
+
+media/870fe7c7ee6d806e7d13e981198e17cc289feea31aaba95e74d68323a31d73e8.webp
+Charli XCX – Brat (2024)
+Original album · Distribution rights unresolved
+Credit lead: Atlantic Records
+https://en.wikipedia.org/wiki/Brat_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+Charli XCX – Brat
+Atlantic Records
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Charli_XCX_-_Brat_(album_cover).png
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/ad0720ff1b7297d057bc39b72587825ba9711146990515fe0758e8cb30c7a08b.webp
+Chappell Roan – The Rise and Fall of a Midwest Princess (2023)
+Original album · Distribution rights unresolved
+Credit lead: Amusement Records / Island Records
+https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_a_Midwest_Princess
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f24b036dc7eb73c3aa85ad06bc3b11c9f458eef2c1fba1cf54eb8c6605297d18.webp
+Sabrina Carpenter – Short n' Sweet (2024)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Short_n%27_Sweet
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c36f322611e948f065831bed213b46f8e16d134c503145bfad08136a4607bf2d.webp
+Wet Leg – Wet Leg (2022)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Wet_Leg_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/102c098f22b54e6cc1e6639951acebed2ab011d380480d4b7949de8c840b8283.webp
+Wet Leg – Wet Leg (2022)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Wet_Leg_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/36e477403989100bb1f0b819cbd015b1372f929e0e64115f407991c890d8cef3.webp
+The Last Dinner Party – Prelude to Ecstasy (2024)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Prelude_to_Ecstasy
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3e8efdc2fc0455119991ea49bb7b2bb8805e39d18ca156f556519f63d3e2f4f7.webp
+Fontaines D.C. – Dogrel (2019)
+Masked question · Distribution rights unresolved
+Credit lead: Partisan Records
+https://en.wikipedia.org/wiki/Dogrel
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7b52539e8d03d8533a3f841fefdacdd73bd302c278b7225f18e4d72421f800f4.webp
+Fontaines D.C. – Dogrel (2019)
+Original album · Distribution rights unresolved
+Credit lead: Partisan Records
+https://en.wikipedia.org/wiki/Dogrel
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4534a18510eedd0c6c7ecf0ae283bd4ba7143818e2c1669af645b8a117214e1a.webp
+IDLES – Joy as an Act of Resistance (2018)
+Masked question · Distribution rights unresolved
+Credit lead: Partisan Records
+https://en.wikipedia.org/wiki/Joy_as_an_Act_of_Resistance
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/18197944047b019b48d4d05787f05526403215745caec65aa7145112e4c4267e.webp
+IDLES – Joy as an Act of Resistance (2018)
+Original album · Distribution rights unresolved
+Credit lead: Partisan Records
+https://en.wikipedia.org/wiki/Joy_as_an_Act_of_Resistance
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ebcb3cc3103e2fcf144ee20a8a9eca816506e9cb656158695242031e57a43c4e.webp
+Wolf Alice – Blue Weekend (2021)
+Original album · Distribution rights unresolved
+Credit lead: Dirty Hit
+https://en.wikipedia.org/wiki/Blue_Weekend
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a950199d31fb2e219d5ae9f8c76a5a64312dab013a4425fcc10e2dbcda3c1a2.webp
+Arctic Monkeys – Suck It and See (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Suck_It_and_See
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8f8604eda9001b361fa00d72685b4c4248004226f5c0b876d717c1aa3018b57b.webp
+Arctic Monkeys – Suck It and See (2011)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Suck_It_and_See
+Distribution rights unresolved · hello@jadecircuit.com
+
+Arctic Monkeys – Suck It and See
+Domino Recording Company
+Reference edition for comparison. Marks belong to their respective owners.
+Simple type or geometry · identification only
+https://commons.wikimedia.org/wiki/File:Suckitandsee.jpg
+Archived sleeve image, resized and re-encoded. Reference may differ in lettering or edition.
+
+media/adc56f30ac71d366aeecd8c71ec7cea65669b001e0d1b4b2b0a0c3ee8792e1cd.webp
+Arctic Monkeys – Tranquility Base Hotel & Casino (2018)
+Masked question · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Tranquility_Base_Hotel_%26_Casino
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/26558c0ac4e120c18a6f79c6f593d1bdd093d8c9b923d71625b6ef29c160c02a.webp
+Arctic Monkeys – Tranquility Base Hotel & Casino (2018)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/Tranquility_Base_Hotel_%26_Casino
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1085c33b2374465115c39e5e157ecdb17fed085069e766416cc14355e1b32460.webp
+Arctic Monkeys – The Car (2022)
+Original album · Distribution rights unresolved
+Credit lead: Domino Recording Company
+https://en.wikipedia.org/wiki/The_Car_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/68256687f669e4cfe3b734aec6160a0c63883330ceb77c9665a2e2f3cede5907.webp
+Imagine Dragons – Smoke + Mirrors (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Interscope Records / KidinaKorner
+https://en.wikipedia.org/wiki/Smoke_%2B_Mirrors
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dda975fc136a4907dfdaa7b7af6e653c41d7db2a0306e1857dfcb42b31825311.webp
+Imagine Dragons – Smoke + Mirrors (2015)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records / KidinaKorner
+https://en.wikipedia.org/wiki/Smoke_%2B_Mirrors
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b81d25a8d192661c1cdeb975106d865fa6d225be26f83e2132d0e469bf2d1549.webp
+Imagine Dragons – Evolve (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Kidinakorner / Interscope Records
+https://en.wikipedia.org/wiki/Evolve_%28Imagine_Dragons_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1080985ab96021f469e2a1b88ee354621943993fea61655ee3883d59af7af4f.webp
+Imagine Dragons – Evolve (2017)
+Original album · Distribution rights unresolved
+Credit lead: Kidinakorner / Interscope Records
+https://en.wikipedia.org/wiki/Evolve_%28Imagine_Dragons_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/67f491e5fb2783537f799faa8095eb2643a5599e01e42399203b0ced3e4145ce.webp
+Twenty One Pilots – Blurryface (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Fueled by Ramen
+https://en.wikipedia.org/wiki/Blurryface
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a4cce72e323393d15ee63e44449fb0d0fb07b72e8bc71256a49409e4d3077858.webp
+Twenty One Pilots – Blurryface (2015)
+Original album · Distribution rights unresolved
+Credit lead: Fueled by Ramen
+https://en.wikipedia.org/wiki/Blurryface
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c9b5bdf8587b1e7f355b56b4a2565866400852d386353dc014b8ed06c290f4e0.webp
+Twenty One Pilots – Trench (2018)
+Masked question · Distribution rights unresolved
+Credit lead: Fueled by Ramen / Elektra Records
+https://en.wikipedia.org/wiki/Trench_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bf47aa3ac89c594e2efe36bd68328ddad8f82d1f733ef2bf7b386d4c3460dcf7.webp
+Twenty One Pilots – Trench (2018)
+Original album · Distribution rights unresolved
+Credit lead: Fueled by Ramen / Elektra Records
+https://en.wikipedia.org/wiki/Trench_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bf9fed04d54877cf5ad91e20ae364aeffdcdd6f1c3f0a260f8779a5480fa800a.webp
+Paramore – After Laughter (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Fueled by Ramen
+https://en.wikipedia.org/wiki/After_Laughter
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fadce2c36f42909a50dadc66f7d0251b524a00d8623b482a66470482ca4a28b7.webp
+Paramore – After Laughter (2017)
+Original album · Distribution rights unresolved
+Credit lead: Fueled by Ramen
+https://en.wikipedia.org/wiki/After_Laughter
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/00cfa3dd0e883efa5d90ebde53afe4842d4c4e8b06bcce1891ca5a8d22f1493a.webp
+LCD Soundsystem – This Is Happening (2010)
+Masked question · Distribution rights unresolved
+Credit lead: DFA Records / Virgin Records America / Parlophone
+https://en.wikipedia.org/wiki/This_Is_Happening
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2c7e69481641475cab8edd072edef41e16a4c9a5b3939162379c1b384765e794.webp
+LCD Soundsystem – This Is Happening (2010)
+Original album · Distribution rights unresolved
+Credit lead: DFA Records / Virgin Records America / Parlophone
+https://en.wikipedia.org/wiki/This_Is_Happening
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d0b25513beb8748b5af98d17a6263680b6c6729b1fab4fb4bde8f44b2f1a38f8.webp
+LCD Soundsystem – American Dream (2017)
+Masked question · Distribution rights unresolved
+Credit lead: DFA Records / Columbia Records
+https://en.wikipedia.org/wiki/American_Dream_%28LCD_Soundsystem_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9426940a959959c60206b0b8c7fe5b56efb43f88ba995676567f09446bb09af5.webp
+LCD Soundsystem – American Dream (2017)
+Original album · Distribution rights unresolved
+Credit lead: DFA Records / Columbia Records
+https://en.wikipedia.org/wiki/American_Dream_%28LCD_Soundsystem_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ca74ee9b36dbd87bb89651bac8ec7dfaffb0fbcc60ad479e231e721cf3b103ef.webp
+The National – High Violet (2010)
+Masked question · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/High_Violet
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4400856664c8d8bf61dd4e321c70261cf48d8fb11151307f9a9933d2478752ff.webp
+The National – High Violet (2010)
+Original album · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/High_Violet
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/59f1d88771378ac503271789124f1e266bbf2f9806f0b13f7ef80deeae70a45d.webp
+The National – Trouble Will Find Me (2013)
+Original album · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/Trouble_Will_Find_Me
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/44e69c73bb4e4ebc72177bf8d41d07d34df56532e57f15adeb6be5a6b987ae39.webp
+The National – Sleep Well Beast (2017)
+Original album · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/Sleep_Well_Beast
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6aeb5bcd4690037cc4a121210f97fdae885c86f7e3e72b446902fa124fa42f45.webp
+Bon Iver – Bon Iver (2011)
+Original album · Distribution rights unresolved
+Credit lead: Jagjaguwar (US), 4AD (Europe)
+https://en.wikipedia.org/wiki/Bon_Iver%2C_Bon_Iver
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/de23e5fe943eb61a2ac17348f5b11ef3e1194eff2d8797e7af939efc4a04d91e.webp
+Bon Iver – 22, A Million (2016)
+Masked question · Distribution rights unresolved
+Credit lead: Jagjaguwar
+https://en.wikipedia.org/wiki/22%2C_A_Million
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f3caf5b37f6c45d6c49e93ecf8cbe1119b5e77f5ef604c2342c36ee0996d778d.webp
+Bon Iver – 22, A Million (2016)
+Original album · Distribution rights unresolved
+Credit lead: Jagjaguwar
+https://en.wikipedia.org/wiki/22%2C_A_Million
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/684f2610ff9c9e4fd4b29dc656a9472deb447c0787476046712297bda54bed7d.webp
+Sufjan Stevens – Carrie & Lowell (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Asthmatic Kitty
+https://en.wikipedia.org/wiki/Carrie_%26_Lowell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0ee583537efbbf10be4cb1d6c714033c4aa6f6a5b7e3b197df66ea0352fe7d77.webp
+Sufjan Stevens – Carrie & Lowell (2015)
+Original album · Distribution rights unresolved
+Credit lead: Asthmatic Kitty
+https://en.wikipedia.org/wiki/Carrie_%26_Lowell
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d3a09bd48746391662aff0cd20678169f2f9a5c4d4272a681cbf25dc8dd52074.webp
+Father John Misty – I Love You, Honeybear (2015)
+Original album · Distribution rights unresolved
+Credit lead: Bella Union / Sub Pop
+https://en.wikipedia.org/wiki/I_Love_You%2C_Honeybear
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bafa6eb366f42c64c7d45e59ff9002c4eca32b1979f88f87cb88032dfdfdcca8.webp
+Phoebe Bridgers – Stranger in the Alps (2017)
+Masked question · Distribution rights unresolved
+Credit lead: Dead Oceans
+https://en.wikipedia.org/wiki/Stranger_in_the_Alps
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4eb0d7009c8691cc3fe98198b6bd053a9b0fbf932432f31820b947b0977c9e1f.webp
+Phoebe Bridgers – Stranger in the Alps (2017)
+Original album · Distribution rights unresolved
+Credit lead: Dead Oceans
+https://en.wikipedia.org/wiki/Stranger_in_the_Alps
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2948f4b34469877166b0dc057a0a52a531b617bd8a7a399ff0dbc3f8214cd467.webp
+Phoebe Bridgers – Punisher (2020)
+Original album · Distribution rights unresolved
+Credit lead: Dead Oceans
+https://en.wikipedia.org/wiki/Punisher_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/07087c9ce79360710671f72fac5de4762d3c51904e3f75d6ab6df7181fbc219c.webp
+boygenius – The Record (2023)
+Original album · Distribution rights unresolved
+Credit lead: Interscope Records
+https://en.wikipedia.org/wiki/The_Record_%28Boygenius_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ede4585e9bffecf1007f818e1f87bf209c98a1a698fe343563e35dc580c2ca2b.webp
+Grimes – Visions (2012)
+Masked question · Distribution rights unresolved
+Credit lead: 4AD / Arbutus Records
+https://en.wikipedia.org/wiki/Visions_%28Grimes_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/554db3f2dd66aa9e356c7a2072afc5175f886f522a46d5c807bf3275b40a30de.webp
+Grimes – Visions (2012)
+Original album · Distribution rights unresolved
+Credit lead: 4AD / Arbutus Records
+https://en.wikipedia.org/wiki/Visions_%28Grimes_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/daec656ff2b07c7dace62af7eda2393738b6617aca06278d6a9b3c7508553155.webp
+Grimes – Art Angels (2015)
+Masked question · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/Art_Angels
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/16bb61f217c876cbc567f4fca44a3974808d602992e5d5f18ddf5b72c3744732.webp
+Grimes – Art Angels (2015)
+Original album · Distribution rights unresolved
+Credit lead: 4AD
+https://en.wikipedia.org/wiki/Art_Angels
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0c907febbda7e14fbecd3406cc47d3ab239930251939814b607baaa753596d96.webp
+FKA twigs – LP1 (2014)
+Original album · Distribution rights unresolved
+Credit lead: Young (record label)
+https://en.wikipedia.org/wiki/LP1_%28FKA_Twigs_album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/82d6d809ef8e71df06875a7deb6b1450e07f03b3e89a8f16ab7c0c885c4147c3.webp
+FKA twigs – Magdalene (2019)
+Original album · Distribution rights unresolved
+Credit lead: Young (record label)
+https://en.wikipedia.org/wiki/Magdalene_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/eeda2ca01438b8c33c4049d20a3307cbd2c74fbb9f6bd4412b6cee21344515dd.webp
+James Blake – Overgrown (2013)
+Original album · Distribution rights unresolved
+Credit lead: Atlas / Republic Records / Polydor Records
+https://en.wikipedia.org/wiki/Overgrown
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ff0e67b66376a080fd8e8bf2cd394a368605d46e2d11ec4157a4a72815ff818c.webp
+Florence + the Machine – Ceremonials (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Ceremonials
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d23fe888f1ef5f777a7c1265c0b65fffbf9dd401935b7648b72d5deafee01fde.webp
+Florence + the Machine – Ceremonials (2011)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/Ceremonials
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/61998006b74c46b0647384b6515b067670a08710ec703a41e33187f8e41d650a.webp
+Florence + the Machine – How Big, How Blue, How Beautiful (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/How_Big%2C_How_Blue%2C_How_Beautiful
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c4adfee9ab446a739d78547afa3958ce32b7740aeb9806154a5f7ec287df97dc.webp
+Florence + the Machine – How Big, How Blue, How Beautiful (2015)
+Original album · Distribution rights unresolved
+Credit lead: Island Records
+https://en.wikipedia.org/wiki/How_Big%2C_How_Blue%2C_How_Beautiful
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/44bcb17e4c31da5e09ae8bf7f342a4c91138e4bcdc8dadeab02b87a3d2377214.webp
+Florence + the Machine – Dance Fever (2022)
+Masked question · Distribution rights unresolved
+Credit lead: Polydor Records
+https://en.wikipedia.org/wiki/Dance_Fever_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/96b07638596984c97666a2e8d01a0300bbe037fe2748155e5d0fda88f165078b.webp
+Florence + the Machine – Dance Fever (2022)
+Original album · Distribution rights unresolved
+Credit lead: Polydor Records
+https://en.wikipedia.org/wiki/Dance_Fever_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/edfbc8de212a97a39545af5a501b4c6b68da18cfef4f2fe82b899b5ca3fdf25f.webp
+Foo Fighters – Wasting Light (2011)
+Masked question · Distribution rights unresolved
+Credit lead: Roswell Records / RCA Records
+https://en.wikipedia.org/wiki/Wasting_Light
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1848aff3f89d9292f8ea5bb815c131765b357f188864dc2bd759e2ef2afff87c.webp
+Foo Fighters – Wasting Light (2011)
+Original album · Distribution rights unresolved
+Credit lead: Roswell Records / RCA Records
+https://en.wikipedia.org/wiki/Wasting_Light
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d9d9ff0e70050a5320a5f7152966c2e5cd1c727819b965e8bf6929d51073165b.webp
+Muse – The 2nd Law (2012)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Helium 3 (record label)
+https://en.wikipedia.org/wiki/The_2nd_Law
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/be29b07ca0c4eaec17fa7fa96ef1c364458335515ca21b9c3f4e96c008af3584.webp
+Muse – The 2nd Law (2012)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Helium 3 (record label)
+https://en.wikipedia.org/wiki/The_2nd_Law
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/606d9b4ab9ba96d0790c4df8a8c4890d26206aa463d9c0336b6588c6ac58e911.webp
+Muse – Drones (2015)
+Masked question · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Helium 3 (record label)
+https://en.wikipedia.org/wiki/Drones_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aea3050d4085f7816db19f12a0e9768315ccb1b7ad1f27f73f0923a2a7b2fc73.webp
+Muse – Drones (2015)
+Original album · Distribution rights unresolved
+Credit lead: Warner Bros. Records / Helium 3 (record label)
+https://en.wikipedia.org/wiki/Drones_%28album%29
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b542ec33ebefa575e661936825acf5d0938852d5e0e8fdefb40900b163049914.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/26%20(552).jpg?bwg=1547224758
+Jurassic Park (1993)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/05/11/jurassic-park/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b821760d2db109cf387b44c86238c5d6fef06c1bc125e3705f6fff2c8c0d412c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(1185).jpg?bwg=1547470754
+The Shining (1980)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2010/07/09/the-shining/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b3d3d604786936ef72fc69ee484b04e9d1eda9d121555d72f316b3d7c2cc88df.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/09%20(495).jpg?bwg=1547222345
+Inception (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2012/11/23/inception/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/09864170beebc8a3514be92c8ac9ac183f503bab5bc0aaebc3677b555b8f1e3a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thematrix001.jpg?bwg=1546895510
+The Matrix (1999)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (worldwide) / Roadshow Entertainment (Australia)
+https://film-grab.com/2017/02/13/the-matrix/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2388c8306a73d5d71c78b5c44cf9033d1727eb58e5dbf8ade5723f42a72eb046.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(13).jpg?bwg=1547139642
+2001: A Space Odyssey (1968)
+Original frame · Distribution rights unresolved
+Credit lead: Metro-Goldwyn-Mayer
+https://film-grab.com/2010/07/06/2001-a-space-odyssey/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a6dfc99159f0288eac9543b840ab9583414e331170587aaad413cd5b519ecd4d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/image001%20(1).jpg?bwg=1547142832
+Alien (1979)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century-Fox
+https://film-grab.com/2013/07/24/alien/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e5d6a64ed5e91c0816bf87c1b2bf07b3894825445832271f2d0ebd045c67a570.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Titanic_62.jpg?bwg=1701349778
+Titanic (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada) / 20th Century Fox (International)
+https://film-grab.com/2026/03/04/titanic/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/13e1cc6a99a93f95dcf9448aa9579f352d2cba36e9807772b3c775cbed49c05d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/18%20(108).jpg?bwg=1547147597
+Back to the Future (1985)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/10/20/back-to-the-future/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c53d6f3efad19ede65e4fc8010bf8275c59e0d9a3f4897191f09e64b904fe6b5.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/35%20(1330).jpg?bwg=1547481861
+The Wizard of Oz (1939)
+Original frame · Distribution rights unresolved
+Credit lead: Loews Cineplex Entertainment
+https://film-grab.com/2012/12/24/the-wizard-of-oz/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/69010775c071693cbe3ac94d08d921bf1d2057b3275cafbef5c8270c55df7858.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/10%20(1094).jpg?bwg=1547465809
+The Grand Budapest Hotel (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures
+https://film-grab.com/2014/07/10/the-grand-budapest-hotel/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7b722376b41db7122b9ed8f78016434ae02be99aa5ca964b7fe917b6ba954d45.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/16%20(63).jpg?bwg=1547143600
+Amélie (2001)
+Original frame · Distribution rights unresolved
+Credit lead: UGC Fox Distribution (France) / Prokino Filmverleih (Germany)
+https://film-grab.com/2012/11/05/amelie/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bb1fcf30f71e44327c3758f490d8a93a9c0bd0066916fefb70a6fa7c07625bab.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(529).jpg?bwg=1547224060
+Jaws (1975)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2012/11/17/jaws/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/104dd3219a2a17bee8f3aec92bd9b0f039875f2f9551496c64713f002f0b20a0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/64%20(259).jpg?bwg=1547215374
+E.T. the Extra-Terrestrial (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2013/02/17/e-t-the-extra-terrestrial/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d27490e91cf9abef67dffc4bb536a59c029b8fdc35fbdbd7152e995f98b2539f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(946).jpg?bwg=1547407615
+Star Wars: A New Hope (1977)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/07/21/star-wars/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/63d81262dd7966314c8813a72a1b4a18031b41a8255d1916f48ab73ce4c2c005.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/28%20(870).jpg?bwg=1547381751
+Return of the Jedi (1983)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century-Fox
+https://film-grab.com/2014/07/22/return-of-the-jedi/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ef99b0f85447454f89676ec9cfa86cee981507d6ca23760f87dec1da8a4671b2.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(1140).jpg?bwg=1547469524
+The Prestige (2006)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://film-grab.com/2010/06/25/the-prestige/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c53c3be15bcdc651724cb34d44f5ac711bf7a4e941814251c6d623ca68e1b1c7.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/41%20(761).jpg?bwg=1547239971
+North by Northwest (1959)
+Original frame · Distribution rights unresolved
+Credit lead: Metro-Goldwyn-Mayer
+https://film-grab.com/2014/11/25/north-by-northwest/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c881823efd23d9ae22262d8891bec630c3cdaf2f3895f8f2c777ca9c262ba975.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/30%20(428).jpg?bwg=1547218862
+Gone Girl (2014)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2015/02/13/gone-girl/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/38dc5313cf17f5d4d2107c34d334caa75b52c7a9efe182cc51efd98c38c97405.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/arrival028.jpg?bwg=1551281538
+Arrival (2016)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2019/06/28/arrival/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8a0b2b94cebdc6f9a8d60af6f53a06beb841cae64883043bba039b15eba6d2fb.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/32%20(512).jpg?bwg=1547222787
+Interstellar (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States)
+https://film-grab.com/2015/04/17/interstellar/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5ab74871981412014665c59217c50206e024fc361542443bec9c7705c6f0dab0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/27%20(844).jpg?bwg=1547297037
+Psycho (1960)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2012/12/28/psycho/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bab7100303ca57d160eb733cc460fdd40e5fb8fbc452d526f58b542f3b68faa7.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(1296).jpg?bwg=1547479422
+Vertigo (1958)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2013/02/28/vertigo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/739bf8df8125915eb9bffe2c923edbd28a8c0d7f6b6e2e9a3c31df942e745133.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/34%20(1025).jpg?bwg=1547462203
+The Birds (1963)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2013/12/12/the-birds/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/be40d5d39b64f218ff6c1e7b43978ec71f6bf582941915f452dfb58a46ff5996.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(155).jpg?bwg=1547150846
+Blade Runner (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (worldwide) / Shaw Brothers (Hong Kong)
+https://film-grab.com/2010/06/23/blade-runner/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/77ec448c70575818677e055008f826149a5418edc0b0b197bd71ce0bc2c51232.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/08%20(862).jpg?bwg=1547382345
+Romeo + Juliet (1996)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2015/02/24/romeo-juliet/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/66bfd3ff5335bfa80c2ef400654528471fb368b71ae3b7fe8028afe82c8ea4da.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Spirited_Away_004.jpg?bwg=1569839420
+Spirited Away (2001)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/04/27/spirited-away/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/350e12e9be902621935d4ffcc21c96aac6032d661918ff8ab05b500103162419.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Howl's_Moving_Castle_055.jpg?bwg=1569592977
+Howl’s Moving Castle (2004)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2020/05/04/howls-moving-castle/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d452dcfe3a6e8270f8b0b2f14e3ce015a65c6c3a3a57fcc09688eb0e3e2d5188.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Akira_002.jpg?bwg=1569515759
+Akira (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/03/03/akira/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ce7a72e6a525dd0bfd5208cd5bd8c539bc0c8034bdc4326d12c754a10e169de0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Your_Name_01.jpg?bwg=1701349713
+Your Name (2016)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2026/07/13/your-name/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f77d51f7cf379823f710e3712bcfaf6cd09114f5b30b4e69a56d41da931d04c5.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Avatar_064.jpg?bwg=1569330974
+Avatar (2009)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2020/02/21/avatar/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0fc3a31745520eec81d1a30ef12fe8f936422676efe12c3546fde5bdf11419fd.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(1175).jpg?bwg=1547474225
+The Terminator (1984)
+Original frame · Distribution rights unresolved
+Credit lead: Orion Pictures
+https://film-grab.com/2015/05/15/the-terminator/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aa54abfc5db7bcb0250f1f53318157763e8ac853c4680ab5e8dad17382308324.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/07%20(1049).jpg?bwg=1547464518
+The Fifth Element (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Gaumont Buena Vista International
+https://film-grab.com/2017/11/02/the-fifth-element/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/86ff3c6cdda609b4208ed1da4135a1c07ad85d0e88fd5efb9e42c4a0562abd36.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/annihilation007.jpg?bwg=1551281185
+Annihilation (2018)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures / (North America and China) / Netflix / (International)
+https://film-grab.com/2019/02/28/annihilation/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/99905e7f65f01163228a5b7db3ded793218255c9d763b02324f47083fa10c959.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/district9002.jpg?bwg=1546902881
+District 9 (2009)
+Original frame · Distribution rights unresolved
+Credit lead: TriStar Pictures (English-speaking territories, through Sony Pictures Releasing
+https://film-grab.com/2017/11/27/district-9/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f3ad7918b04bd9920b25e81b615bd13260926851c3f8bd1f6c6fe7158a9f5d33.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(684).jpg?bwg=1547236406
+Metropolis (1927)
+Original frame · Distribution rights unresolved
+Credit lead: Parufamet
+https://film-grab.com/2014/05/16/metropolis/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7cf0a0a57fefc8d9c3af5acb55887345a6b99e44b7fcd1214789e7b89f6847bd.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(128).jpg?bwg=1547149348
+Beetlejuice (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2014/12/03/beetlejuice/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3c4cea0937dbe47ee78e46f69a89c4acd5805a1723131a44f4e1edc9b6396ab4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/12%20(345).jpg?bwg=1547212195
+Edward Scissorhands (1990)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2012/12/20/edward-scissorhands/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/56e4ecdaa96a261345dfa6eea9945447cf909e9a127d9778f3b6a63992e11f62.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/0128.jpg?bwg=1547039404
+Charlie and the Chocolate Factory (2005)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2016/05/31/charlie-and-the-chocolate-factory/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/44f48af7f939f11fac7496adfac8711e147031eff0b51ff541b2b24589530b25.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Coraline_003.jpg?bwg=1569402496
+Coraline (2009)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features (United States) / Universal Pictures International (International)
+https://film-grab.com/2019/11/18/coraline/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5c8772726b8ef4c31921f86f95fc26b652adb1c6f43400bbb4222cb9a4e3f609.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Signs_004.jpg?bwg=1569602901
+Signs (2002)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2019/09/27/signs/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a91552f8e1fb0250a9716f0afe1409055374ae92e45a792de9c8e93d5817374a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/hereditary001.jpg?bwg=1551285307
+Hereditary (2018)
+Original frame · Distribution rights unresolved
+Credit lead: A24
+https://film-grab.com/2019/03/20/hereditary/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/52309cd6282140cb61038430483dac0fb6ed35fcf90084920a42dcdafb2b34df.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/babadook013.jpg?bwg=1546966413
+The Babadook (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Umbrella Entertainment
+https://film-grab.com/2018/03/16/the-babadook/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0847ddc9251d9b62631d24c2b6040cb3cf511b429a6e4c0bcc328ede956e3928.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(966).jpg?bwg=1547412307
+Suspiria (1977)
+Original frame · Distribution rights unresolved
+Credit lead: Produzioni Atlas Consorziate
+https://film-grab.com/2013/03/12/suspiria/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5917d1b76b7fddafb5bf84a8211eb6fe6c0a13d7643806327a436707060c5c36.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(311).jpg?bwg=1547210687
+Die Hard (1988)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2014/12/24/die-hard/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2a603bd8dbda1eea0d6b774468475ef7f8442143e38cf47c08dc9a0c3259b73c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Goldeneye_002.jpg?bwg=1646328427
+GoldenEye (1995)
+Original frame · Distribution rights unresolved
+Credit lead: MGM/UA Distribution Co. (United States) / United International Pictures (International)
+https://film-grab.com/2022/11/08/goldeneye/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/35667d2d1c252b84c4e1859bbe8652ca0449bc7c378d0f019b91ae57beaf65c9.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/34%20(436).jpg?bwg=1547219296
+Groundhog Day (1993)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2015/02/02/groundhog-day/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c921410c01c52b2894528c143f827b48c5ed8070e1487915ba8aabd88f8244ba.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Up_037.jpg?bwg=1601639913
+Up (2009)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2020/12/07/up/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2f4bd150320325b10d5fc8818203984df8b8dfeccecc91932b3a695ce86f88ad.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(1284).jpg?bwg=1547479966
+Watchmen (2009)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures / (North America) / Paramount Pictures / (International)
+https://film-grab.com/2014/08/21/watchmen/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7e42b3bb0d1f1d9a09ecaa9bc91f71dfe850e80dcb27b5f9892875abc56b278b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(940).jpg?bwg=1547407227
+Spider-Man (2002)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2014/10/15/spider-man/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/873261ac09549ebfa2487a50ffa509be3306df38b5b80bf35e0761432aa55abe.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/55%20(807).jpg?bwg=1547381812
+The Lord of the Rings: The Return of the King (2003)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/08/27/the-lord-of-the-rings-the-return-of-the-king/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3e6ee820a403d924af3f72c9edd1b2e7245e6e8db54d3e227dd957f549186d4b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/56%20(224).jpg?bwg=1547204847
+Citizen Kane (1941)
+Original frame · Distribution rights unresolved
+Credit lead: RKO Radio Pictures
+https://film-grab.com/2013/02/07/citizen-kane/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dff3387a288b5e874ee8839eb194be4ab1e30adcfc31e053499e3b0afa1f493d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/chamberofsecrets39.jpg?bwg=1547035217
+Harry Potter and the Chamber of Secrets (2002)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2016/06/30/harry-potter-and-the-chamber-of-secrets/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd5a8ef92f6cd5dfbd3b096e606d1d3538456b9cb323c271d79081ad7605e652.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thering048.jpg?bwg=1546964229
+The Ring (2002)
+Original frame · Distribution rights unresolved
+Credit lead: DreamWorks Pictures
+https://film-grab.com/2016/12/13/the-ring/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ef8dd7af7a938a3b1d8fc061ca9688cf2f4d5ac0bce5945c3394fb0efb191d0c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/53%20(889).jpg?bwg=1547405918
+Skyfall (2012)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2014/02/11/skyfall/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/27048c2a797b8ed18c1eaebfc418b2411b4aa508522fb6ea003fa3ce837f9f84.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(1326).jpg?bwg=1547481641
+Willy Wonka & the Chocolate Factory (1971)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2014/06/09/willy-wonka-and-the-chocolate-factory/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/953714b8a95ad66971629c2a77cbf787431912f7c3cda0036b2aa3b0878e8c06.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Forrest_Gump_01.jpg?bwg=1710708391
+Forrest Gump (1994)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2025/05/24/forrest-gump/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cfd6e17580bbf10e4f38378489d1b24057026dcfffe0601a07813e7e6bffcb14.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/54%20(858).jpg?bwg=1547384264
+The Shawshank Redemption (1994)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2013/08/06/the-shawshank-redemption/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c0ed5e3040cd85d2ead331556818b7745982e24dd3c0a6437f310ad7feeff113.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/27%20(1320).jpg?bwg=1547480992
+Whiplash (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Classics
+https://film-grab.com/2015/05/22/whiplash/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6a8830896e96f37fd6d28471567e4cc8153e8f72779922fcc246e3a72ee9ccf8.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/25%20(718).jpg?bwg=1547237545
+Moonrise Kingdom (2012)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features
+https://film-grab.com/2013/01/20/moonrise-kingdom/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ba192398969b9358906f618e843edc5598fb77022433530465b94f6796754ba1.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Asteroid_City_12.jpg?bwg=1699879144
+Asteroid City (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features (United States) / Universal Pictures International (international)
+https://film-grab.com/2023/11/27/asteroid-city/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/56bbe1a1122d430ab78591adf1026669ec07b09f657104f1288d2f99a153751d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(691).jpg?bwg=1547236886
+Minority Report (2002)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2013/09/03/minority-report/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9b1094b2080db8f3d9a1ec0471e30befd8d7447890f53a24ecd8dad929a7e102.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(885).jpg?bwg=1547383498
+Schindler’s List (1993)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/05/15/schindlers-list/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cdd6df4febc304f3f9159fd1da1045f75f5c56437453024d6ce1dba5ea1f39c0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/strangers002.jpg?bwg=1546960803
+Strangers on a Train (1951)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2018/03/27/strangers-on-a-train/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/59b710dd6c7cc33e4ac360bc46907facf5b09c799efef94c6781e540cab5b269.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(221).jpg?bwg=1547203711
+Casablanca (1942)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures, Inc.
+https://film-grab.com/2015/05/29/casablanca/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fbd571ccc855472aaa62ff3e6e27341694ceb3ae69e0004434555d019173e4dc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(1028).jpg?bwg=1547463327
+The Darjeeling Limited (2007)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures
+https://film-grab.com/2010/07/19/the-darjeeling-limited/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aa4a62f0b168860d0a5814d06c29fdccbefe1abcc3b53353094cfe232650412f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/starshiptroopers001.jpg?bwg=1546973175
+Starship Troopers (1997)
+Original frame · Distribution rights unresolved
+Credit lead: TriStar Pictures
+https://film-grab.com/2016/11/23/starship-troopers/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/299a230b65b270499f55b4998d93188f3e714e951c157c1fa719d8a2f4e81f10.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Escape_From_New_York_01.jpg?bwg=1705676691
+Escape from New York (1981)
+Original frame · Distribution rights unresolved
+Credit lead: AVCO Embassy Pictures
+https://film-grab.com/2025/07/25/escape-from-new-york/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9667ffd5296981f5d85f477634e16e665d594cd3c121b8f66f7a3fed84d3b390.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Us_010_(1).jpg?bwg=1569845333
+Us (2019)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2019/12/13/us/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3e69c831dd1db8c0c3ac393656b8f37f2ba6664390ecdd63ae758d26db9615f0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/56%20(106).jpg?bwg=1547148846
+Batman (1989)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://film-grab.com/2015/02/23/batman/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4f84ccfff84ed9a4e1f8a1a7b5c12be0fa2885ff136d0199043e23c99c772f7e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/27%20(659).jpg?bwg=1547234462
+Mad Max: Fury Road (2015)
+Original frame · Distribution rights unresolved
+Credit lead: Roadshow Films (Australia and New Zealand)
+https://film-grab.com/2016/01/22/mad-max-fury-road/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1238e56eafe554c56e7d22e86e1883349566535d4b42de379100067a45d29612.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/47%20(975).jpg?bwg=1547413215
+Terminator 2: Judgment Day (1991)
+Original frame · Distribution rights unresolved
+Credit lead: TriStar Pictures
+https://film-grab.com/2018/04/25/terminator-2-judgement-day/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/63767e527efbc91853048d1fb7b96cc632a39a87326a4304e608a1a72baf3547.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(1187).jpg?bwg=1547470833
+The Sixth Sense (1999)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://film-grab.com/2015/06/03/the-sixth-sense/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ae7b1abd9edb2595db0545b156a9a3384f1a7c81a7dca8f0cd358295495688ec.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/65%20(870).jpg?bwg=1547478792
+V for Vendetta (2005)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2015/04/06/v-for-vendetta/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bbb10e4357ce93d50ba4cb9ec30cde3bd243c751286ef3f0c35ce92d9782b176.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/1%20(7).jpg?bwg=1547216517
+Fargo (1996)
+Original frame · Distribution rights unresolved
+Credit lead: Gramercy Pictures (United States and Canada) / PolyGram Filmed Entertainment (International)
+https://film-grab.com/2012/07/10/fargo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c91c1287d4be304c58f775989dd4e7020f8de552365ca9fc22375224faeea139.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/26%20(1229).jpg?bwg=1547475784
+There Will Be Blood (2007)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Vantage (United States)
+https://film-grab.com/2010/08/16/there-will-be-blood/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5d83c1abb94cbfba5c197385119108d2ee7c3624c8891c21a0b3a7d5491713a6.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/rogerrabbit025.jpg?bwg=1546963669
+Who Framed Roger Rabbit (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://film-grab.com/2016/12/08/who-framed-roger-rabbit/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e3bdde50c0e744c5fbe07764b2edccbfad9dc503eb708f296a8a7ae5bd1d6c2.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Batman044.jpg?bwg=1653471983
+The Batman (2022)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2022/07/11/the-batman/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd6e4312481f11af8f10fc42c23ca4aa3771d8d34e9258e2794f9e57be5e3b22.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/25%20(365).jpg?bwg=1547215647
+The Evil Dead (1981)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2016/03/18/evil-dead/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/753e7e4c75bf80cff386df21f9dcf2c6632701d5026fbfc544f8c8a645a68db0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/57%20(1089).jpg?bwg=1547470964
+The Social Network (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2013/10/28/the-social-network/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2fdaea9d86c9c55bd0fde917b1838575c1d45db24f609bccd8f8ece96e44924c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(165).jpg?bwg=1547151331
+Blue Velvet (1986)
+Original frame · Distribution rights unresolved
+Credit lead: De Laurentiis Entertainment Group
+https://film-grab.com/2010/06/17/blue-velvet/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/642b59f6c0b8f2a4f21dfe5953a16549c624fd060a5ed43daa9c06eb605b7f22.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/62%20(1000).jpg?bwg=1547474838
+The Usual Suspects (1995)
+Original frame · Distribution rights unresolved
+Credit lead: Gramercy Pictures (United States) / Columbia TriStar Film Distributors International (Germany)
+https://film-grab.com/2013/11/28/the-usual-suspects/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/decb19f6126a0b08d78d1f0050b3f4c5afe3feddc0646e5f3ed55688f230a93e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(452).jpg?bwg=1547220321
+Hellraiser (1987)
+Original frame · Distribution rights unresolved
+Credit lead: Entertainment Film Distributors
+https://film-grab.com/2015/03/20/hellraiser/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c9e9b14b5a3db4d972e6d66c168baffa9fce77be3ae657454578d155eb8cef75.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Speed_25.jpg?bwg=1715933987
+Speed (1994)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2025/05/07/speed/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8e7e6e80fc756e5308b4fe9fa7892467669fa712526470de33be0d784ef3b946.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/57%20(1166).jpg?bwg=1547477938
+12 Monkeys (1995)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/02/06/twelve-monkeys/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0fff2732303d6bc49cfe133b40a7b17f7658157507eb9e7620a43782e652071c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(368).jpg?bwg=1547216112
+Fantastic Mr. Fox (2009)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2013/04/29/fantastic-mr-fox/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e52f83b4b4923815121337846b85dbf5300a107baa07525ede8e053cd3966f1a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/62%20(960).jpg?bwg=1547469768
+The Red Shoes (1948)
+Original frame · Distribution rights unresolved
+Credit lead: General Film Distributors
+https://film-grab.com/2012/12/21/the-red-shoes/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5d6496f985120bf49563d9ebd0f6af9806f2f56fc1b001950bfa2b84acad0286.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/42%20(321).jpg?bwg=1547211308
+Donnie Darko (2001)
+Original frame · Distribution rights unresolved
+Credit lead: Newmarket Films (United States) / Pandora Cinema (International)
+https://film-grab.com/2013/06/24/donnie-darko/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e7e6c8a5b345d1f4005ab9318bddf41c51c8e294138391644b86cfb58453a57.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(1081).jpg?bwg=1547466333
+The Hunt for Red October (1990)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2015/11/24/the-hunt-for-red-october/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/823fd9fa529ab36782a9f071a1cd280370d2536f5b255c2312a591addc53a47a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(1115).jpg?bwg=1547468270
+The Maltese Falcon (1941)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2015/06/30/the-maltese-falcon/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/688553508df9458465e8e20169e9e9dc0ceae446d8253f5488a8087e934459fb.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/19%20(1065).jpg?bwg=1547464092
+The Empire Strikes Back (1980)
+Original frame · Distribution rights unresolved
+Credit lead: Twentieth Century-Fox
+https://film-grab.com/2014/07/21/the-empire-strikes-back/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e5ea759d84c4515cf471c2f9abb6f0096bb9b4cfee8d5ff0ae6ae9b1718ac84a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Dr_No_019.jpg?bwg=1569407162
+Dr. No (1962)
+Original frame · Distribution rights unresolved
+Credit lead: United Artists
+https://film-grab.com/2020/07/16/dr-no/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5bf4e7a25be54ed25ddc5e33c60fac08ee3f441f4e5c9229431b7d0113dce573.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Oppenheimer_40.jpg?bwg=1699893936
+Oppenheimer (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2023/12/06/oppenheimer/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cf6cd27af40f192b3ae301d49146b2f9814c12851465694e9ce7b71e43e7709d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(478).jpg?bwg=1547221242
+Hugo (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2014/09/30/hugo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cfb8e6cb45b84abd84aa8d70880bf3eb43291b7795ffd898f50066a7a37ed38f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/10%20(728).jpg?bwg=1547237982
+Mulholland Drive (2001)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures (United States)
+https://film-grab.com/2014/09/23/mulholland-drive/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d5790f7905f5f2a0c479a13eca399ecbbcc153c54e98a4618457f8d691a94475.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Crow_51.jpg?bwg=1629970928
+The Crow (1994)
+Original frame · Distribution rights unresolved
+Credit lead: Dimension Films / Miramax Films (United States) / Summit Entertainment (Overseas)
+https://film-grab.com/2021/10/05/the-crow/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c219bc2ff30b73a99174f5c573b8ac8a242bea860e928ed4ab6c85fdb0b2ebbc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Addams_Family_44.jpg?bwg=1701090177
+The Addams Family (1991)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2024/03/19/the-addams-family/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/231bf4942ffa9908996b1e8492a8c0dea3ac9787dcb560c109842681aa2f9589.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Menu_16.jpg?bwg=1703851316
+The Menu (2022)
+Original frame · Distribution rights unresolved
+Credit lead: Searchlight Pictures
+https://film-grab.com/2025/04/11/the-menu/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/089e940e16217d980e7316bdd46277b9694cb1f6418522d4bf46aed544527598.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/27%20(22).jpg?bwg=1547140599
+The Hitchhiker’s Guide to the Galaxy (2005)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/06/17/a-hitchhikers-guide-to-the-galaxy/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ba91baf91387e0f5557548bac024f3d3f2c0ba25899c2f4c5bc9affbad27ac0d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/My_Neighbour_Totoro_011.jpg?bwg=1569499227
+My Neighbor Totoro (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/04/06/my-neighbour-totoro/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/70e14cbecd5404a51ddf03ec368670e197854f5ae75bdd73001be76f3bd9b646.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/42%20(636).jpg?bwg=1547229580
+The Lord of the Rings: The Fellowship of the Ring (2001)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/08/25/the-lord-of-the-rings-the-fellowship-of-the-ring/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/28e271aee0bb0cec2a1014afc8ab65d00c5354973d50d8c47f671b2e5a7e1035.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(1045).jpg?bwg=1547464241
+The Exorcist (1973)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2013/08/19/the-exorcist/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fe488f41dc25171e7ffde03663a3ddd6cbba0a168cc49ceb72f98fc071285faf.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/55%20(465).jpg?bwg=1547222344
+Inception (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2012/11/23/inception/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9d428d5427d78230cda20ea71de45e41e2d9bfd5c5d736e28c73587f8f027d1b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/0210.jpg?bwg=1547049940
+Sleepy Hollow (1999)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2016/05/10/sleepy-hollow/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1bce7ef57ba5e647a2d553704d682cd145585de6c2028f20f34e2dc319afb71b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Shin_Godzilla_41.jpg?bwg=1701955893
+Shin Godzilla (2016)
+Original frame · Distribution rights unresolved
+Credit lead: Toho Co., Ltd.
+https://film-grab.com/2026/04/06/shin-godzilla/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2f58d953e437b6385bdb9dfde9e3bb0108adeff9b63a1361ecdbbcd06672f1f1.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Wall_E_008.jpg?bwg=1601899936
+WALL-E (2008)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2021/02/22/wall-e/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/df2a56a1e29e985cd284d7b7310f92302601a79b6052cd5f906d9f1715915098.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Saw_020.jpg?bwg=1601541484
+Saw (2004)
+Original frame · Distribution rights unresolved
+Credit lead: Lionsgate Films
+https://film-grab.com/2020/10/12/saw/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/16b35230ea1df4370c0fd7a7270ef67c13b7e8622d06557aebf4fd1a1681c05c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Friday_the_13th_025.jpg?bwg=1569409831
+Friday the 13th (1980)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada)
+https://film-grab.com/2019/12/13/friday-the-13th/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e87c04cd896185a9b9f98c6dca45a1a58033aae93db68fdc4bbf1c5d8abb1b3.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/49%20(937).jpg?bwg=1547407615
+Star Wars: A New Hope (1977)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/07/21/star-wars/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e1d0f9d3c855f5d8c1432bf1a36f41f5346aa7e45587a787637e9cc9f12d43d3.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Midsommar_001.jpg?bwg=1594644009
+Midsommar (2019)
+Original frame · Distribution rights unresolved
+Credit lead: A24 (United States) / Nordisk Film (Sweden)
+https://film-grab.com/2020/08/04/midsommar/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/50412881a7633064bfc01d0e98da5f54e7f41bb8b7e8db5a461b5b29750b7d6b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(421).jpg?bwg=1547218923
+Gone with the Wind (1939)
+Original frame · Distribution rights unresolved
+Credit lead: Loew's Incorporated
+https://film-grab.com/2016/02/18/gone-with-the-wind/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e87f11861981577b8b4fda2ba1942656c194a7b1931c099170f2395726c1a10d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/26%20(645).jpg?bwg=1547229580
+The Lord of the Rings: The Fellowship of the Ring (2001)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/08/25/the-lord-of-the-rings-the-fellowship-of-the-ring/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/500067313f3b85c85ef1350859382a489b9094b751c1fac63ac2ef8119bb2c9d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(546).jpg?bwg=1547225040
+Kill Bill: Vol. 1 (2003)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2012/12/02/kill-bill-vol-1/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0699bec1a1c12ac1ddb9657b4aa439b78aded27871eeb8bed8862f65bfb13fae.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/gatsby002.jpg?bwg=1551290278
+The Great Gatsby (1974)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2026/06/25/the-great-gatsby/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b53d58250af9e15e100e69ea35ee62d0a196417bc6f2f1b91e6e2073b5a575fc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Speed_22.jpg?bwg=1715933987
+Speed (1994)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2025/05/07/speed/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8510e6eaa341810562a7f896747676e8c2db07b4f624b9cce78de6f6b1720091.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(243).jpg?bwg=1547204847
+Citizen Kane (1941)
+Original frame · Distribution rights unresolved
+Credit lead: RKO Radio Pictures
+https://film-grab.com/2013/02/07/citizen-kane/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f100090f3ebb5696e33743d81973ab090d7b42abd8e819b860a669054d97c47e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(982).jpg?bwg=1547408423
+Sunshine (2007)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures
+https://film-grab.com/2012/12/11/sunshine/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9dce32a477b5339b3c0c494400c80053fc3fd5a59d9816c0091709c0ce91509d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Coraline_001.jpg?bwg=1569402496
+Coraline (2009)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features (United States) / Universal Pictures International (International)
+https://film-grab.com/2019/11/18/coraline/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8c258a3977d4c4b4ce8b8f8bba746408fbd58a32b0941c14bff643b1cbd84aa7.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/bladerunner004.jpg?bwg=1551282395
+Blade Runner 2049 (2017)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (United States and Canada)
+https://film-grab.com/2019/05/24/blade-runner-2049/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4b9d38465fda5680184bb4acbaed0a29340f030b087e2110624665525932e09f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(679).jpg?bwg=1547236183
+Melancholia (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Nordisk Film (Scandinavia) / Les Films du Losange (France) / Concorde Filmverleih (Germany)
+https://film-grab.com/2016/01/29/melancholia/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9883dfa7fce31b9da66ee41173bcd5b86b016699a53dd2bced9d28792eddab5f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(412).jpg?bwg=1547218387
+Ghostbusters II (1989)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2015/01/15/ghostbusters-2/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ae3d5350e7b48f9a08846b054d841dd6ff66c9671cbaf7993f7a08457ea5cb8f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(628).jpg?bwg=1547229474
+Lost Highway (1997)
+Original frame · Distribution rights unresolved
+Credit lead: October Films / (United States) / Ciby 2000 / (France)
+https://film-grab.com/2014/06/24/lost-highway/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e1f80130cef0fca9cb8078711abfc850c1f0cc8df5b26c95a3bacd9a56deecd2.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Godzilla_Minus_One_58.jpg?bwg=1715852852
+Godzilla Minus One (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2024/06/03/godzilla-minus-one/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/82a2461182bae60cb337399e8fd67e71f993df0711a315747c0549dba4a9a807.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/50%20(110).jpg?bwg=1547148217
+Barton Fink (1991)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox (United States and Canada) / PolyGram Filmed Entertainment (International)
+https://film-grab.com/2012/08/07/barton-fink/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/13dc4e73ebcb24b08227aa80c43b0c13798fd6104e9e1ca240656b0ca4832deb.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(405).jpg?bwg=1547218068
+Gattaca (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2013/04/08/gattaca/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/38ead7e339d2b66b6cdea03205050ca4696fd0bbb1d9d4bb9687d2b83a5dae4d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Nope_65.jpg?bwg=1664197124
+Nope (2022)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2022/10/14/nope/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8e20cbbefe4abdf7b85ee5a7763d6021a730812fb8e1134f0c33a8a382a94cae.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Titanic_09.jpg?bwg=1701349780
+Titanic (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada) / 20th Century Fox (International)
+https://film-grab.com/2026/03/04/titanic/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/df896d0abdc6beac45964a04c1ca5e2862f6e7dc363ad22b9844caedd738839f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(784).jpg?bwg=1547293815
+Pacific Rim (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2015/07/30/pacific-rim/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3fe9d6e832bea23e2ad67e9373d3cc59fdd98dab1fd40e70b8806cd925ff2c5d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Candyman_002.jpg?bwg=1569399783
+Candyman (1992)
+Original frame · Distribution rights unresolved
+Credit lead: TriStar Pictures (United States, Canada, Latin America, Germany, Austria, Greece, Cyprus, Eastern Europe, the Middle East, Israel and Korea)
+https://film-grab.com/2019/10/01/candyman/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/044af09590c16b0056583abb105c8ecc93b5401a82384e6c602a6fb57467e35f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/16%20(1266).jpg?bwg=1547477602
+The Tree of Life (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures (United States, United Kingdom and Ireland) / Summit Entertainment (International)
+https://film-grab.com/2012/12/17/the-tree-of-life/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/28aa02f166edcc68a726ee70aea30344fed960a8e147b405f4aa555b8cfd0584.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/54%20(305).jpg?bwg=1547211639
+Dr. Strangelove (1964)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures Corporation
+https://film-grab.com/2014/08/01/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/
+Distribution rights unresolved · hello@jadecircuit.com
+
+Operation Crossroads · Baker, 1946
+United States Army Air Forces
+National Archives RG 342, 342-USAF-34282ar-58-62 · footage reference
+US government work · public domain in the US
+https://nsarchive2.gwu.edu/nukevault/ebb555-Bikini-A-Bomb-Test-1946-Turned-Ships-into-Radioactive-Stoves/photos.html
+Single monochrome archival shot as seen in the film. No soundtrack.
+
+media/89bb58632e91894e65cbab9de2d232d28ad74a0f9311fb593a19e48b271f84dd.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/29%20(513).jpg?bwg=1547222787
+Interstellar (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States)
+https://film-grab.com/2015/04/17/interstellar/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b2a2d2b5755afcc801bd1f27c759eabb824ce3d4f61b1c48f520526e6e1c05d4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Insidious_006.jpg?bwg=1642585485
+Insidious (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Alliance Films (Canada)
+https://film-grab.com/2023/10/19/insidious/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e3942eb3a50ec847897fc6e0b11a809554081a70f8772fe0449d5b079d3cb6a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Sky_Captain_02.jpg?bwg=1710711103
+Sky Captain and the World of Tomorrow (2004)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and United Kingdom) / Filmauro Distribuzione (Italy)
+https://film-grab.com/2026/08/27/sky-captain-and-the-world-of-tomorrow/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bbc8c208ab575326a1fc501410c4d6ed7655ba50e32ad1f4ce490f2e5127fd84.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/1128.jpg?bwg=1547039404
+Charlie and the Chocolate Factory (2005)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2016/05/31/charlie-and-the-chocolate-factory/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0fbea5e49ef4db39aaa2f053c6d410462a8f877d9201ea4999509adf68911ec3.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Dark_Crystal_07.jpg?bwg=1699896036
+The Dark Crystal (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures / Associated Film Distribution
+https://film-grab.com/2024/04/18/the-dark-crystal/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e89a1d124d9982aefb152dc3b4f9e3d0ddbc28eb84f0c07331afac832f418da.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Wind_Rises_061.jpg?bwg=1569599085
+The Wind Rises (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/05/18/the-wind-rises/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bdf407964d3fa2be47c07366ced86660ad4ccd4ccea7bce3ba5a7219dccd9af5.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thering013.jpg?bwg=1546964230
+The Ring (2002)
+Original frame · Distribution rights unresolved
+Credit lead: DreamWorks Pictures
+https://film-grab.com/2016/12/13/the-ring/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aab1dd8c4b6772452aee29b718b0561349fc46298943dd90e06f1e6d02419501.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(704).jpg?bwg=1547237547
+Moonrise Kingdom (2012)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features
+https://film-grab.com/2013/01/20/moonrise-kingdom/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/52874a8451dc6f6e851d6f6b18d04a5b6acfeb13a3cc43fa5bb2fbb2417b45b1.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/image026%20(1).jpg?bwg=1547142831
+Alien (1979)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century-Fox
+https://film-grab.com/2013/07/24/alien/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/76db02dd1f406743321d5f92de261f0ca6ec45392c0341211452f6bec0560273.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/A_View_To_A_Kill_059.jpg?bwg=1646128852
+A View to a Kill (1985)
+Original frame · Distribution rights unresolved
+Credit lead: Metro-Goldwyn-Mayer (United States) / United International Pictures (International)
+https://film-grab.com/2022/09/06/a-view-to-a-kill/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/15c65022b7e6ba0a5f6758275f4aae3ed0b0a78acb114603132c2fdbb8a11d40.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(321).jpg?bwg=1547211309
+Donnie Darko (2001)
+Original frame · Distribution rights unresolved
+Credit lead: Newmarket Films (United States) / Pandora Cinema (International)
+https://film-grab.com/2013/06/24/donnie-darko/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c8713d886374ee4b46ae63e9a9a59c90debaa7f3155c87d37074647059b276c6.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(764).jpg?bwg=1547240471
+Oblivion (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2014/01/24/oblivion/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f96c82a2c15c1a509a61dd4d4ca65b3ddf69ade4915523a340e1d75ea82dbd9b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Up_061.jpg?bwg=1601639913
+Up (2009)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2020/12/07/up/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0769bdbe2dbd14a6830ee7ca00f443a3b24f83f6eb41db28b6ddbc4a69a9c2c3.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/54%20(392).jpg?bwg=1547218793
+Godzilla (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures (Worldwide) / Toho Co., Ltd. (Japan)
+https://film-grab.com/2015/02/27/godzilla/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/701f602d7c12775d8a1438a96cb62a59432919d505f5810c651c0d4cbcccc642.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/blackpanther009.jpg?bwg=1556570123
+Black Panther (2018)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2019/04/29/black-panther/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6c7f924a2d68e4ead53624ac60df2b055d4d22715061efce75ef813693d80a06.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/43%20(411).jpg?bwg=1547218320
+Ghostbusters (1984)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2015/01/08/ghostbusters/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8c7f050b9ad2caa3013aadd2d8350d5d53f5d60232d89c275079141d03dbea55.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(122).jpg?bwg=1547149052
+Batman Returns (1992)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://film-grab.com/2015/03/02/batman-returns/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f5d7480c9b3f7b6342df26111360fdd4fa0580238bb5e2ee4b0a808347c40953.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/13%20(292).jpg?bwg=1547209328
+Dark City (1998)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema (United States) / Roadshow Films (Australia)
+https://film-grab.com/2015/02/10/dark-city/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e88e70c3afb75ca1f0d42bc540574def5056e99931caae57772ea5f88b2992cc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/17%20(480).jpg?bwg=1547221243
+Hugo (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2014/09/30/hugo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/03ff407a01f7d7b9155b409ed3bcf968bf86774c62f4955586068f8bb1a609ff.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(852).jpg?bwg=1547381814
+The Lord of the Rings: The Return of the King (2003)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/08/27/the-lord-of-the-rings-the-return-of-the-king/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3788eb4eb39fff1e2f3886bd1a4eabc3390709c957ce16f33038203faa37b7a4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Tron_005.jpg?bwg=1569844583
+Tron (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Distribution
+https://film-grab.com/2020/04/22/tron/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ea4d9528838c75aa013bf0a8d752aaad8c62b28e043165c7ef664e7e3d9f8a34.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Finding_Nemo_007.jpg?bwg=1602155293
+Finding Nemo (2003)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://film-grab.com/2021/01/04/finding-nemo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7a5eb3875595c77469dab1d8ec4f1e9a90fd997dca928fc5bbba7bf57bba29d5.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Coco_003.jpg?bwg=1602069560
+Coco (2017)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2021/01/18/coco/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5ccdabf78ba3b63b4a36f94e6b01fb2368697bcc488047f6d9da42104036d8e8.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Mask_02.jpg?bwg=1710763808
+The Mask (1994)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2025/08/08/the-mask/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7b17720630827e909267e676b8903afa74b2b418146fc3542aa5bd92c3b3cc78.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/07%20(643).jpg?bwg=1547234294
+Mad Max 2: The Road Warrior (1981)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2015/10/08/mad-max-2/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d8607b69da6d0e267d023b1812c684682781b0b795a3da820bf9672097a3c32.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(338).jpg?bwg=1547212196
+Edward Scissorhands (1990)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2012/12/20/edward-scissorhands/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/567077611d581f605aed2ac0beb53e5b8cb2fcecd96ce8d47cd1a6281df8d7de.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Castle_in_the_Sky_062.jpg?bwg=1569400977
+Castle in the Sky (1986)
+Original frame · Distribution rights unresolved
+Credit lead: Toei Company
+https://film-grab.com/2020/03/30/castle-in-the-sky/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5f6cb61bcf8c8c5e3790910e80119151242df8fe59e65f1eac456d57ac60327f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/stid051.jpg?bwg=1546900027
+Star Trek Into Darkness (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2017/03/13/star-trek-into-darkness/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5e350fdbf2c5c42f8160aa62f9cb61ca0b26fdea06c3ed970ad85abb4780a7b2.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Isle_of_Dogs_006.jpg?bwg=1569496461
+Isle of Dogs (2018)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures
+https://film-grab.com/2020/07/13/isle-of-dogs/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4d254d43e9b318d19fee01c154c20df4c7075d5550e2a2816fc698f84be68439.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/27%20(1188).jpg?bwg=1547470754
+The Shining (1980)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2010/07/09/the-shining/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cc2be98625d1198992689d8fd42d3fab647f222520599a0d7186cdc97ff7f92d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(684).jpg?bwg=1547236406
+Metropolis (1927)
+Original frame · Distribution rights unresolved
+Credit lead: Parufamet
+https://film-grab.com/2014/05/16/metropolis/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/93747af3c86f5334da2f89dc9ed6847dbb37cd7109294a07374c1a1fa2a5f219.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/missionimp060.jpg?bwg=1551287109
+Mission: Impossible (1996)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2020/01/06/mission-impossible/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d47d94aee635ccceddaf133fca9223de9737451e8d6928b2ec1d7d174cd2313c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/48%20(368).jpg?bwg=1547216722
+Fight Club (1999)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2010/11/14/fight-club/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e2bfb8d216c5fc931eed7f13fa3d1ed2ce2840b8d269b0324928a898d1685494.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/63%20(428).jpg?bwg=1547224757
+Jurassic Park (1993)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/05/11/jurassic-park/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5355e20556898e988412797d4a9255243cdf59e17536e6c05eeac998cb28910f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/58%20(94).jpg?bwg=1547147597
+Back to the Future (1985)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/10/20/back-to-the-future/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/de9191dea23895e2c896d2cdb91c49d726dbdadfadfa1abe5f66b29c0fdabbce.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/46%20(210).jpg?bwg=1547153606
+Captain America: The First Avenger (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2015/01/12/captain-america-the-first-avenger/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/81ba28c1830ea42143301e808504705f97033a6843b4b2f9a17c7c566f68cf57.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/26%20(855).jpg?bwg=1547379887
+Raiders of the Lost Ark (1981)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2014/04/07/raiders-of-the-lost-ark/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ceea2ebe825327274308ca661adaa3958878fcf7517a33c50dda5ac80425eb20.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/45%20(1008).jpg?bwg=1547462203
+The Birds (1963)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2013/12/12/the-birds/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/47c301271290f9bf4a83ee536f30c62dbf886ec9a94f5b902a5a98ebcded1341.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/65%20(621).jpg?bwg=1547384614
+Shutter Island (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2012/07/07/shutter-island/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1104d073f52cc4ce3318958fa606697dc1ab5cfad52036abb88c074e50bfeed4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/29%20(1348).jpg?bwg=1547482717
+Zodiac (2007)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States and Canada)
+https://film-grab.com/2010/06/23/zodiac/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4ae3abd4d7e349f3745dfd16363d45947b074f5165df18f85bd5ec143ad35b59.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Addams_Family_02.jpg?bwg=1701090179
+The Addams Family (1991)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2024/03/19/the-addams-family/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/34175f92c1372e94f479d9076c6175e5bbb68436c3547c5bb50cea75ebefec35.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Jurassic_World_2_062.jpg?bwg=1602157094
+Jurassic World: Fallen Kingdom (2018)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2021/04/05/jurassic-world-fallen-kingdom/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/103c4d13d1d39a3edad21f258c6caf8348f6ddfefe437b5361b40531f511e35d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(22).jpg?bwg=1547140598
+The Hitchhiker’s Guide to the Galaxy (2005)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/06/17/a-hitchhikers-guide-to-the-galaxy/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9f08d25614f0da9d169b8627c5a3fc0e8faefb849ad3c7b064445581dc54ca71.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Armageddon_01.jpg?bwg=1702980486
+Armageddon (1998)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://film-grab.com/2025/09/19/armageddon/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ab2309b0acc0722cae4c916d5c7c7900291217b6f580339705b797db2569db0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Jurassic_World_005.jpg?bwg=1602157029
+Jurassic World (2015)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2021/03/22/jurassic-world/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cb8f3f15ad832af78516c8490693a3c0614916ff3c645cee27a19c9f69b3f425.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Rock_007.jpg?bwg=1569843293
+The Rock (1996)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2020/02/12/the-rock/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/065f5cab981e02f55ff229c58fd3441475c62717b0d42ebd82d5bc75a9522602.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Spirited_Away_061.jpg?bwg=1569839416
+Spirited Away (2001)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/04/27/spirited-away/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1b82d90e1153c70b9e0a66d28b2f59c082ceccbbfca61db649fcf67eec05550c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/soundofmusic002.jpg?bwg=1551292389
+The Sound of Music (1965)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2019/05/07/the-sound-of-music/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c7f8065efd030cb973ef33282df8fbde8d86ef5842db8aec56cb6c90e2395b7e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/57%20(388).jpg?bwg=1547219111
+Gravity (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2014/04/10/gravity/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/102e4e3eb9ac7cd66304636a4ae8a0294ca8862f73d6892fc8c92d7e5b7ce1da.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/07%20(109).jpg?bwg=1547147791
+Back to the Future Part II (1989)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/10/21/back-to-the-future-ii/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4654cdab9f98c4dc8ce53cc4725525c8f38bb4d136800e8f15ca4587c82af5dd.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(359).jpg?bwg=1547215701
+Evil Dead II (1987)
+Original frame · Distribution rights unresolved
+Credit lead: De Laurentiis Entertainment Group
+https://film-grab.com/2013/08/23/evil-dead-ii/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/726f8959405265aaf0321d21708abce35e82b6cce77e047b637cb5d21bf3516c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(1000).jpg?bwg=1547462024
+The Big Lebowski (1998)
+Original frame · Distribution rights unresolved
+Credit lead: Gramercy Pictures (U.S. & Canada) / PolyGram Filmed Entertainment (International)
+https://film-grab.com/2013/11/13/the-big-lebowski/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/05f101d240d6b7b24d6339f58d02ff744eaf544b139cdf3bb9ac98802335aa80.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(578).jpg?bwg=1547226658
+Labyrinth (1986)
+Original frame · Distribution rights unresolved
+Credit lead: TriStar Pictures (United States) / Columbia Pictures–EMI Films–Warner Bros.
+https://film-grab.com/2017/06/01/labyrinth/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a03a7bf63e576ca62db3c59fb4acb4a40b15dc1c407e5edfc138462a9fe2b5b0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/64%20(690).jpg?bwg=1547384910
+Silent Running (1972)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/05/22/silent-running/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8c25a3c0f937b3c6d0c832bbddff844e03f2b72bda24423f81cafbd5f29326be.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(329).jpg?bwg=1547211698
+Dracula (1931)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2013/12/24/dracula/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4084fcb1d65a8e14e6206f56e9e6bf5a0eccbb926df6a142ae720b9772c54078.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(1307).jpg?bwg=1547481863
+The Wizard of Oz (1939)
+Original frame · Distribution rights unresolved
+Credit lead: Loews Cineplex Entertainment
+https://film-grab.com/2012/12/24/the-wizard-of-oz/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/32d409824f63c939e56d6d18f587eeb4f018af5adf6d101a8cc55536df07348f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/61%20(808).jpg?bwg=1547406565
+Solaris (2002)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2010/09/17/solaris/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/52462702d8c3e13ad4980d723111c56d2bb0e56087eedc569553a021a52c5909.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(128).jpg?bwg=1547149347
+Beetlejuice (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2014/12/03/beetlejuice/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3571df40e19c7fc47a8c7482d2a417773b3be9b20e7a4e41c25e3ae68e7790ea.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Twister_058.jpg?bwg=1602758646
+Twister (1996)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. / (United States and Canada)
+https://film-grab.com/2022/02/03/twister/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c9d83f17e50dd3d0ff2a37f1554f4da8f07123afba232aef5d0c676e0a167c33.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Uncut_Gems_006.jpg?bwg=1601639367
+Uncut Gems (2019)
+Original frame · Distribution rights unresolved
+Credit lead: A24 (United States)
+https://film-grab.com/2020/12/11/uncut-gems/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9e9a6097c0f18f46adb994c5bc75d4cdaf25fe9944c96831113c640a8578ae5d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/11%20(656).jpg?bwg=1547234234
+Mad Max (1979)
+Original frame · Distribution rights unresolved
+Credit lead: Roadshow Entertainment
+https://film-grab.com/2015/09/23/mad-max/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/81a2f23747c6841f181d9bcfd61972099fadcd45dab3258be74afe0019d8e048.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Gremlins_030.jpg?bwg=1599637490
+Gremlins (1984)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros.
+https://film-grab.com/2020/09/22/gremlins/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/583ae36cd29dcd63e4683478ac225c7bea151821897c2a1165456f5492c3be66.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Oppenheimer_65.jpg?bwg=1699893936
+Oppenheimer (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2023/12/06/oppenheimer/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b9a7050e0ba9dc6d958b639d7e919774ac1a9ec649ab1098949d65e0509e3412.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/10%20(685).jpg?bwg=1547235694
+Mary Poppins (1964)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Distribution Company
+https://film-grab.com/2014/02/04/mary-poppins/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d165ab69bfe9195b8ea6baba19963ddd3f06530af4db10babb129d3a52d5a0e6.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/25%20(1287).jpg?bwg=1547478793
+V for Vendetta (2005)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2015/04/06/v-for-vendetta/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7bed0dc1a96fa43a7ac7ce6dc7a7165104bb8f324832878f4ebe0a328ec2cbfb.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/33%20(13).jpg?bwg=1547139642
+2001: A Space Odyssey (1968)
+Original frame · Distribution rights unresolved
+Credit lead: Metro-Goldwyn-Mayer
+https://film-grab.com/2010/07/06/2001-a-space-odyssey/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7efe362366b2c7977e6787c31eefc3f0fe58ddb0fa372485876f143d95b7e421.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/quietplace001.jpg?bwg=1551280584
+A Quiet Place (2018)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2019/07/05/a-quiet-place/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e96eb855c0120de91773d654096265885170c49720bff6bf698493257b279ef.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Tron_Legacy_002.jpg?bwg=1569844604
+Tron: Legacy (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2020/07/16/tron-legacy/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d5e71c67c9e1847692c899bd099faf411c019cbd9b1acb911a8d11fd96e078a1.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Fantasia_61.jpg?bwg=1701606479
+Fantasia (1940)
+Original frame · Distribution rights unresolved
+Credit lead: RKO Radio Pictures
+https://film-grab.com/2026/11/16/fantasia/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/62475b67c6279f60390d80045b489c2d0afa85a3087fb27f97fb92776715cbd1.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Menu_21.jpg?bwg=1703851316
+The Menu (2022)
+Original frame · Distribution rights unresolved
+Credit lead: Searchlight Pictures
+https://film-grab.com/2025/04/11/the-menu/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ef4db3723da85deaa4b385fa254b039901ec4826783d98875effd9c844e5bf55.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/62%20(978).jpg?bwg=1547470754
+The Shining (1980)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2010/07/09/the-shining/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/65be532ff34eecd466b7c59a1f4d49f49bbe8a59977230fc37ad36797970f03a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/21%20(13).jpg?bwg=1547139643
+2001: A Space Odyssey (1968)
+Original frame · Distribution rights unresolved
+Credit lead: Metro-Goldwyn-Mayer
+https://film-grab.com/2010/07/06/2001-a-space-odyssey/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2135c2d42f347ceb4df191383800e33a3629fc521208c1ba7401427427d8d5e8.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(107).jpg?bwg=1547147598
+Back to the Future (1985)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/10/20/back-to-the-future/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7ab1c1da55f21d9c760c832a5c27591b95db1d5c7a70584cabfc4c8eef893665.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(1071).jpg?bwg=1547465808
+The Grand Budapest Hotel (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures
+https://film-grab.com/2014/07/10/the-grand-budapest-hotel/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0d96460c978a43437ca608811f755d0f28023e5f572fb4b40af3517de3bc0854.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/49%20(518).jpg?bwg=1547224060
+Jaws (1975)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2012/11/17/jaws/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0a23da845611fadd5baac3ab2ca09d4be1aa64e90f39694a162e97167c6a4a4f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/23%20(255).jpg?bwg=1547205221
+Close Encounters of the Third Kind (1977)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2012/11/20/close-encounters-of-the-third-kind/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/176b06961aaa6387a029443ade0ea34797c13fb4774d4030c00a4a8417c2a524.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/17%20(704).jpg?bwg=1547236885
+Minority Report (2002)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2013/09/03/minority-report/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e38258333549dd878f08170b98cd9863f6fc4c1e38d0acfcf3c817ed2b21d8f3.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(852).jpg?bwg=1547381752
+Return of the Jedi (1983)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century-Fox
+https://film-grab.com/2014/07/22/return-of-the-jedi/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bc565d343ea05a1cf7216f30df077fda694249bf029709a2f059983864c03017.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(948).jpg?bwg=1547407617
+Star Wars: A New Hope (1977)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/07/21/star-wars/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f89ed29a94e0d85ea7a90d5702a5dab599caaea7dee92a6137eebc2fe7779071.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/arrival016.jpg?bwg=1551281538
+Arrival (2016)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2019/06/28/arrival/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/95221e8690ad548aa85b0455a3d463d1524b20837ced1d712bd3dea337a841e4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/38%20(511).jpg?bwg=1547222787
+Interstellar (2014)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States)
+https://film-grab.com/2015/04/17/interstellar/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0abfe3fff3d263792285e71224133778e2064f7bcd751650eafceb273be93be2.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(843).jpg?bwg=1547380184
+Rear Window (1954)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Picturesrefn / name=Paramount / group=N / After the film's release, Paramount transferred the distribution rights to Hitchcock's estate, whe
+https://film-grab.com/2012/12/08/rear-window/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8000f562083f3a4cd5bc22296214d81d11b35d786469aa67e3a9b03ff259fb85.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/17%20(557).jpg?bwg=1547225041
+Kill Bill: Vol. 1 (2003)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2012/12/02/kill-bill-vol-1/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c72d999cdfda3c5eb44220150a5361ff443738776757e21721ea7890c7c44141.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Game_62.jpg?bwg=1701516885
+The Game (1997)
+Original frame · Distribution rights unresolved
+Credit lead: PolyGram Filmed Entertainment
+https://film-grab.com/2026/09/23/the-game/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fdd752689063fd866f2e5d247f5f02848a140dce29167a22a412d93a385c0916.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Barbie_41.jpg?bwg=1699879305
+Barbie (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2023/12/05/barbie/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ca70126498021da9e20c136e7dcec400139b716bbfb17565a7308504b53eb600.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/11%20(718).jpg?bwg=1547237547
+Moonrise Kingdom (2012)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features
+https://film-grab.com/2013/01/20/moonrise-kingdom/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ea2a635165e9a936cefaee2e7c25983bd21673bab8fa1d075347b6b839aa890a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_French_Dispatch_005.jpg?bwg=1642588585
+The French Dispatch (2021)
+Original frame · Distribution rights unresolved
+Credit lead: Searchlight Pictures
+https://film-grab.com/2022/03/18/the-french-dispatch/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8d6556c85de436d1e55462e67ea57f38a04e501c718d7a50a1fbad4ee5743358.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Asteroid_City_11.jpg?bwg=1699879144
+Asteroid City (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features (United States) / Universal Pictures International (international)
+https://film-grab.com/2023/11/27/asteroid-city/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cf5a4590ff5cca78d60f354c7a58c52158573f24433302862de5d125319f12e4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Howl's_Moving_Castle_002.jpg?bwg=1569592973
+Howl’s Moving Castle (2004)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2020/05/04/howls-moving-castle/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7215df2ccbe7917d92afaaec93f1e5b9bef37f0ad99b4336a0ff376f5de8380c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Your_Name_02.jpg?bwg=1701349713
+Your Name (2016)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2026/07/13/your-name/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/24d888b3f188aae6144a1fde3655e41a4363f17f03f511f6eaba55a58978b90c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Avatar_001.jpg?bwg=1569330977
+Avatar (2009)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2020/02/21/avatar/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/46380122b94648fb3e080c836610b2bae649d58b6309aaa018e8e767569fa492.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/32%20(1199).jpg?bwg=1547474338
+The Thing (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2011/02/26/the-thing/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1ab38449bff280409ecb55ea591f1007df96aec63949469fa40a83f5cfbed88c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Tron_Legacy_064.jpg?bwg=1569844601
+Tron: Legacy (2010)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2020/07/16/tron-legacy/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/78f18a35ef61ff21163a3374d10713cc74ab54e8bfb16a057d36c4f536d98f0e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(631).jpg?bwg=1547229580
+The Lord of the Rings: The Fellowship of the Ring (2001)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/08/25/the-lord-of-the-rings-the-fellowship-of-the-ring/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/57ab5017252c07ec2880e2b584f60570d60e7c51469a1a31cf8c6a92e4bed298.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/chamberofsecrets13.jpg?bwg=1547035218
+Harry Potter and the Chamber of Secrets (2002)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2016/06/30/harry-potter-and-the-chamber-of-secrets/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/998f7875b835a91ecc044d5a409ff1c62873a112a0c1130cf688e3bca53daa1b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Dark_Crystal_06.jpg?bwg=1699896036
+The Dark Crystal (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures / Associated Film Distribution
+https://film-grab.com/2024/04/18/the-dark-crystal/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ab20ec296d573fc4a81071d300fb45e91534aa85a7ae95ad7b721245abd55f95.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(128).jpg?bwg=1547149347
+Beetlejuice (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2014/12/03/beetlejuice/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a45790ce1ecb8f0ac5e6b2ae11b6f2a6e6f5f40aa82adc3ff55145c7f85d0f7e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/0328.jpg?bwg=1547039404
+Charlie and the Chocolate Factory (2005)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2016/05/31/charlie-and-the-chocolate-factory/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/070b11f8cb4148b2d3fc4c22465061c70118059bfd0d14d48e7bb399a8ff5bcb.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Coraline_061.jpg?bwg=1569402493
+Coraline (2009)
+Original frame · Distribution rights unresolved
+Credit lead: Focus Features (United States) / Universal Pictures International (International)
+https://film-grab.com/2019/11/18/coraline/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6dfdbbd5e1765e90e6e4b6790f8e3405e23e6b312196f9cde73e020508a4ea6c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/it028.jpg?bwg=1551285676
+It (2017)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2019/03/21/it/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/555010498680b4a073f29fc5fac282cac8e4477793a8047b9d54398914a2f646.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/thering005.jpg?bwg=1546964230
+The Ring (2002)
+Original frame · Distribution rights unresolved
+Credit lead: DreamWorks Pictures
+https://film-grab.com/2016/12/13/the-ring/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/55cebda725d3d2620d000ee7a1f7bfb269492ed57d50aa542bd88ef6ccc060f5.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Snow_White_and_the_Seven_Dwarves_02.jpg?bwg=1701517240
+Snow White and the Seven Dwarfs (1937)
+Original frame · Distribution rights unresolved
+Credit lead: RKO Radio Pictures
+https://film-grab.com/2026/11/30/snow-white-and-the-seven-dwarfs/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/53e4df3aad34b6693ce2a754b957d36ad0a9066c340983c9eb3018bb862f7482.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/hereditary065.jpg?bwg=1551285307
+Hereditary (2018)
+Original frame · Distribution rights unresolved
+Credit lead: A24
+https://film-grab.com/2019/03/20/hereditary/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/01fed7269b0ed1419222ffbf02468264d9b620f2b0deac5c081d67bbe5c58f1a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/49%20(197).jpg?bwg=1547153154
+The Cabin in the Woods (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Lionsgate Films
+https://film-grab.com/2013/01/25/the-cabin-in-the-woods/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/13c76340a7c07b13d12d51faf2cdd470929c884693505591599d86f0a3ea2abc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/20%20(420).jpg?bwg=1547218320
+Ghostbusters (1984)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2015/01/08/ghostbusters/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e20b9b707e98e88202dda9f7ec3665ef64bab4b5807721f8a729e7739a049a8d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(1301).jpg?bwg=1547481641
+Willy Wonka & the Chocolate Factory (1971)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2014/06/09/willy-wonka-and-the-chocolate-factory/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aba76b856560665c2cbea8267802cb993755e36659e6ae914c4ca315b346305a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Wall_E_003.jpg?bwg=1601899936
+WALL-E (2008)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2021/02/22/wall-e/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e0ef964aa487770235a46bbd76b6da003ce72e6c10fb7cdd0031ea7a735f73e7.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Finding_Nemo_028.jpg?bwg=1602155292
+Finding Nemo (2003)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Pictures Distribution
+https://film-grab.com/2021/01/04/finding-nemo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/3972edf5ff0393dd493ec16294da451b702d8a20e691ef71f4e6d480482d98fb.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Coco_041.jpg?bwg=1602069559
+Coco (2017)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2021/01/18/coco/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/78de355e6eef8ad17e1b50a31a71077b47c212fd732e09ced29c93e067fa962e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/50%20(1235).jpg?bwg=1547478792
+V for Vendetta (2005)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2015/04/06/v-for-vendetta/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7e56996834d870db95523f261e7e6aeb43a5c9dffcd1dbe8628f67e68ee959fa.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Superman_006.jpg?bwg=1621933642
+Superman (1978)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures–EMI Films–Warner Bros. Pictures (United Kingdom) / Warner Bros. (United States)
+https://film-grab.com/2021/06/09/superman/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/add376b0ec57c18cd2b03710e63f2bddc536f94f2210f57ace7718f4e9c3010f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/My_Neighbour_Totoro_003.jpg?bwg=1569499227
+My Neighbor Totoro (1988)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/04/06/my-neighbour-totoro/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1b8285d43d2d9269d2487a1df7522b764887287132cc8d13156aa7ebf7a1f35f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(22).jpg?bwg=1547140599
+The Hitchhiker’s Guide to the Galaxy (2005)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/06/17/a-hitchhikers-guide-to-the-galaxy/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6fba3b8c1de3a2255cb63d0f1e2cc000e186af745a833778fd86283c164bd48e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/423%20(1).jpg?bwg=1547136304
+Crimson Peak (2015)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2016/03/25/crimson-peak/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ae606959cd3d770b571fdf0a42d3146fcbfcb081518345d05eb98e084af128ff.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Jurassic_Park_The_Lost_World_065.jpg?bwg=1629968856
+The Lost World: Jurassic Park (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2022/03/30/the-lost-world-jurassic-park/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/1e8444f57a08202d0ddfde581e570f8a7cabd0f08469491220dd23e075b774a8.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/10%20(375).jpg?bwg=1547216112
+Fantastic Mr. Fox (2009)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2013/04/29/fantastic-mr-fox/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/68a5e8adb0efe77a82f269f224d70d7274e2df943b85cc7d99152d90f8b27add.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Isle_of_Dogs_065.jpg?bwg=1569496457
+Isle of Dogs (2018)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures
+https://film-grab.com/2020/07/13/isle-of-dogs/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7cb2993e88f8fc6fd89a7fd13b5cac38f55e3dd170a14a8f4c88761afc462730.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Menu_02.jpg?bwg=1703851317
+The Menu (2022)
+Original frame · Distribution rights unresolved
+Credit lead: Searchlight Pictures
+https://film-grab.com/2025/04/11/the-menu/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/842692c15d81aef8ecf49504ed866c3073c15ded6a772b2183f32ea7a2773026.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Saltburn_52.jpg?bwg=1703850257
+Saltburn (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Amazon MGM Studios (United States) / Warner Bros. Pictures (United Kingdom)
+https://film-grab.com/2024/01/01/saltburn/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c1d66e83ef97f3f3989e4f5014192eabb8e6fa214cf2148115f5b469776d7583.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/11%20(123).jpg?bwg=1547148992
+Batman Forever (1995)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2015/03/09/batman-forever/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f004a02a7f1861b9a2392303fe7576273a693c2cae4c63ca98747ab314783874.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Godzilla_Minus_One_09.jpg?bwg=1715852854
+Godzilla Minus One (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2024/06/03/godzilla-minus-one/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2d11b3f7ed59444470bf22bb21ba145e2c7e9c86325bdc27ffa2087130a89948.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Dune_Part_2_07.jpg?bwg=1712570147
+Dune: Part Two (2024)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2024/04/08/dune-part-2/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/5d134c2b758281765a6d853f92921f379c931421edd7ec20d45eeff09256b712.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Event_Horizon_021.jpg?bwg=1593589295
+Event Horizon (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures (United States) / United International Pictures (International)
+https://film-grab.com/2020/07/06/event-horizon/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/08e1d7be484c93d0d282b9053142ac669202f8d814fb57db6ba631d07b75673f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Castle_in_the_Sky_002.jpg?bwg=1569400980
+Castle in the Sky (1986)
+Original frame · Distribution rights unresolved
+Credit lead: Toei Company
+https://film-grab.com/2020/03/30/castle-in-the-sky/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/b5db6b6eae17c1e6c06a473dfbdb4a5889c702313dcb3faed997fa1382acbd9b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/rockyhorror001.jpg?bwg=1546961001
+The Rocky Horror Picture Show (1975)
+Original frame · Distribution rights unresolved
+Credit lead: Fox-Rank Distributors / (United Kingdom)
+https://film-grab.com/2017/02/14/the-rocky-horror-picture-show/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8863754145cebd4d56c5e931fd90a0cc64c299003f7f9ffe29d5526a4e13353c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Octopussy_062.jpg?bwg=1648732349
+Octopussy (1983)
+Original frame · Distribution rights unresolved
+Credit lead: i / MGM/UA Entertainment Co. (United States) / United International Pictures (International)
+https://film-grab.com/2022/08/23/octopussy/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/41803b8b5fc9b2875864671f2710cbc04d2dc15ae27be3e06de6c218251b2793.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/61%20(658).jpg?bwg=1547240470
+Oblivion (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2014/01/24/oblivion/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7c2ff9ab54ededfe567aa0cf8457a35b81d785dec4b1ca62687a27e8013f9c18.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/cube005.jpg?bwg=1546965895
+Cube (1997)
+Original frame · Distribution rights unresolved
+Credit lead: Cineplex Odeon Films
+https://film-grab.com/2017/10/26/cube/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e08cf986384b78fe9188a0705029cf4e993e23007d18295ca97f600c920ee66f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(745).jpg?bwg=1547239506
+Night of the Living Dead (1968)
+Original frame · Distribution rights unresolved
+Credit lead: Walter Reade
+https://film-grab.com/2015/05/27/night-of-the-living-dead/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/d8ea0ad63ef138744a5b59ef73c943bc091a204d2c91d8b76c82d4ae0a82ae4f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/11%20(932).jpg?bwg=1547384910
+Silent Running (1972)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/05/22/silent-running/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/211f645667b017b2229b90c41970cd8ffcc755a3e069145841a737e2a76f251e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/03%20(835).jpg?bwg=1547379888
+Raiders of the Lost Ark (1981)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2014/04/07/raiders-of-the-lost-ark/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4cd164b92c762cf2e43aef86fb16f9b99cd28dadd39a663014ac22b7de85d207.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Oppenheimer_04.jpg?bwg=1699893938
+Oppenheimer (2023)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2023/12/06/oppenheimer/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/abc8011b349e585dc9f88e5a35f61bada2def3ad4d2fd5a535675a6eee1bd42c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(1273).jpg?bwg=1547479423
+Vertigo (1958)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2013/02/28/vertigo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e66f2739a8ba9a2195119f302bb66f315d1315d142d00728715feda81a4efe17.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(1241).jpg?bwg=1547477602
+The Tree of Life (2011)
+Original frame · Distribution rights unresolved
+Credit lead: Fox Searchlight Pictures (United States, United Kingdom and Ireland) / Summit Entertainment (International)
+https://film-grab.com/2012/12/17/the-tree-of-life/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6779d3a74e0c6f653f1ea19d7b6946880ae5c8fedd10b67dca520a3f924d5833.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Nausica_016.jpg?bwg=1569499346
+Nausicaä of the Valley of the Wind (1984)
+Original frame · Distribution rights unresolved
+Credit lead: Toei Company
+https://film-grab.com/2020/03/24/nausicaa-of-the-valley-of-the-wind/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/db6afc31f3deaced5eb127c9e737d3a38f6c1d2249551a4e0d3328d464abccce.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Tron_001.jpg?bwg=1569844583
+Tron (1982)
+Original frame · Distribution rights unresolved
+Credit lead: Buena Vista Distribution
+https://film-grab.com/2020/04/22/tron/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/58bccb0a3bf97a53e70dfe7897067368308a8f15629d069ab33e34112bd86b39.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/65%20(585).jpg?bwg=1547381812
+The Lord of the Rings: The Return of the King (2003)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/08/27/the-lord-of-the-rings-the-return-of-the-king/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a7ecff8a64f6cbfbd31fd9ef48f0245c70d6648266f4537a8c1b745d275642bf.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(433).jpg?bwg=1547219477
+Halloween (1978)
+Original frame · Distribution rights unresolved
+Credit lead: Compass International Pictures / Aquarius Releasing
+https://film-grab.com/2010/09/01/halloween/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/eb08fdb9e817b6d15c827df726870d7c6b924b1cdf16554d902c40d72266b095.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(80).jpg?bwg=1547146036
+A Nightmare on Elm Street (1984)
+Original frame · Distribution rights unresolved
+Credit lead: New Line Cinema
+https://film-grab.com/2014/10/27/a-nightmare-on-elm-street/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/03f1995cf4e4349f9a12949204637c74f34aee0d9281553e18e9dadbd619d941.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Wind_Rises_005.jpg?bwg=1569599088
+The Wind Rises (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/05/18/the-wind-rises/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/9b840e2aca78a1ef1719aafcf1a7590f7d87fcddb45635a89ebd21ede03766dc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(919).jpg?bwg=1547405919
+Skyfall (2012)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2014/02/11/skyfall/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/0e503d0d3ffa0cec49159ddc7aa88470c2f7b7987211ce682e8f0b6456b5369c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/The_Last_Emperor_13.jpg?bwg=1715934758
+The Last Emperor (1987)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures (international) / Acteurs Auteurs Associés (France)
+https://film-grab.com/2024/08/13/the-last-emperor/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f45b8279acb0953ec9989f4349b22635f51e7400710858f482378e1a775be496.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Top_Gun_065.jpg?bwg=1597398876
+Top Gun (1986)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2020/09/04/top-gun/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ffd2747950a4433dfd312dff13f6a4d32ea5803c28f58a661c46ae8793d5d039.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(589).jpg?bwg=1547227173
+Lawrence of Arabia (1962)
+Original frame · Distribution rights unresolved
+Credit lead: Columbia Pictures
+https://film-grab.com/2013/02/10/lawrence-of-arabia/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/cd9861a56ce90b8b11b068e49064c254d88c13bf0c097b9b23e82ad53fe6b85a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Ghostbusters_Afterlife_02.jpg?bwg=1680015119
+Ghostbusters: Afterlife (2021)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2023/07/03/ghostbusters-afterlife/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6dc3c128b0360845070d98aed5212dff9531b260eab03fd5b27459f746b5a16d.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(1194).jpg?bwg=1547475199
+The Warriors (1979)
+Original frame · Distribution rights unresolved
+Credit lead: Paramount Pictures
+https://film-grab.com/2015/01/29/the-warriors/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e44d7eefa8fc4bc0fedaeee58c84753c176e2fc40550f6fb3588310c6d0bb44e.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(245).jpg?bwg=1547204960
+The City of Lost Children (1995)
+Original frame · Distribution rights unresolved
+Credit lead: UGC (cinema operator) (France) / Alta Films
+https://film-grab.com/2013/09/20/the-city-of-lost-children/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a1fdade5a7fc6c07442ff788a0480af78192333dd6f6f4fe83ea31304f0375a0.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(1250).jpg?bwg=1547478007
+Twin Peaks: Fire Walk with Me (1992)
+Original frame · Distribution rights unresolved
+Credit lead: AMLF (France) / New Line Cinema (United States)
+https://film-grab.com/2013/11/24/twin-peaks-fire-walk-with-me/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/aadda4117fde9dce40559fbb5834c7ac7545d003db66a770d934c58ef8b530c9.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(701).jpg?bwg=1547237344
+Modern Times (1936)
+Original frame · Distribution rights unresolved
+Credit lead: United Artists
+https://film-grab.com/2014/08/20/modern-times/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/03fe5968cfc6a2ab1545972eef7e339c490ca7063aa440f57134400f5ddbfa57.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Life_of_Pi_006.jpg?bwg=1603290614
+Life of Pi (2012)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2021/01/05/life-of-pi/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7e247dbb08069c34d52b57c51cbf3180ce79be8b4f684738f190a32c1db72b84.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/02%20(1318).jpg?bwg=1547482515
+Zardoz (1974)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Studios (United States) / 20th Century Studios–The Rank Organisation (United Kingdom)
+https://film-grab.com/2015/04/01/zardoz/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/dbd410e828eb6afc004beefac82ef79e76f094826a207cb03238fd9f60d67b8f.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/iRobot_021.jpg?bwg=1602156804
+I, Robot (2004)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2021/06/24/i-robot/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/bb8a62575c57cfe315f3be242f10e80eea48ec7d1e1a9dbd8d48382ba4accb21.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Train_To_Busan_004.jpg?bwg=1594203083
+Train to Busan (2016)
+Original frame · Distribution rights unresolved
+Credit lead: Next Entertainment World
+https://film-grab.com/2020/07/13/train-to-busan/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/007324a6e55d850dc0d1c3f6d0d0a32f3cda318f2f9940cc31659aa1f3ea9787.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/16%20(968).jpg?bwg=1547407538
+Stalker (1979)
+Original frame · Distribution rights unresolved
+Credit lead: Goskino
+https://film-grab.com/2012/07/31/stalker/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/ba63c4b4d5c7219359bcd62b880e518ab3b78953961ff21e051256722d0e381c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Soul_036.jpg?bwg=1614339896
+Soul (2020)
+Original frame · Distribution rights unresolved
+Credit lead: Walt Disney Studios Motion Pictures
+https://film-grab.com/2021/03/29/soul/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/39c1f64585d072f8331de413fe684dfd365043b9f46f18f8aaaa0b6a2e9510e4.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/paddington062.jpg?bwg=1546961473
+Paddington (2014)
+Original frame · Distribution rights unresolved
+Credit lead: StudioCanal
+https://film-grab.com/2017/09/04/paddington/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/c005e1dd5848f42a3b10dc85dec0cdd6653cc551f6f115f5b2ed3963868a4d5c.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Porco_Rosso_006.jpg?bwg=1602240955
+Porco Rosso (1992)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/11/02/porco-rosso/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/08de6b96e5cd3c6cfe1def2ff1ab9bf7d24fea8b9139e6c3eb52985a17b32915.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/imported_from_media_libray/elysium003.jpg?bwg=1546902662
+Elysium (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Sony Pictures Releasing
+https://film-grab.com/2018/11/15/elysium/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/f4db26a80db3e33235c45340b5e3175a25798afde22fc8957bbf17d98e8d1e13.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/01%20(70).jpg?bwg=1547145536
+American Psycho (2000)
+Original frame · Distribution rights unresolved
+Credit lead: Lionsgate Films
+https://film-grab.com/2014/10/01/american-psycho/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/a4364a3251031b6a450cc26df9e55283c78436f13adbe7e60d74f5e7965a16f5.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/05%20(1199).jpg?bwg=1547475479
+The World’s End (2013)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2014/04/21/the-worlds-end/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/2ac29472d7652c2811138e41d85290e3d151b824187951130dff6a2dea36d435.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/06%20(109).jpg?bwg=1547147792
+Back to the Future Part II (1989)
+Original frame · Distribution rights unresolved
+Credit lead: Universal Pictures
+https://film-grab.com/2015/10/21/back-to-the-future-ii/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/54a2344f3cca5100a5646e74e6b16bb4fd61cc2ba6a460e11a0f7ca7322e0957.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/04%20(51).jpg?bwg=1547142955
+Alien 3 (1992)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2014/09/09/alien-3/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/7277ad43e1996a0f0231928c03d00eb5314a747fa3f7f564729a01194a759096.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Ponyo_003.jpg?bwg=1569600997
+Ponyo (2008)
+Original frame · Distribution rights unresolved
+Credit lead: Toho
+https://film-grab.com/2020/05/11/ponyo/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/fd8545b5a12240e42efb21a5384866f4a32a73c2e9e423d2a496b34383db57c2.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Moonraker_041.jpg?bwg=1648731514
+Moonraker (1979)
+Original frame · Distribution rights unresolved
+Credit lead: United Artists
+https://film-grab.com/2022/08/09/moonraker/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/4d88b1804b6536f38e35dada5c4aaf3d91e02fb350856f97c0631a0dc337e04a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/07%20(656).jpg?bwg=1547234977
+Man of Steel (2013)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2014/01/10/man-of-steel/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/657b0938c80fb6f6b85fba69365c1183c897163c33ba1f0608d0e1efbe260614.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Alien_Covenant007.jpg?bwg=1569329067
+Alien: Covenant (2017)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2020/07/14/alien-covenant/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/8fa21050eed54c133e18b41140849ffc86e90ff071cd7670489dacd6c9de2245.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Twister_059.jpg?bwg=1602758646
+Twister (1996)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. / (United States and Canada)
+https://film-grab.com/2022/02/03/twister/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/617c20b395b79fff22c9fa49d86c58e919b385ad7d0167a5b266bb81d973b06a.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/Jurassic_World_014.jpg?bwg=1602157029
+Jurassic World (2015)
+Original frame · Distribution rights unresolved
+https://film-grab.com/2021/03/22/jurassic-world/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/6fbb073459cdf790689c7050a6fdb2864cfe34a9b67d9572c8412d2174f9461b.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/kong003.jpg?bwg=1551286107
+Kong: Skull Island (2017)
+Original frame · Distribution rights unresolved
+Credit lead: Warner Bros. Pictures
+https://film-grab.com/2019/03/14/kong-skull-island/
+Distribution rights unresolved · hello@jadecircuit.com
+
+media/e6b86d543279b78f40154762b685ad6e65d1aee95dfb999fe810ae6d1ea77adc.webp
+Frame source: https://film-grab.com/wp-content/uploads/photo-gallery/08%20(146).jpg?bwg=1547150359
+Big Trouble in Little China (1986)
+Original frame · Distribution rights unresolved
+Credit lead: 20th Century Fox
+https://film-grab.com/2015/11/10/big-trouble-in-little-china/
+Distribution rights unresolved · hello@jadecircuit.com
+
 # QuizReady image credits
 
 Each file is identified by its SHA-256 name. The source, author, licensing information and changes below apply separately to each file. Modified Creative Commons images are offered under the indicated source licence. No endorsement is implied. Other rights may apply. QuizReady's share button does not determine your rights under these licences.
