@@ -123623,3 +123623,1150 @@ Photographs via Wikimedia Commons. Locator maps use public domain Natural Earth 
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## Photo and map rounds · v69
+
+Photographs via Wikimedia Commons. Maps use Natural Earth data. Borders give modern context. Historical shading is approximate and may show a heartland rather than maximum extent. Offshore circles mark an area, not a territorial claim.
+
+## media/6ce63b8ccd2a664ec6b278edca696f66d434631df783df9f658c2c293a0aacba.jpg
+
+    Colosseo 2020.jpg
+    FeaturedPics
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6f14003d975852dd0d41f8bc91499d051d0fbe8b0b66c3dd62e7e59c76aa3dbb.webp
+
+    QuizReady location · Roman Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/0644f36efc7f9e0925f6a30154947835d7b6657f54c75fdea0c761b87fe5ff32.jpg
+
+    Hagia Sophia (228968325).jpeg
+    Adli Wahid
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b018f3dd94dda294f1e37ddb9062d5c9e6cf90f4de13e4c59fea60f73d6007b4.webp
+
+    QuizReady location · Byzantine Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/e792347b75a3450f9ce45889d91882c7b0e2fc77bc9b5f81d0fb4acaa25c6620.jpg
+
+    SüleymaniyeMosqueIstanbul (cropped).jpg
+    Hunanuk
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/aab640cdc1a98f13192e5eb80fb3e23cb14f80e3cc87434e8545219549aca9b4.webp
+
+    QuizReady location · Ottoman Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/381ccb9e93e55b56c122cc32a678e7c66bb58bd63ac5156dee0613bad314eae8.jpg
+
+    Taj Mahal (Edited).jpeg
+    Yann ; edited by Jim Carter
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Taj_Mahal_%28Edited%29.jpeg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cdd611b556f7da8b24a66f3aaebcaeba30bc95d3b17839fabd00d6c1dbe37ad9.webp
+
+    QuizReady location · Mughal Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/f6a1102f04d55b6ec0fcad3ec5658260c36ccf30783511e33210bc482a4d4dc6.jpg
+
+    Świątynia Zachodnia w klasztorze Erdene Dzuu 01.jpg
+    Marcin Konsek
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%85tynia_Zachodnia_w_klasztorze_Erdene_Dzuu_01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9dc587bcd54a811e6fb4a7864178e3f919ca8dd4fdb4e25e8dcfc28595001225.webp
+
+    QuizReady location · Mongol Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/99ba8843c0242b1edffaf9cc69d3f43adf281d591b1c387cee3bcf956f3b24d8.jpg
+
+    2018-09-21 Iran, Persepolis, Tachara (from the southeast).jpg
+    Laurens R. Krol
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    https://commons.wikimedia.org/wiki/File:2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6795c98f64e0415f721ccd9357dfc5dc158e0d0e0d2377371f9423e4a920d888.webp
+
+    QuizReady location · Achaemenid Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/6402b8262ac5da18da2c7f0718e26f69405eacb534039d44a81d5d6f35f517e4.jpg
+
+    Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 27.JPG
+    Diego Delso, delso.photo
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_27.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/1ec9fd0a3496d715a1991d1290b67569d1286caf343fd615a71da03f7cc22d54.webp
+
+    QuizReady location · Inca Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/94a9ee5f72eafe1aca3dfe9e5f1178867107a5a521d2fd6a9484887b0e2f432b.jpg
+
+    Bayon, Angkor Thom, Camboya, 2013-08-17, DD 37.JPG
+    Diego Delso, delso.photo
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f6fa90134e71ac4b6433326d76f38d8b71911eabd3eea5cf9402a63af94e4194.webp
+
+    QuizReady location · Khmer Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/dc3b402430c270ec6292d519747f76680e3b4c30cf4de05bb5d8581def2acf69.jpg
+
+    Djenne great mud mosque.jpg
+    Ruud Zwart
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a6017847e23c7b700e5bbfe93d81d6c7603befc8b8fa392fb9048e800fefcd03.webp
+
+    QuizReady location · Mali Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/a4c326694610a5d849f0d6e545ca88be888eca5742e987cc4d2de93fe0303796.jpg
+
+    Model of Tenochtitlan Ceremonial Center Great Temple (9755406755).jpg
+    Gary Todd from Xinzheng, China
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_%289755406755%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/83788fab921e86023f6437eda1b5dcfd6511ad7501b834ddc15f4dc5c9c9baf7.webp
+
+    QuizReady location · Aztec Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/bfc30b27d87488baf2064bb82fa78944697a297ef205cf59812fae4e64915e37.jpg
+
+    Longevity Hill of the Summer Palace.jpg
+    xiquinhosilva
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/1560f91bb6c56d7bcf9c110df1bf4eda097782f2aa4ccca5f082c753356bdc4d.webp
+
+    QuizReady location · Qing dynasty
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/51df91638ea1f8fcf591468c99bf69fd232fda9cce6ae8f119e505627bfb5dc6.jpg
+
+    East Gateway - Stupa 1 - Sanchi Hill 2013-02-21 4398.JPG
+    Biswarup Ganguly
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7b4cb4eb88adc134bce13bf34bbc44cc9f5006511b4bd400728e5db5b7064db7.webp
+
+    QuizReady location · Maurya Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/12b32298eff71a8584c6beb1561452ef255c205baea81de6df790cd2eeaa47a7.jpg
+
+    Victoria Memorial situated in Kolkata.jpg
+    Subhrajyoti07
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c0f1586a2cc6cbe46a7fbe26e3aab54b12b7d37183a056fa8a1a596894daf195.webp
+
+    QuizReady location · British Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/b9fb4cf87ede26a74135a80f6cf51cac30e6f6146cafbd89fcc2e4edc70b8592.jpg
+
+    Catedral y Sagrario Metropolitano 33.jpg
+    Ulisesmorales
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Catedral_y_Sagrario_Metropolitano_33.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/89cd1051800116443b690778f1b2cb795ca82254ce06946ff619bcd5a59aa135.webp
+
+    QuizReady location · Spanish Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/9824762b69153b7b944f8d8f1bb423a15dfd527b105d39cce8e9bca7f8df5ee4.jpg
+
+    Samrraa 05.jpg
+    Fakhri Mahmood
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d4e26ce973f91e8fc1dc59e919aeadab86e248e15ce499e1d1f570c925c40384.webp
+
+    QuizReady location · Abbasid Caliphate
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/5f7bb43788a4e8e55f12518b93ce203aa020914b97c2548f8d6808137341ce58.jpg
+
+    Aachen Germany Imperial-Cathedral-01.jpg
+    CEphoto, Uwe Aranas
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/34e96054657f81c87b6c0979b27a41cde78de9017db564f4f9c09ac5982a5736.webp
+
+    QuizReady location · Holy Roman Empire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/2e79d0e45bbcd034e45c8b569a941e4ad56f115507cf71e8e6ca08ed07f956b8.jpg
+
+    Domaine du champ de bataille de Waterloo 13 02.jpg
+    FrDr
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Domaine_du_champ_de_bataille_de_Waterloo_13_02.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7ffcc55061af9ad89cef3dfecd537499d5cdf13517b294f48223837960abf6ad.webp
+
+    QuizReady location · Waterloo
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/acf0776613f6c8e192fb8f9cad1ac8da18613cedb0c60ab225ed57de1dedbda8.jpg
+
+    Battleabbey-wyrdlight-0170.jpg
+    Antony McCallum
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Battleabbey-wyrdlight-0170.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3a385a4463c07860b21ec189879ac6763839ed51588a6ebc4a03e3145d2056ca.webp
+
+    QuizReady location · Hastings
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/7ad7a4e6d72618124fc7f07798e1c7c210881753608937a9ae965ee2496967f3.jpg
+
+    15-23-0291, artillery on seminary ridge - panoramio.jpg
+    David Dugan
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:15-23-0291%2C_artillery_on_seminary_ridge_-_panoramio.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/4bca7b36fbd5214f684d536748baaf7cfe0cbff15ba357557387077ccbdd3f8c.webp
+
+    QuizReady location · Gettysburg
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/bbc0084ef5cc37e4f221c5dc8a9ee0d432260dd5f8078a9db8e3f515a3cf4200.jpg
+
+    Thermopylae ancient coastline large.jpg
+    Fkerasar
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Thermopylae_ancient_coastline_large.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/236b34e732e8b977cb72ff2600b359bc3bcad014575413e8c1e8d05d8599608f.webp
+
+    QuizReady location · Thermopylae
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/0b7ce19d0c4de19c445afdfbe4b775a8f23a4eb9e371a91f7368249f825e9559.jpg
+
+    The town of Marathon, Greece.jpg
+    Kostasvic
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:The_town_of_Marathon%2C_Greece.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f199e4a7f2bdf9e02d864cc7a505ec87613fbb6463114384c208dd614afc5595.webp
+
+    QuizReady location · Marathon
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/f103ef68e9c432d972861241f1d53175b5168544048b02ed2b4032892a88c9fd.jpg
+
+    Azincourt 1.jpg
+    Chris Hartford from London, UK
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Azincourt_1.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a9994ef597d9f6d39e6c73d13dbde0158bd09151227c8cfa59d21768059d4c7c.webp
+
+    QuizReady location · Agincourt
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/a6142c273f3da82150671b6ceb56b7e2217b0e2c22d25e993bfd45bddcca9c4c.jpg
+
+    Thiepval cimetière derrière mémorial 1.jpg
+    Amanda Slater , from Coventry (England)
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Thiepval_cimeti%C3%A8re_derri%C3%A8re_m%C3%A9morial_1.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ec3ec9c5eff240900702736720533dad127c2276f8905d82b0078c6a42dd2137.webp
+
+    QuizReady location · Battle of the Somme
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/f19ec60aa94b54f8b96344b0eca77df1a6dc6c88d22c5853f411e377942297cb.jpg
+
+    Beinhaus von Douaumont - Ossuaire de Douaumont.jpg
+    Lukas Lober
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Beinhaus_von_Douaumont_-_Ossuaire_de_Douaumont.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/27458d7763e5b6624a1b9afaa0aaea122b9ebf9849a59d9164fafac5b809aac3.webp
+
+    QuizReady location · Verdun
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/0abddb1cbdc29fe7482269c8e4585b6f226a8cbc49900cf95b7d76083956fc47.jpg
+
+    The Motherland Calls, 2019.jpg
+    duma.gov.ru
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    https://commons.wikimedia.org/wiki/File:The_Motherland_Calls%2C_2019.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d81edf44715f8ca356921914787e16dd000c52c3ed31504db7b898c03d6d0554.webp
+
+    QuizReady location · Stalingrad
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/af37b10f536b4e3301b310dea262887f62f3b1f1c94667942eba37633b1317d4.jpg
+
+    Aerial view of Midway Atoll on 24 November 1941 (80-G-451086).jpg
+    Unknown author Unknown author
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Aerial_view_of_Midway_Atoll_on_24_November_1941_%2880-G-451086%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/407e5dc844cf0991d472082f6866864bc363b7ac25c2b01f061828cb67de8dc2.webp
+
+    QuizReady location · Midway
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/27da315b4a3c768ca74697861551001c0686802c5537d5e517fd71dc91bc2c6b.jpg
+
+    Punta Trafalgar.jpg
+    Ape straniera
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Punta_Trafalgar.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6d0455d38dc0678dd70d2553067adb763a80b8dcc686f0db088e260e00c70c6a.webp
+
+    QuizReady location · Trafalgar
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/51ec4d14c6ab468536939efa837330ef7b76230f0efe88c1a44ad39d4f0a4034.jpg
+
+    MK18538 Bannockburn.jpg
+    Martin Kraft
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:MK18538_Bannockburn.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/71726bdcca635137d8afeb5706197a4fce5a59c41896abf55578f6d04a8d6fd3.webp
+
+    QuizReady location · Bannockburn
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/c0a4d0bea9bda42006c9b68ae5cd3d3bb0ab20f00e1b8abe17995e48f323b0a7.jpg
+
+    Culloden Battlefield Memorial Cairn.jpg
+    Photograph by Mike Peel ( www.mikepeel.net ).
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Culloden_Battlefield_Memorial_Cairn.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/1284f6aa33054711c11c44496efb7ad2157773b13b62e18d8380a9e041066717.webp
+
+    QuizReady location · Culloden
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/dc1852e1307febfcf4edc342c1dc84a7864df5bcec9f2f256a1ffe96a149a84a.jpg
+
+    Iwo Jima Suribachi DN-SD-03-11845.JPEG
+    Phan Lee McCaskill, USN
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Iwo_Jima_Suribachi_DN-SD-03-11845.JPEG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f48f8a54462762666164ac21d3f93cbc53cd6994dd938684c41ae2c50c035be1.webp
+
+    QuizReady location · Iwo Jima
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/a30532f5c3952c8a4de857d061dde676a27ae633f6cff5dcc22687426d2fcdb1.jpg
+
+    South African Memorial El Alamein.jpg
+    Farawayman
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:South_African_Memorial_El_Alamein.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5270c849aaeaa41ebe80aa6a20231227f0a0bc606eef539c4a0533f49723ad55.webp
+
+    QuizReady location · Second Battle of El Alamein
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/3792a460106b20ebe3b165121964bd96a93488bdda2531c8a1d449f9af3480c5.jpg
+
+    Slavkov u Brna - Castle.jpg
+    Kirk
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Slavkov_u_Brna_-_Castle.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/0eb9950bb6ceecc7fae3fb9f340483268b2e51b6e832f6ec270fcf68a230a89c.webp
+
+    QuizReady location · Austerlitz
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/f741fdd33305ac2653a3f838f6634aa472b62d172628a9130ebf2ba900eb0653.jpg
+
+    Ramsis, Aswan Governorate, Egypt - panoramio.jpg
+    youssef_alam
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a83989b902d49e237719ac34d74f4d1716c5c0bbd502202371cb5aa51764eb36.webp
+
+    QuizReady location · Ancient Egyptians
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/954ea0322e4f2dfa77a7ec008004f4b68178427f2c243c62a9df63096bef4c35.jpg
+
+    Tikal 3.jpg
+    Mundo Maya
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Tikal_3.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ec01a021345c53fb664c466f2ae50364a62d7b58b3091a9f39a01fbe243a7969.webp
+
+    QuizReady location · Maya
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/d74dd807da6d5fb80641dc7033b98d41f5dfa37d7fea146b86fc4dbd5eb9dcc6.jpg
+
+    DHOLAVIRA SITE (24).jpg
+    Lalit Gajjer
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_%2824%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b851783b27a6854379905da906291f4c1bea510f3da421bbb20302357737a3ec.webp
+
+    QuizReady location · Indus Valley civilisation
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/32644e0d03b561de3e7b17d9ed7ab7825c867dd3b26b0893b89e893212e11860.webp
+
+    QuizReady location · Minoans
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/c67c02272e934b96e6eb6878ba06e457d1840c5853eccc9543ffcf66a2f89b9d.jpg
+
+    Lion Gate - Mycenae by Joy of Museums.jpg
+    Joyofmuseums
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Lion_Gate_-_Mycenae_by_Joy_of_Museums.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cda3f840e5f9785e587c4af515d5fefcdf9b9729c75f8581bbf399bc57be3968.webp
+
+    QuizReady location · Mycenaeans
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/27b24b2078ba2f4130c9e866baaa90c604a2f0699cf8b93c601f5b4146fa2880.jpg
+
+    Al khazneh.jpg
+    Susanahajer
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c80630b49c094c8f042d83bc28d783ad457cafcd81913cc9db3f61a5c361e9c2.webp
+
+    QuizReady location · Nabataeans
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/69d70bd2e87585beb9c19399f1af5deada9cb6e5a9957378ffc643d9acceb364.jpg
+
+    Danseurs et musiciens, tombe des léopards.jpg
+    Unknown author Unknown author
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Danseurs_et_musiciens%2C_tombe_des_l%C3%A9opards.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c6c15982a938f6e4fb760cf5cb25070cafe4359e1ad4f20bc35a7634642bced0.webp
+
+    QuizReady location · Etruscans
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/9840584044d2782b9ab8d9c39257a7c7e3d6aa661d78db275a86af17b9bad568.jpg
+
+    SubmergedEgyptianHarbour TyreSour Lebanon RomanDeckert04112019.jpg
+    RomanDeckert
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/050a9311d306487db31579978d30284a07f80cae7e6952a4f516e0b2e7cf2d8f.webp
+
+    QuizReady location · Phoenicians
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/05e030001d35f602f015b7fe3c3634e98c75b27ba58cb5d80d7e6c7735478831.jpg
+
+    Ziggarat of Ur 001.jpg
+    Tla2006 at English Wikipedia
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/260e4405de3b8f786558812c72cb3d29198fb9ef9f8479a62cd79dbe4e36ea3c.webp
+
+    QuizReady location · Sumerians
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/5a77ff283f38b44346f75376bf1bf6089144dba6770960d3a140f62c812ce1a4.jpg
+
+    Lion Gate, Hattusa 13 (cropped).jpg
+    Carole Raddato from FRANKFURT, Germany
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/56e755e8411245b988482fc412fe8e85aa042f1ce421dd58d852c0dd9d426fc2.webp
+
+    QuizReady location · Hittites
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/3e1345ed3657e65895b69e7f809b7cbd56f80b39ae57a705fdbd65bed2acd2f7.jpg
+
+    Gebel Barkal.jpg
+    LassiHU
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Gebel_Barkal.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/0cf052dcac139d93f1666181b38e518163b2ea7931c3d47696cdcfe85e4646b8.webp
+
+    QuizReady location · Kingdom of Kush
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/cd432542eb551eda0c57e89c586e1a77695512e410fc673dcbaa19cdd1d46e1a.jpg
+
+    Huaca de la Luna jt02.jpg
+    Joel Takv
+    CC BY-SA 2.5
+    https://creativecommons.org/licenses/by-sa/2.5/
+    https://commons.wikimedia.org/wiki/File:Huaca_de_la_Luna_jt02.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d16b93b4a6327ef6f9d6493b4e31becec796a030d1b9e157e3cea90fc2b532ff.webp
+
+    QuizReady location · Moche
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/4685aa31bf3c4dd1b060b48e2cddd50b7c4a4f1b861cdce58509a1029a753705.jpg
+
+    Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG
+    Diego Delso, delso.photo
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/67a89d5cc1064b8971dd1758b1664c1bfbe469c769bd77813db1cc8321c182a1.webp
+
+    QuizReady location · Nazca
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/55fb046d2ac28d5d4cc8556d5c330b863061a948810c80a5740f1cf06a553898.jpg
+
+    San Lorenzo Monument 4 crop.jpg
+    Marshall Astor (Life on the Edge)
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:San_Lorenzo_Monument_4_crop.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/af4c618c179ca6ae9330d431abafbc0a825faff49478393e1d8c396127befd8e.webp
+
+    QuizReady location · Olmec
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/f55033cd7f9f9eabf0bb98ae86961337089717f9fb0253b226d64b121a3ded31.jpg
+
+    The Parthenon in Athens.jpg
+    Steve Swayne
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8fdf5f956cc7000614254b667931145cdacaa3c8b09714603c82d2a112d99464.webp
+
+    QuizReady location · Ancient Greeks
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/0fbdedb82e08d16359f842dfd43ffee3ad5191177ed57323dc11d878a37e040d.jpg
+
+    Pont du Gard BLS.jpg
+    Benh LIEU SONG ( Flickr )
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c30a0ed2a521cf29ffab207f056fa31b98e8212219ec34462310469a1bb34321.webp
+
+    QuizReady location · Ancient Romans
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/799809331aa88a948c7184111033d48996c710d19ad851f8edcb41e6ef9fbc5d.jpg
+
+    Lissabon Strassenbahn.jpg
+    H. Hoffmeister
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Lissabon_Strassenbahn.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/826c3e1f0e56b6191ec0e4b8918ff3f33512365ac7ea9027df709144b37aa9d1.webp
+
+    QuizReady location · Portugal
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/227b66daf35ed177a45107a0700315dbeac58a6778c9473f1d18b63da9980f9d.jpg
+
+    150124 Gion Kyoto Japan01s3.jpg
+    663highland
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:150124_Gion_Kyoto_Japan01s3.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2b0bd9b739c3b094bcb5589654bb996120e90eeaa8c1ad2fb1fb2f587af4d2fe.webp
+
+    QuizReady location · Japan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/6c44a714d12837afa486354bebc30590478091930aa795f398a32aff7a823543.jpg
+
+    Old Square, Havana.jpg
+    Brian Snelson
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Old_Square%2C_Havana.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/81e92cd1aabb63aef17177c6fbf0cd9fc57dc91fd7e26597fe638f771d3a0d8c.webp
+
+    QuizReady location · Cuba
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/2705ea0e84e74053956431181cfcfc41be1a9884ee6777d3e74011bbf21a81ab.jpg
+
+    Blue Alley at Chefchaouen - panoramio.jpg
+    Adrian Farwell
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:Blue_Alley_at_Chefchaouen_-_panoramio.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6ae86862e0b724fee69b49783f39b8b2e475ca21a1a7b8afb53a94c68678fdd9.webp
+
+    QuizReady location · Morocco
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/6e5ac25ca5af5870eb2b8a99b36d4f726d15027cd0512d5ada60744071163bc6.jpg
+
+    Caminito - Entrada.jpg
+    Hernán Piñera
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Caminito_-_Entrada.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a65ad800aceef2ebb1ca64272e75a9f092274f027dc41fc1821f644a0ce335fb.webp
+
+    QuizReady location · Argentina
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/50d41d4e433dea43ecbdc6c5453d54dee69876ea8e1989523f3a510283cce112.jpg
+
+    Old Quarter Street Scene - Hanoi - Vietnam (48256301206).jpg
+    Adam Jones from Kelowna, BC, Canada
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Old_Quarter_Street_Scene_-_Hanoi_-_Vietnam_%2848256301206%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/df87c6ed1001dd4b11c39ec5534ef19499d97206a7242387bee0e99a5cb68dc2.webp
+
+    QuizReady location · Vietnam
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/135f4f2a07b7cd13849d2f47c63860855c652857333f64b828a4ff5374bbd4e1.jpg
+
+    Gurudwara Sisganj Sahib Chandni Chowk 19.jpg
+    Goutam1962
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Gurudwara_Sisganj_Sahib_Chandni_Chowk_19.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ea7394086e36594d1a68054dfe3eb51bf7eec9ae0e291f4dd563bded45e7bb1e.webp
+
+    QuizReady location · India
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/4b80641895ab155e7bdd4b10e27044cccfd807e9cc2d0c71b00c44e260629717.jpg
+
+    View of Église Saint-Martin (43833049001).jpg
+    --sinava-- from Berlin
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:View_of_%C3%89glise_Saint-Martin_%2843833049001%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c9a6a8ba5ce2291fcded8534ac8ff5df76acb489fe1d21d56562d4115ff1c3d4.webp
+
+    QuizReady location · France
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/af6823ef088e7c695abfaa90cdde89d217737b540c3d06d40c8947e77954596e.jpg
+
+    Callejón del Beso (The Alley of the Kiss).jpg
+    Vlad Litvinov
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Callej%C3%B3n_del_Beso_%28The_Alley_of_the_Kiss%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/86ea3e70d5f306a3413a1b69b7214e9bb2993a5008d6e6e9ed5399bdcf520139.webp
+
+    QuizReady location · Mexico
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/14e7ce648aa3462c975d55e4cf723b873741f813f5758355094508d54b456674.jpg
+
+    Burano Venice 17.jpg
+    kallerna
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Burano_Venice_17.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/99b3c95b72e89e081f285e83256a265ce6ac097b16e30ea94875fae500dd9982.webp
+
+    QuizReady location · Italy
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/57614f36c8559cc9e63838c97f9560263a5343f43816546fb64bc6401812546d.jpg
+
+    Lombard Street 2020.jpg
+    Christopher Michel
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Lombard_Street_2020.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/795080956f0f05c916b336f7d5c898b42ec076a09f4ceda33a89c2c9099800c9.webp
+
+    QuizReady location · United States
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/a0ea99e39cecce0dab549d965db19120330f64d74860ad4ab18bb7e92629f855.jpg
+
+    Cape Town (ZA), Wale Street -- 2024 -- 3544.jpg
+    Dietmar Rabich
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Cape_Town_%28ZA%29%2C_Wale_Street_--_2024_--_3544.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/110dbb1a5e81ec748307f9e769efde712a25bab618a72a9392c3244c476a8b97.webp
+
+    QuizReady location · South Africa
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/737273232ddf0c7fe3880bc07694510053b0597a0ad6737c05626c931218b0cd.jpg
+
+    The Nyhavn Canal 3.jpg
+    European Commission
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5302e62bb0a8943779a37c3198af65cf46051b523f01c198d711e2387e9dc238.webp
+
+    QuizReady location · Denmark
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/f5c807d2060c23649e9dfa369eee8efb8df142b88456786180d60a794abac693.jpg
+
+    Istanbul, İstiklâl Caddesi, 2023.jpg
+    Antimuonium
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Istanbul%2C_%C4%B0stikl%C3%A2l_Caddesi%2C_2023.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ca847fd6ffee58dd65ce9edcd91f9d4bdc43a2da2b7c5380ba8fd86d78a4f979.webp
+
+    QuizReady location · Türkiye
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/ae6b154128ad4c8d75614a5661c3236f25a94dcce0157082357353f2ff8b9ead.jpg
+
+    Eerste Leliedwarsstraat.jpg
+    Jvhertum
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Eerste_Leliedwarsstraat.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/46d8a0d23268dc0feffe01b6179828e565048735da8398bfe97e9c5ca3f33aae.webp
+
+    QuizReady location · Netherlands
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.
+
+## media/fd95948dc6e634de9a8f2783a37bc77c5433c6a85667066b5237497b7c2b8128.jpg
+
+    Bukchon Hanok Village 01.jpg
+    Bgag
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f43fd56af0e9bbda0fd17ffb1c52220035795e5cb20b3e0c14b295bcaf570ec0.webp
+
+    QuizReady location · South Korea
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Location marker and simplified area shading. Historical extents are approximate.

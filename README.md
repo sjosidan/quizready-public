@@ -1,10 +1,14 @@
 # QuizReady study packs
 
-Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,664 cards across 137 drills and 386 list quizzes. After installation you can study offline.
+Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,728 cards across 141 drills and 386 list quizzes. After installation you can study offline.
 
-[Download the full library v68](https://github.com/sjosidan/quizready-public/releases/download/content-v68/quizready-general-v68.quizpack) · 646 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the full library v69](https://github.com/sjosidan/quizready-public/releases/download/content-v69/quizready-general-v69.quizpack) · 658 MB · [Catalogue and SHA-256 checksum](catalog.json)
 
-19,724 questions show a picture before the answer. The library includes 13,983 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+19,788 questions show a picture before the answer. The library includes 14,110 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+
+## Explore history and street scenes
+
+Choose Historical empires, Famous battles, Ancient civilisations or Countries from street scenes. Each drill has 16 photo clues. Reveal the answer to see a coloured map with a labelled location. Historical shading is approximate and sometimes shows only the heartland.
 
 ## Study subdivisions
 
