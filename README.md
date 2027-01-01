@@ -1,15 +1,16 @@
 # QuizReady study packs
 
-Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,526 cards across 137 drills and 386 list quizzes. After installation you can study offline.
+Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,546 cards across 137 drills and 386 list quizzes. After installation you can study offline.
 
-[Download the full library v66](https://github.com/sjosidan/quizready-public/releases/download/content-v66/quizready-general-v66.quizpack) · 620 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the full library v67](https://github.com/sjosidan/quizready-public/releases/download/content-v67/quizready-general-v67.quizpack) · 621 MB · [Catalogue and SHA-256 checksum](catalog.json)
 
-19,586 questions show a picture before the answer. The library includes 13,721 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+19,606 questions show a picture before the answer. The library includes 13,747 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
 
 ## Study subdivisions
 
-Open **Study → Geography & Places → States, provinces and regions** and search the filters for a country. The 4,851 cards in this drill keep the highlighted map visible on both sides.
+Open **Study → Geography & Places → Countries and cities → States, provinces and regions** and search the filters for a country. This drill contains 4,871 cards. The original 4,851 keep a highlighted map visible on both sides.
 
+- Choose **Historical and cultural regions** for 20 photo clues. Reveal each answer to see a shaded map and learn where the photo was taken. Historical and cultural boundaries are approximate.
 - Search **Vietnam** for 34 provinces and cities, **Philippines** for 82 provinces and 18 regions, or **Japan** for 47 prefectures. Each has three rounds.
 - Try **Brazil** for 27 federal units or **Mexico** for 31 states and Mexico City. Choose maps, geography clues or capitals.
 - Search **India** for 36 map questions, 36 geography clues and 39 capital questions.

@@ -121257,3 +121257,241 @@ SOFTWARE.
     https://creativecommons.org/licenses/by/3.0/igo/
     https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
     Simplified boundary outlines, orange highlight and detail view where needed.
+
+## Historical and cultural regions · v67
+
+Natural Earth basemaps, public domain. Orange shows the region. Historical and cultural extents are approximate.
+
+## media/d5d1e57fc40ce09866b360b83f309640988be1a5a195a3d116509b16b753c728.jpg
+
+    Sighisoara city view.jpg
+    AmberSelina
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Sighisoara_city_view.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ef8a90fcda180c920db51d28324dd91758a230746c7a3319498450c6a0755d5d.jpg
+
+    Fitz Roy and frozen Lago de los Tres.jpg
+    travelwayoflife
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Fitz_Roy_and_frozen_Lago_de_los_Tres.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f3d8663a65960a57df1fdc8954eece64ed565a917f0ba61d43b3f35c050b33f5.jpg
+
+    Val d'Orcia in June.jpg
+    Matteo Vannacci
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Val_d%27Orcia_in_June.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d93be1af0ca7bd2f248ad7cadc4c3364d640b8cbf710c2b6fee004d857d1fcb5.jpg
+
+    Abisko mountains winter.jpg
+    Silverkey (Mickaël Delcey)
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Abisko_mountains_winter.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a2841c85ed219f6d3def9671026c833c6f709b5c48a8d91a6240eec4c7b448cc.jpg
+
+    Saint Sophia Cathedral Harbin.JPG
+    Tlrmq
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral_Harbin.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/523981a21a2ab0b4bff9449d4a1a3a5673900e7a50919e0dbbf053f38908c12c.jpg
+
+    2019-07-02 Wroclaw market square.jpg
+    Maksym Kozlenko
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:2019-07-02_Wroclaw_market_square.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/0fad5b23edae541323fb50df10be1fe3b158df3d823b5f2350417599779c98cb.webp
+
+    QuizReady locator map · Transylvania
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/aa98028de0bc12c9d805571dfd60f05c6a90d3dfce133ce80cd231e2c2832b0f.webp
+
+    QuizReady locator map · Bavaria
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/088b0076967644c2314bd32831a475132207fd968d86e8211259f09d86c32216.webp
+
+    QuizReady locator map · Patagonia
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/38bb18845d0ca94fdc3d115a7ccad647391ab12471c79d67aff82d8857674ec4.webp
+
+    QuizReady locator map · Kansai
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/48ccb0c44ba3c5ac684a52bd296809eaceedf5152adec0dff1ed9ce487b68222.webp
+
+    QuizReady locator map · Tuscany
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/247cfe0025ea141f60bfe5fef128021bd696bc74684c25700e209caba98b6918.webp
+
+    QuizReady locator map · Bohemia
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/43b9d7b694e6225349410b8ecc6e785574c9704c41bd01e117d97c60c43f0be5.webp
+
+    QuizReady locator map · Lapland
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/c951de6877d7cc0dbcb83e9168af65270357cbf392a514bf40be8aab6ba81ea5.webp
+
+    QuizReady locator map · Manchuria
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/88077d8627d8f86e4d745c9df54b1cfb1c3a88a60b35c1bc5450de4b1465b686.webp
+
+    QuizReady locator map · Catalonia
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/112c3f82b06f360eef10352972e9ad9cbd7f03c420723270330524be5463352b.webp
+
+    QuizReady locator map · Silesia
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/61b7c03a07d3663ece2e32e9f0ec3ede848491a8d90a03d450a3a60e5e263829.webp
+
+    QuizReady locator map · Andalusia
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/beb34ff8c8518e3b2909529244e077c8f6e750e04c36427b09ef996a8b076937.webp
+
+    QuizReady locator map · Rajasthan
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/2c5502075d065acb768f2606d9f6e2911274d02fda291d3e998077847ab36592.webp
+
+    QuizReady locator map · Cusco
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/8d447d62b7bf7369dd253f85ec6a7f554f24ccc3aa2f99717072bc47778e3754.webp
+
+    QuizReady locator map · Alsace
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/b917b446009a3a5acc296f46af1e11c89d3a2b6ec9beceaa0691459ff78b83f9.webp
+
+    QuizReady locator map · Upper-Egypt
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/91531438d594000cbda10551ec2f6227a286139eb172ee630ed86e434c24185d.webp
+
+    QuizReady locator map · Quebec
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/075f283440570ede228bf76834f4a1fd723904f4c833ff3fb99638923ffb84fe.webp
+
+    QuizReady locator map · Veneto
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/26a3f05740c5548881060c17ca7d383efd07c78c66f337ebac623101175deb71.webp
+
+    QuizReady locator map · Kyushu
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/18f677b2780aa86bc33c3e871b9eab4197aa2edfabb1afdec2d8a1d7777a97b8.webp
+
+    QuizReady locator map · Yucatan
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## media/0b5dd09e4131357f7971e8e5a062399cf213ee7d36be70cd04ebe74b57a2c464.webp
+
+    QuizReady locator map · Normandy
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
