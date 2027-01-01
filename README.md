@@ -1,10 +1,10 @@
-# QuizReady study packs
+# QuizReady Official Library
 
-Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,728 cards across 141 drills and 386 list quizzes. After installation you can study offline.
+Open **Study → Get packs** to install the library for offline use. Version 71 includes 21,837 cards across 139 drills and 386 list quizzes. 17,897 questions show a picture before the answer.
 
-[Download the full library v69](https://github.com/sjosidan/quizready-public/releases/download/content-v69/quizready-general-v69.quizpack) · 658 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the official library](https://github.com/sjosidan/quizready-public/releases/download/content-v71/quizready-general-v71.quizpack) · 608 MB · [Catalogue and checksum](catalog.json)
 
-19,788 questions show a picture before the answer. The library includes 14,110 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+This full download replaces the previous playtest library. Some earlier questions are no longer included. Back up progress before updating.
 
 ## Explore history and street scenes
 
@@ -21,16 +21,10 @@ Open **Study → Geography & Places → Countries and cities → States, provinc
 - Search **England** for ceremonial counties or regions, **London** for boroughs and the City, or **Northern Ireland** for six traditional counties. The 32-county Ireland filters share progress with Northern Ireland.
 - Compare historical provinces with modern divisions in Sweden and Portugal. Where there is no single capital, the third round covers towns and landmarks.
 
-## Make your own pack
+## Create your own round
 
-Open **Study packs → Create a photo pack**, choose your photos and enter your questions and answers. Your pack stays on your device unless you share it. You can import a personal .quizpack from a file. Only share material you have permission to distribute.
+Open [Pack Studio](https://jadecircuit.com/quizready/studio/), add photos or paste questions from a spreadsheet, then export a .quizpack file. In QuizReady, open My photo packs and choose Import. Share only material you have permission to distribute.
 
-## Credits and reuse
+## Credits
 
-This offline edition restores 930 picture questions from the playtest. Distribution rights for the reviewed film frames, posters and album artwork remain unresolved. QuizReady grants no permission to reuse that artwork. Credit leads identify possible studios or labels. Work references identify the subject and do not establish authorship or permission. For corrections or removal requests contact hello@jadecircuit.com.
-
-The [image credits](image-credits.md) and the copy inside the archive list available sources, creator details, terms and changes. Open the archive with a ZIP reader to access the files. Modified Creative Commons images retain the indicated licences. The app’s sharing controls do not restrict rights granted by individual licences. Jade Circuit reserves rights in its original material.
-
-Some film questions show a real location or an object associated with the scene. Album questions may show a sleeve on reveal. Images of public figures, club emblems, shirts and flags are used for study and identification. No sponsorship, affiliation or endorsement is implied. Maps and labels do not express a position on sovereignty.
-
-[Corrections and removal requests](https://jadecircuit.com/quizready/content/) · Previous credits for [v62](credits-v62.md), [v61](credits-v61.md), [v60](credits-v60.md), [v44 and v45](credits-v45.md), [v42 and v43](credits-v43.md) and [v41](credits-v41.md).
+Check image-credits.md inside the archive for individual terms, creators and sources. Modified works retain the indicated licences. Contact hello@jadecircuit.com for corrections or removal requests.
