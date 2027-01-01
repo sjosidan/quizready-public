@@ -121495,3 +121495,2131 @@ Natural Earth basemaps, public domain. Orange shows the region. Historical and c
     https://www.naturalearthdata.com/about/terms-of-use/
     https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
     Simplified basemap with a regional highlight. Historical and cultural outlines are approximate.
+
+## Historical and cultural regions · v68
+
+Photographs via Wikimedia Commons. Locator maps use public domain Natural Earth data. Shading illustrates the area described on each card. Historical and cultural extents are approximate. White lines show present-day boundaries.
+
+## media/661ae9f8fc7f9a40c01f5a4237064dedc2b63756ea14f11c35c5c4f41c10a294.jpg
+
+    Lavender fileds in Valensole.jpg
+    Nuno Alves
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Lavender_fileds_in_Valensole.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e3479b021ae625d2e7295a8c6d9df04a4528dcd1ebb5ffa5b9f5618247beb745.webp
+
+    QuizReady regional locator · Provence
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/ccca99f1ee294855ec7cf1f8e72d1a4501c6f96e609ae8745229ff1e7ee11b08.jpg
+
+    Men Ruz Lighthouse.jpg
+    CarthusianBiology
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Men_Ruz_Lighthouse.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/beaa8e6b5464d03e61d484e759990acddef3d29b4ec3d76b29b59722a0817f6a.webp
+
+    QuizReady regional locator · Brittany
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/84014a3aed4105dd10db29466b10641b9440851577a8e7e0e42d26b8c26e4a00.jpg
+
+    Closvougeot.jpg
+    Jebulon
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Closvougeot.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f6bbe483b94c0b7783b13c16ee874b2b450894c568c6da9b158016bf34f631ae.webp
+
+    QuizReady regional locator · Burgundy
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/1f1107849377ab949e02d5eb29a7d1240b056cc67903583672593993cb745a19.jpg
+
+    Verzenay moulin.jpg
+    Vassil
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Verzenay_moulin.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ea84e74fb1416b0f720909e80804132975d6f032d379068be4866a0e2c9d57e7.webp
+
+    QuizReady regional locator · Champagne
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/29cf98001ed3f6adf418cbb329221aa4a5c9b77553377097e262c0b8215ab3e4.jpg
+
+    Brügge Blick vom Belfried 4.jpg
+    Zairon
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/aa7067125fdc8d83c36338e5f81aa99e19cebb05431d686b01a6f0579ccf7b3d.webp
+
+    QuizReady regional locator · Flanders
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/4837399fe77f3870bbc44b4cb59a76916e3e2f1c04b3401e767dcc327cde3f2d.jpg
+
+    Dinant reflected.jpg
+    https://www.flickr.com/photos/jiuguangw/
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Dinant_reflected.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/59ec3fe993277c21fdebae41696c67518482cb123082703fd150b9fadea25566.webp
+
+    QuizReady regional locator · Wallonia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/571f869996afea384b7854cac378127f78ce163eb46a45eb575ac3e5809d24bb.jpg
+
+    Elberadweg-pano-DSC06346 Dresden Altstadt bei Nacht.jpg
+    User:Kolossos
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:Elberadweg-pano-DSC06346_Dresden_Altstadt_bei_Nacht.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/117907e319a78697b84dac6af00d8b31a01ef80ccada08c1e2ba04766eafd5a8.webp
+
+    QuizReady regional locator · Saxony
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/c177a5f391ff09bc3c522155c883dac382ad0d9626d695db7b1dd5ebb6a4207b.jpg
+
+    Triberg waterfall.jpg
+    MargaritaGagina
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Triberg_waterfall.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/fd43ecac0f6994f62326b4e3a7fc28321c15739ac3e46153cd85f8b515f149a8.webp
+
+    QuizReady regional locator · Black Forest
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/96a1c019c1caa02f90d55ef6230eaae9c6dc481206d82c109128fbec42d226ca.jpg
+
+    IA GoldenesDachl-A.jpg
+    Bbb
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:IA_GoldenesDachl-A.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2ea0de657a5350f4a35f286726695bd5080a14f754878d12b44673a5ff1ae9b6.webp
+
+    QuizReady regional locator · Tyrol
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/8a462bc7217926b1c68ff953d20ac53c9bf2986e49aed7c65fe5c86afe7c017e.jpg
+
+    Sentiero del Viandante DSC 6340 (14020554463).jpg
+    Luca Casartelli
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Sentiero_del_Viandante_DSC_6340_%2814020554463%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ce884f797c9725893aa4176ad1be7c64426d7bd0beaf0c43759aec16a0ee3a13.webp
+
+    QuizReady regional locator · Lombardy
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/3d8dc412290eac2a944e4c035a731f6c1670bf7bff67dc0479ba15637bfc76d5.jpg
+
+    Langhe.jpg
+    Phalaenopsis Aphrodite from Italy
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Langhe.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/dfa1bf554fa19c5310efcfdff522e2510e9595650847aa8038379d2b45117fc4.webp
+
+    QuizReady regional locator · Piedmont
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/b8209635f49ba0205c8e84f50eeb5075124f7889c8b1d36b298e8895f3a430e6.jpg
+
+    Mt Etna and Catania1.jpg
+    BenAveling
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Mt_Etna_and_Catania1.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ce77a5cfff63a6edef41c8632d9bd2d7e874bf3578400c3cde611e264034e85d.webp
+
+    QuizReady regional locator · Sicily
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/ee6dfc4d59498f3cc95a78e891f5505b1dd6843f9ebfb126a4a282fbcb266601.jpg
+
+    Panorama from Monte Igueldo (5106955283).jpg
+    Tom Page from London, UK
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Panorama_from_Monte_Igueldo_%285106955283%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/30885bbc0e3b78db9c769d582f9376c42e6d0c09e70c66de21ecc168181f469a.webp
+
+    QuizReady regional locator · Basque Country
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/24c116dd5f23229fc4f2aaf3dcf1890778050c2fd59c4190171984bec0b7df7e.jpg
+
+    Santiago cathedral 2021.jpg
+    Fernando
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/fe719220955ff53b90b7fcb70749253297fbe3ef7bb1e1ca77a783010726dd38.webp
+
+    QuizReady regional locator · Galicia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/51c9f40229f16c4555123730868a7bd022cc917b8b48a64b69538cebc99395a2.jpg
+
+    Praia de Benagil - Portugal 🇵🇹 (53651979938).jpg
+    Vitor Oliveira from Torres Vedras, PORTUGAL
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Praia_de_Benagil_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_%2853651979938%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/bdfe80795d00bf4ea54e5b4dadeb729d82705ec9a6809e1ea46f1f87adcd50b0.webp
+
+    QuizReady regional locator · Algarve
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d3bb8c3171a4449e2db10f8762e87b550d97deaf914adde58b8fa3be55d3e97e.jpg
+
+    The walls of the fortress and View of the old city. panorama.jpg
+    Zysko serhii
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/21e0f4c5874591180a091d1bf88bc4e7c89e5a08655a06f4b29e4ef6c25c76ff.webp
+
+    QuizReady regional locator · Dalmatia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/2245a54c15aa9c5a279e22701549a1a79e9ad318a4375a68121e28545c972a48.jpg
+
+    2019-11-06 13-04-11 Pentax JH.jpg
+    Juhele_CZ
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:2019-11-06_13-04-11_Pentax_JH.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/4b499915cc1c4f13cb7fbcf6ec9cb0934731bb5338217cb4a8796d6a99004ccc.webp
+
+    QuizReady regional locator · Moravia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/6933f8fd65d9577538278b83421f17174be64c715bfe86437ae7fcdec7856192.jpg
+
+    01 Chateau Peles.jpg
+    Myrabella
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:01_Chateau_Peles.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e823cdca0996c25c1f758f526c03b70fc0aebaea1ea78b2c4603f402988c6377.webp
+
+    QuizReady regional locator · Wallachia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/27579dfcc6fba6b28ee3917adcf6a00469816f5d6e8ae08e8a9f728d3a3ed3b9.jpg
+
+    Ancient Olympia, Greece2.jpg
+    John Karakatsanis from Athens, Greece
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Ancient_Olympia%2C_Greece2.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/fc082937f27bc6b1e746ffb6af1ac1ff78b13c35f85bebef36975b9edc830fe8.webp
+
+    QuizReady regional locator · Peloponnese
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/413819967c2b1e81b548a3e22355640f66fa9a4ec8e781fbf14b141a0d6f11ae.jpg
+
+    Armon Knossos P1060093.JPG
+    Deror_avi
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Armon_Knossos_P1060093.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9853c443926dc175055afc9aeff5087f4e40c4fcb151f87b9fd4be157401e957.webp
+
+    QuizReady regional locator · Crete
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/75dc370a94c51843aaa0f418ec612085b9952a5f4a3ced24181de203c2f1d8c1.jpg
+
+    Ishtar Gate.jpg
+    David Stanley
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Ishtar_Gate.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/109c77ba570ef1ac21c2998ea8d593f3b227d46bc8aba6d495ff24a1369562a1.webp
+
+    QuizReady regional locator · Mesopotamia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/060a2edcdff95f42f8c8eb024bcba98bad27569cd8a34a32d32c63e34ff36224.jpg
+
+    Ephesus Celsus Library Façade.jpg
+    Benh LIEU SONG
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2a01bd1df6f9af34b17a3b241c361cebf87f1834b665c17a564c8d6746f4f77b.webp
+
+    QuizReady regional locator · Anatolia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/bc5c9bb8783a0004d06b33223040e5e012a5957af778c29bd11d84ebc38451ae.jpg
+
+    Cappadocia balloon trip, Ortahisar Castle (11893715185).jpg
+    Arian Zwegers from Brussels, Belgium
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f136b1591ad6a0d48f3db7cc58943f39852e8e8504194297d7def44b440436a8.webp
+
+    QuizReady regional locator · Cappadocia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/584367c5a3b348e8a36b3d164aa43493e3bfe6486cb20a106628c0b75cf57d2e.jpg
+
+    Kazanluk 1.jpg
+    Kmrakmra
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Kazanluk_1.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/01e259e744fd0b87370d45f7f58923736cd53b17ada273e3683d5a6e2fe00eb6.webp
+
+    QuizReady regional locator · Thrace
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/ac299cf99a1cd81c437d7f4c9cd2c521d64290428d5c77bbb200ad4e10345fa0.jpg
+
+    Museum on Water, Ohrid.JPG
+    Pudelek (Marcin Szala)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Museum_on_Water%2C_Ohrid.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e3434fc159fce0083e90d7a27457d545c96cc39d0c0d90c33dad99a94638cf65.webp
+
+    QuizReady regional locator · Macedonia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/8bb4077043cc0152c33775e1f97fe3381d7b93290dbe33de738e81944b8bbb73.jpg
+
+    Arenes de Nimes Alt 1.jpg
+    Krzysztof Golik , edited by Janke
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Arenes_de_Nimes_Alt_1.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/fbca284480decabdaea9fa5e2d865a2ae149d585de426eb95f57439675d9f538.webp
+
+    QuizReady regional locator · Gaul
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/c8adf91127eb3e2e3981bbd2ca673c5fcdb99f8cfeb7d206f45d145521fabaf5.jpg
+
+    Panorama di Tarquinia.jpg
+    NikonZ7II
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Panorama_di_Tarquinia.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d3d12056874a1339c7740e8d91e3a23572321fd64d3f8ebcf7aa9ac964d69746.webp
+
+    QuizReady regional locator · Etruria
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/4ffe5a5dd01bc9202d1f93016b1007941802b73734d1e1e4d362da5d4706068d.jpg
+
+    Byblos Castle 2009.jpg
+    Peripitus
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Byblos_Castle_2009.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f26050ce0d07ab43813af4720ffee43c44f2e3ed0baa87e768afb72d12f8b274.webp
+
+    QuizReady regional locator · Phoenicia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/2beeab644358d9bf5bd3160f37f22c7f41ad4ecd8090299155b7c77e03a4c890.jpg
+
+    NubianMeroePyramids30sep2005(2).jpg
+    Wufei07
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:NubianMeroePyramids30sep2005%282%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7486a21faf2e73e545a9cd38d0e8aef7ce1ffa50482a738fe6c2aabc702b1812.webp
+
+    QuizReady regional locator · Nubia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/6c8f2addd057866e2ac97bd47ee4187ce9be1fd633de91e40740a5abfc9cf134.jpg
+
+    Pyramids of the Giza Necropolis.jpg
+    KennyOMG
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d0bbb2686f8999b6bfddb5652461648b9352ce7103df4f7c6cd6f47947358985.webp
+
+    QuizReady regional locator · Lower Egypt
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/a98a6d6ec3d8c88487f9dcd4bdf09a43200ca8848b91a4562b45e0c3274d3470.jpg
+
+    Antonine Baths at Carthage.jpg
+    Institute for the Study of the Ancient World
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Antonine_Baths_at_Carthage.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ea5a577d1243eb61355576006c3bfaee3cbafba10fecc5d5dcb572eb08b1f119.webp
+
+    QuizReady regional locator · Carthage
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/55d5bad52cf9d8dd90c57e21b32e279d95244ee2dcba0093bc08aaacbb368ae0.jpg
+
+    Green Mosque, Balkh.jpg
+    AhmadElhan
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Green_Mosque%2C_Balkh.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/4b3930fedcd3b5a5c5df16742fbb7c2dac9f0648fc9d0f71517faa5ed443be20.webp
+
+    QuizReady regional locator · Bactria
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d9ef3ca47fb7b1561cac270d6f35d0c1b9c745763b7865370fda3b6804e119e7.jpg
+
+    RegistanSquare Samarkand.jpg
+    Registan_-_Gusjer.jpg : Gustavo Jeronimo from Aranjuez, Spain derivative work: MrPanyGoff
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/380b3729209e64d8c81d87f45dc740bf1fd891a44318b8e004dfa044c05ef614.webp
+
+    QuizReady regional locator · Sogdiana
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/a9532ac371846c51092a3eda867bb230bf10a3629a4999388778a3ef64753939.jpg
+
+    The Golden Temple of Amrithsar 7.jpg
+    Shagil Kannur
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6c40cc009e451e82d408bd671c0977d25d11f772befe3550d3f21c0d3dc3817d.webp
+
+    QuizReady regional locator · Punjab
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/da983c5b16185d599368092bae6b7d353fe922fd35b0fae505b59e123bc3d08f.jpg
+
+    Save the sundarbans 20.jpg
+    Shihabur Rahman
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Save_the_sundarbans_20.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/91658c7e2a60f33152e148f301374719ad5a21088140b63c77a9bfab8b537603.webp
+
+    QuizReady regional locator · Bengal
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/ca60a4af9f50b521c9eeb2ebaf8061b732c3997712de9449d0c949b9657d5b1a.jpg
+
+    Schloss Sanssouci 2014.jpg
+    ernstol
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/dd173bdce7ea1c6a541c7010cf631e2fb0548833bdb6be9b4cd9a9f6b7a20b11.webp
+
+    QuizReady regional locator · Prussia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/261e58a37ad6fe86139f5a93778759058c0c36f25a7cd31b6a40330c4888d7e1.jpg
+
+    Ruegen halbinsel moenchgut.jpg
+    André Petzold
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Ruegen_halbinsel_moenchgut.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f850eeec641bb57d23dd82b663c1b6491f13dfd74e127980eb5ae0afe775c092.webp
+
+    QuizReady regional locator · Pomerania
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/cbe7313d2a65994e36cd8b65b856dcdae759b4d9f460dcbee2648d91937bc7a5.jpg
+
+    Латинський кафедральний собор (Львів) 16.jpg
+    Konstantin Brizhnichenko
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%28%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%29_16.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8dc613d9b8ce683d5443363321eb8b971fb2c53331ee96a31ecad950706535ec.webp
+
+    QuizReady regional locator · Historical Galicia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/e6b41bd31d8a02567284132daa14fa363666710b23c3812cf90c7115e75a76f6.jpg
+
+    Riga (33844464828).jpg
+    Jorge Franganillo from Barcelona, Spain
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Riga_%2833844464828%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/bcea175c1332cb5b9cbf76d11adbb7df32de08835278125975e971c472180936.webp
+
+    QuizReady regional locator · Livonia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/9e13a648fa5feb65c40f7895a9b325127afc0f09ed5c06c5d9e1ae4982e3f25b.jpg
+
+    Castillo de Malbork, Polonia, 2013-05-19, DD 45.jpg
+    Diego Delso, delso.photo
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Castillo_de_Malbork%2C_Polonia%2C_2013-05-19%2C_DD_45.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3e2a841c5f78e5b831cb0cdf9967bf7b7d9ad63dc445cc2f8f753038131898e4.webp
+
+    QuizReady regional locator · East Prussia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/99f24f07b97f789b60e75b660fde1482f6b4b42589c0ffeb767c87db2563fb88.jpg
+
+    1 panda trio sichuan china 2011.jpg
+    chensiyuan
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:1_panda_trio_sichuan_china_2011.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e0b41a5d37edddf27460c05d5b319d43b2eaf1cecf4ff70df42cbf0cfa702696.webp
+
+    QuizReady regional locator · Sichuan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/bb8705aa7c81dd894597c5bf8a427dcc610560839aedd1650b9acf68a8d732ea.jpg
+
+    1 yuanyang rice terrace duoyishu sunrise 2012.jpg
+    chensiyuan
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/baa356f0cbcc863b5078377d3a3fb5e6230cf973aa3271fea138e1537a954aa7.webp
+
+    QuizReady regional locator · Yunnan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/fbb00674b845704cb5a1539905c3fef6649b828028faba04a3ef75ce3bc7cf91.jpg
+
+    Canton Tower 20241027 (cropped).jpg
+    Tim Wu
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027_%28cropped%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cae203fb0c469419dacb91472501b41fdb3fdd761929a3c9d19cf6b2ed06913d.webp
+
+    QuizReady regional locator · Guangdong
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/34253f4e0d880063659eaefa2ac402a2d2015352f80e1e7623ffd57c7d46c967.jpg
+
+    View of Guilin from Elephant Trunk Hill (cropped).jpg
+    Shujianyang
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:View_of_Guilin_from_Elephant_Trunk_Hill_%28cropped%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/bd11e1fda5594f8be3285ce33545768315aede2b5e79ee668693b08725d7e6bc.webp
+
+    QuizReady regional locator · Guangxi
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/8e209d7cc0d431a54e54e056d0c468327e4f5ffcb1cadb98b15b8abd08dfdd31.jpg
+
+    呼伦贝尔 哈克 - panoramio.jpg
+    大漠1208
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94_%E5%93%88%E5%85%8B_-_panoramio.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b85d224fdb52ca9a551daa677617394d1313f4935e77921b51097cc9b02bf48d.webp
+
+    QuizReady regional locator · Inner Mongolia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/352e9e916ef4830fcaf4399661adba02e2be818d87c3f80115f6824dc2af0363.jpg
+
+    Hëytgah Mosque, Kashi (20230923100109).jpg
+    N509FZ
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:H%C3%ABytgah_Mosque%2C_Kashi_%2820230923100109%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d946b8cd3cf262a531fc22211803d792dd9dcc9db8f7e81c4478e172cca1aa2e.webp
+
+    QuizReady regional locator · Xinjiang
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/084094e882ac7d13d272d5333c50264421d0081baf21f16344b89030a4c10f5d.jpg
+
+    Zhouzhuang 2.jpg
+    ngader
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Zhouzhuang_2.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/960c4bbaedf4221fadabb077601b18de5a6ecaa2aa0eb47345377b4be419a779.webp
+
+    QuizReady regional locator · Jiangnan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/18b92c86a9c05ed62ef2ba4632ab68f620889127690ce80282a47ca4663b89c5.jpg
+
+    Chen Clan Ancestral Hall 2025.06 02.jpg
+    Shujianyang
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Chen_Clan_Ancestral_Hall_2025.06_02.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/48cc3778101ec55589eb6f4e9fe5a9dab532f931fd90bf42d62edac18e618cc9.webp
+
+    QuizReady regional locator · Lingnan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/648c17af2116f163155b63968b926beac3b4a3b6d90330972f9078e587fd4ad4.jpg
+
+    ファーム富田（Farm Tomita） - panoramio (2).jpg
+    t-konno
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E5%AF%8C%E7%94%B0%EF%BC%88Farm_Tomita%EF%BC%89_-_panoramio_%282%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cbfd280482b1f6bb88b4d0b2c9584f23dd84fb3f844048713751246f127728e3.webp
+
+    QuizReady regional locator · Hokkaido
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d4d449effc6d6bd7d7270130b768b93db57ef9e2e2bfc0d10360b42ce48c35d1.jpg
+
+    Risshaku-ji Kaisan-do 201706b.jpg
+    Tak1701d
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Risshaku-ji_Kaisan-do_201706b.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/911e17b384e9754c0abefd3a7590d4eb4d8cbb1ba60b843345f368b1afb3919e.webp
+
+    QuizReady regional locator · Tōhoku
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/b139645113159eb022db2d1d827117a2ba4cc7ef9fd0df229471d9fb0eda273c.jpg
+
+    Tokyo Tower 2023.jpg
+    Akonnchiroll
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/9e927244b140112541d1f0aad2f576f75638c7139607a0e7159f6631c15293d8.webp
+
+    QuizReady regional locator · Kantō
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/70503bc4b5779be0e6d0a9d6d2188aace9eee7302ca764df4cc5658f0ca1f4d0.jpg
+
+    Naha Okinawa Japan Shuri-Castle-01.jpg
+    CEphoto, Uwe Aranas
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6392787f017267e9f3686628b6ec661111a4c6aa906e4357a529b6254a7154b0.webp
+
+    QuizReady regional locator · Okinawa
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/1adb51b86d0b0a9f6cb63e81bdcefbbfdb945fab754ec6b73b5bfc293b00b141.jpg
+
+    House Boat DSW.jpg
+    Augustus Binu : flickr
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:House_Boat_DSW.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2514b2a7bfce6515b81ef1c4f3c4447bdb0718685c7c167ac54a5bb7722b364e.webp
+
+    QuizReady regional locator · Kerala
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/640df3fb167cf7afb7859081831849b750e11b90c2769a14bb401afde0598703.jpg
+
+    Front Elevation of Basilica of Bom Jesus.jpg
+    iMahesh
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cfb02f801a2ee4c5e33917e79808ad48809f7d784fdc25f549681afbc225debf.webp
+
+    QuizReady regional locator · Goa
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/3ed485b3225abee3a74497fb923529a46d14e4cf641bde7b38da49656572db08.jpg
+
+    Rann of Kutch - White Desert.jpg
+    Superfast1111
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Rann_of_Kutch_-_White_Desert.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/85fd0e27a236bd4ace26391568aea803fe3de08f67534030a49beb44fdc15021.webp
+
+    QuizReady regional locator · Gujarat
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/9b9061820b7d3a63e38a1aaf5c50152ed92827493a125676294cbe474dc5086f.jpg
+
+    Mohenjodaro - view of the stupa mound.JPG
+    Saqib Qayyum
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/15dc33b17b8f035dd26ad4635b2f0c210fa5cd89f6ea27547724291298bd560e.webp
+
+    QuizReady regional locator · Sindh
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/30ef19c720c42962d809a31cb4fa269cec10af8911e411e91859bc20f255d692.jpg
+
+    Hingool Nationa Park and Makran Coastal Highway.jpg
+    Asad.aman83
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Hingool_Nationa_Park_and_Makran_Coastal_Highway.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b5049675a33bdbebef9d1817323e65cdf02b975d0133072f7d03b9f615e98bd0.webp
+
+    QuizReady regional locator · Baluchistan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/bfcdff562cab9a690c0927ad07c7db7c22d544c899f0632b710a6ca3010b01ba.jpg
+
+    Hawler Castle.jpg
+    jan kurdistani
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Hawler_Castle.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/cd94484240b1e93574e996878f30c5396b7be866e9fc94c89183e757501f02e4.webp
+
+    QuizReady regional locator · Kurdistan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/4028027e25f2b58b7a93d1d0fe8aab1a4b767e77e40d7dfd7d2da3721a437687.jpg
+
+    Old Jeddah (Al Balad) architecture 3 Feb 2022.jpg
+    Francisco Anzola
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Old_Jeddah_%28Al_Balad%29_architecture_3_Feb_2022.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7948ddc51b869c277ca978dd6c6e622c6473892f8ba4c3ecb14159b9e6251795.webp
+
+    QuizReady regional locator · Hejaz
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/132e90648a4e82413d20da575dc9046814c4599e497f0625c705b58c4e66ea46.jpg
+
+    Головна вежа Пханомрунг.jpg
+    Салига Павло
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0_%D0%B2%D0%B5%D0%B6%D0%B0_%D0%9F%D1%85%D0%B0%D0%BD%D0%BE%D0%BC%D1%80%D1%83%D0%BD%D0%B3.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/df8757977cade1c1422254f6cc4bdd3847a514cb0f2bfe7f8dec30674c8e24f8.webp
+
+    QuizReady regional locator · Isan
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/eba2e8bddeecc67215e6ab800cb0531b2784e3387e63969512c4b2789ebdb1cd.jpg
+
+    Pura Ulun Danu Bratan, 2022.jpg
+    LukeTriton
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Pura_Ulun_Danu_Bratan%2C_2022.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7fecc3d40300df49927d30d6480706b490887316a5710d9d12f1ffd7aa32676d.webp
+
+    QuizReady regional locator · Bali
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/f70655059cecfb29794d4fdf141364873e85e4804d870e82111f350377d081b9.jpg
+
+    Pradaksina.jpg
+    Heri nugroho
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Pradaksina.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/db64789d7715b61933638f22daf80785ba01da86e2012a6117ddff252c970bcd.webp
+
+    QuizReady regional locator · Java
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/5f55f0c1cea8442d21631ae283deaf9fbff3c0d74f240cdda87ecf74d8a4224b.jpg
+
+    Kinabalu Sabah Borneo Kampong Kundasang panorama 2.jpg
+    kallerna
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7c60bc67e105c163a19f735dc1fcda459c8180606224f1e06e56534c94deedf5.webp
+
+    QuizReady regional locator · Borneo
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/b3f78397a5d6008566727d80e02c952a38c48d029f0ade61604601f1ccb7e106.jpg
+
+    Lake Toba and the surrounding hills.jpg
+    Bisajunisa
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Lake_Toba_and_the_surrounding_hills.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/da24b477a485a482f99d782b2f3810368f0eb1d0a6b70977e09a94e7e7def782.webp
+
+    QuizReady regional locator · Sumatra
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/b5dc239139a615d583f33cee471a61ced787c50abf0829692c32dc7a5b337ddd.jpg
+
+    Stowe VT 1-30-2026a.jpg
+    Ascended Dreamer
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Stowe_VT_1-30-2026a.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f9c983af5156c9ad326479b1daf0fd9214eef6f303cfd5d001f4c68ede00ef46.webp
+
+    QuizReady regional locator · New England
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/dfc5f678bfc7d91298340266d979941ca4bd90fd36c94dc993b0949ae551c2c1.jpg
+
+    200 Savannah river front.jpg
+    Lvklock
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:200_Savannah_river_front.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/aa38988ab2082f4c562fdbd37e8e9f2607745072ee3dde127e410191c6fd4b2d.webp
+
+    QuizReady regional locator · Deep South
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/ed7c837cb6ad2b178923186633bb45b5ce0a3c705f3d0634173c74468ac53d67.jpg
+
+    Rainy Blue Ridge-27527.jpg
+    Ken Thomas
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Rainy_Blue_Ridge-27527.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/83a0d85ef6c2f162723f79523747b4b69f71663b59a41ade6087581d95d8eebe.webp
+
+    QuizReady regional locator · Appalachia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/19f840c8f59600f1029458efd04233e6cc89ed4ff97bc6a5c71241ab6c454288.jpg
+
+    Rainier20200906.jpg
+    Caleb Riston
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3b6ef0cb30b9e7175f730a29b85f735a00dbd267b16547673e6277005d1210fc.webp
+
+    QuizReady regional locator · Pacific Northwest
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/4b1bf3bb42e8fbec78ae1dd3fd4035caae47e35011421e9a4f9edf70ac889ac8.jpg
+
+    MK00609 Badlands.jpg
+    Martin Kraft
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:MK00609_Badlands.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b298bc4f2e417811688d3dc3d9fcc0f093f2154db02981d956e1bdc50c16e865.webp
+
+    QuizReady regional locator · Great Plains
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/7f0f7b3ce85fba38e3db28f1dea65a56a185c48d0fe68d9b893382a332ffe121.jpg
+
+    Peggys Cove Harbour 01.jpg
+    Aconcagua
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Peggys_Cove_Harbour_01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d781b2406b4d4f8bf8daa1d266ad899ff28810f006fbae9c272762bcfa9fca3a.webp
+
+    QuizReady regional locator · Canadian Maritimes
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/cc592fb0865ebb0fad032ef518847633553d7c43cda3800944b0d7b4ce459d92.jpg
+
+    St. John's, Newfoundland and Labrador aerial view of downtown (cropped).jpg
+    Quintin Soloviev
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    https://commons.wikimedia.org/wiki/File:St._John%27s%2C_Newfoundland_and_Labrador_aerial_view_of_downtown_%28cropped%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3174752c77da2dc82c4e799c64adc279ab0f607ac29684f6719030ce4d483373.webp
+
+    QuizReady regional locator · Newfoundland
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/05d9903432368739530f8cd56238e005b46e4bbc69129cacea640b5b5cd97065.jpg
+
+    Grand-Pré National Historic Site, Nova Scotia.jpg
+    Quintin Soloviev
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    https://commons.wikimedia.org/wiki/File:Grand-Pr%C3%A9_National_Historic_Site%2C_Nova_Scotia.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/dd5f3519647d2ca1e0cd0d56425f97627b76f382fa3cd547dfa357a6cbeae2e8.webp
+
+    QuizReady regional locator · Acadia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/76c384208d1dea1261b9c12feca657afe96b8f9421cc6fc309d5a3544c9e88fe.jpg
+
+    Cabo San Lucas Los Arcos 3.jpg
+    User:Stan Shebs
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_Los_Arcos_3.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/767232395f3aa42e052d1fc69c9b691409b9bdb1d0046e5b1656a8e123a57a9e.webp
+
+    QuizReady regional locator · Baja California Peninsula
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/da72a21d2bb2641aa31a73619dd681bad47564ea7b22a08baa81af9387d027d1.jpg
+
+    Palace at Palenque.jpg
+    Ricraider
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Palace_at_Palenque.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/61225b0bb08b3eb48952e8d333fb9c258bb6e292f603919ad03948ba9ae0841d.webp
+
+    QuizReady regional locator · Chiapas
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/feaef5e4c8f341d27fbf47bd0d67614da55dd3e72d197fe4a309d3ec12480f3c.jpg
+
+    Monte Alban West Side Platform.jpg
+    nsaum75 !Dígame¡ ‎
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Monte_Alban_West_Side_Platform.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/17f3dea7e416dadcaa0f7a17b3b5cb1a87e54a120b359dd29e308b3ee5cb5fb8.webp
+
+    QuizReady regional locator · Oaxaca
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/e5fa43d1dde6daeecf49f8171efa5efb5bb20c4521f298030a3bb1251adfb580.jpg
+
+    Ushuaia aerial panorama.jpg
+    Deensel
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Ushuaia_aerial_panorama.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/02813f58a5ece8c1772abc210834e4e4b70237fedf61ffdaa83ac0dd6875893d.webp
+
+    QuizReady regional locator · Tierra del Fuego
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d0c7fbbf2c066409e6562b386a83ddc4b8f8c2189874c77630dff85d96a98cea.jpg
+
+    Coxilhas.jpg
+    Scheridon
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Coxilhas.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/659f7ae568ebc30700e7d80a58b1652e7b9fee324de45a28c36f5fe9a778c8f3.webp
+
+    QuizReady regional locator · Pampas
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/3cf1ae7aed70a914d5c11163b254da1cbc3af2297c1ae2929d534bc01ea73acb.jpg
+
+    Valle della Luna 01.jpg
+    Davide guallini
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Valle_della_Luna_01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/2f23e2e03c7841c2abdeb12948d4064cb1653a7a053ad153d252f7be54c1cfc5.webp
+
+    QuizReady regional locator · Atacama
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/2abf835c5278748da4bbabeb7dcead3ea0976d072378ce3e3529bed77e9ed448.jpg
+
+    Amazon CIAT (2).jpg
+    Neil Palmer/CIAT
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Amazon_CIAT_%282%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c1ffedaf94bb15f2f7a0bb4caa7099035dad7c7431bdfa1b428997f83f373d24.webp
+
+    QuizReady regional locator · Amazonia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/8fa3b551238b335740374b58e03a31c086cd71006c1e995022e980fe1a1958e0.jpg
+
+    Pantanal, south-central South America 5170.jpg
+    Alicia Yo
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Pantanal%2C_south-central_South_America_5170.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ab6b85f682c46ac7e3cfae95b1768065d03202f6a2da4afc3d42b405d429f128.webp
+
+    QuizReady regional locator · Pantanal
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/614a332f2a263a5be8dbfa5d3c6630403fb5b29b478627d9f7847b5c7ae481d2.jpg
+
+    Centro Histórico Salvador Vista Aérea 2021-0933.jpg
+    Paul R. Burley
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/628b19ea444778628cf118e6c3e9105d36e0416e50ee77efb47869baa49d5d35.webp
+
+    QuizReady regional locator · Bahia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/a3aa4d6674b5a4fa07bdbc999362dbec76609d27e6e3bb7e6e107be7c1461885.jpg
+
+    Conjunto arquitetônico e urbanístico de Ouro Preto.JPG
+    Raquel Mendes Silva
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/74366a61b6e2f06192185649311a40e0d5279da4280b7fb204741b433f552bb5.webp
+
+    QuizReady regional locator · Minas Gerais
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/6e381866320514e219ea2981483628169b1fdde0fd6bf5bcb0fe245f6e7c3249.jpg
+
+    Djemaa el Fna.jpg
+    Boris Macek
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8f91c0d280551513d844f6dc65ab84b97d206c5adc00f5242f2248b0ddfe5007.webp
+
+    QuizReady regional locator · Maghreb
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/4de635bd2f29c8665440693a850113a4f982f47c9580c4c0fe2fb3df5152ac11.jpg
+
+    Les Falaises de Bandiagara.jpg
+    Timm Guenther
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Les_Falaises_de_Bandiagara.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/046b37461b6331f042a07aaefe16dffede4fa85a053ea6585e1e4b33ef831267.webp
+
+    QuizReady regional locator · Sahel
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d225f2aba84171c300aac28cb917e9e4745ecc17690c69de7fe799732a6623ad.jpg
+
+    Lalibela, san giorgio, esterno 24.jpg
+    Sailko
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:Lalibela%2C_san_giorgio%2C_esterno_24.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/54c8bd3ee895eaf0b4b2d822d0c2dcc9acaed449d368e721b40542f1b9aa8b44.webp
+
+    QuizReady regional locator · Horn of Africa
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/6af01c44f574ff925124fc81371cbf4b146d296c39c763f636cab9841f57f2b3.jpg
+
+    Zanzibar sultan palace.jpg
+    No machine-readable author provided. Mbz1 assumed (based on copyright claims).
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Zanzibar_sultan_palace.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/72af55d599a536d43e8d39977853f6c1184adc0121c8d6a3f02784ae76df11fc.webp
+
+    QuizReady regional locator · Zanzibar
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/35e606b1e44c422e99ac9d4bbb2e1ad32c431469152f6201b17b2c7a76f18996.jpg
+
+    Serengeti-Landscape-2012.JPG
+    Bjørn Christian Tørrissen
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/c8e634814262302ed6f2f9f2c1ce5559bd70bb5271db305f1bec6571aaec3993.webp
+
+    QuizReady regional locator · Serengeti
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/f0be218b1884c54e8463a9bf60d01414f0640fe4afaae8f4780197276b378c3c.jpg
+
+    KalahariBirdView.jpg
+    Elisabeth Dürr & Hp.Baumeler
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:KalahariBirdView.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/6cb9acc33e0b918ebe85cce97561f1b918ff565efc85b9184fb7de8730855067.webp
+
+    QuizReady regional locator · Kalahari
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/bc650ee9d119284d30622d6c43a602a46f8bd39053e7bc9442b340e7c85e159e.jpg
+
+    Namaqua NP4.jpg
+    Winfried Bruenken ( Amrum )
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:Namaqua_NP4.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a1765a96eb4fc6bc488dadff07e368076642204678bb265b3b290514165cd595.webp
+
+    QuizReady regional locator · Namaqualand
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/81767f212585ce56e0c2ec5b321b5a16ffdf26731f32cba8f5beb927920aee80.jpg
+
+    Stellenbosch aerial photo from north-west 2024-01.jpg
+    CJJ2501
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Stellenbosch_aerial_photo_from_north-west_2024-01.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/dd77829b208e57a1fa62f4a36f1daf8969448fe63da9bcf1ba1c0bc0e4b02c2c.webp
+
+    QuizReady regional locator · Cape Winelands
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/c7a94824d2e2cdfd50865845aff1c228292c2bee1360098256d2f89699957823.jpg
+
+    Amphitheatre Drakensberg.jpg
+    User:Bothar
+    Public domain
+    https://creativecommons.org/publicdomain/mark/1.0/
+    https://commons.wikimedia.org/wiki/File:Amphitheatre_Drakensberg.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/1de85419647d13703e206d3692bbb929622697a832283a4ad0352e28fbe97ad5.webp
+
+    QuizReady regional locator · KwaZulu-Natal
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/62189ab860dd56bfde628ef495500db10163bc44ea821f12e748010c15dd5370.jpg
+
+    Sudan Jebel Marra Deriba Lakes edited.jpg
+    J Williams (= Hammy07 at en.wikipedia)
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Sudan_Jebel_Marra_Deriba_Lakes_edited.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5226a06ad93f4d2dfadc9c2c32bccb4d5802afbc76b9c930c8188203b86aa90e.webp
+
+    QuizReady regional locator · Darfur
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/35f283838b0c7de34bd06442da940e5d17ed15654286624a6327b41dc633c03f.jpg
+
+    Donkeys, Timbuktu.jpg
+    Flickr user: Emilio Labrador Santiago de Chile https://www.flickr.com/people/3059349393/
+    CC BY 2.0
+    https://creativecommons.org/licenses/by/2.0/
+    https://commons.wikimedia.org/wiki/File:Donkeys%2C_Timbuktu.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/79c11a897f0b140a1dd1b53bf178d1a7be2672581358927fb6281a5191a21bad.webp
+
+    QuizReady regional locator · Timbuktu
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/eefd5baeac4f6233c93093aa44ec1bf830fb9778a8ad1ba80f370bf460b2577b.jpg
+
+    ULURU.jpg
+    Ek2030372672
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:ULURU.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/672a3071209676c7fd5ea160a960321b12be7cb55163d70b7a47e248a862ecc4.webp
+
+    QuizReady regional locator · Outback
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/bf5b150e2b811a4a7a6132bce59262d44b036583a4f81ecbd251c0b8bf177365.jpg
+
+    Cradle Mountain Behind Dove Lake.jpg
+    Bjørn Christian Tørrissen
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Cradle_Mountain_Behind_Dove_Lake.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7b46b3eecc359d98f50242e6e697b0424d13bae3525c9832ee453f73622c600f.webp
+
+    QuizReady regional locator · Tasmania
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/fb5e38ee1179a7dd3aa90b3b4c0b2680b1f9e071c96dd3d17eb13d46fca81a1c.jpg
+
+    Bungle Bungles.jpg
+    Nichollas Harrison
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Bungle_Bungles.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d80d12e24087d028194e2a4d2611698f91e1935ce5448c3748121f78d42e9cc8.webp
+
+    QuizReady regional locator · Kimberley
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d4b8de8484dbb5efa1ae146b46284ad1207186e23cc82ca20f0ce37bd50614e4.jpg
+
+    LakeTekapoNov242024 05.jpg
+    Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:LakeTekapoNov242024_05.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/162162754effa8f28c738e5dfc05f9238926f5488f4bde1bbb3f97de3d1e90f0.webp
+
+    QuizReady regional locator · Canterbury
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/3ba451dbe06b20b9043a8a34cbc66a61e26b4276a9def692f874b43e81483476.jpg
+
+    Queenstown 1 (8168013172).jpg
+    Bernard Spragg. NZ from Christchurch, New Zealand
+    CC0
+    https://creativecommons.org/publicdomain/zero/1.0/
+    https://commons.wikimedia.org/wiki/File:Queenstown_1_%288168013172%29.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/90d425288e608a50706f77b489f44c89e27d120c8bba5740691863c32c871c5a.webp
+
+    QuizReady regional locator · Otago
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/40bb6a6a6dc1a43bd093e300cbeda35d2ac4c30297335b54c8a708e35bb2e038.jpg
+
+    Scotland Glencoe.jpg
+    Wojsyl
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Scotland_Glencoe.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/18a4832870a223988cc73c8db6b0a29fc402432fb2791b844c4a5bf57670bf9d.webp
+
+    QuizReady regional locator · Scottish Highlands
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d916188c1f474affd0cb8219dbd4c6741ac9200e3a8b0ec38a3aa617b00d6639.jpg
+
+    The Storr by Grinner.jpg
+    Grinner
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:The_Storr_by_Grinner.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f444a7cc1c6b88b590fa8dfa733e2db63e381e27c33c09158105d9cb07fd6041.webp
+
+    QuizReady regional locator · Hebrides
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/aa62df0f4408305510ea88755d3eb26de97a454706f7237cbcf483062e4651e6.jpg
+
+    Ring of Brodgar, Orkney.jpg
+    Stevekeiretsu
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Ring_of_Brodgar%2C_Orkney.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/d5ff5ed28244aac53c50cdfe5d18844a7ed4a7603d84f5add1b025ac73e670a3.webp
+
+    QuizReady regional locator · Orkney
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/e5844901fdbd45244352ff33cd1ed3c8c883ec3560a38e3fe1e81e205a978c86.jpg
+
+    Jarlshof(NigelDuncan)Feb2007.jpg
+    Nigel Duncan
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Jarlshof%28NigelDuncan%29Feb2007.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/8b9d612f242928c58d68b335a1a7e660566bcd0840bad6b40c37a5877a6b0099.webp
+
+    QuizReady regional locator · Shetland
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/cd9d0c6ee08afeaa4a7b0df46a131d960b7f204c999d0b2344a2faccea0e9618.jpg
+
+    Mousehole fromm air Fossick.jpg
+    Fossick OU
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Mousehole_fromm_air_Fossick.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/7daa9adf4264d2395bde7db96fa9108ac8b4fa4a1f814974ff68088a2caa8255.webp
+
+    QuizReady regional locator · Cornwall
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/56d9631c5baacc7cb83d13668d8db559bfcabe736fc65f641df4160843de3208.jpg
+
+    2015 Swaledale from Kisdon Hill.jpg
+    Kreuzschnabel
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/5756ce63273ca7671f05b6ad9a83be0747aaccc21a85f4acbbcc452b29064021.webp
+
+    QuizReady regional locator · Yorkshire
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/c7d0f8a6c887b206fd3295728afe8e26d077a9ebc80bcbcfacac66ff1f284676.jpg
+
+    Arlington Row Bibury.jpg
+    Saffron Blaze
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Arlington_Row_Bibury.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e2a376b1d7def3f73e37fbdeb87e6d75c1b31f916240d72082ed4157092612cd.webp
+
+    QuizReady regional locator · Cotswolds
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/8fa6313f0cee1f9c4db76b4abb10ee1b6399ff48062b36d1b0a1816474c7e571.jpg
+
+    Windermere Lake District from hill.JPG
+    Abbasi1111
+    CC BY 3.0
+    https://creativecommons.org/licenses/by/3.0/
+    https://commons.wikimedia.org/wiki/File:Windermere_Lake_District_from_hill.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/eedbf8a699cc0775ce58d0b2db4e906d5002279711b80f6bbf98f41ccfa91b0f.webp
+
+    QuizReady regional locator · Lake District
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/8493a06bb9555fe73baed0cae59332f0b3cb39e756bfa0b8207ffe6e185ff8b4.jpg
+
+    Norfolk Broads - geograph.org.uk - 1339182.jpg
+    Craig Tuck
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Norfolk_Broads_-_geograph.org.uk_-_1339182.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b118337aef9c87178c235dae271daee0e86436965605311cabd33257ed405d35.webp
+
+    QuizReady regional locator · East Anglia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d221d49d1f1e724774ed69987978d5b5824de897e8c46be89b36187f1eca7ed7.jpg
+
+    Crib Goch - geograph.org.uk - 353320.jpg
+    John Lynch
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Crib_Goch_-_geograph.org.uk_-_353320.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/35f645a32bd713c47cab087f97f688d068450877cbc703b4205700e1b2b750b4.webp
+
+    QuizReady regional locator · Snowdonia
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/20465e50c33a264af0a68416f8b7e4dd9df8f8788e995fa5213e1954a239b160.jpg
+
+    Kylemore October 2014-1a.jpg
+    Alvesgaspar
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Kylemore_October_2014-1a.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/a759601786912d059c5c9000a7bb77bfe0d05f3da966a2ef13ddc1a7e1f90465.webp
+
+    QuizReady regional locator · Connemara
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/54bb673b490bc264eb1049fba7c63347059e0e3081b7994f494eaa1776f0216c.jpg
+
+    Causeway-code poet-4.jpg
+    code poet on flickr.
+    CC BY-SA 2.0
+    https://creativecommons.org/licenses/by-sa/2.0/
+    https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e9b83f4d8b5257ab5944fcbc0ce61a295ea74a90514ae28fe5d04837ae478ebe.webp
+
+    QuizReady regional locator · Ulster
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/528c0573104f5f1c362d4d0d4fc7e37ffb142b47939417f81061122cbeea7842.jpg
+
+    Phare de Rubjerg Knude.jpg
+    Eric Dufour
+    CC BY-SA 3.0
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://commons.wikimedia.org/wiki/File:Phare_de_Rubjerg_Knude.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/b339de47e31a514d139a074b50455e29ac6a74fe3aaed932be4cd2191a267855.webp
+
+    QuizReady regional locator · Jutland
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/dff320463bbe897e0e8a42691d8420808a76781806360a47ac7fc4c90af5eff0.jpg
+
+    Kronborg April 2026 10.jpg
+    ArildV
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Kronborg_April_2026_10.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/ce29a491463231048c0948caadb3b5924bf7e048efeab225b38e36c4f98d73b4.webp
+
+    QuizReady regional locator · Zealand
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/54b0cda8a0b678d9f8cccbb39302b9681dcfa9446a38000e73b08d3241812c1e.jpg
+
+    Turning Torso2.jpg
+    Amjad Sheikh
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Turning_Torso2.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3c9ecca38123815d708451b8a83eda15db086d61e4f854eb81a7d9bfd0c15894.webp
+
+    QuizReady regional locator · Scania
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/16f9d2606917615657f674425224cc8ba3aa005dd43a98447e0d9a92c5406f88.jpg
+
+    0522Visby domkyrka.jpg
+    L.G.foto
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:0522Visby_domkyrka.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e966b85f9e27318cf04d3491ee586cafc617283f9249aa6532fb3bc6c4b08a74.webp
+
+    QuizReady regional locator · Gotland
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/f63a948bd4594aa9cd7d010401d5a1b9f0a041889ba0070bc3020ced97918e62.jpg
+
+    Longyearbyen-spisshus-2022.jpg
+    Bjørn Christian Tørrissen
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Longyearbyen-spisshus-2022.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/4f63d2d8a266d83e9228a216052f7a29d87cfe4b5e4bd0d03f09ac12ab2df214.webp
+
+    QuizReady regional locator · Svalbard
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/d6737cbc779e6dd60162ed35580b5bf2212d9c3c6eceea856aaaba0ee7cf8a20.jpg
+
+    Hamnoey2016.jpg
+    Bjørn Christian Tørrissen
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Hamnoey2016.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/e48d6c3374680535c15a00d1e27d2f73356b0274192cf9ef5710687744a2879f.webp
+
+    QuizReady regional locator · Lofoten
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/f0d6d7566421ce6924b0f464200695b4c40978d8efd00af7e7b1d48a9146dd82.jpg
+
+    Cascada Dynjandi, Vestfirðir, Islandia, 2014-08-14, DD 136-138 HDR.JPG
+    Diego Delso, delso.photo
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Cascada_Dynjandi%2C_Vestfir%C3%B0ir%2C_Islandia%2C_2014-08-14%2C_DD_136-138_HDR.JPG
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/f9767a978d94c03cbd9c3ae06d0dc8ed6651626f7e1879ea463921b53b7f3e81.webp
+
+    QuizReady regional locator · Westfjords
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
+
+## media/02e0e6f26b1d3b19bc6a3c3baa0482779f58da5d2c293449a9c65caaf40595b9.jpg
+
+    Kirkjufell in Iceland.jpg
+    Anjali Kiggal
+    CC BY-SA 4.0
+    https://creativecommons.org/licenses/by-sa/4.0/
+    https://commons.wikimedia.org/wiki/File:Kirkjufell_in_Iceland.jpg
+    Wikimedia thumbnail as supplied. Same licence applies.
+
+## media/3594f1b33fe04b29b833446657e499225350f2a3c099faef3d60ed4e5787a918.webp
+
+    QuizReady regional locator · Snæfellsnes
+    Natural Earth and QuizReady
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified outline and regional shading. Historical and cultural areas are approximate.
