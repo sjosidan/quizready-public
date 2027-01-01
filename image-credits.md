@@ -120023,3 +120023,1237 @@ SOFTWARE.
     https://www.openstreetmap.org/copyright
     https://raw.githubusercontent.com/franklwambo/kenya-geojson/1aaa7e14/coordinates.ts
     Simplified boundary outlines, orange highlight and detail view where needed.
+
+## Subdivision maps · v66
+
+Vietnam · Natural Earth, public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/ Boundaries combined to reflect Resolution 202/2025/QH15. Maps are simplified for study.
+
+Philippines · NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026. https://data.humdata.org/dataset/cod-ab-phl · https://creativecommons.org/licenses/by/3.0/igo/ · https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601. Simplified geographic outlines may include independent cities with adjacent provinces. Regional maps include the Negros Island Region and show Sulu in Region IX.
+
+Philippines JSON Maps · MIT License
+
+Copyright (c) James Faeldon.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## media/eb1358d038af4f3af2568c74cb4a25f648102eea4778d8d3af33d210e5c68179.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/d33ddd25eb6d1d2ccd51579ba2e6a984e5c9e27c84c2b076c22567c6b912382b.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/51039a7c258410ceffb734f12bb0750950630aa8cb4a96c9e02310430d728306.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4100a6c9a20247ef1479802384411cb063fe6b4e6098c5b8b1a5452893024545.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/0b6f640ac7d5da22914848cdf908098873cff8a620b5958a1e1e704e49542b74.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/373916c42c084bd25efecf1a5ed90aa14c3d1fc0448136aa1274036be6d59aeb.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/16cffcb52c8b6f760bd2da6fade741e334f051933966077832532c34d48a97dc.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/c6e63034b6eeb31a6b1985fb018697c298144d25de49d71e196fa82c292f6a02.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/443c3424378325064288f91b41e030752916743f2e05ee31fcb36938bdbe6c31.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/d5242543665d5ae92d7654f72f4a6b8189e8cfaf61b79c455e437f6d3e72b64e.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/83de2972b9ec542e03c14011decf80e7238879e4b7cb94215d41100c63593f7a.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/e6d6be77201599e559dad808ee7dc022b2b3750c8a00f56483365c202872c85f.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/005894c907486f2e64c908755deaf0ef72f3fe16221194351c5ee6f6a5dc722c.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ddfd7e385480a06265497ca211458a856237b848c9a7c8eb9d8544bc3f6cba85.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/c68bbe7e8de3ffd7c0fedd5ebda244353826f9459b01a0385df1af3a5b380ec0.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/9662f1f3b33636b9eb0615ba6e681edce59264d0b9588edbdb4fade0e5bf47b4.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4f14e91337860d35710440d9357336bc77a48698a4e2cbeb7bcffaec0986ae65.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/1c72b94f70bd26274d1eedc4f399b1ad9c46a9c696e77b67f9c20f67248d6dcc.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/025fd43997cf86ab356b8422010e1a30e87338a43a95c8d4b29945ab98eef70a.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/06db533f78c2a3f7a3b8cbd48651400a22c8afd036fa52162888a27044be25e6.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/6cfdaaef0090f7eab3d36f209d242d327ea37be7263cbdd63213f99c7dda5bea.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/d9d9d92f4c0953f7505c24e1b6e660dd6abc38d24c599c004dee2d385a3600e1.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f241d915f4fd7b94ec7c1b3e577e40bb3dc519d19c2bfa49f05d1d41f4531ddf.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ff1b7e4d4a3f05b1e0275742b1c8183a3ea57dddc792b5684da451b971ea0113.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/428c4175bdf3e342ce60fee11343bcb1a4856f8017e85a64dffdf717c7f65fc0.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ce1cde7c77554c0d3ef2daf38563db560a42a5e5fabafa94fe094a0a2325b4cd.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/73ca11e011fb284ac2b66d57d1c7eaf29458e8db59776ceb65a467d59f87c489.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f83f8c8d5638971eabf0d3f501e29e5cdf683cbc8682fce45cc0dbbf32709b98.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/68431816923e49e5adb12747435a9d121b181c23582e56c0226e286c903246f7.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/275ba5b5106887ad9334e95a4d7fdd26bc6baae89e68c77491beb88c3b5b47fb.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ee01bc50cb79d33648e1181debe326788e06f494857bdd0f462495f382f912d8.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/bb9c2ae3d208bbe5496e1b3c17a06c4413202185e3f4528829d6fa73bd5b1984.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/509fcdd66050002bf4076eb4d1d0e77b3938ac80a10d4a927cfcf0a205fdfb3d.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/6afb6b54e0a850d2af7466206f8c3b3e6dd61d8b816ba53aefe6342bee52942c.webp
+
+    QuizReady study map · Vietnam · Provinces and cities
+    Natural Earth
+    Public domain
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/2295565f03095b7fe73b56617d4f0ac61dd7d6043ce05c7288a837978312ca6d.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/628698f103b4180c9d01e630d4e9ad3c0b10cfab8935396775fcdca1723ad8e5.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/94673d7738ee88ea2f3c7489e04507003598ec43d68ba00816ef2195a5810fde.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ce5031641a0c029e518c891b17438aeb3a28958e3c8b0bf85d96d83d468dcb89.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/62ab94fa4ee2ab73ada88d44a39ccd2105cfde8fba92c85e8eb5943d4ce36c18.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/3ae7a39b0fea8b6125f047febd133628106026d6a282596adb97fafd8e554929.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/d921ae501889ba04048267454933f551dbef3caf91a1645c4244f7a3194fcdc6.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/d0dcd7b732e72f2738ecd33e6d1541ef3284c4b12b712141ff62ba8f22e16a29.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/2beacffefa4675950c9c0fd576562995671469102c01fd8b51063473801190a9.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f9843b9384d3a0bcc338eb59c357a796eccc4cbd3e1896fd3112816e1e6965ae.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/04634f77ae7952c879bc0df0a2d4846aa880737f034ecc7fe295eacc5da007af.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/20e091730e3a6f44b1cb3ea7fdf5d2af707b78b20b09bac529d6675a8e9329f3.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/32009b879ed433d48ec3ed9d44559d366e6b989df72be4831fce4c73b75c710d.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/94ae284c499218488a6c63b67e3197c9c0bf9106ed4cfdb75023e1f2f17a46d6.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ee074337b8d333830775d835da03e9eac8f6ab1fff4218c054b26ed757858aae.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/3286cfdd56e4baa79830a6d17bd64629130d321c2c3aa9b4ba6da972f3ba90ab.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/9f9dff9fa701563d8319e78012811e08ec89cd711c6ef307ebc75f32cd3554a7.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/0cb7a581c372d29d73107fb06e0df9a225d2aee8e5bd3f7bedf66cae3a6f08f8.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/a20d0cd71edb31cd8fdf1fe286b0c0ad936a5182e31d1e8a82eb72996df7383b.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/e057f2c19befc8fb329a3218a8b0baa0c99c4952df5b903aeda84fcec186a914.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/5f01b3ed02649bcccf44a6f616642476799ce46486045e11026a9ee627d29f83.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/089e8ca4d8014ce62fc0e4657fab3b790c43ec24e8df1a79633a1b63b8195aea.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/5795d55aedbdbfa37181b3d1bfec57ecae1440a922df5eac95178bcad49134d8.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f3ba1120ba49f61b678907502b2521201a608169dc5960ef97f65d436d65515a.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4a1ce86303a0cbe3cf7dda6f238de0f7844c432601a4e6ec58935a35a6325421.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ba26592d0e22c17294c362ac7c60f9884b8b883cb4140eee59b6dcce4bcc01ca.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/1f8bc1a82f536e66c2e7ee68511886a6ea985f3daa21f083c62684d7bceabd38.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/d34229771890fb1536e12ae09f094def282e3f4ee896045980a6e397cbf97d21.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/dde476d2d80d9712c50ce703a972c0264c80849175d91559198ae1a86f69723d.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/1384692aa7d70d8fd953e3fb04193cc5ecc2eb80c86ba84e915d2f6c05b5de88.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/c153ce34a2345eaf6f7782fa62d0411bad309fa23c4c9f67d4357862116dc7c7.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/9c5a5699eff30b855911d835804ca8330091fc3a7f1f945ea284bbed7d816ff5.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/e1ed68f21931a9fae22fd6f026a965e84f32c8d7c831d0c9e089bbe66b8522c1.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/0e03af65c262ae06f4af03eb605a1cb336465974719001d735b6d3be655cd78d.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/3645d9f75da7495857722828c1df48694ded89acb8da5683d65e468d24a08316.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/fe6d028773fa617e434a858abea655d74319dd486addf83eea53f4b5e13c9b83.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/833cc39cb89cab8e0da36cc4b0362cdb73a50f9094c6d2e8cb0e49d1e4fa8fda.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/7d21ed895b6a2ae1ad9d07cc8fc75f1b99f56cc3fdd27504226f620590885fe6.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/69e7db370cf9f9fa39ead66678395f1c7e6004a3a396412d79e346d7f37db963.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ef40f4ad8c540770c0e9a521a1c53006603c101325451c46160eab6fb9e2dbea.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/a141ec40c11bcf182570c231d51223f8bc1798cd427d4d73081b04a355181099.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/94bc88b4c84da675e8e6bfa1135ac40e66393a55ec7af91abe97e154e2001b6a.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/21e2e4ba3fd48c007d1f42d6190e666530d7ea8b78f871d9076cf2b0ab3d0db1.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/668c75045cfe3398782badf787a2449e89c1c37d38dc57e2fcf39e570caa6af2.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4755f48fa9e53aca651a5481393278abdd51559a1eaebb54a5e4739546016737.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/a6a9e1dca3d8e321658ed2760e0300d3a0601474cfd67e8f298f5419cc41bbed.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f158f2977e3645a60d0325e6414d0f454ffc8355c8629a2ea5debe85082d8843.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/81b765518089a25cec71c2ae02de7c6b8fd6b986a9cf350aa202f3bff7439071.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/6c082fb7757ffb225c00e0ad5329992b940f263347cc79fa96fa6e4e93e90066.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/722c1b04269416572537c43b9cff2c4240fc739d243405f89b7415f8b26dd561.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/5a493fdd3dd904d82b70d71fe4a1ef943093c3551adb5c52c36b7805c8286839.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/e165bc17887f83a39c043ff396339db31e26e6842a4e731312d9e8550d65aada.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/b529a3afbfecd8e67946c7bda2818c442a3ff53632f80f41f11060bfdc07f57c.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/87ebd787c703997f0921dd123d94d06cd417d6c2eb1f58b82d8f7142af6868e9.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4b60c87bf5f14831b398610e5707e96d10b28585ec2d87934df7217bca9ae4a3.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/c0fb651f67736dbb347eebd35c35e0040edcf8f3ca17292dd3c88e00ebd408ef.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/1c99a27e2034fd4baebc417f6dc1a7a2628ef9afdc50264f6aa81a8022628752.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/ad1207a811c0614a1d029c7c4d231702e47427455121cd4643a3becedcc8d6b0.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/3b548cd58c0ba12910c1feb70cbc1abf4a80d0db8767b75fdc14f80fe6e2fecb.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/8d17030b05c396bcf595b56cdc5b7bc6b998f30d4b1c503152dd577a2097c604.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/b55df409c7636d8df706e4a7686d0ddca0f54b504d6bba6f253b72803504993c.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/fb2485d9deef4c387c8d22c592224cb05c6884f49f119c4707bbe288b6986a1a.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/a83d732a3766be0b1980c6b837ded8b56903b38dc03f7d1dbf7b730881da8074.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/da338b98931fd6ee8eb3c0d74406ad0c47c5eb16b359bd9cba7e039101979aec.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/a734ec7cff0285205b63a0545e17f1c5176a6170ee54bf6672b416416376c78f.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4c9da817f1bcbaef628822d33b35aa6e55fb9f0cae991b57e60f2784000697e7.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/da7992f6c37a7e9a3af08031773c8bc205b5986045188429fd90a25fb0b197d5.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/7481af81446ad663298c5ac07822b0ab126bb9baaf4b032b9d126a153ea1fc0e.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/999daefbffa4a7b089f552e0c6ff921ac4572abf589380f177c2484b98a9feca.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/a0231362d70d482e0a6dd519049bf9820f4c9b9a732e13d36984ab9d910d7b2a.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/71d5388cb5a2404dd9a4f80f460023f10ef60da3ac9fdf1bf9771d3efc57cec8.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/78304d23fb34026248e4839643e529ba978ff513a11627d8ef72658b3b1b160a.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/7901187405f2ca4dfb0a5ba6b7a92d599b1274b585d4e34cb00f891d512b98e7.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/9eb56529f23df826a6193baf636cde259a4c3ff8cce68e81150c473587b2ce30.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/5477d3dc33e1fd86f4cadaebc16d3876675de914781289de1c9e6c050dba842a.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/00d86ae9abceec7ce5b58005cf994bd309394f83ef1198b95feb96d819441c00.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/58a19bb7ea64e8634b2840de1b239090ebff283a1fb7e774b1d2fcdeb4ac9aeb.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/1fdeaf2090c20ee192790c8f898101e3ea7b7de6f797cd0e43abc5ced4a9ce17.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/5569636bd7ce8ae16b79e5f0c3dd2db65dccfa9cb4148b424cba58766e86725b.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f15512597bcd46d1b6b3973bad36dd87feff33f7fb977f7dd94a50a3b5763d0d.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/32ece9abd2d73565a325dbddc80887642a0aed8aef4ae701771283da1c8a20a8.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/8104e2ceeb702c051d17b6359c43bb36ed09e0fcba0797da977b120009843cc9.webp
+
+    QuizReady study map · Philippines · Provinces
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/0215eebf06880779b97e3a43944c2f9a621cf64a635a14c6f03259b9343a50a6.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/cc34bdc9bb6bed2a58cacec83404b4107df272ba67b3d89751c119618a20029e.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/aac008aeeb8ea5d58f404fc6500ac25d10d44f7cc1836901c3650183ecad22e7.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/66be74d6fd60794add5987b19462744f1b14734b069f74119df40bd15371f090.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/68574b1777dca103d35be14f8b42b817120bcb7d39acea8056fcc7768f4e13c4.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/9996b0d27cfa9dcc8990b94d545822d2b6bdab02c86c98f2634b7f5f4f94fe6e.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/34cab0613586ee0f233520c306cadc4204ffe25ec4ada1b352390832a2f7dddf.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/44dd1723ce796112c6ae37c369d5f1d49916c534ef70175f847bfad2b446b0c7.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/51cfa438ed674ed99c09ac57a240aaefce5440eff5267aec8b3db09e36c8c871.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/51e48c2bffaadbe743e74d48002002bb923afaadc691f5ea4cf5e813d6414966.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/6b2426b7202f399c3b8cb0697114bb974e4b6f948720a719dce1128722ed8dee.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/db02602d3a1640f53277b7cfe168eaa91e05c1b7b82eb9dde89d5686dd60ce33.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/4dfb5629d64bc8e63a1294d455fa23b63204cb66d7e313fca0cce879dde1c6d1.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/0b8340ac26530766e27169f397041cc25be26f20d9ab033570f29300b2defb16.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/5e6997baa3df274873c958b021a00ef00e7ba5f7ec4c6668a2202af3612bc6bd.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/f5145347644a37f53b960522dd8cfc13b3bebdcbb98aa62247cdb18bbfa55190.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/11c38764f503223adc916805c5baf0fe43bfc628cc2670309d97fb2211b4237d.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.
+
+## media/2291a0011e98967c67f0e35c3b71b0598d73546f5cb90ab90cf9c6b0216d1dcc.webp
+
+    QuizReady study map · Philippines · Regions
+    NAMRIA and Philippine Statistics Authority via OCHA COD-AB and James Faeldon, PSGC 3Q 2026
+    CC BY 3.0 IGO (boundaries), MIT (code)
+    https://creativecommons.org/licenses/by/3.0/igo/
+    https://github.com/faeldon/philippines-json-maps/tree/c723de5be61a2445cb1494d4f8c00ec211a30601
+    Simplified boundary outlines, orange highlight and detail view where needed.

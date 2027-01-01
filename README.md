@@ -1,15 +1,16 @@
 # QuizReady study packs
 
-Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,124 cards across 137 drills and 386 list quizzes. After installation you can study offline.
+Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,526 cards across 137 drills and 386 list quizzes. After installation you can study offline.
 
-[Download the full library v65](https://github.com/sjosidan/quizready-public/releases/download/content-v65/quizready-general-v65.quizpack) · 619 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the full library v66](https://github.com/sjosidan/quizready-public/releases/download/content-v66/quizready-general-v66.quizpack) · 620 MB · [Catalogue and SHA-256 checksum](catalog.json)
 
-19,184 questions show a picture before the answer. The library includes 13,587 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+19,586 questions show a picture before the answer. The library includes 13,721 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
 
 ## Study subdivisions
 
-Open **Study → Geography & Places → States, provinces and regions** and search the filters for a country. The 4,449 cards in this drill keep the highlighted map visible on both sides.
+Open **Study → Geography & Places → States, provinces and regions** and search the filters for a country. The 4,851 cards in this drill keep the highlighted map visible on both sides.
 
+- Search **Vietnam** for 34 provinces and cities, **Philippines** for 82 provinces and 18 regions, or **Japan** for 47 prefectures. Each has three rounds.
 - Try **Brazil** for 27 federal units or **Mexico** for 31 states and Mexico City. Choose maps, geography clues or capitals.
 - Search **India** for 36 map questions, 36 geography clues and 39 capital questions.
 - Search **England** for ceremonial counties or regions, **London** for boroughs and the City, or **Northern Ireland** for six traditional counties. The 32-county Ireland filters share progress with Northern Ireland.
