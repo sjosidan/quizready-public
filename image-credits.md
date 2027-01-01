@@ -110741,3 +110741,12 @@ Flag designs are study material for identification. They do not indicate endorse
     QuizReady · language_samples.txt
     None
 
+
+## media/9d6d460a58b663c9cccbc6d36994230263827ba338a23f1262717e3311d816d8.png
+
+    QuizReady map of Lakshadweep
+    QuizReady map from Natural Earth admin-0, admin-1 and coastline data
+    Public domain source data
+    https://www.naturalearthdata.com/about/terms-of-use/
+    https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+    Unlabelled north-up map with a locator inset and island marker.

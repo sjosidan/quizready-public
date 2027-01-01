@@ -1,10 +1,14 @@
 # QuizReady study packs
 
-Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 19,214 cards across 137 drills and 386 list quizzes. After installation you can study offline.
+Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 19,289 cards across 137 drills and 386 list quizzes. After installation you can study offline.
 
-[Download the full library v63](https://github.com/sjosidan/quizready-public/releases/download/content-v63/quizready-general-v63.quizpack) · 608 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the full library v64](https://github.com/sjosidan/quizready-public/releases/download/content-v64/quizready-general-v64.quizpack) · 608 MB · [Catalogue and SHA-256 checksum](catalog.json)
 
-15,239 questions show a picture before the answer. The library includes 12,559 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+15,315 questions show a picture before the answer. The library includes 12,560 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+
+## India study cards
+
+Open **Geography & Places → States, provinces and regions**. Choose India to practise 36 map questions, 36 geography clues or 39 capital questions. The highlighted map stays visible when you reveal the answer.
 
 ## Make your own pack
 
