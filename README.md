@@ -1,14 +1,19 @@
 # QuizReady study packs
 
-Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 19,289 cards across 137 drills and 386 list quizzes. After installation you can study offline.
+Open **Study → Get packs** and choose **Get full library** or **Update**. One download gives you 23,124 cards across 137 drills and 386 list quizzes. After installation you can study offline.
 
-[Download the full library v64](https://github.com/sjosidan/quizready-public/releases/download/content-v64/quizready-general-v64.quizpack) · 608 MB · [Catalogue and SHA-256 checksum](catalog.json)
+[Download the full library v65](https://github.com/sjosidan/quizready-public/releases/download/content-v65/quizready-general-v65.quizpack) · 619 MB · [Catalogue and SHA-256 checksum](catalog.json)
 
-15,315 questions show a picture before the answer. The library includes 12,560 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
+19,184 questions show a picture before the answer. The library includes 13,587 distinct image files. Different questions can use the same image. In the Flags drill, selected place names are hidden until you reveal the answer.
 
-## India study cards
+## Study subdivisions
 
-Open **Geography & Places → States, provinces and regions**. Choose India to practise 36 map questions, 36 geography clues or 39 capital questions. The highlighted map stays visible when you reveal the answer.
+Open **Study → Geography & Places → States, provinces and regions** and search the filters for a country. The 4,449 cards in this drill keep the highlighted map visible on both sides.
+
+- Try **Brazil** for 27 federal units or **Mexico** for 31 states and Mexico City. Choose maps, geography clues or capitals.
+- Search **India** for 36 map questions, 36 geography clues and 39 capital questions.
+- Search **England** for ceremonial counties or regions, **London** for boroughs and the City, or **Northern Ireland** for six traditional counties. The 32-county Ireland filters share progress with Northern Ireland.
+- Compare historical provinces with modern divisions in Sweden and Portugal. Where there is no single capital, the third round covers towns and landmarks.
 
 ## Make your own pack
 
